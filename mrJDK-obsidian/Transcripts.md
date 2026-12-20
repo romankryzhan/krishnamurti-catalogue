@@ -2,18 +2,18 @@
 
 [[Home]] › **Transcripts**
 
-> **3014** transcripts, 1933–1986 · **1497** with a recording in the library · **1517** known only as text
+> **3031** transcripts, 1933–1986 · **1501** with a recording in the library · **1530** known only as text
 
-Every talk, discussion, dialogue and interview the Krishnamurti Foundation Trust has transcribed, in the order they took place. Each has a code in KFT's style (place, year, type, number): the code of its recording when the library has one, otherwise a provisional code that a later release can line up with (see [[Not yet released]]). 🎧 audio and 🎬 video in the library; — known only as text. Each title links to KFT's transcript on kfoundation.org.
+Every talk, discussion, dialogue and interview the Krishnamurti Foundation Trust has transcribed, and 17 more whose text only jkrishnamurti.org published, in the order they took place. Each has a code in KFT's style (place, year, type, number): the code of its recording when the library has one, otherwise a provisional code that a later release can line up with (see [[Not yet released]]). 🎧 audio and 🎬 video in the library; — known only as text. Each title links to KFT's transcript on kfoundation.org or, for the events marked *jkrishnamurti.org*, to the Internet Archive's copy of that site's page.
 
 | Years | Transcripts | With a recording |
 | --- | --: | --: |
 | 1930s | 142 | 0 |
-| 1940s | 131 | 14 |
+| 1940s | 139 | 14 |
 | 1950s | 330 | 0 |
-| 1960s | 732 | 351 |
-| 1970s | 1078 | 721 |
-| 1980s | 601 | 411 |
+| 1960s | 733 | 352 |
+| 1970s | 1084 | 723 |
+| 1980s | 603 | 412 |
 
 ## 1933 · 29
 
@@ -202,6 +202,19 @@ Every talk, discussion, dialogue and interview the Krishnamurti Foundation Trust
 - — **OJ44T9** · [Public Talk 9, Ojai, California, 9 July 1944](https://kfoundation.org/transcript/public-talk-9-ojai-california-9-july-1944/)
 - — **OJ44T10** · [Public Talk 10, Ojai, California, 16 July 1944](https://kfoundation.org/transcript/public-talk-10-ojai-california-16-july-1944/)
 
+## 1945 · 6
+
+- — **OJ45T1** · [Public Talk 1, Ojai, California, 27 May 1945](https://web.archive.org/web/20220129013126/https://jkrishnamurti.org/content/ojai-1st-public-talk-1945?qt-general_browse=4) · *jkrishnamurti.org*
+- — **OJ45T2** · [Public Talk 2, Ojai, California, 3 June 1945](https://web.archive.org/web/20211017160516/https://jkrishnamurti.org/content/ojai-2nd-public-talk-1945?qt-general_browse=4) · *jkrishnamurti.org*
+- — **OJ45T5** · [Public Talk 5, Ojai, California, 24 June 1945](https://web.archive.org/web/20211207154802/https://jkrishnamurti.org/content/ojai-5th-public-talk-1945) · *jkrishnamurti.org*
+- — **OJ45T7** · [Public Talk 7, Ojai, California, 8 July 1945](https://web.archive.org/web/20230326213922/https://www.jkrishnamurti.org/content/ojai-7th-public-talk-1945) · *jkrishnamurti.org*
+- — **OJ45T9** · [Public Talk 9, Ojai, California, 22 July 1945](https://web.archive.org/web/20201014202323/https://jkrishnamurti.org/content/ojai-9th-public-talk-1945) · *jkrishnamurti.org*
+- — **OJ45T10** · [Public Talk 10, Ojai, California, 29 July 1945](https://web.archive.org/web/20200803172628/https://jkrishnamurti.org/content/ojai-10th-public-talk-1945) · *jkrishnamurti.org*
+
+## 1946 · 1
+
+- — **OJ46T1** · [Public Talk 1, Ojai, California, 7 April 1946](https://web.archive.org/web/20220423173202/https://jkrishnamurti.org/content/ojai-1st-public-talk-1946) · *jkrishnamurti.org*
+
 ## 1947 · 42
 
 - — **MA47T1** · [Public Talk 1, Madras, 22 October 1947](https://kfoundation.org/transcript/public-talk-1-madras-22-october-1947/)
@@ -247,7 +260,7 @@ Every talk, discussion, dialogue and interview the Krishnamurti Foundation Trust
 - — **MA47T11** · [Public Talk 11, Madras, 28 December 1947](https://kfoundation.org/transcript/public-talk-11-madras-28-december-1947/)
 - — **MA47DSG30** · [Small Group Discussion 30, Madras, 30 December 1947](https://kfoundation.org/transcript/small-group-discussion-30-madras-30-december-1947/)
 
-## 1948 · 41
+## 1948 · 42
 
 - — **BO48T1** · [Public Talk 1, Bombay, 18 January 1948](https://kfoundation.org/transcript/public-talk-1-bombay-18-january-1948/)
 - — **BO48T2** · [Public Talk 2, Bombay, 25 January 1948](https://kfoundation.org/transcript/public-talk-2-bombay-25-january-1948/)
@@ -287,6 +300,7 @@ Every talk, discussion, dialogue and interview the Krishnamurti Foundation Trust
 - — **PO48T6** · [Public Talk 6, Poona, 3 October 1948](https://kfoundation.org/transcript/public-talk-6-poona-3-october-1948/)
 - — **PO48T7** · [Public Talk 7, Poona, 10 October 1948](https://kfoundation.org/transcript/public-talk-7-poona-10-october-1948/)
 - — **PO48T8** · [Public Talk 8, Poona, 17 October 1948](https://kfoundation.org/transcript/public-talk-8-poona-17-october-1948/)
+- — **ND48RT** · [Radio Talk, New Delhi, 6 November 1948](https://web.archive.org/web/20220719114217/https://jkrishnamurti.org/content/new-delhi-radio-talk-6th-november-1948) · *jkrishnamurti.org*
 - — **ND48T1** · [Public Talk 1, New Delhi, 14 November 1948](https://kfoundation.org/transcript/public-talk-1-new-delhi-14-november-1948/)
 - — **ND48T2** · [Public Talk 2, New Delhi, 28 November 1948](https://kfoundation.org/transcript/public-talk-2-new-delhi-28-november-1948/)
 - — **ND48T3** · [Public Talk 3, New Delhi, 19 December 1948](https://kfoundation.org/transcript/public-talk-3-new-delhi-19-december-1948/)
@@ -1066,7 +1080,7 @@ Every talk, discussion, dialogue and interview the Krishnamurti Foundation Trust
 - — **MA6566T5** · [Public Talk 5, Madras, 5 January 1966](https://kfoundation.org/transcript/public-talk-5-madras-5-january-1966/)
 - — **MA6566D4** · [Public Discussion 4, Madras, 7 January 1966](https://kfoundation.org/transcript/public-discussion-4-madras-7-january-1966/)
 - — **MA6566T6** · [Public Talk 6, Madras, 9 January 1966](https://kfoundation.org/transcript/public-talk-6-madras-9-january-1966/)
-- — **RV66TS1** · [K School – Students Talk 1, Rishi Valley, 18 January 1966](https://kfoundation.org/transcript/k-school-students-talk-1-rishi-valley-18-january-1966/)
+- 🎧 **RV66TS1** · [K School – Students Talk 1, Rishi Valley, 18 January 1966](https://kfoundation.org/transcript/k-school-students-talk-1-rishi-valley-18-january-1966/)
 - — **RV66TT1** · [K School – Adults Talk 1, Rishi Valley, 19 January 1966](https://kfoundation.org/transcript/k-school-adults-talk-1-rishi-valley-19-january-1966/)
 - — **RV66TS2** · [K School – Students Talk 2, Rishi Valley, 22 January 1966](https://kfoundation.org/transcript/k-school-students-talk-2-rishi-valley-22-january-1966/)
 - — **RV66TT2** · [K School – Adults Talk 2, Rishi Valley, 23 January 1966](https://kfoundation.org/transcript/k-school-adults-talk-2-rishi-valley-23-january-1966/)
@@ -1152,7 +1166,7 @@ Every talk, discussion, dialogue and interview the Krishnamurti Foundation Trust
 - 🎧 **ND66IDI** · [Interview, New Delhi, 24 December 1966](https://kfoundation.org/transcript/interview-new-delhi-24-december-1966/)
 - 🎧 **ND66T4** · [Public Talk 4, New Delhi, 25 December 1966](https://kfoundation.org/transcript/public-talk-4-new-delhi-25-december-1966/)
 
-## 1967 · 78
+## 1967 · 79
 
 - 🎧 **RA67TS1.1** · [K School – Students Talk 1, Rajghat, 1 January 1967](https://kfoundation.org/transcript/k-school-students-talk-1-rajghat-1-january-1967/)
 - 🎧 **RA67TS1.2** · [K School – Students Talk 2, Rajghat, 4 January 1967](https://kfoundation.org/transcript/k-school-students-talk-2-rajghat-4-january-1967/)
@@ -1183,6 +1197,7 @@ Every talk, discussion, dialogue and interview the Krishnamurti Foundation Trust
 - — **RO67T2** · [Public Talk 2, Rome, 1 April 1967](https://kfoundation.org/transcript/public-talk-2-rome-1-april-1967/)
 - — **RO67T3** · [Public Talk 3, Rome, 6 April 1967](https://kfoundation.org/transcript/public-talk-3-rome-6-april-1967/)
 - — **PA67DYP1** · [Students Discussion 1, Paris, 21 April 1967](https://kfoundation.org/transcript/students-discussion-1-paris-21-april-1967/)
+- — **PA67T3** · [Public Talk 3, Paris, 23 April 1967](https://web.archive.org/web/20230327115935/https://www.jkrishnamurti.org/content/3rd-public-talk-paris-23rd-april-1967) · *jkrishnamurti.org*
 - — **PA67DYP2** · [Students Discussion 2, Paris, 25 April 1967](https://kfoundation.org/transcript/students-discussion-2-paris-25-april-1967/)
 - — **PA67T5** · [Public Talk 5, Paris, 30 April 1967](https://kfoundation.org/transcript/public-talk-5-paris-30-april-1967/)
 - 🎧 **AM67T1** · [Public Talk 1, Amsterdam, 20 May 1967](https://kfoundation.org/transcript/public-talk-1-amsterdam-20-may-1967/)
@@ -1443,7 +1458,7 @@ Every talk, discussion, dialogue and interview the Krishnamurti Foundation Trust
 - 🎧 **MA6970D1** · [Public Discussion 1, Madras, 30 December 1969](https://kfoundation.org/transcript/public-discussion-1-madras-30-december-1969/)
 - 🎧 **MA6970T2** · [Public Talk 2, Madras, 31 December 1969](https://kfoundation.org/transcript/public-talk-2-madras-31-december-1969/)
 
-## 1970 · 123
+## 1970 · 125
 
 - — **MA6970DYP2** · [Students Discussion 2, Madras, 1 January 1970](https://kfoundation.org/transcript/students-discussion-2-madras-1-january-1970/)
 - 🎧 **MA6970D2** · [Public Discussion 2, Madras, 2 January 1970](https://kfoundation.org/transcript/public-discussion-2-madras-2-january-1970/)
@@ -1522,6 +1537,8 @@ Every talk, discussion, dialogue and interview the Krishnamurti Foundation Trust
 - 🎧 **BR70T1** · [Public Talk 1, Brockwood Park, 5 September 1970](https://kfoundation.org/transcript/public-talk-1-brockwood-park-5-september-1970/)
 - 🎧 **BR70T2** · [Public Talk 2, Brockwood Park, 6 September 1970](https://kfoundation.org/transcript/public-talk-2-brockwood-park-6-september-1970/)
 - 🎧 **BR70D1** · [Public Discussion 1, Brockwood Park, 8 September 1970](https://kfoundation.org/transcript/public-discussion-1-brockwood-park-8-september-1970/)
+- — **BR70DSS3.1** · [K School Discussion 1, Brockwood Park, 8 September 1970](https://web.archive.org/web/20221207195413/https://jkrishnamurti.org/content/part-i-chapter-4-school-dialogue-brockwood-park-8th-september-1970) · *jkrishnamurti.org*
+- — **BR70DSS3.2** · [K School Discussion 2, Brockwood Park, 9 September 1970](https://web.archive.org/web/20221207191126/https://jkrishnamurti.org/content/part-i-chapter-3-school-dialogue-brockwood-park-9th-september-1970) · *jkrishnamurti.org*
 - 🎧 **BR70D2** · [Public Discussion 2, Brockwood Park, 10 September 1970](https://kfoundation.org/transcript/public-discussion-2-brockwood-park-10-september-1970/)
 - 🎧 **BR70T3** · [Public Talk 3, Brockwood Park, 12 September 1970](https://kfoundation.org/transcript/public-talk-3-brockwood-park-12-september-1970/)
 - 🎧 **BR70T4** · [Public Talk 4, Brockwood Park, 13 September 1970](https://kfoundation.org/transcript/public-talk-4-brockwood-park-13-september-1970/)
@@ -1546,7 +1563,7 @@ Every talk, discussion, dialogue and interview the Krishnamurti Foundation Trust
 - 🎧 **SY70T2** · [Public Talk 2, Sydney, 22 November 1970](https://kfoundation.org/transcript/public-talk-2-sydney-22-november-1970/)
 - 🎧 **SY70DSG1** · [Small Group Discussion 1, Sydney, 23 November 1970](https://kfoundation.org/transcript/small-group-discussion-1-sydney-23-november-1970/)
 - 🎧 **SY70T3** · [Public Talk 3, Sydney, 25 November 1970](https://kfoundation.org/transcript/public-talk-3-sydney-25-november-1970/)
-- — **SY70I** · [Interview, Sydney, 26 November 1970](https://kfoundation.org/transcript/interview-sydney-26-november-1970/)
+- 🎧 **SY70IRS** · [Interview, Sydney, 26 November 1970](https://kfoundation.org/transcript/interview-sydney-26-november-1970/)
 - 🎧 **SY70T4** · [Public Talk 4, Sydney, 28 November 1970](https://kfoundation.org/transcript/public-talk-4-sydney-28-november-1970/)
 - 🎧 **SY70T5** · [Public Talk 5, Sydney, 29 November 1970](https://kfoundation.org/transcript/public-talk-5-sydney-29-november-1970/)
 - 🎧 **SY70DSG2** · [Small Group Discussion 2, Sydney, 30 November 1970](https://kfoundation.org/transcript/small-group-discussion-2-sydney-30-november-1970/)
@@ -1569,7 +1586,7 @@ Every talk, discussion, dialogue and interview the Krishnamurti Foundation Trust
 - — **ND70DSG2.12** · [Small Group Discussion 12, New Delhi, 28 December 1970](https://kfoundation.org/transcript/small-group-discussion-12-new-delhi-28-december-1970/)
 - — **ND70DSG2.13** · [Small Group Discussion 13, New Delhi, 29 December 1970](https://kfoundation.org/transcript/small-group-discussion-13-new-delhi-29-december-1970/)
 
-## 1971 · 109
+## 1971 · 110
 
 - — **MA71DSG14** · [Small Group Discussion 14, Madras, 3 January 1971](https://kfoundation.org/transcript/small-group-discussion-14-madras-3-january-1971/)
 - — **MA71DSG15** · [Small Group Discussion 15, Madras, 4 January 1971](https://kfoundation.org/transcript/small-group-discussion-15-madras-4-january-1971/)
@@ -1598,6 +1615,7 @@ Every talk, discussion, dialogue and interview the Krishnamurti Foundation Trust
 - — **RV71TT2** · [K School – Adults Talk 2, Rishi Valley, 27 January 1971](https://kfoundation.org/transcript/k-school-adults-talk-2-rishi-valley-27-january-1971/)
 - 🎧 **BA71T1** · [Public Talk 1, Bangalore, 30 January 1971](https://kfoundation.org/transcript/public-talk-1-bangalore-30-january-1971/)
 - 🎧 **BA71T2** · [Public Talk 2, Bangalore, 31 January 1971](https://kfoundation.org/transcript/public-talk-2-bangalore-31-january-1971/)
+- — **BO71DSG1** · [Small Group Discussion 1, Bombay, 6 February 1971](https://web.archive.org/web/20220817223225/https://jkrishnamurti.org/content/dialogue-24-bombay-6th-february-1971-brain-cells-and-mutation?qt-general_browse=1) · *jkrishnamurti.org*
 - 🎧 **BO71T1** · [Public Talk 1, Bombay, 7 February 1971](https://kfoundation.org/transcript/public-talk-1-bombay-7-february-1971/)
 - — **BO71DSG2** · [Small Group Discussion 2, Bombay, 8 February 1971](https://kfoundation.org/transcript/small-group-discussion-2-bombay-8-february-1971/)
 - — **BO71DSG3** · [Small Group Discussion 3, Bombay, 9 February 1971](https://kfoundation.org/transcript/small-group-discussion-3-bombay-9-february-1971/)
@@ -1891,7 +1909,7 @@ Every talk, discussion, dialogue and interview the Krishnamurti Foundation Trust
 - 🎧 **MA73DSG2** · [Small Group Discussion 2, Madras, 24 December 1973](https://kfoundation.org/transcript/small-group-discussion-2-madras-24-december-1973/)
 - 🎧 **MA73T4** · [Public Talk 4, Madras, 26 December 1973](https://kfoundation.org/transcript/public-talk-4-madras-26-december-1973/)
 
-## 1974 · 114
+## 1974 · 117
 
 - 🎧 **BA74T1** · [Public Talk 1, Bangalore, 5 January 1974](https://kfoundation.org/transcript/public-talk-1-bangalore-5-january-1974/)
 - 🎧 **BA74T2** · [Public Talk 2, Bangalore, 6 January 1974](https://kfoundation.org/transcript/public-talk-2-bangalore-6-january-1974/)
@@ -1936,7 +1954,10 @@ Every talk, discussion, dialogue and interview the Krishnamurti Foundation Trust
 - — **OJ74DTR3** · [Trustees Discussion 3, Ojai, California, 9 April 1974](https://kfoundation.org/transcript/trustees-discussion-3-ojai-california-9-april-1974/)
 - — **ML74DTR4** · [Trustees Discussion 4, Malibu, California, 11 April 1974](https://kfoundation.org/transcript/trustees-discussion-4-malibu-california-11-april-1974/)
 - — **ML74DTR5** · [Trustees Discussion 5, Malibu, California, 11 April 1974](https://kfoundation.org/transcript/trustees-discussion-5-malibu-california-11-april-1974/)
+- — **NY74T1** · [Public Talk 1, New York City, 20 April 1974](https://web.archive.org/web/20200803181333/https://jkrishnamurti.org/content/public-talk-1-new-york-usa-20-april-1974) · *jkrishnamurti.org*
+- — **NY74T2** · [Public Talk 2, New York City, 21 April 1974](https://web.archive.org/web/20220501170011/https://jkrishnamurti.org/content/public-talk-2-new-york-usa-21-april-1974) · *jkrishnamurti.org*
 - 🎧 **NY74DSG** · [Small Group Discussion, New York City, 24 April 1974](https://kfoundation.org/transcript/small-group-discussion-new-york-city-24-april-1974/)
+- — **NY74T4** · [Public Talk 4, New York City, 28 April 1974](https://web.archive.org/web/20230314133958/https://www.jkrishnamurti.org/content/public-talk-4-new-york-usa-28-april-1974) · *jkrishnamurti.org*
 - 🎧 **BR74DSS1.1** · [K School Discussion 1, Brockwood Park, 2 June 1974](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-2-june-1974/)
 - 🎧 **BR74DSS1.2** · [K School Discussion 2, Brockwood Park, 6 June 1974](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-6-june-1974/)
 - 🎧 **BR74DSS1.3** · [K School Discussion 3, Brockwood Park, 9 June 1974](https://kfoundation.org/transcript/k-school-discussion-3-brockwood-park-9-june-1974/)
@@ -1973,7 +1994,7 @@ Every talk, discussion, dialogue and interview the Krishnamurti Foundation Trust
 - 🎧 **GSBR74DT08** · [K School – Adults Discussion 3, Brockwood Park, 16 September 1974](https://kfoundation.org/transcript/k-school-adults-discussion-3-brockwood-park-16-september-1974/)
 - 🎧 **GSBR74DT09** · [K School – Adults Discussion 4, Brockwood Park, 17 September 1974](https://kfoundation.org/transcript/k-school-adults-discussion-4-brockwood-park-17-september-1974/)
 - 🎧 **GSBR74DT10** · [K School – Adults Discussion 5, Brockwood Park, 18 September 1974](https://kfoundation.org/transcript/k-school-adults-discussion-5-brockwood-park-18-september-1974/)
-- — **BR74F** · [Film, Brockwood Park, 1 October 1974](https://kfoundation.org/transcript/film-brockwood-park-1-october-1974/)
+- 🎬 **BR74FPL** · [Film, Brockwood Park, 1 October 1974](https://kfoundation.org/transcript/film-brockwood-park-1-october-1974/)
 - 🎧 **BR74S1** · [Scientists Seminar 1, Brockwood Park, 13 October 1974](https://kfoundation.org/transcript/scientists-seminar-1-brockwood-park-13-october-1974/)
 - 🎧 **BR74S2** · [Scientists Seminar 2, Brockwood Park, 14 October 1974](https://kfoundation.org/transcript/scientists-seminar-2-brockwood-park-14-october-1974/)
 - 🎧 **BR74S3** · [Scientists Seminar 3, Brockwood Park, 14 October 1974](https://kfoundation.org/transcript/scientists-seminar-3-brockwood-park-14-october-1974/)
@@ -3087,7 +3108,7 @@ Every talk, discussion, dialogue and interview the Krishnamurti Foundation Trust
 - 🎬 **RV84DS3** · [K School – Students Discussion 3, Rishi Valley, 20 December 1984](https://kfoundation.org/transcript/k-school-students-discussion-3-rishi-valley-20-december-1984/)
 - 🎧 **MA8485T1** · [Public Talk 1, Madras, 29 December 1984](https://kfoundation.org/transcript/public-talk-1-madras-29-december-1984/)
 
-## 1985 · 78
+## 1985 · 80
 
 - 🎬 **MA8485Q1** · [Public Questions 1, Madras, 1 January 1985](https://kfoundation.org/transcript/public-questions-1-madras-1-january-1985/)
 - 🎬 **MA8485Q2** · [Public Questions 2, Madras, 3 January 1985](https://kfoundation.org/transcript/public-questions-2-madras-3-january-1985/)
@@ -3127,9 +3148,11 @@ Every talk, discussion, dialogue and interview the Krishnamurti Foundation Trust
 - 🎬 **OJ85Q2** · [Public Questions 2, Ojai, California, 16 May 1985](https://kfoundation.org/transcript/public-questions-2-ojai-california-16-may-1985/)
 - 🎬 **OJ85T3** · [Public Talk 3, Ojai, California, 18 May 1985](https://kfoundation.org/transcript/public-talk-3-ojai-california-18-may-1985/)
 - 🎬 **OJ85T4** · [Public Talk 4, Ojai, California, 19 May 1985](https://kfoundation.org/transcript/public-talk-4-ojai-california-19-may-1985/)
+- 🎬 **BR85DS1.1** · [K School – Students Discussion 1, Brockwood Park, 2 June 1985](https://web.archive.org/web/20220712024020/https://jkrishnamurti.org/content/what-was-your-background) · *jkrishnamurti.org*
 - — **BR85DT1.1** · [K School – Adults Discussion 1, Brockwood Park, 6 June 1985](https://kfoundation.org/transcript/k-school-adults-discussion-1-brockwood-park-6-june-1985/)
 - — **BR85DT1.2** · [K School – Adults Discussion 2, Brockwood Park, 13 June 1985](https://kfoundation.org/transcript/k-school-adults-discussion-2-brockwood-park-13-june-1985/)
-- 🎬 **BR85DS1.3** · [K School Discussion, Brockwood Park, 20 June 1985](https://kfoundation.org/transcript/k-school-discussion-brockwood-park-20-june-1985/)
+- 🎬 **BR85DS1.3** · [K School – Students Discussion 3, Brockwood Park, 18 June 1985](https://web.archive.org/web/20230401181400/https://www.jkrishnamurti.org/content/isnt-comparison-form-violence?qt-general_browse=2) · *jkrishnamurti.org*
+- — **BR85DSS1** · [K School Discussion, Brockwood Park, 20 June 1985](https://kfoundation.org/transcript/k-school-discussion-brockwood-park-20-june-1985/)
 - 🎬 **SA85T1** · [Public Talk 1, Saanen, 7 July 1985](https://kfoundation.org/transcript/public-talk-1-saanen-7-july-1985/)
 - 🎬 **SA85T2** · [Public Talk 2, Saanen, 10 July 1985](https://kfoundation.org/transcript/public-talk-2-saanen-10-july-1985/)
 - 🎬 **SA85T3** · [Public Talk 3, Saanen, 14 July 1985](https://kfoundation.org/transcript/public-talk-3-saanen-14-july-1985/)

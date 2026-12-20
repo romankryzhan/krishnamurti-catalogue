@@ -2,7 +2,7 @@
 
 [[Home]] › **K School Discussions**
 
-> **267** recordings in **84** series · 🎬 99 video · 🎧 168 audio · **0** done · ▱▱▱▱▱▱▱▱▱▱ 0%
+> **267** recordings in **84** series · 99 video · 168 audio · **0** done · ▱▱▱▱▱▱▱▱▱▱ 0%
 
 | Section | Series | Recordings | Done |
 | --- | --: | --: | :-: |
@@ -15,7 +15,7 @@
 ### SA67DYP · How do I find out what love is?
 Saanen · 19 July 1967 · 1 episode · 1 h 14 min ^sa67dyp
 
-- [ ] 🎧 **SA67DYP** [How do I find out what love is?](https://youtu.be/9HJ5wLKDZUw) · `CC whisper`
+- [ ] **SA67DYP** [How do I find out what love is?](https://youtu.be/9HJ5wLKDZUw) · `audio`
 > [!quote]- 19 July 1967
 > How do you begin to inquire into what love is?
 >
@@ -36,7 +36,7 @@ Saanen · 19 July 1967 · 1 episode · 1 h 14 min ^sa67dyp
 ### SA67DT1-7 · In un-educating ourselves is a new kind of education
 Saanen · 26 July – 13 August 1967 · 7 episodes · 7 h 42 min ^sa67dt1-7
 
-- [ ] 🎧 **SA67DT1** [Can the educator and the educated learn together?](https://youtu.be/so3Huiw_pxE) · `CC whisper`
+- [ ] **SA67DT1** [Can the educator and the educated learn together?](https://youtu.be/so3Huiw_pxE) · `audio`
 > [!quote]- 26 July 1967
 > By negating what is not right education can we come upon right education?
 >
@@ -52,7 +52,7 @@ Saanen · 26 July – 13 August 1967 · 7 episodes · 7 h 42 min ^sa67dt1-7
 >
 > The education of the educator takes place in the school itself and therefore the educator must be extraordinarily intelligent, wanting to work at this.
 
-- [ ] 🎧 **SA67DT2** [A different kind of education](https://youtu.be/atUmYZC0BLU) · `CC whisper`
+- [ ] **SA67DT2** [A different kind of education](https://youtu.be/atUmYZC0BLU) · `audio`
 > [!quote]- 8 August 1967
 > Why are we educated?
 >
@@ -72,7 +72,7 @@ Saanen · 26 July – 13 August 1967 · 7 episodes · 7 h 42 min ^sa67dt1-7
 >
 > How will you help students see the beauty of solitude?
 
-- [ ] 🎧 **SA67DT3** [Discipline, freedom and comparison](https://youtu.be/PCS3N2gK0qI) · `CC whisper`
+- [ ] **SA67DT3** [Discipline, freedom and comparison](https://youtu.be/PCS3N2gK0qI) · `audio`
 > [!quote]- 9 August 1967
 > Is it possible to bring about discipline without compulsion and threat, and without destroying the freedom of youth?
 >
@@ -86,7 +86,7 @@ Saanen · 26 July – 13 August 1967 · 7 episodes · 7 h 42 min ^sa67dt1-7
 >
 > Why do we compare ourselves with others?
 
-- [ ] 🎧 **SA67DT4** [How do you bring about feeling of non-comparison?](https://youtu.be/igXUq2Bylmo) · `CC whisper`
+- [ ] **SA67DT4** [How do you bring about feeling of non-comparison?](https://youtu.be/igXUq2Bylmo) · `audio`
 > [!quote]- 10 August 1967
 > Why do we psychologically compare?
 >
@@ -106,7 +106,7 @@ Saanen · 26 July – 13 August 1967 · 7 episodes · 7 h 42 min ^sa67dt1-7
 >
 > How am I to discourage brutality and cruelty in the student and therefore in myself?
 
-- [ ] 🎧 **SA67DT5** [Radical mutation takes place when there is no comparison or pattern for change](https://youtu.be/NcpEgtO6yyk) · `CC whisper`
+- [ ] **SA67DT5** [Radical mutation takes place when there is no comparison or pattern for change](https://youtu.be/NcpEgtO6yyk) · `audio`
 > [!quote]- 11 August 1967
 > Why have we accepted measurement and comparison with another as a way of life and action?
 >
@@ -122,7 +122,7 @@ Saanen · 26 July – 13 August 1967 · 7 episodes · 7 h 42 min ^sa67dt1-7
 >
 > A basic reason for our paralysing indifference is self-centred activity, being only concerned with ourselves.
 
-- [ ] 🎧 **SA67DT6** [Bringing about a deeper, wider feeling for life](https://youtu.be/VwrrryDFuSs) · `CC whisper`
+- [ ] **SA67DT6** [Bringing about a deeper, wider feeling for life](https://youtu.be/VwrrryDFuSs) · `audio`
 > [!quote]- 12 August 1967
 > Why don’t we have sufficient energy and drive to bring about a real change in ourselves?
 >
@@ -142,7 +142,7 @@ Saanen · 26 July – 13 August 1967 · 7 episodes · 7 h 42 min ^sa67dt1-7
 >
 > The world outside and the world inside are not separate, they are the same unitary movement. Of that movement one has to be aware.
 
-- [ ] 🎧 **SA67DT7** [Living in this world, what am I to do?](https://youtu.be/_E445vK4cLY) · `CC whisper`
+- [ ] **SA67DT7** [Living in this world, what am I to do?](https://youtu.be/_E445vK4cLY) · `audio`
 > [!quote]- 13 August 1967
 > When one is young one must be psychologically revolutionary, which means non-acceptance of any pattern set by another or by oneself.
 >
@@ -159,7 +159,7 @@ Saanen · 26 July – 13 August 1967 · 7 episodes · 7 h 42 min ^sa67dt1-7
 ### BR69DSS1-10 · Learning is intelligence
 Brockwood Park · 28 September – 25 October 1969 · 10 episodes · 12 h 04 min ^br69dss1-10
 
-- [ ] 🎧 **BR69DSS1** [Freedom, peace and compassion](https://youtu.be/g2HWklSKSu8) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-28-september-1969/) · `CC whisper`
+- [ ] **BR69DSS1** [Freedom, peace and compassion](https://youtu.be/g2HWklSKSu8) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-28-september-1969/)
 > [!quote]- 28 September 1969
 > Do you want to deal with the whole question of cruelty or only with a particular form?
 >
@@ -171,7 +171,7 @@ Brockwood Park · 28 September – 25 October 1969 · 10 episodes · 12 h 04 min
 >
 > Why is it not freedom to say, ‘I will do what I want to do’?
 
-- [ ] 🎧 **BR69DSS2** [How do we awaken intelligence?](https://youtu.be/tZHAPTI87Cg) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-1-october-1969/) · `CC whisper`
+- [ ] **BR69DSS2** [How do we awaken intelligence?](https://youtu.be/tZHAPTI87Cg) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-1-october-1969/)
 > [!quote]- 1 October 1969
 > What are you going to do in life?
 >
@@ -179,7 +179,7 @@ Brockwood Park · 28 September – 25 October 1969 · 10 episodes · 12 h 04 min
 >
 > We are together at Brockwood. I accept this at the beginning and later become lazy. What will you do?
 
-- [ ] 🎧 **BR69DSS3** [Living without harming](https://youtu.be/jKZ48OvrRd8) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-3-brockwood-park-4-october-1969/) · `CC whisper`
+- [ ] **BR69DSS3** [Living without harming](https://youtu.be/jKZ48OvrRd8) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-3-brockwood-park-4-october-1969/)
 > [!quote]- 4 October 1969
 > Where do you draw the line between killing and non-killing?
 >
@@ -193,7 +193,7 @@ Brockwood Park · 28 September – 25 October 1969 · 10 episodes · 12 h 04 min
 >
 > You are intelligent, compassionate and considerate. How are you going to communicate with me who is not?
 
-- [ ] 🎧 **BR69DSS4** [An awareness in which ‘to be’ is non-existent](https://youtu.be/H8aRZH6rsZ8) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-4-brockwood-park-5-october-1969/) · `CC whisper`
+- [ ] **BR69DSS4** [An awareness in which ‘to be’ is non-existent](https://youtu.be/H8aRZH6rsZ8) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-4-brockwood-park-5-october-1969/)
 > [!quote]- 5 October 1969
 > Living without the verb ‘to be’.
 >
@@ -209,7 +209,7 @@ Brockwood Park · 28 September – 25 October 1969 · 10 episodes · 12 h 04 min
 >
 > This discussion includes a talk by David Bohm on the semantics of ‘I am’.
 
-- [ ] 🎧 **BR69DSS5** [Authority, freedom, intelligence and responsibility](https://youtu.be/kItoF4rv7XM) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-5-brockwood-park-7-october-1969/) · `CC whisper`
+- [ ] **BR69DSS5** [Authority, freedom, intelligence and responsibility](https://youtu.be/kItoF4rv7XM) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-5-brockwood-park-7-october-1969/)
 > [!quote]- 7 October 1969
 > Which do you think is of greater significance: authority, freedom or intelligence?
 >
@@ -219,7 +219,7 @@ Brockwood Park · 28 September – 25 October 1969 · 10 episodes · 12 h 04 min
 >
 > Responsibility can become authoritarian, or something creative.
 
-- [ ] 🎧 **BR69DSS6** [There is no prejudice in awareness](https://youtu.be/7snp7bGjHx8) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-6-brockwood-park-12-october-1969/) · `CC whisper`
+- [ ] **BR69DSS6** [There is no prejudice in awareness](https://youtu.be/7snp7bGjHx8) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-6-brockwood-park-12-october-1969/)
 > [!quote]- 12 October 1969
 > What is boredom?
 >
@@ -233,7 +233,7 @@ Brockwood Park · 28 September – 25 October 1969 · 10 episodes · 12 h 04 min
 >
 > Where there is intelligence there is no prejudice; the unintelligent mind is prejudiced.
 
-- [ ] 🎧 **BR69DSS7** [At what time should we go to bed?](https://youtu.be/WbJ_MAuQ1zA) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-7-brockwood-park-19-october-1969/) · `CC whisper`
+- [ ] **BR69DSS7** [At what time should we go to bed?](https://youtu.be/WbJ_MAuQ1zA) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-7-brockwood-park-19-october-1969/)
 > [!quote]- 19 October 1969
 > What shall we do about the matter of going to bed at a certain time and sticking to it?
 >
@@ -247,7 +247,7 @@ Brockwood Park · 28 September – 25 October 1969 · 10 episodes · 12 h 04 min
 >
 > Do you treat Brockwood as your home?
 
-- [ ] 🎧 **BR69DSS8** [Do you know that society and friends influence you?](https://youtu.be/sJIn_y8kBUo) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-8-brockwood-park-21-october-1969/) · `CC whisper`
+- [ ] **BR69DSS8** [Do you know that society and friends influence you?](https://youtu.be/sJIn_y8kBUo) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-8-brockwood-park-21-october-1969/)
 > [!quote]- 21 October 1969
 > We are persuaded and influenced by friends, family, society and culture.
 >
@@ -257,7 +257,7 @@ Brockwood Park · 28 September – 25 October 1969 · 10 episodes · 12 h 04 min
 >
 > Can one be free of all influence and conditioning?
 
-- [ ] 🎧 **BR69DSS9** [Do you see the danger of fragmentation?](https://youtu.be/Ws97HTEeKJY) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-9-brockwood-park-23-october-1969/) · `CC whisper`
+- [ ] **BR69DSS9** [Do you see the danger of fragmentation?](https://youtu.be/Ws97HTEeKJY) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-9-brockwood-park-23-october-1969/)
 > [!quote]- 23 October 1969
 > Are we a community?
 >
@@ -275,7 +275,7 @@ Brockwood Park · 28 September – 25 October 1969 · 10 episodes · 12 h 04 min
 >
 > You must leave Brockwood without ever being fragmented again. That is a real revolution.
 
-- [ ] 🎧 **BR69DSS10** [Pleasure, fear and love](https://youtu.be/dt8Gy70pPco) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-10-brockwood-park-25-october-1969/) · `CC whisper`
+- [ ] **BR69DSS10** [Pleasure, fear and love](https://youtu.be/dt8Gy70pPco) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-10-brockwood-park-25-october-1969/)
 > [!quote]- 25 October 1969
 > The yesterday, today and tomorrow are more or less the same, modified but the same movement.
 >
@@ -296,7 +296,7 @@ Brockwood Park · 28 September – 25 October 1969 · 10 episodes · 12 h 04 min
 ### BR70DSS · Feeling secure
 Brockwood Park · 31 January 1970 · 1 episode · 1 h 27 min ^br70dss
 
-- [ ] 🎧 **BR70DSS** [Feeling secure](https://youtu.be/Ss6rmJFQZNM) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-brockwood-park-31-january-1970/) · `CC whisper`
+- [ ] **BR70DSS** [Feeling secure](https://youtu.be/Ss6rmJFQZNM) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-brockwood-park-31-january-1970/)
 > [!quote]- 31 January 1970
 > What is order?
 >
@@ -315,7 +315,7 @@ Brockwood Park · 31 January 1970 · 1 episode · 1 h 27 min ^br70dss
 ### BR70DT · The spirit of cooperation
 Brockwood Park · 28 August 1970 · 1 episode · 1 h 00 min ^br70dt
 
-- [ ] 🎧 **BR70DT** [The spirit of cooperation](https://youtu.be/DdZuqUd39f8) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-brockwood-park-28-august-1970/) · `CC whisper`
+- [ ] **BR70DT** [The spirit of cooperation](https://youtu.be/DdZuqUd39f8) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-brockwood-park-28-august-1970/)
 > [!quote]- 28 August 1970
 > What does it mean to cooperate without losing one’s integrity?
 >
@@ -328,7 +328,7 @@ Brockwood Park · 28 August 1970 · 1 episode · 1 h 00 min ^br70dt
 ### BR71DT1-2 · An intelligent mind
 Brockwood Park · 16 – 18 September 1971 · 2 episodes · 2 h 30 min ^br71dt1-2
 
-- [ ] 🎧 **BR71DT1** [Creating a good mind](https://youtu.be/rkGBg3-MhGY) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-1-brockwood-park-16-september-1971/) · `CC whisper`
+- [ ] **BR71DT1** [Creating a good mind](https://youtu.be/rkGBg3-MhGY) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-1-brockwood-park-16-september-1971/)
 > [!quote]- 16 September 1971
 > A new human being who will create a new society.
 >
@@ -344,7 +344,7 @@ Brockwood Park · 16 – 18 September 1971 · 2 episodes · 2 h 30 min ^br71dt1-
 >
 > A place that's alive and burning, not lovey-dovey.
 
-- [ ] 🎧 **BR71DT2** [Action and intelligence](https://youtu.be/lwjW0KqotHs) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-2-brockwood-park-18-september-1971/) · `CC whisper`
+- [ ] **BR71DT2** [Action and intelligence](https://youtu.be/lwjW0KqotHs) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-2-brockwood-park-18-september-1971/)
 > [!quote]- 18 September 1971
 > How will we bring about harmony not dependent on environment or reward and punishment?
 >
@@ -359,7 +359,7 @@ Brockwood Park · 16 – 18 September 1971 · 2 episodes · 2 h 30 min ^br71dt1-
 ### BR72DSS1.1-1.10 · We are here to learn
 Brockwood Park · 21 May – 25 June 1972 · 10 episodes · 13 h 55 min ^br72dss1-1-1-10
 
-- [ ] 🎧 **BR72DSS1.01** [Are you revolutionary?](https://youtu.be/3d5ysJsUk1E) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-21-may-1972/) · `CC YouTube`
+- [ ] **BR72DSS1.01** [Are you revolutionary?](https://youtu.be/3d5ysJsUk1E) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-21-may-1972/)
 > [!quote]- 21 May 1972
 > How are you going to meet the world?
 >
@@ -375,7 +375,7 @@ Brockwood Park · 21 May – 25 June 1972 · 10 episodes · 13 h 55 min ^br72dss
 >
 > The image takes the place of reality, which is that I am absolutely nothing.
 
-- [ ] 🎧 **BR72DSS1.02** [You can live without an image](https://youtu.be/vAEaaOeLPOI) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-23-may-1972/) · `CC YouTube`
+- [ ] **BR72DSS1.02** [You can live without an image](https://youtu.be/vAEaaOeLPOI) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-23-may-1972/)
 > [!quote]- 23 May 1972
 > Energy without motive.
 >
@@ -395,7 +395,7 @@ Brockwood Park · 21 May – 25 June 1972 · 10 episodes · 13 h 55 min ^br72dss
 >
 > I want to look at myself, understand myself.
 
-- [ ] 🎧 **BR72DSS1.03** [The trap of mediocrity](https://youtu.be/A9zF1YZjQFA) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-3-brockwood-park-1-june-1972/) · `CC YouTube`
+- [ ] **BR72DSS1.03** [The trap of mediocrity](https://youtu.be/A9zF1YZjQFA) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-3-brockwood-park-1-june-1972/)
 > [!quote]- 1 June 1972
 > What is emotion?
 >
@@ -413,7 +413,7 @@ Brockwood Park · 21 May – 25 June 1972 · 10 episodes · 13 h 55 min ^br72dss
 >
 > See whether thought can be quiet.
 
-- [ ] 🎧 **BR72DSS1.04** [Refreshing the mind](https://youtu.be/2f4GxqdwZSw) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-4-brockwood-park-4-june-1972/) · `CC YouTube`
+- [ ] **BR72DSS1.04** [Refreshing the mind](https://youtu.be/2f4GxqdwZSw) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-4-brockwood-park-4-june-1972/)
 > [!quote]- 4 June 1972
 > Can I act without any kind of fear?
 >
@@ -429,7 +429,7 @@ Brockwood Park · 21 May – 25 June 1972 · 10 episodes · 13 h 55 min ^br72dss
 >
 > Sitting quietly.
 
-- [ ] 🎧 **BR72DSS1.05** [Prejudice](https://youtu.be/tx7odv4qGr8) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-5-brockwood-park-8-june-1972/) · `CC YouTube`
+- [ ] **BR72DSS1.05** [Prejudice](https://youtu.be/tx7odv4qGr8) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-5-brockwood-park-8-june-1972/)
 > [!quote]- 8 June 1972
 > Is intelligence cultivatable?
 >
@@ -439,7 +439,7 @@ Brockwood Park · 21 May – 25 June 1972 · 10 episodes · 13 h 55 min ^br72dss
 >
 > Once you see the absurdity of prejudices you will never pick one up.
 
-- [ ] 🎧 **BR72DSS1.06** [What am I?](https://youtu.be/oaZF-YVWxno) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-6-brockwood-park-11-june-1972/) · `CC YouTube`
+- [ ] **BR72DSS1.06** [What am I?](https://youtu.be/oaZF-YVWxno) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-6-brockwood-park-11-june-1972/)
 > [!quote]- 11 June 1972
 > A history of religious inquiry.
 >
@@ -457,7 +457,7 @@ Brockwood Park · 21 May – 25 June 1972 · 10 episodes · 13 h 55 min ^br72dss
 >
 > An action which reveals the totality of the ‘me’.
 
-- [ ] 🎧 **BR72DSS1.07** [Fragmentation](https://youtu.be/6LHvxHpZcMk) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-7-brockwood-park-15-june-1972/) · `CC YouTube`
+- [ ] **BR72DSS1.07** [Fragmentation](https://youtu.be/6LHvxHpZcMk) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-7-brockwood-park-15-june-1972/)
 > [!quote]- 15 June 1972
 > The significance of knowledge.
 >
@@ -471,7 +471,7 @@ Brockwood Park · 21 May – 25 June 1972 · 10 episodes · 13 h 55 min ^br72dss
 >
 > Why are you fragmented?
 
-- [ ] 🎧 **BR72DSS1.08** [Seeing a fact together](https://youtu.be/8AZert8-YRw) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-8-brockwood-park-18-june-1972/) · `CC YouTube`
+- [ ] **BR72DSS1.08** [Seeing a fact together](https://youtu.be/8AZert8-YRw) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-8-brockwood-park-18-june-1972/)
 > [!quote]- 18 June 1972
 > Why do we separate living from dying?
 >
@@ -489,7 +489,7 @@ Brockwood Park · 21 May – 25 June 1972 · 10 episodes · 13 h 55 min ^br72dss
 >
 > Meet this world intelligently.
 
-- [ ] 🎧 **BR72DSS1.09** [The danger of hurts](https://youtu.be/YrJWW2I1Yhw) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-9-brockwood-park-22-june-1972/) · `CC YouTube`
+- [ ] **BR72DSS1.09** [The danger of hurts](https://youtu.be/YrJWW2I1Yhw) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-9-brockwood-park-22-june-1972/)
 > [!quote]- 22 June 1972
 > How do you react to pain?
 >
@@ -507,7 +507,7 @@ Brockwood Park · 21 May – 25 June 1972 · 10 episodes · 13 h 55 min ^br72dss
 >
 > Conclusions prevent insight.
 
-- [ ] 🎧 **BR72DSS1.10** [Love and beauty](https://youtu.be/oM2TFp3WNAs) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-10-brockwood-park-25-june-1972/) · `CC YouTube`
+- [ ] **BR72DSS1.10** [Love and beauty](https://youtu.be/oM2TFp3WNAs) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-10-brockwood-park-25-june-1972/)
 > [!quote]- 25 June 1972
 > What is your response to the way the world is?
 >
@@ -522,7 +522,7 @@ Brockwood Park · 21 May – 25 June 1972 · 10 episodes · 13 h 55 min ^br72dss
 ### BR72DT1.1-1.2 · Sanity and responsibility
 Brockwood Park · 26 May – 7 June 1972 · 2 episodes · 2 h 44 min ^br72dt1-1-1-2
 
-- [ ] 🎧 **BR72DT1.1** [The fountain of sanity](https://youtu.be/ny4Ej-AeuOk) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-1-brockwood-park-26-may-1972/) · `CC YouTube`
+- [ ] **BR72DT1.1** [The fountain of sanity](https://youtu.be/ny4Ej-AeuOk) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-1-brockwood-park-26-may-1972/)
 > [!quote]- 26 May 1972
 > Right relationship between the educator and the student.
 >
@@ -538,7 +538,7 @@ Brockwood Park · 26 May – 7 June 1972 · 2 episodes · 2 h 44 min ^br72dt1-1-
 >
 > The seed of truth, the fountain of sanity.
 
-- [ ] 🎧 **BR72DT1.2** [Do we collectively feel responsibility?](https://youtu.be/erRTIOXnl08) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-2-brockwood-park-7-june-1972/) · `CC YouTube`
+- [ ] **BR72DT1.2** [Do we collectively feel responsibility?](https://youtu.be/erRTIOXnl08) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-2-brockwood-park-7-june-1972/)
 > [!quote]- 7 June 1972
 > Collectively and cooperatively, what is it that we want to do here?
 >
@@ -561,7 +561,7 @@ Brockwood Park · 26 May – 7 June 1972 · 2 episodes · 2 h 44 min ^br72dt1-1-
 ### BR72DT2.0 · A flame of seriousness
 Brockwood Park · 22 September 1972 · 1 episode · 1 h 17 min ^br72dt2-0
 
-- [ ] 🎧 **BR72DT2.0** [A flame of seriousness](https://youtu.be/-EPAFCGQKiA) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-1-brockwood-park-22-september-1972/) · `CC YouTube`
+- [ ] **BR72DT2.0** [A flame of seriousness](https://youtu.be/-EPAFCGQKiA) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-1-brockwood-park-22-september-1972/)
 > [!quote]- 22 September 1972
 > What is my responsibility as a staff member?
 >
@@ -578,7 +578,7 @@ Brockwood Park · 22 September 1972 · 1 episode · 1 h 17 min ^br72dt2-0
 ### BR72DSS2.1-2.7 · The listening mind
 Brockwood Park · 26 September – 13 October 1972 · 7 episodes · 9 h 59 min ^br72dss2-1-2-7
 
-- [ ] 🎧 **BR72DSS2.1** [Why Brockwood exists](https://youtu.be/0zbkho3dpWI) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-26-september-1972/) · `CC YouTube`
+- [ ] **BR72DSS2.1** [Why Brockwood exists](https://youtu.be/0zbkho3dpWI) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-26-september-1972/)
 > [!quote]- 26 September 1972
 > Types of division in the world.
 >
@@ -594,7 +594,7 @@ Brockwood Park · 26 September – 13 October 1972 · 7 episodes · 9 h 59 min ^
 >
 > Solving problems without authority.
 
-- [ ] 🎧 **BR72DSS2.2** [Division is deadly](https://youtu.be/fifWcwXb_s8) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-29-september-1972/) · `CC YouTube`
+- [ ] **BR72DSS2.2** [Division is deadly](https://youtu.be/fifWcwXb_s8) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-29-september-1972/)
 > [!quote]- 29 September 1972
 > One has to find a balance between the extreme form of tradition and a world in which tradition hardly exists.
 >
@@ -612,7 +612,7 @@ Brockwood Park · 26 September – 13 October 1972 · 7 episodes · 9 h 59 min ^
 >
 > Is yoga necessary?
 
-- [ ] 🎧 **BR72DSS2.3** [Communication without the blockage of images](https://youtu.be/dNELlJl__o8) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-3-brockwood-park-1-october-1972/) · `CC YouTube`
+- [ ] **BR72DSS2.3** [Communication without the blockage of images](https://youtu.be/dNELlJl__o8) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-3-brockwood-park-1-october-1972/)
 > [!quote]- 1 October 1972
 > Communication.
 >
@@ -628,7 +628,7 @@ Brockwood Park · 26 September – 13 October 1972 · 7 episodes · 9 h 59 min ^
 >
 > What is the state of the mind that is attentive, perceptive?
 
-- [ ] 🎧 **BR72DSS2.4** [Is life a battle?](https://youtu.be/I2myR5cRc1c) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-4-brockwood-park-6-october-1972/) · `CC YouTube`
+- [ ] **BR72DSS2.4** [Is life a battle?](https://youtu.be/I2myR5cRc1c) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-4-brockwood-park-6-october-1972/)
 > [!quote]- 6 October 1972
 > What does death mean to you?
 >
@@ -644,7 +644,7 @@ Brockwood Park · 26 September – 13 October 1972 · 7 episodes · 9 h 59 min ^
 >
 > I am learning about authority, therefore my mind is essentially humble.
 
-- [ ] 🎧 **BR72DSS2.5** [Fear of death](https://youtu.be/rTkeQa53UZo) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-5-brockwood-park-8-october-1972/) · `CC YouTube`
+- [ ] **BR72DSS2.5** [Fear of death](https://youtu.be/rTkeQa53UZo) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-5-brockwood-park-8-october-1972/)
 > [!quote]- 8 October 1972
 > Fear of death.
 >
@@ -666,7 +666,7 @@ Brockwood Park · 26 September – 13 October 1972 · 7 episodes · 9 h 59 min ^
 >
 > Attention without effort.
 
-- [ ] 🎧 **BR72DSS2.6** [What is your responsibility in a sick society?](https://youtu.be/CvzQWIxA2NI) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-6-brockwood-park-10-october-1972/) · `CC YouTube`
+- [ ] **BR72DSS2.6** [What is your responsibility in a sick society?](https://youtu.be/CvzQWIxA2NI) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-6-brockwood-park-10-october-1972/)
 > [!quote]- 10 October 1972
 > What is a good brain?
 >
@@ -680,7 +680,7 @@ Brockwood Park · 26 September – 13 October 1972 · 7 episodes · 9 h 59 min ^
 >
 > Consideration and respect for others.
 
-- [ ] 🎧 **BR72DSS2.7** [Listening without resistance](https://youtu.be/zjE3TvzR_SM) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-7-brockwood-park-13-october-1972/) · `CC YouTube`
+- [ ] **BR72DSS2.7** [Listening without resistance](https://youtu.be/zjE3TvzR_SM) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-7-brockwood-park-13-october-1972/)
 > [!quote]- 13 October 1972
 > Conscious and unconscious thinking.
 >
@@ -695,7 +695,7 @@ Brockwood Park · 26 September – 13 October 1972 · 7 episodes · 9 h 59 min ^
 ### BR73DSS · Don’t be smothered by the world
 Brockwood Park · 7 February 1973 · 1 episode · 1 h 13 min ^br73dss
 
-- [ ] 🎧 **BR73DSS** [Don’t be smothered by the world](https://youtu.be/U0URcrjfiD4) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-brockwood-park-7-february-1973/) · `CC YouTube`
+- [ ] **BR73DSS** [Don’t be smothered by the world](https://youtu.be/U0URcrjfiD4) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-brockwood-park-7-february-1973/)
 > [!quote]- 7 February 1973
 > The degenerating world.
 >
@@ -708,7 +708,7 @@ Brockwood Park · 7 February 1973 · 1 episode · 1 h 13 min ^br73dss
 ### BR73DSS1.01-1.12 · Learning is the most important thing
 Brockwood Park · 6 May – 1 July 1973 · 12 episodes · 19 h 12 min ^br73dss1-01-1-12
 
-- [ ] 🎧 **BR73DSS1.01** [What place has knowledge in the transformation of society and man?](https://youtu.be/ErEzksNBE7M) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-6-may-1973/) · `CC whisper`
+- [ ] **BR73DSS1.01** [What place has knowledge in the transformation of society and man?](https://youtu.be/ErEzksNBE7M) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-6-may-1973/)
 > [!quote]- 6 May 1973
 > Does knowledge have any importance in bringing about a radical change in society or in the mind?
 >
@@ -726,7 +726,7 @@ Brockwood Park · 6 May – 1 July 1973 · 12 episodes · 19 h 12 min ^br73dss1-
 >
 > Why does the brain want security?
 
-- [ ] 🎧 **BR73DSS1.02** [Images in relationship](https://youtu.be/LDezByYUdVw) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-13-may-1973/) · `CC whisper`
+- [ ] **BR73DSS1.02** [Images in relationship](https://youtu.be/LDezByYUdVw) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-13-may-1973/)
 > [!quote]- 13 May 1973
 > Is reaction a total action or only a fragmentary action?
 >
@@ -744,7 +744,7 @@ Brockwood Park · 6 May – 1 July 1973 · 12 episodes · 19 h 12 min ^br73dss1-
 >
 > Positive action is to do something about the image, and that creates another image. Negative action is to see the image and do absolutely nothing.
 
-- [ ] 🎧 **BR73DSS1.03** [The pressure of authority](https://youtu.be/vJwM5Y4jtYA) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-3-brockwood-park-20-may-1973/) · `CC whisper`
+- [ ] **BR73DSS1.03** [The pressure of authority](https://youtu.be/vJwM5Y4jtYA) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-3-brockwood-park-20-may-1973/)
 > [!quote]- 20 May 1973
 > What is preventing a sense of urgency and vitality?
 >
@@ -760,7 +760,7 @@ Brockwood Park · 6 May – 1 July 1973 · 12 episodes · 19 h 12 min ^br73dss1-
 >
 > The greatest importance is that you should flower in responsibility.
 
-- [ ] 🎧 **BR73DSS1.04** [Affection and responsibility](https://youtu.be/AQK06RhHPVM) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-4-brockwood-park-22-may-1973/) · `CC whisper`
+- [ ] **BR73DSS1.04** [Affection and responsibility](https://youtu.be/AQK06RhHPVM) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-4-brockwood-park-22-may-1973/)
 > [!quote]- 22 May 1973
 > Will you be responsible to bring about the right atmosphere so that you are totally awake, generating energy for yourself?
 >
@@ -774,7 +774,7 @@ Brockwood Park · 6 May – 1 July 1973 · 12 episodes · 19 h 12 min ^br73dss1-
 >
 > Total responsibility.
 
-- [ ] 🎧 **BR73DSS1.05** [Meditation](https://youtu.be/WfaXDsBe1XA) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-5-brockwood-park-3-june-1973/) · `CC whisper`
+- [ ] **BR73DSS1.05** [Meditation](https://youtu.be/WfaXDsBe1XA) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-5-brockwood-park-3-june-1973/)
 > [!quote]- 3 June 1973
 > How is the mind to be still without any effort, conflict, control, and wastage of energy?
 >
@@ -788,7 +788,7 @@ Brockwood Park · 6 May – 1 July 1973 · 12 episodes · 19 h 12 min ^br73dss1-
 >
 > Meditation is a state of mind in which there is only observation and nothing else.
 
-- [ ] 🎧 **BR73DSS1.06** [Perpetual learning is real revolution](https://youtu.be/qo-6XgSgIVY) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-6-brockwood-park-5-june-1973/) · `CC whisper`
+- [ ] **BR73DSS1.06** [Perpetual learning is real revolution](https://youtu.be/qo-6XgSgIVY) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-6-brockwood-park-5-june-1973/)
 > [!quote]- 5 June 1973
 > Does the mind need distraction?
 >
@@ -804,7 +804,7 @@ Brockwood Park · 6 May – 1 July 1973 · 12 episodes · 19 h 12 min ^br73dss1-
 >
 > Habits prevent orderliness.
 
-- [ ] 🎧 **BR73DSS1.07** [Wanting to be different is still the same](https://youtu.be/6dXBF2daVA8) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-7-brockwood-park-10-june-1973/) · `CC whisper`
+- [ ] **BR73DSS1.07** [Wanting to be different is still the same](https://youtu.be/6dXBF2daVA8) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-7-brockwood-park-10-june-1973/)
 > [!quote]- 10 June 1973
 > Why have the world and ourselves become so extraordinarily common?
 >
@@ -822,7 +822,7 @@ Brockwood Park · 6 May – 1 July 1973 · 12 episodes · 19 h 12 min ^br73dss1-
 >
 > You have paralysed yourself by concluding, whereas learning is not concluding.
 
-- [ ] 🎧 **BR73DSS1.08** [Total attention](https://youtu.be/ejPXBH6h0hQ) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-8-brockwood-park-13-june-1973/) · `CC whisper`
+- [ ] **BR73DSS1.08** [Total attention](https://youtu.be/ejPXBH6h0hQ) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-8-brockwood-park-13-june-1973/)
 > [!quote]- 13 June 1973
 > The real meaning of yoga.
 >
@@ -836,7 +836,7 @@ Brockwood Park · 6 May – 1 July 1973 · 12 episodes · 19 h 12 min ^br73dss1-
 >
 > You are inviting insults as long as you have images about yourself.
 
-- [ ] 🎧 **BR73DSS1.09** [Living sanely in this insane world](https://youtu.be/IudWoayipB0) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-9-brockwood-park-17-june-1973/) · `CC whisper`
+- [ ] **BR73DSS1.09** [Living sanely in this insane world](https://youtu.be/IudWoayipB0) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-9-brockwood-park-17-june-1973/)
 > [!quote]- 17 June 1973
 > How do we educate each other to be deeply sane, healthy, holy and not mediocre?
 >
@@ -852,7 +852,7 @@ Brockwood Park · 6 May – 1 July 1973 · 12 episodes · 19 h 12 min ^br73dss1-
 >
 > The act of learning is intelligence, and in learning there is tremendous security.
 
-- [ ] 🎧 **BR73DSS1.10** [Love, relationship and images - 1](https://youtu.be/wjZFVyGhxgo) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-10-brockwood-park-19-june-1973/) · `CC whisper`
+- [ ] **BR73DSS1.10** [Love, relationship and images - 1](https://youtu.be/wjZFVyGhxgo) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-10-brockwood-park-19-june-1973/)
 > [!quote]- 19 June 1973
 > What is love?
 >
@@ -874,7 +874,7 @@ Brockwood Park · 6 May – 1 July 1973 · 12 episodes · 19 h 12 min ^br73dss1-
 >
 > As long as we are dealing with facts there is no image-forming.
 
-- [ ] 🎧 **BR73DSS1.11** [Love, relationship and images - 2](https://youtu.be/JWTZYor6dUM) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-11-brockwood-park-24-june-1973/) · `CC whisper`
+- [ ] **BR73DSS1.11** [Love, relationship and images - 2](https://youtu.be/JWTZYor6dUM) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-11-brockwood-park-24-june-1973/)
 > [!quote]- 24 June 1973
 > Do you actually see that you have images about another and about yourself?
 >
@@ -892,7 +892,7 @@ Brockwood Park · 6 May – 1 July 1973 · 12 episodes · 19 h 12 min ^br73dss1-
 >
 > Where there is attachment there is pain.
 
-- [ ] 🎧 **BR73DSS1.12** [Pleasure and pain](https://youtu.be/T23nM4gJRpw) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-12-brockwood-park-1-july-1973/) · `CC whisper`
+- [ ] **BR73DSS1.12** [Pleasure and pain](https://youtu.be/T23nM4gJRpw) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-12-brockwood-park-1-july-1973/)
 > [!quote]- 1 July 1973
 > What is pleasure?
 >
@@ -915,7 +915,7 @@ Brockwood Park · 6 May – 1 July 1973 · 12 episodes · 19 h 12 min ^br73dss1-
 ### BR73DT1.1-1.4 · A seed of sanity
 Brockwood Park · 21 May – 1 June 1973 · 3 episodes · 4 h 07 min ^br73dt1-1-1-4
 
-- [ ] 🎧 **BR73DT1.2** [Unconditioning yourself and the student while teaching](https://youtu.be/WlaKzVXgt5A) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-2-brockwood-park-21-may-1973/) · `CC whisper`
+- [ ] **BR73DT1.2** [Unconditioning yourself and the student while teaching](https://youtu.be/WlaKzVXgt5A) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-2-brockwood-park-21-may-1973/)
 > [!quote]- 21 May 1973
 > How does your mind work when a problem is put before you?
 >
@@ -927,7 +927,7 @@ Brockwood Park · 21 May – 1 June 1973 · 3 episodes · 4 h 07 min ^br73dt1-1-
 >
 > Establishing a relationship of mutual investigation into unconditioning.
 
-- [ ] 🎧 **BR73DT1.3** [The place of knowledge](https://youtu.be/trWDLsYH6_s) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-3-brockwood-park-25-may-1973/) · `CC whisper`
+- [ ] **BR73DT1.3** [The place of knowledge](https://youtu.be/trWDLsYH6_s) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-3-brockwood-park-25-may-1973/)
 > [!quote]- 25 May 1973
 > How do we prevent the misuse of knowledge?
 >
@@ -943,7 +943,7 @@ Brockwood Park · 21 May – 1 June 1973 · 3 episodes · 4 h 07 min ^br73dt1-1-
 >
 > Can we produce a miracle here?
 
-- [ ] 🎧 **BR73DT1.4** [Sanity in an insane world](https://youtu.be/eO-xmKNKT84) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-4-brockwood-park-1-june-1973/) · `CC whisper`
+- [ ] **BR73DT1.4** [Sanity in an insane world](https://youtu.be/eO-xmKNKT84) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-4-brockwood-park-1-june-1973/)
 > [!quote]- 1 June 1973
 > I feel this place is your responsibility as well as mine. Do we feel this responsibility for the students?
 >
@@ -960,7 +960,7 @@ Brockwood Park · 21 May – 1 June 1973 · 3 episodes · 4 h 07 min ^br73dt1-1-
 ### BR74DSS1.1-1-8 · Thought is never free
 Brockwood Park · 2 – 27 June 1974 · 8 episodes · 11 h 56 min ^br74dss1-1-1-8
 
-- [ ] 🎧 **BR74DSS1.1** [The nature of compulsion](https://youtu.be/hhZ7z469JdU) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-2-june-1974/) · `CC whisper`
+- [ ] **BR74DSS1.1** [The nature of compulsion](https://youtu.be/hhZ7z469JdU) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-2-june-1974/)
 > [!quote]- 2 June 1974
 > What is your responsibility in this world?
 >
@@ -978,7 +978,7 @@ Brockwood Park · 2 – 27 June 1974 · 8 episodes · 11 h 56 min ^br74dss1-1-1-
 >
 > Are you free of your prejudices to listen and learn?
 
-- [ ] 🎧 **BR74DSS1.2** [Never to be hurt](https://youtu.be/SN4nkzhwbEo) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-6-june-1974/) · `CC whisper`
+- [ ] **BR74DSS1.2** [Never to be hurt](https://youtu.be/SN4nkzhwbEo) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-6-june-1974/)
 > [!quote]- 6 June 1974
 > Is it possible not to be hurt at all?
 >
@@ -996,7 +996,7 @@ Brockwood Park · 2 – 27 June 1974 · 8 episodes · 11 h 56 min ^br74dss1-1-1-
 >
 > Thought is never free.
 
-- [ ] 🎧 **BR74DSS1.3** [Thought creates fear](https://youtu.be/L0T7rcoIzKE) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-3-brockwood-park-9-june-1974/) · `CC whisper`
+- [ ] **BR74DSS1.3** [Thought creates fear](https://youtu.be/L0T7rcoIzKE) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-3-brockwood-park-9-june-1974/)
 > [!quote]- 9 June 1974
 > The problem of fear.
 >
@@ -1014,7 +1014,7 @@ Brockwood Park · 2 – 27 June 1974 · 8 episodes · 11 h 56 min ^br74dss1-1-1-
 >
 > Can you be free of fear and yet let thought function to its fullest capacity?
 
-- [ ] 🎧 **BR74DSS1.4** [The problem of influence](https://youtu.be/apx-f0RheqU) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-4-brockwood-park-13-june-1974/) · `CC whisper`
+- [ ] **BR74DSS1.4** [The problem of influence](https://youtu.be/apx-f0RheqU) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-4-brockwood-park-13-june-1974/)
 > [!quote]- 13 June 1974
 > How do you respond to influences?
 >
@@ -1028,7 +1028,7 @@ Brockwood Park · 2 – 27 June 1974 · 8 episodes · 11 h 56 min ^br74dss1-1-1-
 >
 > What happens when the watcher and the watched are the same?
 
-- [ ] 🎧 **BR74DSS1.5** [Consciousness and attention](https://youtu.be/8-K0yRoZhNY) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-5-brockwood-park-16-june-1974/) · `CC whisper`
+- [ ] **BR74DSS1.5** [Consciousness and attention](https://youtu.be/8-K0yRoZhNY) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-5-brockwood-park-16-june-1974/)
 > [!quote]- 16 June 1974
 > What is your response to the world around you?
 >
@@ -1044,7 +1044,7 @@ Brockwood Park · 2 – 27 June 1974 · 8 episodes · 11 h 56 min ^br74dss1-1-1-
 >
 > We are concerned with how to bring about a different human being, a different mind, a different heart, a different intelligence.
 
-- [ ] 🎧 **BR74DSS1.6** [Death and intelligence](https://youtu.be/DpTQLAGU9eo) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-6-brockwood-park-20-june-1974/) · `CC whisper`
+- [ ] **BR74DSS1.6** [Death and intelligence](https://youtu.be/DpTQLAGU9eo) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-6-brockwood-park-20-june-1974/)
 > [!quote]- 20 June 1974
 > What does death mean to you?
 >
@@ -1058,7 +1058,7 @@ Brockwood Park · 2 – 27 June 1974 · 8 episodes · 11 h 56 min ^br74dss1-1-1-
 >
 > By denying what will not give intelligence, you are intelligent.
 
-- [ ] 🎧 **BR74DSS1.7** [The field of thought](https://youtu.be/YIWnDb-rFfw) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-7-brockwood-park-23-june-1974/) · `CC whisper`
+- [ ] **BR74DSS1.7** [The field of thought](https://youtu.be/YIWnDb-rFfw) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-7-brockwood-park-23-june-1974/)
 > [!quote]- 23 June 1974
 > What is seeing?
 >
@@ -1076,7 +1076,7 @@ Brockwood Park · 2 – 27 June 1974 · 8 episodes · 11 h 56 min ^br74dss1-1-1-
 >
 > Is there an energy which is not of time and motive?
 
-- [ ] 🎧 **BR74DSS1.8** [Order and disorder](https://youtu.be/iUpYbNyzjfo) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-8-brockwood-park-27-june-1974/) · `CC whisper`
+- [ ] **BR74DSS1.8** [Order and disorder](https://youtu.be/iUpYbNyzjfo) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-8-brockwood-park-27-june-1974/)
 > [!quote]- 27 June 1974
 > The conflict between man and man.
 >
@@ -1093,7 +1093,7 @@ Brockwood Park · 2 – 27 June 1974 · 8 episodes · 11 h 56 min ^br74dss1-1-1-
 ### GSBR74DT1-11 · Awakening intelligence
 Gstaad & Brockwood Park · 23 July – 23 October 1974 · 11 episodes · 18 h 12 min ^gsbr74dt1-11
 
-- [ ] 🎧 **GSBR74DT01** [The flame of responsibility](https://youtu.be/Gino9HYNpho) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-1-gstaad-23-july-1974/) · `CC YouTube`
+- [ ] **GSBR74DT01** [The flame of responsibility](https://youtu.be/Gino9HYNpho) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-1-gstaad-23-july-1974/)
 > [!quote]- 23 July 1974
 > Responsibility to see that a different kind of mind is produced.
 >
@@ -1109,7 +1109,7 @@ Gstaad & Brockwood Park · 23 July – 23 October 1974 · 11 episodes · 18 h 12
 >
 > Is there a different approach altogether?
 
-- [ ] 🎧 **GSBR74DT02** [Are we still working in the traditional field?](https://youtu.be/OT6_z3-k3ao) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-2-gstaad-28-july-1974/) · `CC YouTube`
+- [ ] **GSBR74DT02** [Are we still working in the traditional field?](https://youtu.be/OT6_z3-k3ao) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-2-gstaad-28-july-1974/)
 > [!quote]- 28 July 1974
 > Can we bring about human beings who are really extraordinarily?
 >
@@ -1125,7 +1125,7 @@ Gstaad & Brockwood Park · 23 July – 23 October 1974 · 11 episodes · 18 h 12
 >
 > You are responsible for another’s life.
 
-- [ ] 🎧 **GSBR74DT03** [Is it possible to produce students who will never be conditioned?](https://youtu.be/Gc-inUF6Vvo) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-3-gstaad-30-july-1974/) · `CC YouTube`
+- [ ] **GSBR74DT03** [Is it possible to produce students who will never be conditioned?](https://youtu.be/Gc-inUF6Vvo) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-3-gstaad-30-july-1974/)
 > [!quote]- 30 July 1974
 > One needs to have leisure, not be occupied from morning till night.
 >
@@ -1145,7 +1145,7 @@ Gstaad & Brockwood Park · 23 July – 23 October 1974 · 11 episodes · 18 h 12
 >
 > If the traditional bank is left, inwardly, totally, then you are on the other bank, then the flame is there.
 
-- [ ] 🎧 **GSBR74DT04** [Can we create an ambience that breaks conditioning?](https://youtu.be/E0kIhSc4EQA) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-4-gstaad-1-august-1974/) · `CC YouTube`
+- [ ] **GSBR74DT04** [Can we create an ambience that breaks conditioning?](https://youtu.be/E0kIhSc4EQA) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-4-gstaad-1-august-1974/)
 > [!quote]- 1 August 1974
 > Psychologically there is no tomorrow.
 >
@@ -1165,7 +1165,7 @@ Gstaad & Brockwood Park · 23 July – 23 October 1974 · 11 episodes · 18 h 12
 >
 > The energy that comes through clarity.
 
-- [ ] 🎧 **GSBR74DT05** [Can we bring about such intelligence that the mind is never conditioned?](https://youtu.be/T8pg5zz_iHY) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-5-gstaad-4-august-1974/) · `CC YouTube`
+- [ ] **GSBR74DT05** [Can we bring about such intelligence that the mind is never conditioned?](https://youtu.be/T8pg5zz_iHY) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-5-gstaad-4-august-1974/)
 > [!quote]- 4 August 1974
 > We are chiefly concerned with unconditioning the mind.
 >
@@ -1185,7 +1185,7 @@ Gstaad & Brockwood Park · 23 July – 23 October 1974 · 11 episodes · 18 h 12
 >
 > Why should you have an opinion at all about anything?
 
-- [ ] 🎧 **GSBR74DT06** [Creating an atmosphere of complete security](https://youtu.be/haLMeSCOxiQ) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-1-brockwood-park-14-september-1974/) · `CC YouTube`
+- [ ] **GSBR74DT06** [Creating an atmosphere of complete security](https://youtu.be/haLMeSCOxiQ) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-1-brockwood-park-14-september-1974/)
 > [!quote]- 14 September 1974
 > Having an atmosphere of dedicated seriousness with a sense of complete security.
 >
@@ -1201,7 +1201,7 @@ Gstaad & Brockwood Park · 23 July – 23 October 1974 · 11 episodes · 18 h 12
 >
 > Welcoming the students.
 
-- [ ] 🎧 **GSBR74DT07** [Total responsibility](https://youtu.be/Ys5YUtPD2co) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-2-brockwood-park-15-september-1974/) · `CC YouTube`
+- [ ] **GSBR74DT07** [Total responsibility](https://youtu.be/Ys5YUtPD2co) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-2-brockwood-park-15-september-1974/)
 > [!quote]- 15 September 1974
 > What is maturity?
 >
@@ -1219,7 +1219,7 @@ Gstaad & Brockwood Park · 23 July – 23 October 1974 · 11 episodes · 18 h 12
 >
 > The fact and action.
 
-- [ ] 🎧 **GSBR74DT08** [The habit of conflict](https://youtu.be/uQmFv2GbJ0o) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-3-brockwood-park-16-september-1974/) · `CC YouTube`
+- [ ] **GSBR74DT08** [The habit of conflict](https://youtu.be/uQmFv2GbJ0o) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-3-brockwood-park-16-september-1974/)
 > [!quote]- 16 September 1974
 > Communicating a sense of having no conflict.
 >
@@ -1241,7 +1241,7 @@ Gstaad & Brockwood Park · 23 July – 23 October 1974 · 11 episodes · 18 h 12
 >
 > The art of listening.
 
-- [ ] 🎧 **GSBR74DT09** [The art of listening, the art of seeing, the art of learning](https://youtu.be/Dsmd7B0BtIg) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-4-brockwood-park-17-september-1974/) · `CC YouTube`
+- [ ] **GSBR74DT09** [The art of listening, the art of seeing, the art of learning](https://youtu.be/Dsmd7B0BtIg) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-4-brockwood-park-17-september-1974/)
 > [!quote]- 17 September 1974
 > Can I help the student to learn the art of listening?
 >
@@ -1257,7 +1257,7 @@ Gstaad & Brockwood Park · 23 July – 23 October 1974 · 11 episodes · 18 h 12
 >
 > Is there a learning which is non-accumulative?
 
-- [ ] 🎧 **GSBR74DT10** [Listening and ending](https://youtu.be/Wiy33uN4ILA) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-5-brockwood-park-18-september-1974/) · `CC YouTube`
+- [ ] **GSBR74DT10** [Listening and ending](https://youtu.be/Wiy33uN4ILA) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-5-brockwood-park-18-september-1974/)
 > [!quote]- 18 September 1974
 > Is the whole of the brain mechanical, or is there a non-mechanical area?
 >
@@ -1273,7 +1273,7 @@ Gstaad & Brockwood Park · 23 July – 23 October 1974 · 11 episodes · 18 h 12
 >
 > Seeing the truth is intelligence.
 
-- [ ] 🎧 **GSBR74DT11** [Awakening the flame of orderliness and intelligence](https://youtu.be/XaZj99AMiyk) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-1-brockwood-park-23-october-1974/) · `CC YouTube`
+- [ ] **GSBR74DT11** [Awakening the flame of orderliness and intelligence](https://youtu.be/XaZj99AMiyk) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-1-brockwood-park-23-october-1974/)
 > [!quote]- 23 October 1974
 > The spirit of responsibility.
 >
@@ -1292,7 +1292,7 @@ Gstaad & Brockwood Park · 23 July – 23 October 1974 · 11 episodes · 18 h 12
 ### BR75DSS1.1-1.15 · Learn while you are young
 Brockwood Park · 5 May – 26 June 1975 · 15 episodes · 23 h 43 min ^br75dss1-1-1-15
 
-- [ ] 🎧 **BR75DSS1.01** [Freedom to learn](https://youtu.be/Z9cWN4Og-rc) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-5-may-1975/) · `CC YouTube`
+- [ ] **BR75DSS1.01** [Freedom to learn](https://youtu.be/Z9cWN4Og-rc) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-5-may-1975/)
 > [!quote]- 5 May 1975
 > What is the aim of this school?
 >
@@ -1310,7 +1310,7 @@ Brockwood Park · 5 May – 26 June 1975 · 15 episodes · 23 h 43 min ^br75dss1
 >
 > Leaving the school as intelligent human beings.
 
-- [ ] 🎧 **BR75DSS1.02** [Authority and influence](https://youtu.be/uzDgI30K9Mk) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-9-may-1975/) · `CC YouTube`
+- [ ] **BR75DSS1.02** [Authority and influence](https://youtu.be/uzDgI30K9Mk) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-9-may-1975/)
 > [!quote]- 9 May 1975
 > Learning what is implied in authority.
 >
@@ -1328,7 +1328,7 @@ Brockwood Park · 5 May – 26 June 1975 · 15 episodes · 23 h 43 min ^br75dss1
 >
 > Why do you have images?
 
-- [ ] 🎧 **BR75DSS1.03** [What is the most important thing in life?](https://youtu.be/zEa7jdgm39g) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-3-brockwood-park-11-may-1975/) · `CC YouTube`
+- [ ] **BR75DSS1.03** [What is the most important thing in life?](https://youtu.be/zEa7jdgm39g) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-3-brockwood-park-11-may-1975/)
 > [!quote]- 11 May 1975
 > What is the most important thing to learn in life?
 >
@@ -1344,7 +1344,7 @@ Brockwood Park · 5 May – 26 June 1975 · 15 episodes · 23 h 43 min ^br75dss1
 >
 > A mind that is in disorder cannot learn.
 
-- [ ] 🎧 **BR75DSS1.04** [Excellence](https://youtu.be/O-ey_ATgQnk) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-4-brockwood-park-15-may-1975/) · `CC YouTube`
+- [ ] **BR75DSS1.04** [Excellence](https://youtu.be/O-ey_ATgQnk) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-4-brockwood-park-15-may-1975/)
 > [!quote]- 15 May 1975
 > What is the starting point of inquiry and learning?
 >
@@ -1356,7 +1356,7 @@ Brockwood Park · 5 May – 26 June 1975 · 15 episodes · 23 h 43 min ^br75dss1
 >
 > Why do you have opinions?
 
-- [ ] 🎧 **BR75DSS1.05** [Like and dislike](https://youtu.be/8yVoHUYoPoA) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-5-brockwood-park-18-may-1975/) · `CC YouTube`
+- [ ] **BR75DSS1.05** [Like and dislike](https://youtu.be/8yVoHUYoPoA) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-5-brockwood-park-18-may-1975/)
 > [!quote]- 18 May 1975
 > Are you envious of other people?
 >
@@ -1374,7 +1374,7 @@ Brockwood Park · 5 May – 26 June 1975 · 15 episodes · 23 h 43 min ^br75dss1
 >
 > The spirit of learning.
 
-- [ ] 🎧 **BR75DSS1.06** [Meditation and yoga](https://youtu.be/6VWgZFu0vbc) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-6-brockwood-park-22-may-1975/) · `CC YouTube`
+- [ ] **BR75DSS1.06** [Meditation and yoga](https://youtu.be/6VWgZFu0vbc) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-6-brockwood-park-22-may-1975/)
 > [!quote]- 22 May 1975
 > Hatha Yoga and Raja Yoga.
 >
@@ -1394,7 +1394,7 @@ Brockwood Park · 5 May – 26 June 1975 · 15 episodes · 23 h 43 min ^br75dss1
 >
 > A sensitive, healthy, vital body is necessary if you want to know what meditation is.
 
-- [ ] 🎧 **BR75DSS1.07** [Thinking](https://youtu.be/rWW5LE-K87w) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-7-brockwood-park-25-may-1975/) · `CC YouTube`
+- [ ] **BR75DSS1.07** [Thinking](https://youtu.be/rWW5LE-K87w) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-7-brockwood-park-25-may-1975/)
 > [!quote]- 25 May 1975
 > Is there a thinking without words, images, symbols?
 >
@@ -1406,7 +1406,7 @@ Brockwood Park · 5 May – 26 June 1975 · 15 episodes · 23 h 43 min ^br75dss1
 >
 > In becoming there is no stability, no security, no certainty.
 
-- [ ] 🎧 **BR75DSS1.08** [The untidy mind](https://youtu.be/0vIbkUXgBV8) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-8-brockwood-park-29-may-1975/) · `CC YouTube`
+- [ ] **BR75DSS1.08** [The untidy mind](https://youtu.be/0vIbkUXgBV8) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-8-brockwood-park-29-may-1975/)
 > [!quote]- 29 May 1975
 > Listening, interest and attention.
 >
@@ -1422,7 +1422,7 @@ Brockwood Park · 5 May – 26 June 1975 · 15 episodes · 23 h 43 min ^br75dss1
 >
 > What am I?
 
-- [ ] 🎧 **BR75DSS1.09** [What silence is](https://youtu.be/XMaT_0b8OhE) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-9-brockwood-park-1-june-1975/) · `CC YouTube`
+- [ ] **BR75DSS1.09** [What silence is](https://youtu.be/XMaT_0b8OhE) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-9-brockwood-park-1-june-1975/)
 > [!quote]- 1 June 1975
 > What do you mean by seeing?
 >
@@ -1438,7 +1438,7 @@ Brockwood Park · 5 May – 26 June 1975 · 15 episodes · 23 h 43 min ^br75dss1
 >
 > The mirror of relationship.
 
-- [ ] 🎧 **BR75DSS1.10** [Death and ending](https://youtu.be/0fct_W0JGdA) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-10-brockwood-park-3-june-1975/) · `CC YouTube`
+- [ ] **BR75DSS1.10** [Death and ending](https://youtu.be/0fct_W0JGdA) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-10-brockwood-park-3-june-1975/)
 > [!quote]- 3 June 1975
 > What does death mean to you?
 >
@@ -1452,7 +1452,7 @@ Brockwood Park · 5 May – 26 June 1975 · 15 episodes · 23 h 43 min ^br75dss1
 >
 > What takes place in the interval between thoughts?
 
-- [ ] 🎧 **BR75DSS1.11** [What will change man?](https://youtu.be/goPHJlKUkmU) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-11-brockwood-park-12-june-1975/) · `CC YouTube`
+- [ ] **BR75DSS1.11** [What will change man?](https://youtu.be/goPHJlKUkmU) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-11-brockwood-park-12-june-1975/)
 > [!quote]- 12 June 1975
 > What does 'to change' really mean?
 >
@@ -1466,7 +1466,7 @@ Brockwood Park · 5 May – 26 June 1975 · 15 episodes · 23 h 43 min ^br75dss1
 >
 > My mind is chattering and I am aware of it. Am I different from that chattering?
 
-- [ ] 🎧 **BR75DSS1.12** [The superficial mind](https://youtu.be/sfjqiukZ1dE) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-1-brockwood-park-15-june-1975/) · `CC YouTube`
+- [ ] **BR75DSS1.12** [The superficial mind](https://youtu.be/sfjqiukZ1dE) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-1-brockwood-park-15-june-1975/)
 > [!quote]- 15 June 1975
 > How can we go deeply if we're always living at the verbal level?
 >
@@ -1482,7 +1482,7 @@ Brockwood Park · 5 May – 26 June 1975 · 15 episodes · 23 h 43 min ^br75dss1
 >
 > What is beauty?
 
-- [ ] 🎧 **BR75DSS1.13** [Respect](https://youtu.be/YOlcy18sN0Y) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-13-brockwood-park-19-june-1975/) · `CC YouTube`
+- [ ] **BR75DSS1.13** [Respect](https://youtu.be/YOlcy18sN0Y) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-13-brockwood-park-19-june-1975/)
 > [!quote]- 19 June 1975
 > Can you cultivate respect?
 >
@@ -1496,7 +1496,7 @@ Brockwood Park · 5 May – 26 June 1975 · 15 episodes · 23 h 43 min ^br75dss1
 >
 > Disrespect.
 
-- [ ] 🎧 **BR75DSS1.14** [The whole content of my consciousness is me](https://youtu.be/SW1QwslQY7Y) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-14-brockwood-park-22-june-1975/) · `CC YouTube`
+- [ ] **BR75DSS1.14** [The whole content of my consciousness is me](https://youtu.be/SW1QwslQY7Y) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-14-brockwood-park-22-june-1975/)
 > [!quote]- 22 June 1975
 > Is there a quality of mind that will solve problems and not carry them?
 >
@@ -1512,7 +1512,7 @@ Brockwood Park · 5 May – 26 June 1975 · 15 episodes · 23 h 43 min ^br75dss1
 >
 > What relationship has respect to discipline?
 
-- [ ] 🎧 **BR75DSS1.15** [Knowledge does not change man](https://youtu.be/3FWhLTEQBMs) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-15-brockwood-park-26-june-1975/) · `CC YouTube`
+- [ ] **BR75DSS1.15** [Knowledge does not change man](https://youtu.be/3FWhLTEQBMs) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-15-brockwood-park-26-june-1975/)
 > [!quote]- 26 June 1975
 > Why do we have beliefs?
 >
@@ -1527,7 +1527,7 @@ Brockwood Park · 5 May – 26 June 1975 · 15 episodes · 23 h 43 min ^br75dss1
 ### BR76DT1-6 · How will you awaken intelligence in a student?
 Brockwood Park · 9 – 24 September 1976 · 6 episodes · 10 h 28 min ^br76dt1-6
 
-- [ ] 🎬 **BR76DT1** [What is my relationship with the students?](https://youtu.be/uYd0-PKpNPU) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-1-brockwood-park-9-september-1976/) · `CC YouTube`
+- [ ] **BR76DT1** [What is my relationship with the students?](https://youtu.be/uYd0-PKpNPU) · `video` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-1-brockwood-park-9-september-1976/)
 > [!quote]- 9 September 1976
 > How shall we communicate with the student so that we have different kind of human being leaving the schools?
 >
@@ -1547,7 +1547,7 @@ Brockwood Park · 9 – 24 September 1976 · 6 episodes · 10 h 28 min ^br76dt1-
 >
 > Note: a total of 47 minutes and 48 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **BR76DT2** [How do you bring about order without authority?](https://youtu.be/ptGSQNiYv8o) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-2-brockwood-park-11-september-1976/) · `CC YouTube`
+- [ ] **BR76DT2** [How do you bring about order without authority?](https://youtu.be/ptGSQNiYv8o) · `video` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-2-brockwood-park-11-september-1976/)
 > [!quote]- 11 September 1976
 > It is important to establish right relationship between yourself and the student. You cannot do this if you are sitting on a pedestal as a teacher and treating the students as though below you. Come off the pedestal and establish a relationship of mutual learning.
 >
@@ -1563,7 +1563,7 @@ Brockwood Park · 9 – 24 September 1976 · 6 episodes · 10 h 28 min ^br76dt1-
 >
 > Note: a total of 32 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **BR76DT3** [In the ending of violence is the flowering of intelligence](https://youtu.be/XdbiAqy04N4) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-3-brockwood-park-16-september-1976/) · `CC YouTube`
+- [ ] **BR76DT3** [In the ending of violence is the flowering of intelligence](https://youtu.be/XdbiAqy04N4) · `video` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-3-brockwood-park-16-september-1976/)
 > [!quote]- 16 September 1976
 > Is it possible to transform a human being, not over a long time but very quickly?
 >
@@ -1585,7 +1585,7 @@ Brockwood Park · 9 – 24 September 1976 · 6 episodes · 10 h 28 min ^br76dt1-
 >
 > Note: a total of 39 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **BR76DT4** [Intelligence is to see something very clearly and act instantly](https://youtu.be/QwWMd7Aa2ms) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-4-brockwood-park-18-september-1976/) · `CC YouTube`
+- [ ] **BR76DT4** [Intelligence is to see something very clearly and act instantly](https://youtu.be/QwWMd7Aa2ms) · `video` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-4-brockwood-park-18-september-1976/)
 > [!quote]- 18 September 1976
 > As teachers, how shall we awaken this intelligence not only in the student but in ourselves?
 >
@@ -1597,7 +1597,7 @@ Brockwood Park · 9 – 24 September 1976 · 6 episodes · 10 h 28 min ^br76dt1-
 >
 > Fear is a tremendous danger because when you are frightened you are paralysed.
 
-- [ ] 🎬 **BR76DT5** [Investigating fear](https://youtu.be/k80Xc0zOwzM) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-5-brockwood-park-20-september-1976/) · `CC YouTube`
+- [ ] **BR76DT5** [Investigating fear](https://youtu.be/k80Xc0zOwzM) · `video` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-5-brockwood-park-20-september-1976/)
 > [!quote]- 20 September 1976
 > Seeing something very clearly and acting instantly is intelligence. Can we convey that to the student?
 >
@@ -1615,7 +1615,7 @@ Brockwood Park · 9 – 24 September 1976 · 6 episodes · 10 h 28 min ^br76dt1-
 >
 > Note: a total of 4 minutes and 42 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **BR76DT6** [Do we see the importance of the radical transformation of the human mind?](https://youtu.be/OG90sqy1nUA) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-6-brockwood-park-24-september-1976/) · `CC YouTube`
+- [ ] **BR76DT6** [Do we see the importance of the radical transformation of the human mind?](https://youtu.be/OG90sqy1nUA) · `video` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-6-brockwood-park-24-september-1976/)
 > [!quote]- 24 September 1976
 > Q: How can one get across the essence of these teachings without the student becoming rigid and getting a very fixed concept of what it’s about, and acting out of that and becoming narrow?
 >
@@ -1638,7 +1638,7 @@ Brockwood Park · 9 – 24 September 1976 · 6 episodes · 10 h 28 min ^br76dt1-
 ### BR76DSS2.1-2.6 · Learning is not competition
 Brockwood Park · 26 September – 14 October 1976 · 6 episodes · 7 h 41 min ^br76dss2-1-2-6
 
-- [ ] 🎬 **BR76DSS2.1** [Acting without contradiction](https://youtu.be/Ub3QzppCw_k) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-26-september-1976/) · `CC YouTube`
+- [ ] **BR76DSS2.1** [Acting without contradiction](https://youtu.be/Ub3QzppCw_k) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-26-september-1976/)
 > [!quote]- 26 September 1976
 > Why do you come here and not go to other schools?
 >
@@ -1658,7 +1658,7 @@ Brockwood Park · 26 September – 14 October 1976 · 6 episodes · 7 h 41 min ^
 >
 > Note: a total of 5 minutes and 40 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **BR76DSS2.2** [Is there a different way of helping the student to learn?](https://youtu.be/qxcu2WG8yG4) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-30-september-1976/) · `CC YouTube`
+- [ ] **BR76DSS2.2** [Is there a different way of helping the student to learn?](https://youtu.be/qxcu2WG8yG4) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-30-september-1976/)
 > [!quote]- 30 September 1976
 > When one is deeply hurt, the reaction is violence, hatred, anger or frustration. Is it possible never to be hurt?
 >
@@ -1680,7 +1680,7 @@ Brockwood Park · 26 September – 14 October 1976 · 6 episodes · 7 h 41 min ^
 >
 > Note: a total of 3 minutes and 12 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **BR76DSS2.3** [What is love?](https://youtu.be/orx5urVQx3M) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-3-brockwood-park-3-october-1976/) · `CC YouTube`
+- [ ] **BR76DSS2.3** [What is love?](https://youtu.be/orx5urVQx3M) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-3-brockwood-park-3-october-1976/)
 > [!quote]- 3 October 1976
 > What do you think love is?
 >
@@ -1700,7 +1700,7 @@ Brockwood Park · 26 September – 14 October 1976 · 6 episodes · 7 h 41 min ^
 >
 > Note: a total of 9 minutes and 21 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **BR76DSS2.4** [If you radically, psychologically change, you affect the consciousness of the world](https://youtu.be/umR2cLveVWE) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-4-brockwood-park-8-october-1976/) · `CC YouTube`
+- [ ] **BR76DSS2.4** [If you radically, psychologically change, you affect the consciousness of the world](https://youtu.be/umR2cLveVWE) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-4-brockwood-park-8-october-1976/)
 > [!quote]- 8 October 1976
 > In each human being the whole history of mankind is stored.
 >
@@ -1718,7 +1718,7 @@ Brockwood Park · 26 September – 14 October 1976 · 6 episodes · 7 h 41 min ^
 >
 > Is it possible to stop this movement of chatter? If you can stop it then you won’t form images.
 
-- [ ] 🎬 **BR76DSS2.5** [Inward flowering](https://youtu.be/F9wVX_-JLhM) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-5-brockwood-park-10-october-1976/) · `CC YouTube`
+- [ ] **BR76DSS2.5** [Inward flowering](https://youtu.be/F9wVX_-JLhM) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-5-brockwood-park-10-october-1976/)
 > [!quote]- 10 October 1976
 > Is each one of us in this small community flowering?
 >
@@ -1736,7 +1736,7 @@ Brockwood Park · 26 September – 14 October 1976 · 6 episodes · 7 h 41 min ^
 >
 > Where there is beauty or love there is total absence of mischievous thought.
 
-- [ ] 🎬 **BR76DSS2.6** [Can the constant movement of thought come to an end?](https://youtu.be/ob1AKqiKLpM) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-6-brockwood-park-14-october-1976/) · `CC YouTube`
+- [ ] **BR76DSS2.6** [Can the constant movement of thought come to an end?](https://youtu.be/ob1AKqiKLpM) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-6-brockwood-park-14-october-1976/)
 > [!quote]- 14 October 1976
 > If I want to listen to you I must pay attention to what you are saying. There must be no chattering in my mind.
 >
@@ -1757,7 +1757,7 @@ Brockwood Park · 26 September – 14 October 1976 · 6 episodes · 7 h 41 min ^
 ### BR77DSS1.1-1.2 · Can you act in the world without any pressure from anybody?
 Brockwood Park · 24 – 28 January 1977 · 2 episodes · 2 h 43 min ^br77dss1-1-1-2
 
-- [ ] 🎬 **BR77DSS1.1** [Sex, money, power and relationship](https://youtu.be/1k2vcapHO2U) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-24-january-1977/) · `CC YouTube`
+- [ ] **BR77DSS1.1** [Sex, money, power and relationship](https://youtu.be/1k2vcapHO2U) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-24-january-1977/)
 > [!quote]- 24 January 1977
 > Why have money, sex and power become tremendously important in life?
 >
@@ -1771,7 +1771,7 @@ Brockwood Park · 24 – 28 January 1977 · 2 episodes · 2 h 43 min ^br77dss1-1
 >
 > When you are basing all action on knowledge it becomes mechanical. There is a totally different way of acting, which is to have an insight.
 
-- [ ] 🎬 **BR77DSS1.2** [Order, influence, intelligence and watching](https://youtu.be/PR9LUwCKzIg) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-28-january-1977/) · `CC YouTube`
+- [ ] **BR77DSS1.2** [Order, influence, intelligence and watching](https://youtu.be/PR9LUwCKzIg) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-28-january-1977/)
 > [!quote]- 28 January 1977
 > Wastage of energy is disorder, so where there is order there is more energy.
 >
@@ -1792,7 +1792,7 @@ Brockwood Park · 24 – 28 January 1977 · 2 episodes · 2 h 43 min ^br77dss1-1
 ### BR77DSS2.1-2.8 · What happens to the brain that is completely free from all pressure?
 Brockwood Park · 24 September – 30 October 1977 · 8 episodes · 10 h 46 min ^br77dss2-1-2-8
 
-- [ ] 🎬 **BR77DSS2.1** [What is the common factor amongst all of us?](https://youtu.be/fJwel-M41N8) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-24-september-1977/) · `CC YouTube`
+- [ ] **BR77DSS2.1** [What is the common factor amongst all of us?](https://youtu.be/fJwel-M41N8) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-24-september-1977/)
 > [!quote]- 24 September 1977
 > What is the common factor amongst all of us together?
 >
@@ -1806,7 +1806,7 @@ Brockwood Park · 24 September – 30 October 1977 · 8 episodes · 10 h 46 min 
 >
 > Finding out how to listen.
 
-- [ ] 🎬 **BR77DSS2.2** [Are you aware that you are conditioned?](https://youtu.be/6gEEyPD9GhU) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-2-october-1977/) · `CC YouTube`
+- [ ] **BR77DSS2.2** [Are you aware that you are conditioned?](https://youtu.be/6gEEyPD9GhU) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-2-october-1977/)
 > [!quote]- 2 October 1977
 > Why is it we are conditioned? Who conditions us?
 >
@@ -1824,7 +1824,7 @@ Brockwood Park · 24 September – 30 October 1977 · 8 episodes · 10 h 46 min 
 >
 > To keep sex in its right place is an art of living.
 
-- [ ] 🎬 **BR77DSS2.3** [Freedom, authority and responsibility](https://youtu.be/ECV6Z9RQza0) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-3-brockwood-park-6-october-1977/) · `CC YouTube`
+- [ ] **BR77DSS2.3** [Freedom, authority and responsibility](https://youtu.be/ECV6Z9RQza0) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-3-brockwood-park-6-october-1977/)
 > [!quote]- 6 October 1977
 > What is freedom?
 >
@@ -1848,7 +1848,7 @@ Brockwood Park · 24 September – 30 October 1977 · 8 episodes · 10 h 46 min 
 >
 > Note: a total of 8 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **BR77DSS2.4** [Why does the brain register?](https://youtu.be/kfYBvGh6C74) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-4-brockwood-park-9-october-1977/) · `CC YouTube`
+- [ ] **BR77DSS2.4** [Why does the brain register?](https://youtu.be/kfYBvGh6C74) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-4-brockwood-park-9-october-1977/)
 > [!quote]- 9 October 1977
 > At Brockwood we are trying to awaken intelligence that is not born of thought.
 >
@@ -1866,7 +1866,7 @@ Brockwood Park · 24 September – 30 October 1977 · 8 episodes · 10 h 46 min 
 >
 > What is the nature of the brain or the mind that doesn’t react?
 
-- [ ] 🎬 **BR77DSS2.5** [Is there a way of living with no shadow of fear?](https://youtu.be/W3rSpPZzdpw) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-5-brockwood-park-13-october-1977/) · `CC YouTube`
+- [ ] **BR77DSS2.5** [Is there a way of living with no shadow of fear?](https://youtu.be/W3rSpPZzdpw) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-5-brockwood-park-13-october-1977/)
 > [!quote]- 13 October 1977
 > Thinking about the future creates fear.
 >
@@ -1884,7 +1884,7 @@ Brockwood Park · 24 September – 30 October 1977 · 8 episodes · 10 h 46 min 
 >
 > Note: a total of 19 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **BR77DSS2.6** [The difference between duty and responsibility](https://youtu.be/uytAjlcFLHM) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-6-brockwood-park-16-october-1977/) · `CC YouTube`
+- [ ] **BR77DSS2.6** [The difference between duty and responsibility](https://youtu.be/uytAjlcFLHM) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-6-brockwood-park-16-october-1977/)
 > [!quote]- 16 October 1977
 > To be responsible implies responding, reacting correctly to any challenge or happening.
 >
@@ -1906,7 +1906,7 @@ Brockwood Park · 24 September – 30 October 1977 · 8 episodes · 10 h 46 min 
 >
 > Note: a total of 44 minutes and 10 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **BR77DSS2.7** [The importance of living a life that is whole, not fragmented](https://youtu.be/yUM7PgNkV50) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-7-brockwood-park-23-october-1977/) · `CC YouTube`
+- [ ] **BR77DSS2.7** [The importance of living a life that is whole, not fragmented](https://youtu.be/yUM7PgNkV50) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-7-brockwood-park-23-october-1977/)
 > [!quote]- 23 October 1977
 > What is the difference between concentration, awareness and attention?
 >
@@ -1926,7 +1926,7 @@ Brockwood Park · 24 September – 30 October 1977 · 8 episodes · 10 h 46 min 
 >
 > Note: a total of 55 minutes and 42 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **BR77DSS2.8** [Can the brain be aware of its movement of accumulation?](https://youtu.be/iNuMktrLPO8) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-8-brockwood-park-30-october-1977/) · `CC YouTube`
+- [ ] **BR77DSS2.8** [Can the brain be aware of its movement of accumulation?](https://youtu.be/iNuMktrLPO8) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-8-brockwood-park-30-october-1977/)
 > [!quote]- 30 October 1977
 > One cannot observe order in the universe if one is not completely, absolutely orderly.
 >
@@ -1949,7 +1949,7 @@ Brockwood Park · 24 September – 30 October 1977 · 8 episodes · 10 h 46 min 
 ### BR78DSS1.1-1.5 · What is the real beauty of relationship?
 Brockwood Park · 9 May – 19 June 1978 · 5 episodes · 5 h 47 min ^br78dss1-1-1-5
 
-- [ ] 🎬 **BR78DSS1.1** [Can you give equal importance to all the things in your life?](https://youtu.be/ChOszAnHD7w) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-9-may-1978/) · `CC YouTube`
+- [ ] **BR78DSS1.1** [Can you give equal importance to all the things in your life?](https://youtu.be/ChOszAnHD7w) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-9-may-1978/)
 > [!quote]- 9 May 1978
 > Why do you make sex all-important, or family all-important, or your God?
 >
@@ -1965,7 +1965,7 @@ Brockwood Park · 9 May – 19 June 1978 · 5 episodes · 5 h 47 min ^br78dss1-1
 >
 > Note: a total of 21 minutes and 44 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **BR78DSS1.2** [Can thought bring about a life that is totally harmonious?](https://youtu.be/Au4sW9GQyxw) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-14-may-1978/) · `CC YouTube`
+- [ ] **BR78DSS1.2** [Can thought bring about a life that is totally harmonious?](https://youtu.be/Au4sW9GQyxw) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-14-may-1978/)
 > [!quote]- 14 May 1978
 > Can thought bring about living a life every day harmoniously, with no distortion and not giving importance to one particular thing?
 >
@@ -1985,7 +1985,7 @@ Brockwood Park · 9 May – 19 June 1978 · 5 episodes · 5 h 47 min ^br78dss1-1
 >
 > Note: a total of 2 minutes and 52 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **BR78DSS1.3** [What is the essence of relationship?](https://youtu.be/NoZB6lSA_F0) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-3-brockwood-park-21-may-1978/) · `CC YouTube`
+- [ ] **BR78DSS1.3** [What is the essence of relationship?](https://youtu.be/NoZB6lSA_F0) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-3-brockwood-park-21-may-1978/)
 > [!quote]- 21 May 1978
 > Why do we ever say, ‘I understand intellectually?’ What is the necessity of saying this?
 >
@@ -2003,7 +2003,7 @@ Brockwood Park · 9 May – 19 June 1978 · 5 episodes · 5 h 47 min ^br78dss1-1
 >
 > What is the meaning of care?
 
-- [ ] 🎬 **BR78DSS1.4** [Can you learn about yourself totally independently from others?](https://youtu.be/mDRMKSOUgWo) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-4-brockwood-park-28-may-1978/) · `CC YouTube`
+- [ ] **BR78DSS1.4** [Can you learn about yourself totally independently from others?](https://youtu.be/mDRMKSOUgWo) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-4-brockwood-park-28-may-1978/)
 > [!quote]- 28 May 1978
 > Why do we give so much importance to things outside of us and why don’t we also give importance to learning about ourselves?
 >
@@ -2025,7 +2025,7 @@ Brockwood Park · 9 May – 19 June 1978 · 5 episodes · 5 h 47 min ^br78dss1-1
 >
 > Note: a total of 3 minutes and 29 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **BR78DSS1.5** [Why do we make sex into a problem?](https://youtu.be/N4L1egyo68I) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-5-brockwood-park-19-june-1978/) · `CC YouTube`
+- [ ] **BR78DSS1.5** [Why do we make sex into a problem?](https://youtu.be/N4L1egyo68I) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-5-brockwood-park-19-june-1978/)
 > [!quote]- 19 June 1978
 > Can we give sex its right place?
 >
@@ -2038,7 +2038,7 @@ Brockwood Park · 9 May – 19 June 1978 · 5 episodes · 5 h 47 min ^br78dss1-1
 ### BR78DSS2.1-2.4 · Demanding intelligence
 Brockwood Park · 1 – 29 October 1978 · 4 episodes · 4 h 44 min ^br78dss2-1-2-4
 
-- [ ] 🎬 **BR78DSS2.1** [Is there an awakening of intelligence in you?](https://youtu.be/yxh2oQBLdMQ) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-1-october-1978/) · `CC YouTube`
+- [ ] **BR78DSS2.1** [Is there an awakening of intelligence in you?](https://youtu.be/yxh2oQBLdMQ) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-1-october-1978/)
 > [!quote]- 1 October 1978
 > What does Brockwood mean to you?
 >
@@ -2056,7 +2056,7 @@ Brockwood Park · 1 – 29 October 1978 · 4 episodes · 4 h 44 min ^br78dss2-1-
 >
 > Is there an awakening of intelligence in you?
 
-- [ ] 🎬 **BR78DSS2.2** [Intelligence is not personal](https://youtu.be/9VL4nJrRyY0) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-15-october-1978/) · `CC YouTube`
+- [ ] **BR78DSS2.2** [Intelligence is not personal](https://youtu.be/9VL4nJrRyY0) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-15-october-1978/)
 > [!quote]- 15 October 1978
 > Are you being educated to awaken intelligence?
 >
@@ -2072,7 +2072,7 @@ Brockwood Park · 1 – 29 October 1978 · 4 episodes · 4 h 44 min ^br78dss2-1-
 >
 > Is intelligence in operation when I follow a pattern outside or within?
 
-- [ ] 🎬 **BR78DSS2.3** [Desire](https://youtu.be/QSIMChvkPHo) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-3-brockwood-park-22-october-1978/) · `CC YouTube`
+- [ ] **BR78DSS2.3** [Desire](https://youtu.be/QSIMChvkPHo) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-3-brockwood-park-22-october-1978/)
 > [!quote]- 22 October 1978
 > In desire there is always contradiction.
 >
@@ -2090,7 +2090,7 @@ Brockwood Park · 1 – 29 October 1978 · 4 episodes · 4 h 44 min ^br78dss2-1-
 >
 > Note: a total of 6 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **BR78DSS2.4** [The flame of discontent](https://youtu.be/XgTK50qtw1w) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-4-brockwood-park-29-october-1978/) · `CC YouTube`
+- [ ] **BR78DSS2.4** [The flame of discontent](https://youtu.be/XgTK50qtw1w) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-4-brockwood-park-29-october-1978/)
 > [!quote]- 29 October 1978
 > Keep the mind young.
 >
@@ -2109,7 +2109,7 @@ Brockwood Park · 1 – 29 October 1978 · 4 episodes · 4 h 44 min ^br78dss2-1-
 ### BR78DT1-2 · Is it possible to educate the students to be totally non-selfish?
 Brockwood Park · 20 October 1978 · 1 episode · 1 h 29 min ^br78dt1-2
 
-- [ ] 🎬 **BR78DT1** [What is intelligent action?](https://youtu.be/fqbq6FBtdwI) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-1-brockwood-park-20-october-1978/) · `CC YouTube`
+- [ ] **BR78DT1** [What is intelligent action?](https://youtu.be/fqbq6FBtdwI) · `video` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-1-brockwood-park-20-october-1978/)
 > [!quote]- 20 October 1978
 > Total responsibility.
 >
@@ -2130,7 +2130,7 @@ Brockwood Park · 20 October 1978 · 1 episode · 1 h 29 min ^br78dt1-2
 ### BR79DSS1.1-1.6 · How do we bring about a harmonious life?
 Brockwood Park · 20 May – 24 June 1979 · 6 episodes · 8 h 12 min ^br79dss1-1-1-6
 
-- [ ] 🎧 **BR79DSS1.1** [Preoccupation and security](https://youtu.be/4-1Yz9jNqt8) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-20-may-1979/) · `CC YouTube`
+- [ ] **BR79DSS1.1** [Preoccupation and security](https://youtu.be/4-1Yz9jNqt8) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-20-may-1979/)
 > [!quote]- 20 May 1979
 > Is it possible for us all to think together, see the same thing clearly together, understand together and act together?
 >
@@ -2144,7 +2144,7 @@ Brockwood Park · 20 May – 24 June 1979 · 6 episodes · 8 h 12 min ^br79dss1-
 >
 > One who is preoccupied with the future creates fear.
 
-- [ ] 🎬 **BR79DSS1.2** [On being good](https://youtu.be/4DlVHzf4nNI) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-27-may-1979/) · `CC YouTube`
+- [ ] **BR79DSS1.2** [On being good](https://youtu.be/4DlVHzf4nNI) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-27-may-1979/)
 > [!quote]- 27 May 1979
 > What is a good society? What is a good man or a woman? What is it to have good relationship? What is it to have a good quality of mind that is not broken up, that is whole, harmonious, well put together, that is healthy?
 >
@@ -2154,7 +2154,7 @@ Brockwood Park · 20 May – 24 June 1979 · 6 episodes · 8 h 12 min ^br79dss1-
 >
 > Note: a total of 13 minutes and 46 seconds of missing video is replaced by audio only.
 
-- [ ] 🎧 **BR79DSS1.3** [What has man made of himself psychologically?](https://youtu.be/51ztr6_SiDs) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-3-brockwood-park-3-june-1979/) · `CC YouTube`
+- [ ] **BR79DSS1.3** [What has man made of himself psychologically?](https://youtu.be/51ztr6_SiDs) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-3-brockwood-park-3-june-1979/)
 > [!quote]- 3 June 1979
 > What has man made of himself? What has his mind become?
 >
@@ -2170,7 +2170,7 @@ Brockwood Park · 20 May – 24 June 1979 · 6 episodes · 8 h 12 min ^br79dss1-
 >
 > Is it possible to live together without any shadow of conflict?
 
-- [ ] 🎧 **BR79DSS1.4** [What is the purpose of life?](https://youtu.be/2fEMHzDOSQo) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-brockwood-park-10-june-1979/) · `CC YouTube`
+- [ ] **BR79DSS1.4** [What is the purpose of life?](https://youtu.be/2fEMHzDOSQo) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-brockwood-park-10-june-1979/)
 > [!quote]- 10 June 1979
 > How do we bring about a harmonious life?
 >
@@ -2182,7 +2182,7 @@ Brockwood Park · 20 May – 24 June 1979 · 6 episodes · 8 h 12 min ^br79dss1-
 >
 > Do you want to find out the full depth of the purpose of life?
 
-- [ ] 🎬 **BR79DSS1.5** [Why is the mind always occupied?](https://youtu.be/vYTTyJfaO6Q) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-1-brockwood-park-17-june-1979/) · `CC YouTube`
+- [ ] **BR79DSS1.5** [Why is the mind always occupied?](https://youtu.be/vYTTyJfaO6Q) · `video` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-1-brockwood-park-17-june-1979/)
 > [!quote]- 17 June 1979
 > What is right action?
 >
@@ -2200,7 +2200,7 @@ Brockwood Park · 20 May – 24 June 1979 · 6 episodes · 8 h 12 min ^br79dss1-
 >
 > Note: a total of 13 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **BR79DSS1.6** [Thinking together](https://youtu.be/dXd-fyydKqw) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-6-brockwood-park-24-june-1979/) · `CC YouTube`
+- [ ] **BR79DSS1.6** [Thinking together](https://youtu.be/dXd-fyydKqw) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-6-brockwood-park-24-june-1979/)
 > [!quote]- 24 June 1979
 > What does it mean to think together?
 >
@@ -2215,7 +2215,7 @@ Brockwood Park · 20 May – 24 June 1979 · 6 episodes · 8 h 12 min ^br79dss1-
 ### BR79DT2.1-2.3 · How can we help the student to understand the nature of conditioning?
 Brockwood Park · 17 – 23 June 1979 · 3 episodes · 2 h 47 min ^br79dt2-1-2-3
 
-- [ ] 🎬 **BR79DT2.1** [The relationship between teacher and student](https://youtu.be/ZbANed9UGww) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-5-brockwood-park-17-june-1979/) · `CC YouTube`
+- [ ] **BR79DT2.1** [The relationship between teacher and student](https://youtu.be/ZbANed9UGww) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-5-brockwood-park-17-june-1979/)
 > [!quote]- 17 June 1979
 > Modern education in ordinary schools is merely concerned with giving information, giving a certain amount of knowledge and helping the students to get a career.
 >
@@ -2229,7 +2229,7 @@ Brockwood Park · 17 – 23 June 1979 · 3 episodes · 2 h 47 min ^br79dt2-1-2-3
 >
 > How are we to help each other to uncondition ourselves? How shall we begin to free ourselves from the results which society and ourselves have imposed?
 
-- [ ] 🎬 **BR79DT2.2** [We have divided life as the outer and the inner](https://youtu.be/8EieC1PulEY) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-2-brockwood-park-20-june-1979/) · `CC YouTube`
+- [ ] **BR79DT2.2** [We have divided life as the outer and the inner](https://youtu.be/8EieC1PulEY) · `video` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-2-brockwood-park-20-june-1979/)
 > [!quote]- 20 June 1979
 > Q: What is education?
 >
@@ -2239,7 +2239,7 @@ Brockwood Park · 17 – 23 June 1979 · 3 episodes · 2 h 47 min ^br79dt2-1-2-3
 >
 > Have you a relationship with the student? That means being concerned about his dress, the way he walks, the way he talks, the language he uses, cultivating his taste, manners, politeness, the whole of it - help him to be free of fear, help him to be free.
 
-- [ ] 🎬 **BR79DT2.3** [The art of listening](https://youtu.be/tfU_4vD4YcU) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-3-brockwood-park-23-june-1979/) · `CC YouTube`
+- [ ] **BR79DT2.3** [The art of listening](https://youtu.be/tfU_4vD4YcU) · `video` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-3-brockwood-park-23-june-1979/)
 > [!quote]- 23 June 1979
 > What is the relationship between a teacher and a student, when both realize that they are conditioned?
 >
@@ -2252,7 +2252,7 @@ Brockwood Park · 17 – 23 June 1979 · 3 episodes · 2 h 47 min ^br79dt2-1-2-3
 ### BR79DSS2.1-2.2 · Freedom implies love and responsibility
 Brockwood Park · 30 September – 7 October 1979 · 2 episodes · 2 h 18 min ^br79dss2-1-2-2
 
-- [ ] 🎬 **BR79DSS2.1** [Freedom and responsibility](https://youtu.be/rOLC_H3TB5Y) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-30-september-1979/) · `CC YouTube`
+- [ ] **BR79DSS2.1** [Freedom and responsibility](https://youtu.be/rOLC_H3TB5Y) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-30-september-1979/)
 > [!quote]- 30 September 1979
 > What is the significance of being free?
 >
@@ -2276,7 +2276,7 @@ Brockwood Park · 30 September – 7 October 1979 · 2 episodes · 2 h 18 min ^b
 >
 > Food for your body, your mind and your heart has been put in front of you. Have you eaten it?
 
-- [ ] 🎬 **BR79DSS2.2** [What does it mean to live an intelligent life?](https://youtu.be/1eMOgRQEThw) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-7-october-1979/) · `CC YouTube`
+- [ ] **BR79DSS2.2** [What does it mean to live an intelligent life?](https://youtu.be/1eMOgRQEThw) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-7-october-1979/)
 > [!quote]- 7 October 1979
 > Do we ever demand of ourselves the very best?
 >
@@ -2293,7 +2293,7 @@ Brockwood Park · 30 September – 7 October 1979 · 2 episodes · 2 h 18 min ^b
 ### BR80DSS1.1-1.4 · Is Brockwood helping you to be totally responsible for yourself?
 Brockwood Park · 1 – 22 June 1980 · 4 episodes · 4 h 55 min ^br80dss1-1-1-4
 
-- [ ] 🎬 **BR80DSS1.1** [Intelligence is to observe authority not revolt against it](https://youtu.be/oQZkweUBj24) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-1-june-1980/) · `CC YouTube`
+- [ ] **BR80DSS1.1** [Intelligence is to observe authority not revolt against it](https://youtu.be/oQZkweUBj24) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-1-june-1980/)
 > [!quote]- 1 June 1980
 > Facing the world with intelligence.
 >
@@ -2311,7 +2311,7 @@ Brockwood Park · 1 – 22 June 1980 · 4 episodes · 4 h 55 min ^br80dss1-1-1-4
 >
 > The book of oneself is in your heart and mind for you to read.
 
-- [ ] 🎬 **BR80DSS1.2** [Are we helping each other not to be mediocre?](https://youtu.be/FwvDC36m5uU) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-8-june-1980/) · `CC YouTube`
+- [ ] **BR80DSS1.2** [Are we helping each other not to be mediocre?](https://youtu.be/FwvDC36m5uU) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-8-june-1980/)
 > [!quote]- 8 June 1980
 > Are you serious at the end of your time at Brockwood?
 >
@@ -2327,7 +2327,7 @@ Brockwood Park · 1 – 22 June 1980 · 4 episodes · 4 h 55 min ^br80dss1-1-1-4
 >
 > Note: a total of 4 seconds of missing video is replaced by audio only.
 
-- [ ] 🎧 **BR80DSS1.3** [What is desire and what is thinking?](https://youtu.be/u98Fk2fhIOc) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-3-brockwood-park-15-june-1980/) · `CC YouTube`
+- [ ] **BR80DSS1.3** [What is desire and what is thinking?](https://youtu.be/u98Fk2fhIOc) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-3-brockwood-park-15-june-1980/)
 > [!quote]- 15 June 1980
 > What is thinking and why has humanity all over the world given such extraordinary importance to thought?
 >
@@ -2349,7 +2349,7 @@ Brockwood Park · 1 – 22 June 1980 · 4 episodes · 4 h 55 min ^br80dss1-1-1-4
 >
 > What happens to a mind that is always wanting?
 
-- [ ] 🎧 **BR80DSS1.4** [Is there such thing as right action?](https://youtu.be/SDnewArQcdI) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-4-brockwood-park-22-june-1980/) · `CC YouTube`
+- [ ] **BR80DSS1.4** [Is there such thing as right action?](https://youtu.be/SDnewArQcdI) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-4-brockwood-park-22-june-1980/)
 > [!quote]- 22 June 1980
 > What are you interested in?
 >
@@ -2372,7 +2372,7 @@ Brockwood Park · 1 – 22 June 1980 · 4 episodes · 4 h 55 min ^br80dss1-1-1-4
 ### BR80DT2.1-2.8 · What makes us think and cooperate together?
 Brockwood Park · 16 September – 25 October 1980 · 8 episodes · 11 h 51 min ^br80dt2-1-2-8
 
-- [ ] 🎬 **BR80DT2.1** [Do we want a children’s school at Brockwood?](https://youtu.be/_iiCa1OzzBg) · `CC YouTube`
+- [ ] **BR80DT2.1** [Do we want a children’s school at Brockwood?](https://youtu.be/_iiCa1OzzBg) · `video`
 > [!quote]- 16 September 1980
 > Children at Brockwood.
 >
@@ -2382,7 +2382,7 @@ Brockwood Park · 16 September – 25 October 1980 · 8 episodes · 11 h 51 min 
 >
 > Looking at things together. Note: a total of 4 minutes and 30 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **BR80DT2.2** [Do we think together?](https://youtu.be/rNCQVK08HEs) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-2-brockwood-park-18-september-1980/) · `CC YouTube`
+- [ ] **BR80DT2.2** [Do we think together?](https://youtu.be/rNCQVK08HEs) · `video` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-2-brockwood-park-18-september-1980/)
 > [!quote]- 18 September 1980
 > Thinking together.
 >
@@ -2396,7 +2396,7 @@ Brockwood Park · 16 September – 25 October 1980 · 8 episodes · 11 h 51 min 
 >
 > The necessity and the urgency of thinking together.
 
-- [ ] 🎧 **BR80DT2.3** [On cooperation and feeling isolated](https://youtu.be/KcRjqzMkRuo) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-3-brockwood-park-21-september-1980/) · `CC whisper`
+- [ ] **BR80DT2.3** [On cooperation and feeling isolated](https://youtu.be/KcRjqzMkRuo) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-3-brockwood-park-21-september-1980/)
 > [!quote]- 21 September 1980
 > What makes us think together, cooperate together?
 >
@@ -2416,7 +2416,7 @@ Brockwood Park · 16 September – 25 October 1980 · 8 episodes · 11 h 51 min 
 >
 > Can we think together about something without having a battle of opinions?
 
-- [ ] 🎧 **BR80DT2.4** [Investigating the burden of anxiety](https://youtu.be/0PxSTELppsQ) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-4-brockwood-park-23-september-1980/) · `CC whisper`
+- [ ] **BR80DT2.4** [Investigating the burden of anxiety](https://youtu.be/0PxSTELppsQ) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-4-brockwood-park-23-september-1980/)
 > [!quote]- 23 September 1980
 > What does it mean to investigate?
 >
@@ -2430,7 +2430,7 @@ Brockwood Park · 16 September – 25 October 1980 · 8 episodes · 11 h 51 min 
 >
 > Why has my mind not seen that anxiety and security are very closely related?
 
-- [ ] 🎧 **BR80DT2.5** [On being limited and having problems](https://youtu.be/Yrd9PKC0mR4) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-5-brockwood-park-26-september-1980/) · `CC whisper`
+- [ ] **BR80DT2.5** [On being limited and having problems](https://youtu.be/Yrd9PKC0mR4) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-5-brockwood-park-26-september-1980/)
 > [!quote]- 26 September 1980
 > Why is it that human beings, when they get into a certain category, function or career, are stuck there?
 >
@@ -2448,7 +2448,7 @@ Brockwood Park · 16 September – 25 October 1980 · 8 episodes · 11 h 51 min 
 >
 > I want to find out how to live without a single problem.
 
-- [ ] 🎧 **BR80DT2.6** [Where there is a psychological image you inevitably produce conflict](https://youtu.be/1zZJ0NvpW7k) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-6-brockwood-park-2-october-1980/) · `CC YouTube`
+- [ ] **BR80DT2.6** [Where there is a psychological image you inevitably produce conflict](https://youtu.be/1zZJ0NvpW7k) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-6-brockwood-park-2-october-1980/)
 > [!quote]- 2 October 1980
 > Can we help the students and ourselves not to be so self-centred?
 >
@@ -2462,7 +2462,7 @@ Brockwood Park · 16 September – 25 October 1980 · 8 episodes · 11 h 51 min 
 >
 > How are you going to ask your students to listen?
 
-- [ ] 🎧 **BR80DT2.7** [Do we want a school where leisure is used for a serious purpose?](https://youtu.be/2Qs50Ze9O-s) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-7-brockwood-park-4-october-1980/) · `CC YouTube`
+- [ ] **BR80DT2.7** [Do we want a school where leisure is used for a serious purpose?](https://youtu.be/2Qs50Ze9O-s) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-7-brockwood-park-4-october-1980/)
 > [!quote]- 4 October 1980
 > A new direction for Brockwood.
 >
@@ -2472,7 +2472,7 @@ Brockwood Park · 16 September – 25 October 1980 · 8 episodes · 11 h 51 min 
 >
 > To have more leisure and to utilise that leisure for the real purpose for which we are here.
 
-- [ ] 🎧 **BR80DT2.8** [What is the intention of Brockwood if we don’t have young students?](https://youtu.be/n34p7CAlX90) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-8-brockwood-park-25-october-1980/) · `CC whisper`
+- [ ] **BR80DT2.8** [What is the intention of Brockwood if we don’t have young students?](https://youtu.be/n34p7CAlX90) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-8-brockwood-park-25-october-1980/)
 > [!quote]- 25 October 1980
 > Changes to exams at Brockwood.
 >
@@ -2485,7 +2485,7 @@ Brockwood Park · 16 September – 25 October 1980 · 8 episodes · 11 h 51 min 
 ### BR80DSS2.1-2.2 · Learning through listening
 Brockwood Park · 28 September – 5 October 1980 · 2 episodes · 2 h 28 min ^br80dss2-1-2-2
 
-- [ ] 🎧 **BR80DSS2.1** [Is it possible to grow up without any kind of fear?](https://youtu.be/84yCEJEPJ9c) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-28-september-1980/) · `CC YouTube`
+- [ ] **BR80DSS2.1** [Is it possible to grow up without any kind of fear?](https://youtu.be/84yCEJEPJ9c) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-28-september-1980/)
 > [!quote]- 28 September 1980
 > We are all living together and if we form groups, one group will be against another group, like the rest of the world.
 >
@@ -2503,7 +2503,7 @@ Brockwood Park · 28 September – 5 October 1980 · 2 episodes · 2 h 28 min ^b
 >
 > As an educator it is my responsibility to see that you are a good human being, with great affection and love, and are not frightened.
 
-- [ ] 🎬 **BR80DSS2.2** [Why don't we flower?](https://youtu.be/ix16ORgTrk4) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-5-october-1980/) · `CC YouTube`
+- [ ] **BR80DSS2.2** [Why don't we flower?](https://youtu.be/ix16ORgTrk4) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-5-october-1980/)
 > [!quote]- 5 October 1980
 > How will you help the children to have a good mind?
 >
@@ -2524,7 +2524,7 @@ Brockwood Park · 28 September – 5 October 1980 · 2 episodes · 2 h 28 min ^b
 ### BR80DSG2.0 · Thought is the beginning of desire
 Brockwood Park · 7 October 1980 · 1 episode · 1 h 00 min ^br80dsg2-0
 
-- [ ] 🎬 **BR80DSG2.0** [Thought is the beginning of desire](https://youtu.be/qmV4f95ggL4) · [📄 transcript](https://kfoundation.org/transcript/dialogue-2-brockwood-park-7-october-1980/) · `CC YouTube`
+- [ ] **BR80DSG2.0** [Thought is the beginning of desire](https://youtu.be/qmV4f95ggL4) · `video` · [t](https://kfoundation.org/transcript/dialogue-2-brockwood-park-7-october-1980/)
 > [!quote]- 7 October 1980
 > Q: What prevents the mind from flowering?
 >
@@ -2545,7 +2545,7 @@ Brockwood Park · 7 October 1980 · 1 episode · 1 h 00 min ^br80dsg2-0
 ### BR81DSS1-3 · Is there a solution to all psychological problems?
 Brockwood Park · 31 May – 21 June 1981 · 3 episodes · 3 h 39 min ^br81dss1-3
 
-- [ ] 🎧 **BR81DSS1** [Why are we being educated?](https://youtu.be/T51Rv43I7ik) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-31-may-1981/) · `CC whisper`
+- [ ] **BR81DSS1** [Why are we being educated?](https://youtu.be/T51Rv43I7ik) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-31-may-1981/)
 > [!quote]- 31 May 1981
 > Educating the whole being.
 >
@@ -2557,7 +2557,7 @@ Brockwood Park · 31 May – 21 June 1981 · 3 episodes · 3 h 39 min ^br81dss1-
 >
 > Inviting challenge.
 
-- [ ] 🎬 **BR81DSS2** [Thought and knowledge](https://youtu.be/C7i0SOO3NPs) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-14-june-1981/) · `CC YouTube`
+- [ ] **BR81DSS2** [Thought and knowledge](https://youtu.be/C7i0SOO3NPs) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-14-june-1981/)
 > [!quote]- 14 June 1981
 > Thought is the common denominator of our existence.
 >
@@ -2573,7 +2573,7 @@ Brockwood Park · 31 May – 21 June 1981 · 3 episodes · 3 h 39 min ^br81dss1-
 >
 > Ultimately you have to be a light to yourself.
 
-- [ ] 🎬 **BR81DSS3** [Why haven't we been able to resolve our problems?](https://youtu.be/OHCjVxjSfy8) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-3-brockwood-park-21-june-1981/) · `CC YouTube`
+- [ ] **BR81DSS3** [Why haven't we been able to resolve our problems?](https://youtu.be/OHCjVxjSfy8) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-3-brockwood-park-21-june-1981/)
 > [!quote]- 21 June 1981
 > Why haven’t human beings been able to resolve inward problems?
 >
@@ -2592,7 +2592,7 @@ Brockwood Park · 31 May – 21 June 1981 · 3 episodes · 3 h 39 min ^br81dss1-
 ### BR81DT1-6 · Can we educate ourselves and students to understand conflict and go beyond it?
 Brockwood Park · 5 – 23 June 1981 · 6 episodes · 10 h 58 min ^br81dt1-6
 
-- [ ] 🎬 **BR81DT1** [What place has knowledge in life?](https://youtu.be/aGhtrZI4cLs) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-1-brockwood-park-5-june-1981/) · `CC YouTube`
+- [ ] **BR81DT1** [What place has knowledge in life?](https://youtu.be/aGhtrZI4cLs) · `video` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-1-brockwood-park-5-june-1981/)
 > [!quote]- 5 June 1981
 > Academic education.
 >
@@ -2610,7 +2610,7 @@ Brockwood Park · 5 – 23 June 1981 · 6 episodes · 10 h 58 min ^br81dt1-6
 >
 > Note: a total of 30 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **BR81DT2** [Is it possible to end conflict?](https://youtu.be/w35MNZaFRaw) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-2-brockwood-park-6-june-1981/) · `CC YouTube`
+- [ ] **BR81DT2** [Is it possible to end conflict?](https://youtu.be/w35MNZaFRaw) · `video` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-2-brockwood-park-6-june-1981/)
 > [!quote]- 6 June 1981
 > Can we educate ourselves and students to understand conflict and go beyond it?
 >
@@ -2630,7 +2630,7 @@ Brockwood Park · 5 – 23 June 1981 · 6 episodes · 10 h 58 min ^br81dt1-6
 >
 > Note: a total of 20 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **BR81DT3** [Is there a deep change taking place in us?](https://youtu.be/XVjqtYlrUCQ) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-3-brockwood-park-12-june-1981/) · `CC YouTube`
+- [ ] **BR81DT3** [Is there a deep change taking place in us?](https://youtu.be/XVjqtYlrUCQ) · `video` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-3-brockwood-park-12-june-1981/)
 > [!quote]- 12 June 1981
 > I would like to start this discussion as though I knew nothing.
 >
@@ -2646,7 +2646,7 @@ Brockwood Park · 5 – 23 June 1981 · 6 episodes · 10 h 58 min ^br81dt1-6
 >
 > Note: a total of 1 hour, 3 minutes and 11 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **BR81DT4** [Leisure](https://youtu.be/2BkeUeFr-Xs) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-4-brockwood-park-19-june-1981/) · `CC YouTube`
+- [ ] **BR81DT4** [Leisure](https://youtu.be/2BkeUeFr-Xs) · `video` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-4-brockwood-park-19-june-1981/)
 > [!quote]- 19 June 1981
 > Do we have enough time to go into matters for which we came to Brockwood?
 >
@@ -2662,7 +2662,7 @@ Brockwood Park · 5 – 23 June 1981 · 6 episodes · 10 h 58 min ^br81dt1-6
 >
 > Perception of truth.
 
-- [ ] 🎬 **BR81DT5** [What is the quality of your mind?](https://youtu.be/s6RPqVRqcWw) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-5-brockwood-park-20-june-1981/) · `CC YouTube`
+- [ ] **BR81DT5** [What is the quality of your mind?](https://youtu.be/s6RPqVRqcWw) · `video` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-5-brockwood-park-20-june-1981/)
 > [!quote]- 20 June 1981
 > Is your mind defensive?
 >
@@ -2676,7 +2676,7 @@ Brockwood Park · 5 – 23 June 1981 · 6 episodes · 10 h 58 min ^br81dt1-6
 >
 > Attention and inattention.
 
-- [ ] 🎬 **BR81DT6** [Individuality](https://youtu.be/9M19pmdAyNQ) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-6-brockwood-park-23-june-1981/) · `CC YouTube`
+- [ ] **BR81DT6** [Individuality](https://youtu.be/9M19pmdAyNQ) · `video` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-6-brockwood-park-23-june-1981/)
 > [!quote]- 23 June 1981
 > What place has affection in our relationship to each other?
 >
@@ -2697,7 +2697,7 @@ Brockwood Park · 5 – 23 June 1981 · 6 episodes · 10 h 58 min ^br81dt1-6
 ### BR82DSS1.1-1.4 · What does it mean to be a good human being?
 Brockwood Park · 30 May – 27 June 1982 · 4 episodes · 6 h 11 min ^br82dss1-1-1-4
 
-- [ ] 🎬 **BR82DSS1.1** [Can you live without a single problem?](https://youtu.be/5BCWlo33Fns) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-30-may-1982/) · `CC YouTube`
+- [ ] **BR82DSS1.1** [Can you live without a single problem?](https://youtu.be/5BCWlo33Fns) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-30-may-1982/)
 > [!quote]- 30 May 1982
 > What is your response to all that is happening in the world?
 >
@@ -2711,7 +2711,7 @@ Brockwood Park · 30 May – 27 June 1982 · 4 episodes · 6 h 11 min ^br82dss1-
 >
 > Note: a total of 33 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **BR82DSS1.2** [Opposites](https://youtu.be/XunWY9QqrBk) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-13-june-1982/) · `CC YouTube`
+- [ ] **BR82DSS1.2** [Opposites](https://youtu.be/XunWY9QqrBk) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-13-june-1982/)
 > [!quote]- 13 June 1982
 > Can we bring about a group of people who are completely involved in bringing about a transformation ?
 >
@@ -2729,7 +2729,7 @@ Brockwood Park · 30 May – 27 June 1982 · 4 episodes · 6 h 11 min ^br82dss1-
 >
 > Note: a total of 21 minutes and 2 seconds of missing video is replaced by audio only.
 
-- [ ] 🎧 **BR82DSS1.3** [Is there energy which is not at all wasted?](https://youtu.be/Y2_ZTj9Bx-o) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-3-brockwood-park-20-june-1982/) · `CC YouTube`
+- [ ] **BR82DSS1.3** [Is there energy which is not at all wasted?](https://youtu.be/Y2_ZTj9Bx-o) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-3-brockwood-park-20-june-1982/)
 > [!quote]- 20 June 1982
 > Physical energy and the energy of knowledge and thought are limited.
 >
@@ -2751,7 +2751,7 @@ Brockwood Park · 30 May – 27 June 1982 · 4 episodes · 6 h 11 min ^br82dss1-
 >
 > There is nothing to observe, just observation, not into something.
 
-- [ ] 🎧 **BR82DSS1.4** [What are the factors that bring about a good human being?](https://youtu.be/pNiWkYvHekM) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-4-brockwood-park-27-june-1982/) · `CC whisper`
+- [ ] **BR82DSS1.4** [What are the factors that bring about a good human being?](https://youtu.be/pNiWkYvHekM) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-4-brockwood-park-27-june-1982/)
 > [!quote]- 27 June 1982
 > Brockwood is a soil in which goodness can flower.
 >
@@ -2770,7 +2770,7 @@ Brockwood Park · 30 May – 27 June 1982 · 4 episodes · 6 h 11 min ^br82dss1-
 ### BR82DSS2.1-2.3 · Can you live a life of great intelligence and integrity?
 Brockwood Park · 3 – 17 October 1982 · 3 episodes · 4 h 00 min ^br82dss2-1-2-3
 
-- [ ] 🎧 **BR82DSS2.1** [Love has no hurt](https://youtu.be/dK7x_l8Q5Qg) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-3-october-1982/) · `CC YouTube`
+- [ ] **BR82DSS2.1** [Love has no hurt](https://youtu.be/dK7x_l8Q5Qg) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-3-october-1982/)
 > [!quote]- 3 October 1982
 > There is something much more greater than merely being well trained.
 >
@@ -2782,7 +2782,7 @@ Brockwood Park · 3 – 17 October 1982 · 3 episodes · 4 h 00 min ^br82dss2-1-
 >
 > Sensitivity and vulnerability.
 
-- [ ] 🎬 **BR82DSS2.2** [Self-centredness](https://youtu.be/mC-xGIYJigM) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-10-october-1982/) · `CC YouTube`
+- [ ] **BR82DSS2.2** [Self-centredness](https://youtu.be/mC-xGIYJigM) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-2-brockwood-park-10-october-1982/)
 > [!quote]- 10 October 1982
 > Is it possible to be compassionate under all circumstances?
 >
@@ -2792,7 +2792,7 @@ Brockwood Park · 3 – 17 October 1982 · 3 episodes · 4 h 00 min ^br82dss2-1-
 >
 > Can you live without an image about yourself?
 
-- [ ] 🎬 **BR82DSS2.3** [Discovering something totally new](https://youtu.be/6wHmMy72IeE) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-3-brockwood-park-17-october-1982/) · `CC YouTube`
+- [ ] **BR82DSS2.3** [Discovering something totally new](https://youtu.be/6wHmMy72IeE) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-3-brockwood-park-17-october-1982/)
 > [!quote]- 17 October 1982
 > Why should one accept a life of conflict?
 >
@@ -2811,7 +2811,7 @@ Brockwood Park · 3 – 17 October 1982 · 3 episodes · 4 h 00 min ^br82dss2-1-
 ### BR82DT · To educate is to bring about a new generation
 Brockwood Park · 8 October 1982 · 1 episode · 1 h 30 min ^br82dt
 
-- [ ] 🎬 **BR82DT** [To educate is to bring about a new generation](https://youtu.be/PEGG5VbLbkk) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-brockwood-park-8-october-1982/) · `CC YouTube en-GB`
+- [ ] **BR82DT** [To educate is to bring about a new generation](https://youtu.be/PEGG5VbLbkk) · `video` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-brockwood-park-8-october-1982/)
 > [!quote]- 8 October 1982
 > We are conditioned to ask for help.
 >
@@ -2826,7 +2826,7 @@ Brockwood Park · 8 October 1982 · 1 episode · 1 h 30 min ^br82dt
 ### BR83DSS1.1-1.6 · The brain cannot deteriorate when it is free
 Brockwood Park · 2 – 23 June 1983 · 6 episodes · 9 h 57 min ^br83dss1-1-1-6
 
-- [ ] 🎧 **BR83DSS1.1** [What are the factors of jealousy?](https://youtu.be/DoKL9I67gpk) · `CC YouTube`
+- [ ] **BR83DSS1.1** [What are the factors of jealousy?](https://youtu.be/DoKL9I67gpk) · `audio`
 > [!quote]- 2 June 1983
 > Q: Why are human beings what they are, from ancient days until now?
 >
@@ -2844,7 +2844,7 @@ Brockwood Park · 2 – 23 June 1983 · 6 episodes · 9 h 57 min ^br83dss1-1-1-6
 >
 > We are trained in schools, colleges and universities to compare.
 
-- [ ] 🎧 **BR83DSS1.2** [What will you do to have peace in the world?](https://youtu.be/A64Vtp33Mcc) · `CC YouTube`
+- [ ] **BR83DSS1.2** [What will you do to have peace in the world?](https://youtu.be/A64Vtp33Mcc) · `audio`
 > [!quote]- 5 June 1983
 > Is it possible to live in this world peacefully?
 >
@@ -2866,7 +2866,7 @@ Brockwood Park · 2 – 23 June 1983 · 6 episodes · 9 h 57 min ^br83dss1-1-1-6
 >
 > Why do you have problems?
 
-- [ ] 🎬 **BR83DSS1.3** [Conflict is a wastage of energy](https://youtu.be/BEN94a7-jkc) · `CC YouTube`
+- [ ] **BR83DSS1.3** [Conflict is a wastage of energy](https://youtu.be/BEN94a7-jkc) · `video`
 > [!quote]- 12 June 1983
 > Why have human beings not found a way of living that is peaceful and without conflict?
 >
@@ -2888,7 +2888,7 @@ Brockwood Park · 2 – 23 June 1983 · 6 episodes · 9 h 57 min ^br83dss1-1-1-6
 >
 > Either you lose yourself in pleasure, amusement and superficial things or you enter into a world that has no end, with immense depth and vastness. This is for you to find out.
 
-- [ ] 🎧 **BR83DSS1.4** [Can our brains not be programmed?](https://youtu.be/cqbmyYciYwk) · `CC whisper`
+- [ ] **BR83DSS1.4** [Can our brains not be programmed?](https://youtu.be/cqbmyYciYwk) · `audio`
 > [!quote]- 16 June 1983
 > The brain can become fresh and not deteriorate only if it is not programmed.
 >
@@ -2910,7 +2910,7 @@ Brockwood Park · 2 – 23 June 1983 · 6 episodes · 9 h 57 min ^br83dss1-1-1-6
 >
 > Selfishness is fragmentation.
 
-- [ ] 🎬 **BR83DSS1.5** [How will you stop being mediocre?](https://youtu.be/gMytRQL1eQc) · `CC YouTube`
+- [ ] **BR83DSS1.5** [How will you stop being mediocre?](https://youtu.be/gMytRQL1eQc) · `video`
 > [!quote]- 19 June 1983
 > What is mediocrity?
 >
@@ -2928,7 +2928,7 @@ Brockwood Park · 2 – 23 June 1983 · 6 episodes · 9 h 57 min ^br83dss1-1-1-6
 >
 > Note: a total of 36 minutes and 38 seconds of missing video is replaced by audio only.
 
-- [ ] 🎧 **BR83DSS1.6** [What makes the brain deteriorate?](https://youtu.be/naOKI1O9xQw) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-5-brockwood-park-23-june-1983/) · `CC whisper`
+- [ ] **BR83DSS1.6** [What makes the brain deteriorate?](https://youtu.be/naOKI1O9xQw) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-5-brockwood-park-23-june-1983/)
 > [!quote]- 23 June 1983
 > What makes the brain gradually deteriorate, disintegrate?
 >
@@ -2955,7 +2955,7 @@ Brockwood Park · 2 – 23 June 1983 · 6 episodes · 9 h 57 min ^br83dss1-1-1-6
 ### BR83DT2.1-2.2 · Affection means there is no authority
 Brockwood Park · 15 – 18 October 1983 · 2 episodes · 2 h 45 min ^br83dt2-1-2-2
 
-- [ ] 🎧 **BR83DT2.1** [Helping the students to meet the violence in the world](https://youtu.be/quIHh9O_4wg) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-1-brockwood-park-15-october-1983/) · `CC whisper`
+- [ ] **BR83DT2.1** [Helping the students to meet the violence in the world](https://youtu.be/quIHh9O_4wg) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-1-brockwood-park-15-october-1983/)
 > [!quote]- 15 October 1983
 > There is a great deal of violence all over the world and the students are going to face it. How do you help them to meet that violence?
 >
@@ -2975,7 +2975,7 @@ Brockwood Park · 15 – 18 October 1983 · 2 episodes · 2 h 45 min ^br83dt2-1-
 >
 > Can we all look at something together?
 
-- [ ] 🎬 **BR83DT2.2** [Why can’t we think together?](https://youtu.be/nsYtQCzVYiA) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-2-brockwood-park-18-october-1983/) · `CC YouTube`
+- [ ] **BR83DT2.2** [Why can’t we think together?](https://youtu.be/nsYtQCzVYiA) · `video` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-2-brockwood-park-18-october-1983/)
 > [!quote]- 18 October 1983
 > Thinking together implies a certain quality of affection and sensitivity.
 >
@@ -2998,7 +2998,7 @@ Brockwood Park · 15 – 18 October 1983 · 2 episodes · 2 h 45 min ^br83dt2-1-
 ### BR83DSS2.0 · Supreme intelligence is to have no illusions
 Brockwood Park · 16 October 1983 · 1 episode · 1 h 16 min ^br83dss2-0
 
-- [ ] 🎬 **BR83DSS2.0** [Supreme intelligence is to have no illusions](https://youtu.be/Xbzxylqn61s) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-brockwood-park-16-october-1983/) · `CC YouTube`
+- [ ] **BR83DSS2.0** [Supreme intelligence is to have no illusions](https://youtu.be/Xbzxylqn61s) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-brockwood-park-16-october-1983/)
 > [!quote]- 16 October 1983
 > Q: What is intelligence?
 >
@@ -3025,7 +3025,7 @@ Brockwood Park · 16 October 1983 · 1 episode · 1 h 16 min ^br83dss2-0
 ### BR85DS1.1-1.3 · There is freedom when there is learning
 Brockwood Park · 2 – 18 June 1985 · 3 episodes · 3 h 02 min ^br85ds1-1-1-3
 
-- [ ] 🎬 **BR85DS1.1** [What was your background like?](https://youtu.be/Fr3g05aJZtA) · `CC YouTube`
+- [ ] **BR85DS1.1** [What was your background like?](https://youtu.be/Fr3g05aJZtA) · `video` · [t](https://web.archive.org/web/20220712024020/https://jkrishnamurti.org/content/what-was-your-background)
 > [!quote]- 2 June 1985
 > Q: What is our relationship to life?
 >
@@ -3037,7 +3037,7 @@ Brockwood Park · 2 – 18 June 1985 · 3 episodes · 3 h 02 min ^br85ds1-1-1-3
 >
 > Where you begin to learn about yourself, you learn about your own way of looking.
 
-- [ ] 🎬 **BR85DS1.2** [There is freedom when there is learning](https://youtu.be/AR8iC4YJAI0) · `CC YouTube`
+- [ ] **BR85DS1.2** [There is freedom when there is learning](https://youtu.be/AR8iC4YJAI0) · `video`
 > [!quote]- 9 June 1985
 > Q: What is the difference between learning and accumulating knowledge?
 >
@@ -3047,7 +3047,7 @@ Brockwood Park · 2 – 18 June 1985 · 3 episodes · 3 h 02 min ^br85ds1-1-1-3
 >
 > If in the same way you use knowledge of what you have learned about me, that becomes a memory, then it becomes a barrier and you don't look at me afresh.
 
-- [ ] 🎬 **BR85DS1.3** [Isn't comparison a form of violence?](https://youtu.be/0nU5Tapp3W4) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-brockwood-park-20-june-1985/) · `CC YouTube`
+- [ ] **BR85DS1.3** [Isn't comparison a form of violence?](https://youtu.be/0nU5Tapp3W4) · `video` · [t](https://web.archive.org/web/20230401181400/https://www.jkrishnamurti.org/content/isnt-comparison-form-violence?qt-general_browse=2)
 > [!quote]- 18 June 1985
 > Will you stop your own violence?
 >
@@ -3066,7 +3066,7 @@ Brockwood Park · 2 – 18 June 1985 · 3 episodes · 3 h 02 min ^br85ds1-1-1-3
 ### RA65TS1-4 · One can learn easily when there is an atmosphere of freedom and friendship
 Rajghat · 1 – 10 December 1965 · 4 episodes · 4 h 55 min ^ra65ts1-4
 
-- [ ] 🎧 **RA65TS1** [Why are you being educated?](https://youtu.be/c4AoFpdN3vE) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-talk-1-rajghat-1-december-1965/) · `CC YouTube`
+- [ ] **RA65TS1** [Why are you being educated?](https://youtu.be/c4AoFpdN3vE) · `audio` · [t](https://kfoundation.org/transcript/k-school-students-talk-1-rajghat-1-december-1965/)
 > [!quote]- 1 December 1965
 > What is the function of education?
 >
@@ -3080,7 +3080,7 @@ Rajghat · 1 – 10 December 1965 · 4 episodes · 4 h 55 min ^ra65ts1-4
 >
 > Q: Why does nature attract us?
 
-- [ ] 🎧 **RA65TS2** [You can understand yourself very simply when you are quiet](https://youtu.be/PQXHsNV5WRs) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-talk-2-rajghat-4-december-1965/) · `CC whisper`
+- [ ] **RA65TS2** [You can understand yourself very simply when you are quiet](https://youtu.be/PQXHsNV5WRs) · `audio` · [t](https://kfoundation.org/transcript/k-school-students-talk-2-rajghat-4-december-1965/)
 > [!quote]- 4 December 1965
 > When you are really quiet, alone with yourself, you begin to know yourself and to see the intricacies of your mind.
 >
@@ -3100,7 +3100,7 @@ Rajghat · 1 – 10 December 1965 · 4 episodes · 4 h 55 min ^ra65ts1-4
 >
 > Q: How does evil come about?
 
-- [ ] 🎧 **RA65TS3** [Why does one have to have order in life?](https://youtu.be/9UlTeD1qdV8) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-talk-3-rajghat-7-december-1965/) · `CC YouTube`
+- [ ] **RA65TS3** [Why does one have to have order in life?](https://youtu.be/9UlTeD1qdV8) · `audio` · [t](https://kfoundation.org/transcript/k-school-students-talk-3-rajghat-7-december-1965/)
 > [!quote]- 7 December 1965
 > You can learn easily when there is an atmosphere of freedom and friendship, a sense of happiness. That is denied when you are compelled. Compulsion is not righteous behaviour.
 >
@@ -3122,7 +3122,7 @@ Rajghat · 1 – 10 December 1965 · 4 episodes · 4 h 55 min ^ra65ts1-4
 >
 > Q: Man is more inclined towards bad than good - why it is so?
 
-- [ ] 🎧 **RA65TS4** [To understand death we must understand living](https://youtu.be/NgQZAMN2ehE) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-talk-4-rajghat-10-december-1965/) · `CC YouTube`
+- [ ] **RA65TS4** [To understand death we must understand living](https://youtu.be/NgQZAMN2ehE) · `audio` · [t](https://kfoundation.org/transcript/k-school-students-talk-4-rajghat-10-december-1965/)
 > [!quote]- 10 December 1965
 > When you really love something, you put your whole heart, mind and body into that.
 >
@@ -3143,7 +3143,7 @@ Rajghat · 1 – 10 December 1965 · 4 episodes · 4 h 55 min ^ra65ts1-4
 ### RA67TS1.1-1.3 · Can we change the whole structure of society?
 Rajghat · 1 – 7 January 1967 · 3 episodes · 3 h 59 min ^ra67ts1-1-1-3
 
-- [ ] 🎧 **RA67TS1.1** [We must create a new social structure](https://youtu.be/K76iFYMoMYk) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-talk-1-rajghat-1-january-1967/) · `CC whisper`
+- [ ] **RA67TS1.1** [We must create a new social structure](https://youtu.be/K76iFYMoMYk) · `audio` · [t](https://kfoundation.org/transcript/k-school-students-talk-1-rajghat-1-january-1967/)
 > [!quote]- 1 January 1967
 > What are the causes of deterioration in society?
 >
@@ -3165,7 +3165,7 @@ Rajghat · 1 – 7 January 1967 · 3 episodes · 3 h 59 min ^ra67ts1-1-1-3
 >
 > Q: Is there no way to save the world from destruction?
 
-- [ ] 🎧 **RA67TS1.2** [Is it possible to bring about the unity of man?](https://youtu.be/4Y005F8EM10) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-talk-2-rajghat-4-january-1967/) · `CC whisper`
+- [ ] **RA67TS1.2** [Is it possible to bring about the unity of man?](https://youtu.be/4Y005F8EM10) · `audio` · [t](https://kfoundation.org/transcript/k-school-students-talk-2-rajghat-4-january-1967/)
 > [!quote]- 4 January 1967
 > What will bring the whole world together?
 >
@@ -3185,7 +3185,7 @@ Rajghat · 1 – 7 January 1967 · 3 episodes · 3 h 59 min ^ra67ts1-1-1-3
 >
 > Q: How can we change the whole structure of society?
 
-- [ ] 🎧 **RA67TS1.3** [The world is divided by ideas and ideologies](https://youtu.be/Hd1-UkV1c78) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-talk-3-rajghat-7-january-1967/) · `CC whisper`
+- [ ] **RA67TS1.3** [The world is divided by ideas and ideologies](https://youtu.be/Hd1-UkV1c78) · `audio` · [t](https://kfoundation.org/transcript/k-school-students-talk-3-rajghat-7-january-1967/)
 > [!quote]- 7 January 1967
 > Can we live without ideas and ideologies?
 >
@@ -3214,7 +3214,7 @@ Rajghat · 1 – 7 January 1967 · 3 episodes · 3 h 59 min ^ra67ts1-1-1-3
 ### RA69TS1-3 · Can the human mind mutate?
 Rajghat · 23 – 30 November 1969 · 3 episodes · 4 h 25 min ^ra69ts1-3
 
-- [ ] 🎧 **RA69TS1** [The world is on fire, what is one to do?](https://youtu.be/dgRM6bfXyxI) · [📄 transcript](https://kfoundation.org/transcript/students-talk-1-rajghat-23-november-1969/) · `CC whisper`
+- [ ] **RA69TS1** [The world is on fire, what is one to do?](https://youtu.be/dgRM6bfXyxI) · `audio` · [t](https://kfoundation.org/transcript/students-talk-1-rajghat-23-november-1969/)
 > [!quote]- 23 November 1969
 > There is deep unrest right throughout the world. Seeing this, what is one to do?
 >
@@ -3228,7 +3228,7 @@ Rajghat · 23 – 30 November 1969 · 3 episodes · 4 h 25 min ^ra69ts1-3
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **RA69TS2** [Knowledge and love](https://youtu.be/Ow8YzB3j628) · [📄 transcript](https://kfoundation.org/transcript/students-talk-2-rajghat-26-november-1969/) · `CC whisper`
+- [ ] **RA69TS2** [Knowledge and love](https://youtu.be/Ow8YzB3j628) · `audio` · [t](https://kfoundation.org/transcript/students-talk-2-rajghat-26-november-1969/)
 > [!quote]- 26 November 1969
 > What are the borders of knowledge?
 >
@@ -3250,7 +3250,7 @@ Rajghat · 23 – 30 November 1969 · 3 episodes · 4 h 25 min ^ra69ts1-3
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **RA69TS3** [Great freedom is needed to perceive truth](https://youtu.be/ifFrJkVFI4E) · [📄 transcript](https://kfoundation.org/transcript/students-talk-3-rajghat-30-november-1969/) · `CC whisper`
+- [ ] **RA69TS3** [Great freedom is needed to perceive truth](https://youtu.be/ifFrJkVFI4E) · `audio` · [t](https://kfoundation.org/transcript/students-talk-3-rajghat-30-november-1969/)
 > [!quote]- 30 November 1969
 > A mind weighed down by tradition, prejudice and ideas cannot understand the nature and structure of truth.
 >
@@ -3269,7 +3269,7 @@ Rajghat · 23 – 30 November 1969 · 3 episodes · 4 h 25 min ^ra69ts1-3
 ### RA69DT · Can the mind function not in the old pattern?
 Rajghat · 28 November 1969 · 1 episode · 1 h 32 min ^ra69dt
 
-- [ ] 🎧 **RA69DT** [Can the mind function not in the old pattern?](https://youtu.be/oH9cqY6zvOc) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-rajghat-28-november-1969/) · `CC whisper`
+- [ ] **RA69DT** [Can the mind function not in the old pattern?](https://youtu.be/oH9cqY6zvOc) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-rajghat-28-november-1969/)
 > [!quote]- 28 November 1969
 > How is it possible to awaken intelligence in the student?
 >
@@ -3290,7 +3290,7 @@ Rajghat · 28 November 1969 · 1 episode · 1 h 32 min ^ra69dt
 ### BA74DT · A relationship where teacher and taught don’t exist
 Bangalore · 10 January 1974 · 1 episode · 1 h 17 min ^ba74dt
 
-- [ ] 🎧 **BA74DT** [A relationship where teacher and taught don’t exist](https://youtu.be/1COtFbVShDs) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-bangalore-10-january-1974/) · `CC whisper`
+- [ ] **BA74DT** [A relationship where teacher and taught don’t exist](https://youtu.be/1COtFbVShDs) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-bangalore-10-january-1974/)
 > [!quote]- 10 January 1974
 > The educator needs educating.
 >
@@ -3311,7 +3311,7 @@ Bangalore · 10 January 1974 · 1 episode · 1 h 17 min ^ba74dt
 ### RV78DT1-7 · What is the function of a good teacher?
 Rishi Valley · 28 November – 17 December 1978 · 7 episodes · 10 h 57 min ^rv78dt1-7
 
-- [ ] 🎧 **RV78DT1** [Is there a way of living not based on thought?](https://youtu.be/oTYopKvwhEY) · `CC YouTube`
+- [ ] **RV78DT1** [Is there a way of living not based on thought?](https://youtu.be/oTYopKvwhEY) · `audio`
 > [!quote]- 28 November 1978
 > As educators, we are responsible for the future generation.
 >
@@ -3333,7 +3333,7 @@ Rishi Valley · 28 November – 17 December 1978 · 7 episodes · 10 h 57 min ^r
 >
 > Any action in relationship based on knowledge is destructive.
 
-- [ ] 🎧 **RV78DT2** [Learning the art of attention](https://youtu.be/AS7toG5FR1s) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-2-rishi-valley-2-december-1978/) · `CC YouTube`
+- [ ] **RV78DT2** [Learning the art of attention](https://youtu.be/AS7toG5FR1s) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-2-rishi-valley-2-december-1978/)
 > [!quote]- 2 December 1978
 > Will greater capacity come as a result of comparison?
 >
@@ -3353,7 +3353,7 @@ Rishi Valley · 28 November – 17 December 1978 · 7 episodes · 10 h 57 min ^r
 >
 > Why do you listen to me?
 
-- [ ] 🎧 **RV78DT3** [How will you, as educators, help the student to listen?](https://youtu.be/39VNJvPlwz4) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-3-rishi-valley-3-december-1978/) · `CC YouTube`
+- [ ] **RV78DT3** [How will you, as educators, help the student to listen?](https://youtu.be/39VNJvPlwz4) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-3-rishi-valley-3-december-1978/)
 > [!quote]- 3 December 1978
 > How is an educator to help the students give total attention?
 >
@@ -3369,7 +3369,7 @@ Rishi Valley · 28 November – 17 December 1978 · 7 episodes · 10 h 57 min ^r
 >
 > How do we, as a group of teachers, feel responsible for the students and the whole of this place?
 
-- [ ] 🎧 **RV78DT4** [What will bring about total relationship in our life?](https://youtu.be/Al-A0-l1TPw) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-4-rishi-valley-9-december-1978/) · `CC YouTube`
+- [ ] **RV78DT4** [What will bring about total relationship in our life?](https://youtu.be/Al-A0-l1TPw) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-4-rishi-valley-9-december-1978/)
 > [!quote]- 9 December 1978
 > In listening there is a learning which is an absolute fact. Learning implies the discovery of the fact. Action is then from the fact, not from my opinion or knowledge.
 >
@@ -3385,7 +3385,7 @@ Rishi Valley · 28 November – 17 December 1978 · 7 episodes · 10 h 57 min ^r
 >
 > The question, ‘What is my relationship to myself?’ is a divisive question, a wrong question; therefore I can never find the right answer.
 
-- [ ] 🎧 **RV78DT5** [What is our responsibility as educators and human beings?](https://youtu.be/SiUTnZnOavA) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-5-rishi-valley-10-december-1978/) · `CC YouTube`
+- [ ] **RV78DT5** [What is our responsibility as educators and human beings?](https://youtu.be/SiUTnZnOavA) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-5-rishi-valley-10-december-1978/)
 > [!quote]- 10 December 1978
 > What do we mean by responsibility?
 >
@@ -3403,7 +3403,7 @@ Rishi Valley · 28 November – 17 December 1978 · 7 episodes · 10 h 57 min ^r
 >
 > Total responsibility implies a quality of great affection.
 
-- [ ] 🎧 **RV78DT6** [How can we bring about human beings who are flowering deeply?](https://youtu.be/B4Zj6k1eanc) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-6-rishi-valley-16-december-1978/) · `CC whisper`
+- [ ] **RV78DT6** [How can we bring about human beings who are flowering deeply?](https://youtu.be/B4Zj6k1eanc) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-6-rishi-valley-16-december-1978/)
 > [!quote]- 16 December 1978
 > Why has a school of this kind not brought about, during these forty years, a few human beings who are not mediocre and are flowering deeply?
 >
@@ -3417,7 +3417,7 @@ Rishi Valley · 28 November – 17 December 1978 · 7 episodes · 10 h 57 min ^r
 >
 > The fact is that people are not equal. How shall I deal with this inequality without any sense of the few and the many?
 
-- [ ] 🎧 **RV78DT7** [How will you bring about a group of people who are helping each other to uncondition themselves?](https://youtu.be/60JwG4P8w4Q) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-7-rishi-valley-17-december-1978/) · `CC YouTube`
+- [ ] **RV78DT7** [How will you bring about a group of people who are helping each other to uncondition themselves?](https://youtu.be/60JwG4P8w4Q) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-7-rishi-valley-17-december-1978/)
 > [!quote]- 17 December 1978
 > We want to bring about a group of students who are not mediocre, who are not oriented to a career, marriage and the establishment.
 >
@@ -3438,7 +3438,7 @@ Rishi Valley · 28 November – 17 December 1978 · 7 episodes · 10 h 57 min ^r
 ### RV78DS1-7 · Thinking about the future is the beginning of fear
 Rishi Valley · 30 November – 19 December 1978 · 7 episodes · 7 h 42 min ^rv78ds1-7
 
-- [ ] 🎧 **RV78DS1** [Don’t compare yourself with anybody](https://youtu.be/WJn3QQaDIKg) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-discussion-1-rishi-valley-30-november-1978/) · `CC YouTube`
+- [ ] **RV78DS1** [Don’t compare yourself with anybody](https://youtu.be/WJn3QQaDIKg) · `audio` · [t](https://kfoundation.org/transcript/k-school-students-discussion-1-rishi-valley-30-november-1978/)
 > [!quote]- 30 November 1978
 > What is implied in learning?
 >
@@ -3452,7 +3452,7 @@ Rishi Valley · 30 November – 19 December 1978 · 7 episodes · 7 h 42 min ^rv
 >
 > When you and the teacher are comparing, what is your relationship?
 
-- [ ] 🎬 **RV78DS2** [Do you see the importance of not being frightened?](https://youtu.be/zj5X1PweLYA) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-discussion-2-rishi-valley-5-december-1978/) · `CC YouTube`
+- [ ] **RV78DS2** [Do you see the importance of not being frightened?](https://youtu.be/zj5X1PweLYA) · `video` · [t](https://kfoundation.org/transcript/k-school-students-discussion-2-rishi-valley-5-december-1978/)
 > [!quote]- 5 December 1978
 > Are you frightened of anybody?
 >
@@ -3474,7 +3474,7 @@ Rishi Valley · 30 November – 19 December 1978 · 7 episodes · 7 h 42 min ^rv
 >
 > Note: a total of 2 minutes and 39 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **RV78DS3** [Can you observe your thinking?](https://youtu.be/0Yv0BKtgqpQ) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-discussion-3-rishi-valley-7-december-1978/) · `CC YouTube`
+- [ ] **RV78DS3** [Can you observe your thinking?](https://youtu.be/0Yv0BKtgqpQ) · `video` · [t](https://kfoundation.org/transcript/k-school-students-discussion-3-rishi-valley-7-december-1978/)
 > [!quote]- 7 December 1978
 > Do you know what it means to look at something?
 >
@@ -3494,7 +3494,7 @@ Rishi Valley · 30 November – 19 December 1978 · 7 episodes · 7 h 42 min ^rv
 >
 > Right action is when there is no belief, prejudice or opinion.
 
-- [ ] 🎬 **RV78DS4** [To behave rightly is to have consideration and respect](https://youtu.be/5fdUfaTOiP8) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-discussion-4-rishi-valley-12-december-1978/) · `CC YouTube`
+- [ ] **RV78DS4** [To behave rightly is to have consideration and respect](https://youtu.be/5fdUfaTOiP8) · `video` · [t](https://kfoundation.org/transcript/k-school-students-discussion-4-rishi-valley-12-december-1978/)
 > [!quote]- 12 December 1978
 > Are you frightened by your teachers?
 >
@@ -3506,7 +3506,7 @@ Rishi Valley · 30 November – 19 December 1978 · 7 episodes · 7 h 42 min ^rv
 >
 > If the soil is not right, nothing will grow with any amount of planting seeds. When you listen with attention, in that soil the seed can take root and flower.
 
-- [ ] 🎬 **RV78DS5** [Look at the human being, not the word](https://youtu.be/6RTofNWQod0) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-discussion-5-rishi-valley-14-december-1978/) · `CC YouTube`
+- [ ] **RV78DS5** [Look at the human being, not the word](https://youtu.be/6RTofNWQod0) · `video` · [t](https://kfoundation.org/transcript/k-school-students-discussion-5-rishi-valley-14-december-1978/)
 > [!quote]- 14 December 1978
 > Why do you think the mind should be kept quiet?
 >
@@ -3526,7 +3526,7 @@ Rishi Valley · 30 November – 19 December 1978 · 7 episodes · 7 h 42 min ^rv
 >
 > The word is never the thing. I can paint a picture of that hill but the painting is not the hill.
 
-- [ ] 🎧 **RV78DS6** [Intelligence is total security](https://youtu.be/z6WKIypndVg) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-discussion-6-rishi-valley-18-december-1978/) · `CC YouTube`
+- [ ] **RV78DS6** [Intelligence is total security](https://youtu.be/z6WKIypndVg) · `audio` · [t](https://kfoundation.org/transcript/k-school-students-discussion-6-rishi-valley-18-december-1978/)
 > [!quote]- 18 December 1978
 > What will you do to have security, a life without conflict that is happy, productive and creative?
 >
@@ -3546,7 +3546,7 @@ Rishi Valley · 30 November – 19 December 1978 · 7 episodes · 7 h 42 min ^rv
 >
 > Why are you in conflict?
 
-- [ ] 🎧 **RV78DS7** [Love means having no fear](https://youtu.be/9VxWwg3vJ54) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-discussion-7-rishi-valley-19-december-1978/) · `CC YouTube`
+- [ ] **RV78DS7** [Love means having no fear](https://youtu.be/9VxWwg3vJ54) · `audio` · [t](https://kfoundation.org/transcript/k-school-students-discussion-7-rishi-valley-19-december-1978/)
 > [!quote]- 19 December 1978
 > How can we bring about a human being who has understood activity in the technological field and also is very moral, ethical, aesthetic, with a sense of deep religious life?
 >
@@ -3565,7 +3565,7 @@ Rishi Valley · 30 November – 19 December 1978 · 7 episodes · 7 h 42 min ^rv
 ### RV79DS1-4 · Begin to learn how to learn
 Rishi Valley · 17 – 27 November 1979 · 4 episodes · 4 h 24 min ^rv79ds1-4
 
-- [ ] 🎬 **RV79DS1** [To be sensitive is to be aware of what you are doing](https://youtu.be/IbnDqXep6-c) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-discussion-1-rishi-valley-17-november-1979/) · `CC YouTube`
+- [ ] **RV79DS1** [To be sensitive is to be aware of what you are doing](https://youtu.be/IbnDqXep6-c) · `video` · [t](https://kfoundation.org/transcript/k-school-students-discussion-1-rishi-valley-17-november-1979/)
 > [!quote]- 17 November 1979
 > It is very important while young to cultivate the brain’s sensitivity and the capacity to think widely.
 >
@@ -3579,7 +3579,7 @@ Rishi Valley · 17 – 27 November 1979 · 4 episodes · 4 h 24 min ^rv79ds1-4
 >
 > Note: a total of 2 minutes and 46 seconds of missing video is replaced by audio only.
 
-- [ ] 🎧 **RV79DS2** [Do you lead a life of hypocrisy?](https://youtu.be/hN7j17V4wc8) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-discussion-2-rishi-valley-19-november-1979/) · `CC YouTube`
+- [ ] **RV79DS2** [Do you lead a life of hypocrisy?](https://youtu.be/hN7j17V4wc8) · `audio` · [t](https://kfoundation.org/transcript/k-school-students-discussion-2-rishi-valley-19-november-1979/)
 > [!quote]- 19 November 1979
 > As long as you are not expressing yourself and are pretending to be something else, you are a hypocrite.
 >
@@ -3593,7 +3593,7 @@ Rishi Valley · 17 – 27 November 1979 · 4 episodes · 4 h 24 min ^rv79ds1-4
 >
 > How can you be sensitive if you eat meat?
 
-- [ ] 🎬 **RV79DS3** [Can you be free of the image?](https://youtu.be/TUxhieKOSFs) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-discussion-3-rishi-valley-21-november-1979/) · `CC YouTube`
+- [ ] **RV79DS3** [Can you be free of the image?](https://youtu.be/TUxhieKOSFs) · `video` · [t](https://kfoundation.org/transcript/k-school-students-discussion-3-rishi-valley-21-november-1979/)
 > [!quote]- 21 November 1979
 > When the mind and the eye come together instantly you will have an extraordinary quality of attention.
 >
@@ -3613,7 +3613,7 @@ Rishi Valley · 17 – 27 November 1979 · 4 episodes · 4 h 24 min ^rv79ds1-4
 >
 > Note: a total of 4 minutes and 5 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **RV79DS4** [Do you have confidence or trust in anybody?](https://youtu.be/xQbuYIrwGQU) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-discussion-4-rishi-valley-27-november-1979/) · `CC YouTube`
+- [ ] **RV79DS4** [Do you have confidence or trust in anybody?](https://youtu.be/xQbuYIrwGQU) · `video` · [t](https://kfoundation.org/transcript/k-school-students-discussion-4-rishi-valley-27-november-1979/)
 > [!quote]- 27 November 1979
 > Do you respect anybody?
 >
@@ -3632,7 +3632,7 @@ Rishi Valley · 17 – 27 November 1979 · 4 episodes · 4 h 24 min ^rv79ds1-4
 ### RV80DS1-4 · Never stop learning
 Rishi Valley · 11 – 17 December 1980 · 4 episodes · 4 h 29 min ^rv80ds1-4
 
-- [ ] 🎬 **RV80DS1** [What happens when you are concerned only with yourself?](https://youtu.be/yIBZHSYU36I) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-discussion-1-rishi-valley-11-december-1980/) · `CC YouTube`
+- [ ] **RV80DS1** [What happens when you are concerned only with yourself?](https://youtu.be/yIBZHSYU36I) · `video` · [t](https://kfoundation.org/transcript/k-school-students-discussion-1-rishi-valley-11-december-1980/)
 > [!quote]- 11 December 1980
 > When you are concerned about yourself, you build a wall which separates you from others.
 >
@@ -3654,7 +3654,7 @@ Rishi Valley · 11 – 17 December 1980 · 4 episodes · 4 h 29 min ^rv80ds1-4
 >
 > Will anybody help you to break the wall of self-concern?
 
-- [ ] 🎬 **RV80DS2** [Are you aware of what is happening in the technological world?](https://youtu.be/A04AlkIpJrw) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-discussion-2-rishi-valley-13-december-1980/) · `CC YouTube`
+- [ ] **RV80DS2** [Are you aware of what is happening in the technological world?](https://youtu.be/A04AlkIpJrw) · `video` · [t](https://kfoundation.org/transcript/k-school-students-discussion-2-rishi-valley-13-december-1980/)
 > [!quote]- 13 December 1980
 > Computers will do almost anything that the human brain can do.
 >
@@ -3672,7 +3672,7 @@ Rishi Valley · 11 – 17 December 1980 · 4 episodes · 4 h 29 min ^rv80ds1-4
 >
 > Note: a total of 10 minutes and 54 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **RV80DS3** [Thinking about the future causes fear](https://youtu.be/Mm8OUoTUMU0) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-discussion-3-rishi-valley-15-december-1980/) · `CC YouTube`
+- [ ] **RV80DS3** [Thinking about the future causes fear](https://youtu.be/Mm8OUoTUMU0) · `video` · [t](https://kfoundation.org/transcript/k-school-students-discussion-3-rishi-valley-15-december-1980/)
 > [!quote]- 15 December 1980
 > Is there is a way of learning that is not mechanical or repetitive?
 >
@@ -3688,7 +3688,7 @@ Rishi Valley · 11 – 17 December 1980 · 4 episodes · 4 h 29 min ^rv80ds1-4
 >
 > Why is your mind occupied with something or other all the time?
 
-- [ ] 🎬 **RV80DS4** [Freedom, responsibility and discipline](https://youtu.be/__errnrgNig) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-discussion-4-rishi-valley-17-december-1980/) · `CC YouTube`
+- [ ] **RV80DS4** [Freedom, responsibility and discipline](https://youtu.be/__errnrgNig) · `video` · [t](https://kfoundation.org/transcript/k-school-students-discussion-4-rishi-valley-17-december-1980/)
 > [!quote]- 17 December 1980
 > A mind is only free when it is not caught in a programme.
 >
@@ -3707,7 +3707,7 @@ Rishi Valley · 11 – 17 December 1980 · 4 episodes · 4 h 29 min ^rv80ds1-4
 ### RA81DS1-2 · Learning and sensitivity
 Rajghat · 17 – 19 November 1981 · 2 episodes · 1 h 47 min ^ra81ds1-2
 
-- [ ] 🎧 **RA81DS1** [Learning and sorrow](https://youtu.be/2oTEU5rOIs4) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-discussion-1-rajghat-17-november-1981/) · `CC whisper`
+- [ ] **RA81DS1** [Learning and sorrow](https://youtu.be/2oTEU5rOIs4) · `audio` · [t](https://kfoundation.org/transcript/k-school-students-discussion-1-rajghat-17-november-1981/)
 > [!quote]- 17 November 1981
 > If you are interested in looking out of the window and I want you to look at a book, what shall I do?
 >
@@ -3721,7 +3721,7 @@ Rajghat · 17 – 19 November 1981 · 2 episodes · 1 h 47 min ^ra81ds1-2
 >
 > What is sorrow?
 
-- [ ] 🎧 **RA81DS2** [You become insensitive if you get used to anything](https://youtu.be/HDuhXRInSRI) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-discussion-2-rajghat-19-november-1981/) · `CC whisper`
+- [ ] **RA81DS2** [You become insensitive if you get used to anything](https://youtu.be/HDuhXRInSRI) · `audio` · [t](https://kfoundation.org/transcript/k-school-students-discussion-2-rajghat-19-november-1981/)
 > [!quote]- 19 November 1981
 > Are you happy here at this school?
 >
@@ -3740,7 +3740,7 @@ Rajghat · 17 – 19 November 1981 · 2 episodes · 1 h 47 min ^ra81ds1-2
 ### RV81DS1-2 · Is there a learning that’s not restricted to a particular point of view?
 Rishi Valley · 10 – 15 December 1981 · 2 episodes · 2 h 16 min ^rv81ds1-2
 
-- [ ] 🎬 **RV81DS1** [Have you ever asked yourself what knowledge is?](https://youtu.be/4-KaFzgAEaE) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-discussion-1-rishi-valley-10-december-1981/) · `CC YouTube`
+- [ ] **RV81DS1** [Have you ever asked yourself what knowledge is?](https://youtu.be/4-KaFzgAEaE) · `video` · [t](https://kfoundation.org/transcript/k-school-students-discussion-1-rishi-valley-10-december-1981/)
 > [!quote]- 10 December 1981
 > What do you learn from experiences?
 >
@@ -3752,7 +3752,7 @@ Rishi Valley · 10 – 15 December 1981 · 2 episodes · 2 h 16 min ^rv81ds1-2
 >
 > I can answer all your questions but I want you to think it out for yourself.
 
-- [ ] 🎬 **RV81DS2** [Will you be responsible not to be corrupt?](https://youtu.be/d4GkwFmB_Y0) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-discussion-2-rishi-valley-15-december-1981/) · `CC YouTube`
+- [ ] **RV81DS2** [Will you be responsible not to be corrupt?](https://youtu.be/d4GkwFmB_Y0) · `video` · [t](https://kfoundation.org/transcript/k-school-students-discussion-2-rishi-valley-15-december-1981/)
 > [!quote]- 15 December 1981
 > What do we mean by learning?
 >
@@ -3775,7 +3775,7 @@ Rishi Valley · 10 – 15 December 1981 · 2 episodes · 2 h 16 min ^rv81ds1-2
 ### RV82DS1-3 · Is it possible to uncondition the brain?
 Rishi Valley · 8 – 16 December 1982 · 3 episodes · 2 h 58 min ^rv82ds1-3
 
-- [ ] 🎧 **RV82DS1** [Have you noticed how your brain is conditioned?](https://youtu.be/W_q2qNAnJdw) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-discussion-1-rishi-valley-8-december-1982/) · `CC YouTube`
+- [ ] **RV82DS1** [Have you noticed how your brain is conditioned?](https://youtu.be/W_q2qNAnJdw) · `audio` · [t](https://kfoundation.org/transcript/k-school-students-discussion-1-rishi-valley-8-december-1982/)
 > [!quote]- 8 December 1982
 > If I had a son and a daughter here, what would I want them to become, to flower into?
 >
@@ -3793,7 +3793,7 @@ Rishi Valley · 8 – 16 December 1982 · 3 episodes · 2 h 58 min ^rv82ds1-3
 >
 > Is knowledge an impediment?
 
-- [ ] 🎬 **RV82DS2** [Discipline means to learn](https://youtu.be/tFpC4xdMKhQ) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-discussion-2-rishi-valley-13-december-1982/) · `CC YouTube`
+- [ ] **RV82DS2** [Discipline means to learn](https://youtu.be/tFpC4xdMKhQ) · `video` · [t](https://kfoundation.org/transcript/k-school-students-discussion-2-rishi-valley-13-december-1982/)
 > [!quote]- 13 December 1982
 > Has your mind stopped deteriorating?
 >
@@ -3815,7 +3815,7 @@ Rishi Valley · 8 – 16 December 1982 · 3 episodes · 2 h 58 min ^rv82ds1-3
 >
 > The importance of learning something new.
 
-- [ ] 🎬 **RV82DS3** [What are the factors which bring about a deterioration of the brain?](https://youtu.be/xMJk62TcgtM) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-discussion-3-rishi-valley-16-december-1982/) · `CC YouTube`
+- [ ] **RV82DS3** [What are the factors which bring about a deterioration of the brain?](https://youtu.be/xMJk62TcgtM) · `video` · [t](https://kfoundation.org/transcript/k-school-students-discussion-3-rishi-valley-16-december-1982/)
 > [!quote]- 16 December 1982
 > Your brain is programmed to think that you are a Hindu, Muslim, Jew or Catholic, so your brain is mechanical.
 >
@@ -3836,7 +3836,7 @@ Rishi Valley · 8 – 16 December 1982 · 3 episodes · 2 h 58 min ^rv82ds1-3
 ### RV83DS1-4 · A good human being is one who is not fragmented
 Rishi Valley · 12 – 18 December 1983 · 4 episodes · 4 h 59 min ^rv83ds1-4
 
-- [ ] 🎬 **RV83DS1** [What is your future?](https://youtu.be/KyMdYQBcaeQ) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-discussion-1-rishi-valley-12-december-1983/) · `CC YouTube`
+- [ ] **RV83DS1** [What is your future?](https://youtu.be/KyMdYQBcaeQ) · `video` · [t](https://kfoundation.org/transcript/k-school-students-discussion-1-rishi-valley-12-december-1983/)
 > [!quote]- 12 December 1983
 > Ideals are separating people; nationalism is creating wars.
 >
@@ -3856,7 +3856,7 @@ Rishi Valley · 12 – 18 December 1983 · 4 episodes · 4 h 59 min ^rv83ds1-4
 >
 > Note: a total of 31 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **RV83DS2** [The function of an educator is to help students have a good academic brain and be good human beings](https://youtu.be/odGEXcojOOU) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-discussion-2-rishi-valley-14-december-1983/) · `CC YouTube`
+- [ ] **RV83DS2** [The function of an educator is to help students have a good academic brain and be good human beings](https://youtu.be/odGEXcojOOU) · `video` · [t](https://kfoundation.org/transcript/k-school-students-discussion-2-rishi-valley-14-december-1983/)
 > [!quote]- 14 December 1983
 > I think being a teacher is the greatest profession in the world because they are preparing a new generation of people.
 >
@@ -3878,7 +3878,7 @@ Rishi Valley · 12 – 18 December 1983 · 4 episodes · 4 h 59 min ^rv83ds1-4
 >
 > Note: a total of 2 minutes and 41 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **RV83DS3** [Where do I look to see what I am?](https://youtu.be/vJlsu3F5j6U) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-discussion-3-rishi-valley-16-december-1983/) · `CC YouTube`
+- [ ] **RV83DS3** [Where do I look to see what I am?](https://youtu.be/vJlsu3F5j6U) · `video` · [t](https://kfoundation.org/transcript/k-school-students-discussion-3-rishi-valley-16-december-1983/)
 > [!quote]- 16 December 1983
 > Relationship is one of the most sacred things in life. In relationship you discover everything that you are.
 >
@@ -3894,7 +3894,7 @@ Rishi Valley · 12 – 18 December 1983 · 4 episodes · 4 h 59 min ^rv83ds1-4
 >
 > Note: a total of 1 minute and 15 seconds of missing video is replaced by audio only.
 
-- [ ] 🎧 **RV83DS4** [Why do images about oneself and others arise?](https://youtu.be/YArhkfYBAwM) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-discussion-4-rishi-valley-18-december-1983/) · `CC whisper`
+- [ ] **RV83DS4** [Why do images about oneself and others arise?](https://youtu.be/YArhkfYBAwM) · `audio` · [t](https://kfoundation.org/transcript/k-school-students-discussion-4-rishi-valley-18-december-1983/)
 > [!quote]- 18 December 1983
 > What does relationship mean?
 >
@@ -3915,7 +3915,7 @@ Rishi Valley · 12 – 18 December 1983 · 4 episodes · 4 h 59 min ^rv83ds1-4
 ### RV84DS1-3 · Each time you watch you are learning
 Rishi Valley · 7 – 20 December 1984 · 3 episodes · 3 h 25 min ^rv84ds1-3
 
-- [ ] 🎧 **RV84DS1** [Can we stop thinking about ourselves?](https://youtu.be/r2NEeP1spzU) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-discussion-1-rishi-valley-7-december-1984/) · `CC YouTube`
+- [ ] **RV84DS1** [Can we stop thinking about ourselves?](https://youtu.be/r2NEeP1spzU) · `audio` · [t](https://kfoundation.org/transcript/k-school-students-discussion-1-rishi-valley-7-december-1984/)
 > [!quote]- 7 December 1984
 > Q: Why do we have prejudices?
 >
@@ -3929,7 +3929,7 @@ Rishi Valley · 7 – 20 December 1984 · 3 episodes · 3 h 25 min ^rv84ds1-3
 >
 > The brain has capacity to go in one direction to an extraordinary extent, technologically. Being self- centred, selfish, that capacity has been reduced to a very small affair. Thinking about oneself is a very small affair and because it is small the brain gets confused.
 
-- [ ] 🎬 **RV84DS2** [The brain is always recording](https://youtu.be/MOhXV3pnBYQ) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-discussion-2-rishi-valley-18-december-1984/) · `CC YouTube`
+- [ ] **RV84DS2** [The brain is always recording](https://youtu.be/MOhXV3pnBYQ) · `video` · [t](https://kfoundation.org/transcript/k-school-students-discussion-2-rishi-valley-18-december-1984/)
 > [!quote]- 18 December 1984
 > Q: Are you sensitive?
 >
@@ -3945,7 +3945,7 @@ Rishi Valley · 7 – 20 December 1984 · 3 episodes · 3 h 25 min ^rv84ds1-3
 >
 > What is the use of education?
 
-- [ ] 🎬 **RV84DS3** [What is the cause of corruption?](https://youtu.be/Fr5w6gmKsrM) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-discussion-3-rishi-valley-20-december-1984/) · `CC YouTube`
+- [ ] **RV84DS3** [What is the cause of corruption?](https://youtu.be/Fr5w6gmKsrM) · `video` · [t](https://kfoundation.org/transcript/k-school-students-discussion-3-rishi-valley-20-december-1984/)
 > [!quote]- 20 December 1984
 > Q: What is the cause of corruption?
 >
@@ -3960,7 +3960,7 @@ Rishi Valley · 7 – 20 December 1984 · 3 episodes · 3 h 25 min ^rv84ds1-3
 ### RV85DT1-3 · Can the mind be in a state of not-knowing?
 Rishi Valley · 3 – 9 December 1985 · 3 episodes · 3 h 29 min ^rv85dt1-3
 
-- [ ] 🎧 **RV85DT1** [A different human being](https://youtu.be/n7oQBcLsqiM) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-1-rishi-valley-3-december-1985/) · `CC YouTube`
+- [ ] **RV85DT1** [A different human being](https://youtu.be/n7oQBcLsqiM) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-1-rishi-valley-3-december-1985/)
 > [!quote]- 3 December 1985
 > Facing the corruption in the world, what are we to do? Do we avoid thinking about this?
 >
@@ -3972,7 +3972,7 @@ Rishi Valley · 3 – 9 December 1985 · 3 episodes · 3 h 29 min ^rv85dt1-3
 >
 > Will you listen to a man who says there is a different way?
 
-- [ ] 🎬 **RV85DT2** [Can education bring a holistic way of living?](https://youtu.be/kM2esi_3lZY) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-2-rishi-valley-7-december-1985/) · `CC YouTube`
+- [ ] **RV85DT2** [Can education bring a holistic way of living?](https://youtu.be/kM2esi_3lZY) · `video` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-2-rishi-valley-7-december-1985/)
 > [!quote]- 7 December 1985
 > How do you bring about a holistic way of living?
 >
@@ -3988,7 +3988,7 @@ Rishi Valley · 3 – 9 December 1985 · 3 episodes · 3 h 29 min ^rv85dt1-3
 >
 > Do you want to learn?
 
-- [ ] 🎬 **RV85DT3** [If you stand alone you are related](https://youtu.be/6Lv0rFrIbW8) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-3-rishi-valley-9-december-1985/) · `CC YouTube`
+- [ ] **RV85DT3** [If you stand alone you are related](https://youtu.be/6Lv0rFrIbW8) · `video` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-3-rishi-valley-9-december-1985/)
 > [!quote]- 9 December 1985
 > What is it that we should or should not do to bring about a totally different human being?
 >
@@ -4005,7 +4005,7 @@ Rishi Valley · 3 – 9 December 1985 · 3 episodes · 3 h 29 min ^rv85dt1-3
 ### RV85DS1-2 · In attention there is no effort
 Rishi Valley · 5 – 11 December 1985 · 2 episodes · 2 h 07 min ^rv85ds1-2
 
-- [ ] 🎬 **RV85DS1** [What is the taste of fear?](https://youtu.be/OnoBKyR7Hdw) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-discussion-1-rishi-valley-5-december-1985/) · `CC YouTube`
+- [ ] **RV85DS1** [What is the taste of fear?](https://youtu.be/OnoBKyR7Hdw) · `video` · [t](https://kfoundation.org/transcript/k-school-students-discussion-1-rishi-valley-5-december-1985/)
 > [!quote]- 5 December 1985
 > Q: What is fear?
 >
@@ -4015,7 +4015,7 @@ Rishi Valley · 5 – 11 December 1985 · 2 episodes · 2 h 07 min ^rv85ds1-2
 >
 > Fear is involved in time. Our life is entangled, concerned with time. The past controls the present and the present is shaping the future. So the future is now being formed. Is there a way of being free of time?
 
-- [ ] 🎬 **RV85DS2** [Thinking about myself all day long](https://youtu.be/SI7iR84sEG0) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-discussion-2-rishi-valley-11-december-1985/) · `CC YouTube`
+- [ ] **RV85DS2** [Thinking about myself all day long](https://youtu.be/SI7iR84sEG0) · `video` · [t](https://kfoundation.org/transcript/k-school-students-discussion-2-rishi-valley-11-december-1985/)
 > [!quote]- 11 December 1985
 > What is our brain?
 >
@@ -4032,7 +4032,7 @@ Rishi Valley · 5 – 11 December 1985 · 2 episodes · 2 h 07 min ^rv85ds1-2
 ### RV85S1-2 · Can educators bring about a mutation?
 Rishi Valley · 16 – 17 December 1985 · 2 episodes · 2 h 34 min ^rv85s1-2
 
-- [ ] 🎧 **RV85S1** [Are we bringing about good brains in our schools?](https://youtu.be/qzgVoo92IQM) · `CC whisper`
+- [ ] **RV85S1** [Are we bringing about good brains in our schools?](https://youtu.be/qzgVoo92IQM) · `audio`
 > [!quote]- 16 December 1985
 > Can we bring about a good brain?
 >
@@ -4046,7 +4046,7 @@ Rishi Valley · 16 – 17 December 1985 · 2 episodes · 2 h 34 min ^rv85s1-2
 >
 > Do we trust each other?
 
-- [ ] 🎧 **RV85S2** [The origin of life, the brain and the mind, and goodness](https://youtu.be/uFJwOrEoRsU) · `CC whisper`
+- [ ] **RV85S2** [The origin of life, the brain and the mind, and goodness](https://youtu.be/uFJwOrEoRsU) · `audio`
 > [!quote]- 17 December 1985
 > What is life?
 >
@@ -4067,7 +4067,7 @@ Rishi Valley · 16 – 17 December 1985 · 2 episodes · 2 h 34 min ^rv85s1-2
 ### LO66IFW · Dying is living and living is dying – Krishnamurti interviewed by the BBC
 London · 29 April 1966 · 1 episode · 29 min ^lo66ifw
 
-- [ ] 🎧 **LO66IFW** [Dying is living and living is dying – Krishnamurti interviewed by the BBC](https://youtu.be/swI7D3l8a9k) · `CC whisper`
+- [ ] **LO66IFW** [Dying is living and living is dying – Krishnamurti interviewed by the BBC](https://youtu.be/swI7D3l8a9k) · `audio`
 > [!quote]- 29 April 1966
 > Summary of Krishnamurti’s life
 >
@@ -4086,7 +4086,7 @@ London · 29 April 1966 · 1 episode · 29 min ^lo66ifw
 ### NY66IDS · We are not individuals – Krishnamurti interviewed by Dusty Sklar
 New York · 24 September 1966 · 1 episode · 46 min ^ny66ids
 
-- [ ] 🎧 **NY66IDS** [We are not individuals – Krishnamurti interviewed by Dusty Sklar](https://youtu.be/U3DPXumv7Ao) · [📄 transcript](https://kfoundation.org/transcript/interview-new-york-city-24-september-1966/) · `CC whisper`
+- [ ] **NY66IDS** [We are not individuals – Krishnamurti interviewed by Dusty Sklar](https://youtu.be/U3DPXumv7Ao) · `audio` · [t](https://kfoundation.org/transcript/interview-new-york-city-24-september-1966/)
 > [!quote]- 24 September 1966
 > Q: Is all language symbolic?
 >
@@ -4111,7 +4111,7 @@ New York · 24 September 1966 · 1 episode · 46 min ^ny66ids
 ### OJ66DS · To live peacefully requires right education
 Ojai, California · 7 November 1966 · 1 episode · 1 h 18 min ^oj66ds
 
-- [ ] 🎧 **OJ66DS** [To live peacefully requires right education](https://youtu.be/rCGAi1RdLg8) · [📄 transcript](https://kfoundation.org/transcript/k-school-students-talk-ojai-california-7-november-1966/) · `CC whisper`
+- [ ] **OJ66DS** [To live peacefully requires right education](https://youtu.be/rCGAi1RdLg8) · `audio` · [t](https://kfoundation.org/transcript/k-school-students-talk-ojai-california-7-november-1966/)
 > [!quote]- 7 November 1966
 > Brahmins were the originators of the religious spirit in India.
 >
@@ -4132,7 +4132,7 @@ Ojai, California · 7 November 1966 · 1 episode · 1 h 18 min ^oj66ds
 ### ND66IDI · Power is invariably evil
 New Delhi · 24 December 1966 · 1 episode · 48 min ^nd66idi
 
-- [ ] 🎧 **ND66IDI** [Power is invariably evil](https://youtu.be/-4c2GBnGuJ4) · [📄 transcript](https://kfoundation.org/transcript/interview-new-delhi-24-december-1966/) · `CC whisper`
+- [ ] **ND66IDI** [Power is invariably evil](https://youtu.be/-4c2GBnGuJ4) · `audio` · [t](https://kfoundation.org/transcript/interview-new-delhi-24-december-1966/)
 > [!quote]- 24 December 1966
 > Q: What have you been doing during this last year?
 >
@@ -4153,7 +4153,7 @@ New Delhi · 24 December 1966 · 1 episode · 48 min ^nd66idi
 ### AM67IMB · To find reality, renounce all gods – Krishnamurti interviewed by Martin van Buuren
 Amsterdam · 21 May 1967 · 1 episode · 13 min ^am67imb
 
-- [ ] 🎧 **AM67IMB** [To find reality, renounce all gods – Krishnamurti interviewed by Martin van Buuren](https://youtu.be/AaN1DE1E5XA) · `CC whisper`
+- [ ] **AM67IMB** [To find reality, renounce all gods – Krishnamurti interviewed by Martin van Buuren](https://youtu.be/AaN1DE1E5XA) · `audio`
 > [!quote]- 21 May 1967
 > Q: What is your idea before you start speaking to an audience?
 >
@@ -4172,7 +4172,7 @@ Amsterdam · 21 May 1967 · 1 episode · 13 min ^am67imb
 ### AM68I · Interview by a Rosicrucian group
 Noordwijk · 20 May 1968 · 1 episode · 28 min ^am68i
 
-- [ ] 🎧 **AM68I** [Interview by a Rosicrucian group](https://youtu.be/o-vXjfvEzb4) · [📄 transcript](https://kfoundation.org/transcript/small-group-interview-noordwijk-20-may-1968/) · `CC whisper`
+- [ ] **AM68I** [Interview by a Rosicrucian group](https://youtu.be/o-vXjfvEzb4) · `audio` · [t](https://kfoundation.org/transcript/small-group-interview-noordwijk-20-may-1968/)
 > [!quote]- 20 May 1968
 > What is humanity?
 >
@@ -4187,7 +4187,7 @@ Noordwijk · 20 May 1968 · 1 episode · 28 min ^am68i
 ### LO69IMD · You are society - Krishnamurti interviewed by the BBC
 London · 18 March 1969 · 1 episode · 13 min ^lo69imd
 
-- [ ] 🎧 **LO69IMD** [You are society - Krishnamurti interviewed by the BBC](https://youtu.be/Su-d5ZRU4Qo) · `CC whisper`
+- [ ] **LO69IMD** [You are society - Krishnamurti interviewed by the BBC](https://youtu.be/Su-d5ZRU4Qo) · `audio`
 > [!quote]- 18 March 1969
 > Q: How does one begin to acquire self-knowledge?
 >
@@ -4206,7 +4206,7 @@ London · 18 March 1969 · 1 episode · 13 min ^lo69imd
 ### LA70IBA · Understanding violence - Krishnamurti interviewed by Bob Abernethy
 Los Angeles, California · 26 February 1970 · 1 episode · 7 min ^la70iba
 
-- [ ] 🎧 **LA70IBA** [Understanding violence - Krishnamurti interviewed by Bob Abernethy](https://youtu.be/RnEmkIU5nAE) · `CC whisper`
+- [ ] **LA70IBA** [Understanding violence - Krishnamurti interviewed by Bob Abernethy](https://youtu.be/RnEmkIU5nAE) · `audio`
 > [!quote]- 26 February 1970
 > Q: You say all ideologies and authorities are worthless - is that right?
 >
@@ -4219,7 +4219,7 @@ Los Angeles, California · 26 February 1970 · 1 episode · 7 min ^la70iba
 ### ML70I · A short interview about the future of the foundations and schools
 Malibu, California · 29 March 1970 · 1 episode · 16 min ^ml70i
 
-- [ ] 🎬 **ML70I** [A short interview about the future of the foundations and schools](https://youtu.be/eOOr8Fg3YLQ) · [📄 transcript](https://kfoundation.org/transcript/interview-malibu-california-29-march-1970/) · `CC YouTube`
+- [ ] **ML70I** [A short interview about the future of the foundations and schools](https://youtu.be/eOOr8Fg3YLQ) · `video` · [t](https://kfoundation.org/transcript/interview-malibu-california-29-march-1970/)
 > [!quote]- 29 March 1970
 > Q: One hundred years from now, after you’re gone, what do you want done about all the things you’ve said?
 >
@@ -4230,7 +4230,7 @@ Malibu, California · 29 March 1970 · 1 episode · 16 min ^ml70i
 ### BR70ITM · Why are human beings so divided? Krishnamurti interviewed by Tara McCarthy
 Brockwood Park · 1 June 1970 · 1 episode · 40 min ^br70itm
 
-- [ ] 🎧 **BR70ITM** [Why are human beings so divided? Krishnamurti interviewed by Tara McCarthy](https://youtu.be/6kv2toalmWs) · `CC whisper`
+- [ ] **BR70ITM** [Why are human beings so divided? Krishnamurti interviewed by Tara McCarthy](https://youtu.be/6kv2toalmWs) · `audio`
 > [!quote]- 1 June 1970
 > Q: Education seldom has relevance to daily living. Is there a possibility for some other approach?
 >
@@ -4251,7 +4251,7 @@ Brockwood Park · 1 June 1970 · 1 episode · 40 min ^br70itm
 ### BR70IWT · Interview by Wilfred Thomas
 Brockwood Park · 5 October 1970 · 1 episode · 28 min ^br70iwt
 
-- [ ] 🎧 **BR70IWT** [Interview by Wilfred Thomas](https://youtu.be/r1ROMC4qFJo) · `CC whisper`
+- [ ] **BR70IWT** [Interview by Wilfred Thomas](https://youtu.be/r1ROMC4qFJo) · `audio`
 > [!quote]- 5 October 1970
 > Q: How old were you when you first heard the theosophists’ plans for you?
 >
@@ -4270,7 +4270,7 @@ Brockwood Park · 5 October 1970 · 1 episode · 28 min ^br70iwt
 ### ML72IFW · Interview by Frank Waters
 Malibu, California · 27 March 1972 · 1 episode · 1 h 27 min ^ml72ifw
 
-- [ ] 🎧 **ML72IFW** [Interview by Frank Waters](https://youtu.be/lRnn9Kz305A) · [📄 transcript](https://kfoundation.org/transcript/interview-malibu-california-27-march-1972/) · `CC YouTube`
+- [ ] **ML72IFW** [Interview by Frank Waters](https://youtu.be/lRnn9Kz305A) · `audio` · [t](https://kfoundation.org/transcript/interview-malibu-california-27-march-1972/)
 > [!quote]- 27 March 1972
 > What brings about receptivity?
 >
@@ -4291,7 +4291,7 @@ Malibu, California · 27 March 1972 · 1 episode · 1 h 27 min ^ml72ifw
 ### OJ72IFV · The Ojai Valley - Krishnamurti interviewed by Fred Volz
 Ojai, California · 6 April 1972 · 1 episode · 34 min ^oj72ifv
 
-- [ ] 🎧 **OJ72IFV** [The Ojai Valley - Krishnamurti interviewed by Fred Volz](https://youtu.be/jpcJpmmQceI) · [📄 transcript](https://kfoundation.org/transcript/interview-ojai-california-6-april-1972/) · `CC whisper`
+- [ ] **OJ72IFV** [The Ojai Valley - Krishnamurti interviewed by Fred Volz](https://youtu.be/jpcJpmmQceI) · `audio` · [t](https://kfoundation.org/transcript/interview-ojai-california-6-april-1972/)
 > [!quote]- 6 April 1972
 > Q: What are your personal feelings about the Ojai valley?
 >
@@ -4310,7 +4310,7 @@ Ojai, California · 6 April 1972 · 1 episode · 34 min ^oj72ifv
 ### OJ75IFH · Interview on education by Fred Hall
 Ojai, California · 9 April 1975 · 1 episode · 42 min ^oj75ifh
 
-- [ ] 🎬 **OJ75IFH** [Interview on education by Fred Hall](https://youtu.be/Eb3dIqCjM48) · [📄 transcript](https://kfoundation.org/transcript/interview-ojai-california-9-april-1975/) · `CC whisper`
+- [ ] **OJ75IFH** [Interview on education by Fred Hall](https://youtu.be/Eb3dIqCjM48) · `video` · [t](https://kfoundation.org/transcript/interview-ojai-california-9-april-1975/)
 > [!quote]- 9 April 1975
 > Q: You are working toward the realisation of a new school in the Ojai Valley, an educational centre. Why another school?
 >
@@ -4325,7 +4325,7 @@ Ojai, California · 9 April 1975 · 1 episode · 42 min ^oj75ifh
 ### OJ75IDI · On freedom - Krishnamurti interviewed by Donald Ingram Smith
 Ojai, California · 14 April 1975 · 1 episode · 53 min ^oj75idi
 
-- [ ] 🎧 **OJ75IDI** [On freedom - Krishnamurti interviewed by Donald Ingram Smith](https://youtu.be/jCqEKerY6Q0) · [📄 transcript](https://kfoundation.org/transcript/interview-ojai-california-14-april-1975/) · `CC whisper`
+- [ ] **OJ75IDI** [On freedom - Krishnamurti interviewed by Donald Ingram Smith](https://youtu.be/jCqEKerY6Q0) · `audio` · [t](https://kfoundation.org/transcript/interview-ojai-california-14-april-1975/)
 > [!quote]- 14 April 1975
 > Q: Can we probe into the question of freedom?
 >
@@ -4350,7 +4350,7 @@ Ojai, California · 14 April 1975 · 1 episode · 53 min ^oj75idi
 ### ML75DT · Creating stability and security
 Malibu, California · 23 April 1975 · 1 episode · 2 h 01 min ^ml75dt
 
-- [ ] 🎧 **ML75DT** [Creating stability and security](https://youtu.be/moQXocIRZo0) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-malibu-california-23-april-1975/) · `CC whisper`
+- [ ] **ML75DT** [Creating stability and security](https://youtu.be/moQXocIRZo0) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-malibu-california-23-april-1975/)
 > [!quote]- 23 April 1975
 > Given complete security, we can create a mind that is extraordinarily stable.
 >
@@ -4373,7 +4373,7 @@ Malibu, California · 23 April 1975 · 1 episode · 2 h 01 min ^ml75dt
 ### BR76IGP · Krishnamurti interviewed by Gerard Priestland for the BBC
 Brockwood Park · 24 May 1976 · 1 episode · 7 min ^br76igp
 
-- [ ] 🎧 **BR76IGP** [Krishnamurti interviewed by Gerard Priestland for the BBC](https://youtu.be/7TWYU8KIeCM) · `CC whisper`
+- [ ] **BR76IGP** [Krishnamurti interviewed by Gerard Priestland for the BBC](https://youtu.be/7TWYU8KIeCM) · `audio`
 > [!quote]- 24 May 1976
 > Q: Could you recall for me your remarkable patroness, Annie Besant?
 >
@@ -4388,7 +4388,7 @@ Brockwood Park · 24 May 1976 · 1 episode · 7 min ^br76igp
 ### OJ77DT1-4 · What is the meaning of education?
 Ojai, California · 25 February – 27 March 1977 · 4 episodes · 7 h 01 min ^oj77dt1-4
 
-- [ ] 🎬 **OJ77DT1** [How does one help a child to understand the immense problem of conditioning?](https://youtu.be/Z-ETK04CXL0) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-1-ojai-california-25-february-1977/) · `CC YouTube`
+- [ ] **OJ77DT1** [How does one help a child to understand the immense problem of conditioning?](https://youtu.be/Z-ETK04CXL0) · `video` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-1-ojai-california-25-february-1977/)
 > [!quote]- 25 February 1977
 > These schools should produce a totally different kind of human being, not American, Catholic, Protestant, Hindu, Buddhist, but unconditioned human beings, if it is possible.
 >
@@ -4410,7 +4410,7 @@ Ojai, California · 25 February – 27 March 1977 · 4 episodes · 7 h 01 min ^o
 >
 > Note: a total of 30 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **OJ77DT2** [Is it possible to bring about a different human being through right education?](https://youtu.be/y4ME_WHT1wE) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-2-ojai-california-25-march-1977/) · `CC YouTube`
+- [ ] **OJ77DT2** [Is it possible to bring about a different human being through right education?](https://youtu.be/y4ME_WHT1wE) · `video` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-2-ojai-california-25-march-1977/)
 > [!quote]- 25 March 1977
 > Why are we educated at all?
 >
@@ -4430,7 +4430,7 @@ Ojai, California · 25 February – 27 March 1977 · 4 episodes · 7 h 01 min ^o
 >
 > Note: a total of 1 minute and 20 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **OJ77DT3** [How will you help a child not to have fear?](https://youtu.be/qlmi1-X6kv0) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-3-ojai-california-26-march-1977/) · `CC YouTube`
+- [ ] **OJ77DT3** [How will you help a child not to have fear?](https://youtu.be/qlmi1-X6kv0) · `video` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-3-ojai-california-26-march-1977/)
 > [!quote]- 26 March 1977
 > As a parent with children, can I prevent them or help them not to get caught up in psychological pain, suffering and the misery of contradiction and division?
 >
@@ -4448,7 +4448,7 @@ Ojai, California · 25 February – 27 March 1977 · 4 episodes · 7 h 01 min ^o
 >
 > Note: a total of 4 minutes and 30 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **OJ77DT4** [Observation is partial when you identify with a group](https://youtu.be/FRMNiIlkXVo) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-4-ojai-california-27-march-1977/) · `CC YouTube`
+- [ ] **OJ77DT4** [Observation is partial when you identify with a group](https://youtu.be/FRMNiIlkXVo) · `video` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-4-ojai-california-27-march-1977/)
 > [!quote]- 27 March 1977
 > As a parent am I really concerned, not only with my children but with the children of others? Am I really concerned about what teachers are teaching and how they teach? Can I help teachers, or work with them along a different line altogether? What is teaching and what is learning?
 >
@@ -4467,7 +4467,7 @@ Ojai, California · 25 February – 27 March 1977 · 4 episodes · 7 h 01 min ^o
 ### WO78DSS1-3 · Proper education is the cultivation of the wholeness of man
 Wolf Lake School, Victoria, British Columbia · 20 – 23 April 1978 · 3 episodes · 4 h 27 min ^wo78dss1-3
 
-- [ ] 🎬 **WO78DSS1** [The purpose of a Krishnamurti school](https://youtu.be/R73Hsqi3LT4) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-1-victoria-british-columbia-20-april-1978/) · `CC YouTube`
+- [ ] **WO78DSS1** [The purpose of a Krishnamurti school](https://youtu.be/R73Hsqi3LT4) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-1-victoria-british-columbia-20-april-1978/)
 > [!quote]- 20 April 1978
 > Q: Could we discuss the purpose of a Krishnamurti school?
 >
@@ -4489,7 +4489,7 @@ Wolf Lake School, Victoria, British Columbia · 20 – 23 April 1978 · 3 episod
 >
 > Note: a total of 5 minutes and 33 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **WO78DSS2** [Is it possible to be free of pressure?](https://youtu.be/x3QrFlbR2jA) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-2-victoria-british-columbia-21-april-1978/) · `CC YouTube`
+- [ ] **WO78DSS2** [Is it possible to be free of pressure?](https://youtu.be/x3QrFlbR2jA) · `video` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-2-victoria-british-columbia-21-april-1978/)
 > [!quote]- 21 April 1978
 > What is implied in being together in this school?
 >
@@ -4507,7 +4507,7 @@ Wolf Lake School, Victoria, British Columbia · 20 – 23 April 1978 · 3 episod
 >
 > Note: a total of 11 minutes and 5 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **WO78DSS3** [The arts of listening and learning](https://youtu.be/vV_ySGJZ1V8) · [📄 transcript](https://kfoundation.org/transcript/k-school-discussion-3-victoria-british-columbia-23-april-1978/) · `CC YouTube`
+- [ ] **WO78DSS3** [The arts of listening and learning](https://youtu.be/vV_ySGJZ1V8) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-3-victoria-british-columbia-23-april-1978/)
 > [!quote]- 23 April 1978
 > The proper kind of education is the cultivation of the wholeness of man.
 >
@@ -4528,7 +4528,7 @@ Wolf Lake School, Victoria, British Columbia · 20 – 23 April 1978 · 3 episod
 ### GS80I · Be a light to oneself – Krishnamurti interviewed by Swiss TV
 Gstaad · 15 July 1980 · 1 episode · 15 min ^gs80i
 
-- [ ] 🎧 **GS80I** [Be a light to oneself – Krishnamurti interviewed by Swiss TV](https://youtu.be/Y1cL_wIvmik) · `CC whisper`
+- [ ] **GS80I** [Be a light to oneself – Krishnamurti interviewed by Swiss TV](https://youtu.be/Y1cL_wIvmik) · `audio`
 > [!quote]- 15 July 1980
 > Q: We are living now in very dangerous times. Do you see a way out for mankind?
 >
@@ -4539,7 +4539,7 @@ Gstaad · 15 July 1980 · 1 episode · 15 min ^gs80i
 ### MA80IPC · Why has the human mind deteriorated? Krishnamurti press conference in Madras
 Madras (Chennai) · 24 December 1980 · 1 episode · 1 h 27 min ^ma80ipc
 
-- [ ] 🎧 **MA80IPC** [Why has the human mind deteriorated? Krishnamurti press conference in Madras](https://youtu.be/HgjqlBqiuXs) · [📄 transcript](https://kfoundation.org/transcript/press-conference-interview-madras-24-december-1980/) · `CC whisper`
+- [ ] **MA80IPC** [Why has the human mind deteriorated? Krishnamurti press conference in Madras](https://youtu.be/HgjqlBqiuXs) · `audio` · [t](https://kfoundation.org/transcript/press-conference-interview-madras-24-december-1980/)
 > [!quote]- 24 December 1980
 > What is the root of the moral deterioration and violence in the world?
 >
@@ -4560,7 +4560,7 @@ Madras (Chennai) · 24 December 1980 · 1 episode · 1 h 27 min ^ma80ipc
 ### NY82IGN · What are you? – Krishnamurti interviewed by Gary Null
 New York · 25 March 1982 · 1 episode · 57 min ^ny82ign
 
-- [ ] 🎧 **NY82IGN** [What are you? – Krishnamurti interviewed by Gary Null](https://youtu.be/Yq1hV9XhdtY) · [📄 transcript](https://kfoundation.org/transcript/interview-new-york-city-25-march-1982/) · `CC whisper`
+- [ ] **NY82IGN** [What are you? – Krishnamurti interviewed by Gary Null](https://youtu.be/Yq1hV9XhdtY) · `audio` · [t](https://kfoundation.org/transcript/interview-new-york-city-25-march-1982/)
 > [!quote]- 25 March 1982
 > Q: How many individuals can create their own experience?
 >
@@ -4583,7 +4583,7 @@ New York · 25 March 1982 · 1 episode · 57 min ^ny82ign
 ### NY82ILH · Conditioning and the activities of the self – Krishnamurti interviewed by Lex Hixon
 New York · 31 March 1982 · 1 episode · 46 min ^ny82ilh
 
-- [ ] 🎧 **NY82ILH** [Conditioning and the activities of the self – Krishnamurti interviewed by Lex Hixon](https://youtu.be/ZhGL2fkgta4) · `CC whisper`
+- [ ] **NY82ILH** [Conditioning and the activities of the self – Krishnamurti interviewed by Lex Hixon](https://youtu.be/ZhGL2fkgta4) · `audio`
 > [!quote]- 31 March 1982
 > Q: What is it to inquire?
 >
@@ -4602,7 +4602,7 @@ New York · 31 March 1982 · 1 episode · 46 min ^ny82ilh
 ### OJ83IRT · The future is what you are now – Krishnamurti interviewed by Roy Tuckman
 Ojai, California · 17 March 1983 · 1 episode · 46 min ^oj83irt
 
-- [ ] 🎧 **OJ83IRT** [The future is what you are now – Krishnamurti interviewed by Roy Tuckman](https://youtu.be/XtUZiCD6xD0) · [📄 transcript](https://kfoundation.org/transcript/interview-ojai-california-17-march-1983/) · `CC whisper`
+- [ ] **OJ83IRT** [The future is what you are now – Krishnamurti interviewed by Roy Tuckman](https://youtu.be/XtUZiCD6xD0) · `audio` · [t](https://kfoundation.org/transcript/interview-ojai-california-17-march-1983/)
 > [!quote]- 17 March 1983
 > Q: What do you do on a normal day?
 >
@@ -4621,7 +4621,7 @@ Ojai, California · 17 March 1983 · 1 episode · 46 min ^oj83irt
 ### GS83IHG · Doubt opens doors–Krishnamurti interviewed for radio
 Gstaad · 28 July 1983 · 1 episode · 1 h 01 min ^gs83ihg
 
-- [ ] 🎧 **GS83IHG** [Doubt opens doors–Krishnamurti interviewed for radio](https://youtu.be/sbQMrD5jf5c) · [📄 transcript](https://kfoundation.org/transcript/interview-gstaad-28-july-1983/) · `CC whisper`
+- [ ] **GS83IHG** [Doubt opens doors–Krishnamurti interviewed for radio](https://youtu.be/sbQMrD5jf5c) · `audio` · [t](https://kfoundation.org/transcript/interview-gstaad-28-july-1983/)
 > [!quote]- 28 July 1983
 > Q: What is the most important thing you would like people to understand?
 >
@@ -4644,7 +4644,7 @@ Gstaad · 28 July 1983 · 1 episode · 1 h 01 min ^gs83ihg
 ### OJ84IPH · Death and Krishnamurti’s effect on the stream of humanity
 Ojai, California · 24 April 1984 · 1 episode · 1 h 29 min ^oj84iph
 
-- [ ] 🎧 **OJ84IPH** [Death and Krishnamurti’s effect on the stream of humanity](https://youtu.be/8YtjMX-A4e0) · [📄 transcript](https://kfoundation.org/transcript/interview-ojai-california-24-april-1984/) · `CC whisper`
+- [ ] **OJ84IPH** [Death and Krishnamurti’s effect on the stream of humanity](https://youtu.be/8YtjMX-A4e0) · `audio` · [t](https://kfoundation.org/transcript/interview-ojai-california-24-april-1984/)
 > [!quote]- 24 April 1984
 > Is ending more important than continuation?
 >
@@ -4661,7 +4661,7 @@ Ojai, California · 24 April 1984 · 1 episode · 1 h 29 min ^oj84iph
 ### BR84IEO · Why do human beings depend?
 Brockwood Park · 15 October 1984 · 1 episode · 45 min ^br84ieo
 
-- [ ] 🎧 **BR84IEO** [Why do human beings depend?](https://youtu.be/LZc3h5gNXPQ) · [📄 transcript](https://kfoundation.org/transcript/interview-brockwood-park-15-october-1984/) · `CC whisper`
+- [ ] **BR84IEO** [Why do human beings depend?](https://youtu.be/LZc3h5gNXPQ) · `audio` · [t](https://kfoundation.org/transcript/interview-brockwood-park-15-october-1984/)
 > [!quote]- 15 October 1984
 > Human beings depend because they want security.
 >
@@ -4674,7 +4674,7 @@ Brockwood Park · 15 October 1984 · 1 episode · 45 min ^br84ieo
 ### OJ85DT2.0 · Education, fear and breaking the cycle of time
 Ojai, California · 5 May 1985 · 1 episode · 1 h 53 min ^oj85dt2-0
 
-- [ ] 🎧 **OJ85DT2.0** [Education, fear and breaking the cycle of time](https://youtu.be/YwTkIPeA7sU) · [📄 transcript](https://kfoundation.org/transcript/k-school-adults-discussion-ojai-california-5-may-1985/) · `CC whisper`
+- [ ] **OJ85DT2.0** [Education, fear and breaking the cycle of time](https://youtu.be/YwTkIPeA7sU) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-ojai-california-5-may-1985/)
 > [!quote]- 5 May 1985
 > What is the cause of conflict in the school?
 >

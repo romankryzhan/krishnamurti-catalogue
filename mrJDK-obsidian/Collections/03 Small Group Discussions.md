@@ -2,7 +2,7 @@
 
 [[Home]] › **Small Group Discussions**
 
-> **112** recordings in **41** series · 🎬 37 video · 🎧 75 audio · **0** done · ▱▱▱▱▱▱▱▱▱▱ 0%
+> **112** recordings in **41** series · 37 video · 75 audio · **0** done · ▱▱▱▱▱▱▱▱▱▱ 0%
 
 | Section | Series | Recordings | Done |
 | --- | --: | --: | :-: |
@@ -14,7 +14,7 @@
 ### GS62DSG1-8 · The extraordinary state of mind when there is no authority
 Gstaad · 14 – 21 August 1962 · 8 episodes · 9 h 46 min ^gs62dsg1-8
 
-- [ ] 🎧 **GS62DSG1** [A passion which has no motive](https://youtu.be/KDTDfCjKi-w) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-1-gstaad-14-august-1962/) · `CC YouTube`
+- [ ] **GS62DSG1** [A passion which has no motive](https://youtu.be/KDTDfCjKi-w) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-1-gstaad-14-august-1962/)
 > [!quote]- 14 August 1962
 > Real passion is a state in which there is no motive; not passion for something.
 >
@@ -30,7 +30,7 @@ Gstaad · 14 – 21 August 1962 · 8 episodes · 9 h 46 min ^gs62dsg1-8
 >
 > What is passion without motive or cause?
 
-- [ ] 🎧 **GS62DSG2** [Imitation and negative thinking](https://youtu.be/IoviA2ieIOg) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-2-gstaad-15-august-1962/) · `CC YouTube`
+- [ ] **GS62DSG2** [Imitation and negative thinking](https://youtu.be/IoviA2ieIOg) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-2-gstaad-15-august-1962/)
 > [!quote]- 15 August 1962
 > How deeply does the imitative process go?
 >
@@ -46,7 +46,7 @@ Gstaad · 14 – 21 August 1962 · 8 episodes · 9 h 46 min ^gs62dsg1-8
 >
 > Nobody, no leader, no book can help you find out.
 
-- [ ] 🎧 **GS62DSG3** [Do we go to the end of anything?](https://youtu.be/KuPLnQZa33Q) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-3-gstaad-16-august-1962/) · `CC YouTube`
+- [ ] **GS62DSG3** [Do we go to the end of anything?](https://youtu.be/KuPLnQZa33Q) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-3-gstaad-16-august-1962/)
 > [!quote]- 16 August 1962
 > A mature mind must have reached the end of its tether, finished with the church, communism, nationalism, gods.
 >
@@ -60,7 +60,7 @@ Gstaad · 14 – 21 August 1962 · 8 episodes · 9 h 46 min ^gs62dsg1-8
 >
 > We don’t go to the end of anything, such as authority; we go halfway and then on to something else.
 
-- [ ] 🎧 **GS62DSG4** [Authority and imitation](https://youtu.be/n-Yzn6mrvjY) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-4-gstaad-17-august-1962/) · `CC YouTube`
+- [ ] **GS62DSG4** [Authority and imitation](https://youtu.be/n-Yzn6mrvjY) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-4-gstaad-17-august-1962/)
 > [!quote]- 17 August 1962
 > What is involved in accepting ‘spiritual’ authority? Why does one accept it?
 >
@@ -84,7 +84,7 @@ Gstaad · 14 – 21 August 1962 · 8 episodes · 9 h 46 min ^gs62dsg1-8
 >
 > What is the state of the mind that has completely wiped away everything that it knows?
 
-- [ ] 🎧 **GS62DSG5** [Seeing authority as a poison](https://youtu.be/kcqH_rQzWQI) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-5-gstaad-18-august-1962/) · `CC YouTube`
+- [ ] **GS62DSG5** [Seeing authority as a poison](https://youtu.be/kcqH_rQzWQI) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-5-gstaad-18-august-1962/)
 > [!quote]- 18 August 1962
 > Through choice, deliberation, through purposive, directive focusing, we pursue a particular path or tendency.
 >
@@ -102,7 +102,7 @@ Gstaad · 14 – 21 August 1962 · 8 episodes · 9 h 46 min ^gs62dsg1-8
 >
 > What happens if you are seeking answers, explanations? This dissipation prevents you from seeing instantly.
 
-- [ ] 🎧 **GS62DSG6** [What is the state of the mind that discovers?](https://youtu.be/ZbKBr7R8OSc) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-6-gstaad-19-august-1962/) · `CC YouTube`
+- [ ] **GS62DSG6** [What is the state of the mind that discovers?](https://youtu.be/ZbKBr7R8OSc) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-6-gstaad-19-august-1962/)
 > [!quote]- 19 August 1962
 > What is the state of the mind that discovers itself, its own habits, patterns and ways of thinking?
 >
@@ -122,7 +122,7 @@ Gstaad · 14 – 21 August 1962 · 8 episodes · 9 h 46 min ^gs62dsg1-8
 >
 > What is the relationship of discovery and creation?
 
-- [ ] 🎧 **GS62DSG7** [Fear is preventing us from looking](https://youtu.be/tL2Wa4iubMQ) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-7-gstaad-20-august-1962/) · `CC YouTube`
+- [ ] **GS62DSG7** [Fear is preventing us from looking](https://youtu.be/tL2Wa4iubMQ) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-7-gstaad-20-august-1962/)
 > [!quote]- 20 August 1962
 > There is creation when authority in the deep sense ceases.
 >
@@ -142,7 +142,7 @@ Gstaad · 14 – 21 August 1962 · 8 episodes · 9 h 46 min ^gs62dsg1-8
 >
 > You have to get up and go, uproot your moorings, not comfortably say, ‘Let’s talk about it.’
 
-- [ ] 🎧 **GS62DSG8** [Once discovery is deeply taking place there is nothing more to discover](https://youtu.be/-R_vynq2lEE) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-8-gstaad-21-august-1962/) · `CC whisper`
+- [ ] **GS62DSG8** [Once discovery is deeply taking place there is nothing more to discover](https://youtu.be/-R_vynq2lEE) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-8-gstaad-21-august-1962/)
 > [!quote]- 21 August 1962
 > How can one come to this inward awakened state which answers all our problems?
 >
@@ -163,7 +163,7 @@ Gstaad · 14 – 21 August 1962 · 8 episodes · 9 h 46 min ^gs62dsg1-8
 ### GS64DSG1-8 · Learning is without accumulation
 Gstaad · 15 – 22 August 1964 · 8 episodes · 12 h 08 min ^gs64dsg1-8
 
-- [ ] 🎧 **GS64DSG1** [Start at the very depth of things](https://youtu.be/YvGjhYW_34k) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-1-gstaad-15-august-1964/) · `CC whisper`
+- [ ] **GS64DSG1** [Start at the very depth of things](https://youtu.be/YvGjhYW_34k) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-1-gstaad-15-august-1964/)
 > [!quote]- 15 August 1964
 > We must be very clear in ourselves what we want.
 >
@@ -175,7 +175,7 @@ Gstaad · 15 – 22 August 1964 · 8 episodes · 12 h 08 min ^gs64dsg1-8
 >
 > The energy required to possess outwardly or inwardly has nothing to do with that other energy.
 
-- [ ] 🎧 **GS64DSG2** [Action from the unknown](https://youtu.be/aAVk-8QUtCg) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-2-gstaad-16-august-1964/) · `CC whisper`
+- [ ] **GS64DSG2** [Action from the unknown](https://youtu.be/aAVk-8QUtCg) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-2-gstaad-16-august-1964/)
 > [!quote]- 16 August 1964
 > Can we pool our energies to examine wholly?
 >
@@ -191,7 +191,7 @@ Gstaad · 15 – 22 August 1964 · 8 episodes · 12 h 08 min ^gs64dsg1-8
 >
 > Being totally aware of the significance and insignificance of the known.
 
-- [ ] 🎧 **GS64DSG3** [An action beyond the bondage of time](https://youtu.be/9vo7xF_96Nc) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-3-gstaad-17-august-1964/) · `CC whisper`
+- [ ] **GS64DSG3** [An action beyond the bondage of time](https://youtu.be/9vo7xF_96Nc) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-3-gstaad-17-august-1964/)
 > [!quote]- 17 August 1964
 > How am I to find out if there is an activity, action or movement that is not time-binding?
 >
@@ -207,7 +207,7 @@ Gstaad · 15 – 22 August 1964 · 8 episodes · 12 h 08 min ^gs64dsg1-8
 >
 > A tremendously awake intelligence without any movement.
 
-- [ ] 🎧 **GS64DSG4** [The mind that sees the whole](https://youtu.be/SVXzYXy4NZI) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-4-gstaad-18-august-1964/) · `CC whisper`
+- [ ] **GS64DSG4** [The mind that sees the whole](https://youtu.be/SVXzYXy4NZI) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-4-gstaad-18-august-1964/)
 > [!quote]- 18 August 1964
 > What is it that sees that the known is mechanical and time-binding?
 >
@@ -225,7 +225,7 @@ Gstaad · 15 – 22 August 1964 · 8 episodes · 12 h 08 min ^gs64dsg1-8
 >
 > Is understanding a matter of persuasion or logical conclusion?
 
-- [ ] 🎧 **GS64DSG5** [Where there is accumulation there is fragmentation](https://youtu.be/d9SYU57Bg-4) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-5-gstaad-19-august-1964/) · `CC whisper`
+- [ ] **GS64DSG5** [Where there is accumulation there is fragmentation](https://youtu.be/d9SYU57Bg-4) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-5-gstaad-19-august-1964/)
 > [!quote]- 19 August 1964
 > Why do we think in fragments?
 >
@@ -239,7 +239,7 @@ Gstaad · 15 – 22 August 1964 · 8 episodes · 12 h 08 min ^gs64dsg1-8
 >
 > What is action?
 
-- [ ] 🎧 **GS64DSG6** [Is there action apart from animalistic action?](https://youtu.be/lu8wswOZsiU) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-6-gstaad-20-august-1964/) · `CC whisper`
+- [ ] **GS64DSG6** [Is there action apart from animalistic action?](https://youtu.be/lu8wswOZsiU) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-6-gstaad-20-august-1964/)
 > [!quote]- 20 August 1964
 > How do you find out if there is an action other than animalistic action?
 >
@@ -251,7 +251,7 @@ Gstaad · 15 – 22 August 1964 · 8 episodes · 12 h 08 min ^gs64dsg1-8
 >
 > The dormant intelligence can become tremendously awake and the animalistic intelligence moves away.
 
-- [ ] 🎧 **GS64DSG7** [Learning is the act of intelligence](https://youtu.be/9nW1RXOSxHM) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-7-gstaad-21-august-1964/) · `CC whisper`
+- [ ] **GS64DSG7** [Learning is the act of intelligence](https://youtu.be/9nW1RXOSxHM) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-7-gstaad-21-august-1964/)
 > [!quote]- 21 August 1964
 > Learning is only possible when there is no accumulative, additive process.
 >
@@ -267,7 +267,7 @@ Gstaad · 15 – 22 August 1964 · 8 episodes · 12 h 08 min ^gs64dsg1-8
 >
 > The word is not the thing.
 
-- [ ] 🎧 **GS64DSG8** [Knowing without experiencing](https://youtu.be/zBcM9gZbDWA) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-8-gstaad-22-august-1964/) · `CC whisper`
+- [ ] **GS64DSG8** [Knowing without experiencing](https://youtu.be/zBcM9gZbDWA) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-8-gstaad-22-august-1964/)
 > [!quote]- 22 August 1964
 > There is a challenge and an interval, then the wave of the past comes in. Is there a way of being alert so as to be ahead of the wave?
 >
@@ -280,7 +280,7 @@ Gstaad · 15 – 22 August 1964 · 8 episodes · 12 h 08 min ^gs64dsg1-8
 ### GS65DSG1.1-1.3 · Awareness creates energy
 Gstaad · 30 June – 30 July 1965 · 3 episodes · 3 h 49 min ^gs65dsg1-1-1-3
 
-- [ ] 🎧 **GS65DSG1.1** [Choice and its relationship to time](https://youtu.be/rIPZgzn2DEY) · `CC whisper`
+- [ ] **GS65DSG1.1** [Choice and its relationship to time](https://youtu.be/rIPZgzn2DEY) · `audio`
 > [!quote]- 30 June 1965
 > Is there such thing as choice at all?
 >
@@ -298,7 +298,7 @@ Gstaad · 30 June – 30 July 1965 · 3 episodes · 3 h 49 min ^gs65dsg1-1-1-3
 >
 > Life is like a river flowing at speed and depth, and we want to carve a little corner on a bank.
 
-- [ ] 🎧 **GS65DSG1.2** [Is it possible for the mind to be free of the process of habit?](https://youtu.be/sdOsUPxj_5s) · `CC whisper`
+- [ ] **GS65DSG1.2** [Is it possible for the mind to be free of the process of habit?](https://youtu.be/sdOsUPxj_5s) · `audio`
 > [!quote]- 23 July 1965
 > If I become aware of the mechanism that creates habits, need I go through all my habits?
 >
@@ -320,7 +320,7 @@ Gstaad · 30 June – 30 July 1965 · 3 episodes · 3 h 49 min ^gs65dsg1-1-1-3
 >
 > I am lost, I don’t know any way and there is nobody to tell me – what do I do?
 
-- [ ] 🎧 **GS65DSG1.3** [Going deeply into the unconscious](https://youtu.be/PScunm6Re1s) · `CC whisper`
+- [ ] **GS65DSG1.3** [Going deeply into the unconscious](https://youtu.be/PScunm6Re1s) · `audio`
 > [!quote]- 30 July 1965
 > Is the mind aware consciously of the conscious mind?
 >
@@ -349,7 +349,7 @@ Gstaad · 30 June – 30 July 1965 · 3 episodes · 3 h 49 min ^gs65dsg1-1-1-3
 ### GS65DSG2.1-2.6 · Thought, stillness and time
 Gstaad · 15 – 29 August 1965 · 6 episodes · 6 h 56 min ^gs65dsg2-1-2-6
 
-- [ ] 🎧 **GS65DSG2.1** [Is thought detrimental?](https://youtu.be/0VJiDBfba9I) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-1-gstaad-15-august-1965/) · `CC whisper`
+- [ ] **GS65DSG2.1** [Is thought detrimental?](https://youtu.be/0VJiDBfba9I) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-1-gstaad-15-august-1965/)
 > [!quote]- 15 August 1965
 > Why does one seek pleasure?
 >
@@ -367,7 +367,7 @@ Gstaad · 15 – 29 August 1965 · 6 episodes · 6 h 56 min ^gs65dsg2-1-2-6
 >
 > Are we twisting everything to our core of pleasure?
 
-- [ ] 🎧 **GS65DSG2.2** [Am I aware of the process of thinking?](https://youtu.be/pNZpejZ2ja8) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-2-gstaad-18-august-1965/) · `CC whisper`
+- [ ] **GS65DSG2.2** [Am I aware of the process of thinking?](https://youtu.be/pNZpejZ2ja8) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-2-gstaad-18-august-1965/)
 > [!quote]- 18 August 1965
 > Can I see that thought is destructive, except where it is essential?
 >
@@ -387,7 +387,7 @@ Gstaad · 15 – 29 August 1965 · 6 episodes · 6 h 56 min ^gs65dsg2-1-2-6
 >
 > How am I to live an everyday life with complete silence?
 
-- [ ] 🎧 **GS65DSG2.3** [What will make me see that thought breeds frustration?](https://youtu.be/Auv2F0av7_I) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-3-gstaad-21-august-1965/) · `CC whisper`
+- [ ] **GS65DSG2.3** [What will make me see that thought breeds frustration?](https://youtu.be/Auv2F0av7_I) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-3-gstaad-21-august-1965/)
 > [!quote]- 21 August 1965
 > What is the function of thought?
 >
@@ -403,7 +403,7 @@ Gstaad · 15 – 29 August 1965 · 6 episodes · 6 h 56 min ^gs65dsg2-1-2-6
 >
 > To function without prestige, without frustration, that itself is an extraordinary state, meaning to function without self-centred activity.
 
-- [ ] 🎧 **GS65DSG2.4** [From where do attachment and detachment come?](https://youtu.be/8PReMCMxIOw) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-4-gstaad-24-august-1965/) · `CC whisper`
+- [ ] **GS65DSG2.4** [From where do attachment and detachment come?](https://youtu.be/8PReMCMxIOw) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-4-gstaad-24-august-1965/)
 > [!quote]- 24 August 1965
 > What is the relationship of the brain to the totality of the mind?
 >
@@ -413,7 +413,7 @@ Gstaad · 15 – 29 August 1965 · 6 episodes · 6 h 56 min ^gs65dsg2-1-2-6
 >
 > Is there a peace with no entity saying, ‘I am peaceful’?
 
-- [ ] 🎧 **GS65DSG2.5** [A complete stillness](https://youtu.be/TI6izHyCPP8) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-5-gstaad-25-august-1965/) · `CC whisper`
+- [ ] **GS65DSG2.5** [A complete stillness](https://youtu.be/TI6izHyCPP8) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-5-gstaad-25-august-1965/)
 > [!quote]- 25 August 1965
 > Is there a single movement that will completely transform my whole way of life?
 >
@@ -431,7 +431,7 @@ Gstaad · 15 – 29 August 1965 · 6 episodes · 6 h 56 min ^gs65dsg2-1-2-6
 >
 > Is it possible to look at everything without thought, therefore without time, and so walk with silence?
 
-- [ ] 🎧 **GS65DSG2.6** [When the mind is completely quiet, how can there be time?](https://youtu.be/skSh1FUXXZE) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-6-gstaad-29-august-1965/) · `CC whisper`
+- [ ] **GS65DSG2.6** [When the mind is completely quiet, how can there be time?](https://youtu.be/skSh1FUXXZE) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-6-gstaad-29-august-1965/)
 > [!quote]- 29 August 1965
 > What does time mean to you, as a human being?
 >
@@ -454,7 +454,7 @@ Gstaad · 15 – 29 August 1965 · 6 episodes · 6 h 56 min ^gs65dsg2-1-2-6
 ### LO67DSG1.1-1.3 · If there is an observer there must be duality
 London · 19 – 28 September 1967 · 3 episodes · 3 h 11 min ^lo67dsg1-1-1-3
 
-- [ ] 🎧 **LO67DSG1.1** [Thought is the observer](https://youtu.be/UYp2KmTiw3I) · `CC whisper`
+- [ ] **LO67DSG1.1** [Thought is the observer](https://youtu.be/UYp2KmTiw3I) · `audio`
 > [!quote]- 19 September 1967
 > Yoga must be taught properly, you can’t learn it from a book.
 >
@@ -474,7 +474,7 @@ London · 19 – 28 September 1967 · 3 episodes · 3 h 11 min ^lo67dsg1-1-1-3
 >
 > Unless there is profound self-knowledge, the mind cannot be quiet.
 
-- [ ] 🎧 **LO67DSG1.2** [Can I look at myself without thought?](https://youtu.be/UjuSBpBd0NA) · `CC whisper`
+- [ ] **LO67DSG1.2** [Can I look at myself without thought?](https://youtu.be/UjuSBpBd0NA) · `audio`
 > [!quote]- 26 September 1967
 > Can anyone teach me about myself?
 >
@@ -500,7 +500,7 @@ London · 19 – 28 September 1967 · 3 episodes · 3 h 11 min ^lo67dsg1-1-1-3
 >
 > What is the factor that brings deterioration in us?
 
-- [ ] 🎧 **LO67DSG1.3** [Images, change, the observer and the observed](https://youtu.be/dpNHuqOUV4M) · `CC whisper`
+- [ ] **LO67DSG1.3** [Images, change, the observer and the observed](https://youtu.be/dpNHuqOUV4M) · `audio`
 > [!quote]- 28 September 1967
 > What is the mechanism that builds images preventing seeing?
 >
@@ -527,7 +527,7 @@ London · 19 – 28 September 1967 · 3 episodes · 3 h 11 min ^lo67dsg1-1-1-3
 ### LO67DSG2.1-2.2 · The sacred
 London · 20 – 21 September 1967 · 2 episodes · 2 h 26 min ^lo67dsg2-1-2-2
 
-- [ ] 🎧 **LO67DSG2.1** [What is sacred?](https://youtu.be/4phUjR_b9jQ) · `CC whisper`
+- [ ] **LO67DSG2.1** [What is sacred?](https://youtu.be/4phUjR_b9jQ) · `audio`
 > [!quote]- 20 September 1967
 > How do I find out if there is something holy?
 >
@@ -545,7 +545,7 @@ London · 20 – 21 September 1967 · 2 episodes · 2 h 26 min ^lo67dsg2-1-2-2
 >
 > It is only an alert and quiet mind that can discover.
 
-- [ ] 🎧 **LO67DSG2.2** [Meditation and experience](https://youtu.be/wZbZr7nbEl4) · `CC whisper`
+- [ ] **LO67DSG2.2** [Meditation and experience](https://youtu.be/wZbZr7nbEl4) · `audio`
 > [!quote]- 21 September 1967
 > The demand to find something through meditation prevents the real meditative mind.
 >
@@ -566,7 +566,7 @@ London · 20 – 21 September 1967 · 2 episodes · 2 h 26 min ^lo67dsg2-1-2-2
 ### LO67DSG3.1-3.2 · Education and the purpose of life
 London · 29 September – 1 October 1967 · 2 episodes · 2 h 25 min ^lo67dsg3-1-3-2
 
-- [ ] 🎧 **LO67DSG3.1** [How will you live a different kind of life?](https://youtu.be/EPfQ_ProMnQ) · `CC whisper`
+- [ ] **LO67DSG3.1** [How will you live a different kind of life?](https://youtu.be/EPfQ_ProMnQ) · `audio`
 > [!quote]- 29 September 1967
 > How will one earn a livelihood?
 >
@@ -582,7 +582,7 @@ London · 29 September – 1 October 1967 · 2 episodes · 2 h 25 min ^lo67dsg3-
 >
 > Know what it means to abandon yourself, never demanding a thing of life. This means no fear.
 
-- [ ] 🎧 **LO67DSG3.2** [What are we educated for?](https://youtu.be/BBpuKT_J6N8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-london-1-october-1967/) · `CC whisper`
+- [ ] **LO67DSG3.2** [What are we educated for?](https://youtu.be/BBpuKT_J6N8) · `audio` · [t](https://kfoundation.org/transcript/public-talk-6-london-1-october-1967/)
 > [!quote]- 1 October 1967
 > What do we mean by education?
 >
@@ -605,7 +605,7 @@ London · 29 September – 1 October 1967 · 2 episodes · 2 h 25 min ^lo67dsg3-
 ### ML70DSG1-8 · Can the mind observe without comparison?
 Malibu, California · 21 February – 29 March 1970 · 8 episodes · 11 h 50 min ^ml70dsg1-8
 
-- [ ] 🎧 **ML70DSG1** [Living with a sustained seriousness](https://youtu.be/sb-4dGYuF0g) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-1-malibu-california-21-february-1970/) · `CC YouTube`
+- [ ] **ML70DSG1** [Living with a sustained seriousness](https://youtu.be/sb-4dGYuF0g) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-1-malibu-california-21-february-1970/)
 > [!quote]- 21 February 1970
 > What does it mean to be serious?
 >
@@ -615,7 +615,7 @@ Malibu, California · 21 February – 29 March 1970 · 8 episodes · 11 h 50 min
 >
 > Do I look at people through images?
 
-- [ ] 🎧 **ML70DSG2** [Can the brain operate without recourse to the past?](https://youtu.be/5Lt0eYdiPtc) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-2-malibu-california-22-february-1970/) · `CC YouTube`
+- [ ] **ML70DSG2** [Can the brain operate without recourse to the past?](https://youtu.be/5Lt0eYdiPtc) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-2-malibu-california-22-february-1970/)
 > [!quote]- 22 February 1970
 > Is there self-progress?
 >
@@ -627,7 +627,7 @@ Malibu, California · 21 February – 29 March 1970 · 8 episodes · 11 h 50 min
 >
 > Can the brain be quiet?
 
-- [ ] 🎬 **ML70DSG3** [What makes one control?](https://youtu.be/zvXYMZKzekE) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-3-malibu-california-14-march-1970/) · `CC YouTube`
+- [ ] **ML70DSG3** [What makes one control?](https://youtu.be/zvXYMZKzekE) · `video` · [t](https://kfoundation.org/transcript/small-group-discussion-3-malibu-california-14-march-1970/)
 > [!quote]- 14 March 1970
 > Violence.
 >
@@ -641,7 +641,7 @@ Malibu, California · 21 February – 29 March 1970 · 8 episodes · 11 h 50 min
 >
 > The word is of the past.
 
-- [ ] 🎬 **ML70DSG4** [Being serious without belief](https://youtu.be/EZuBemwP3bI) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-4-malibu-california-15-march-1970/) · `CC YouTube`
+- [ ] **ML70DSG4** [Being serious without belief](https://youtu.be/EZuBemwP3bI) · `video` · [t](https://kfoundation.org/transcript/small-group-discussion-4-malibu-california-15-march-1970/)
 > [!quote]- 15 March 1970
 > Can the intellect, a fragment, ever be serious? Serious in the sense of a sustained observation without any distortion.
 >
@@ -653,7 +653,7 @@ Malibu, California · 21 February – 29 March 1970 · 8 episodes · 11 h 50 min
 >
 > What does awareness mean?
 
-- [ ] 🎬 **ML70DSG5** [Attention leads to learning](https://youtu.be/RbreoBZxpNc) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-5-malibu-california-21-march-1970/) · `CC YouTube`
+- [ ] **ML70DSG5** [Attention leads to learning](https://youtu.be/RbreoBZxpNc) · `video` · [t](https://kfoundation.org/transcript/small-group-discussion-5-malibu-california-21-march-1970/)
 > [!quote]- 21 March 1970
 > Inattention and attention.
 >
@@ -663,7 +663,7 @@ Malibu, California · 21 February – 29 March 1970 · 8 episodes · 11 h 50 min
 >
 > Is love a matter of culture, a thing of pleasure and therefore dependency?
 
-- [ ] 🎬 **ML70DSG6** [Fear in consciousness](https://youtu.be/NTgFYwuNHyU) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-6-malibu-california-22-march-1970/) · `CC YouTube`
+- [ ] **ML70DSG6** [Fear in consciousness](https://youtu.be/NTgFYwuNHyU) · `video` · [t](https://kfoundation.org/transcript/small-group-discussion-6-malibu-california-22-march-1970/)
 > [!quote]- 22 March 1970
 > How does it happen that the deep layers hidden in consciousness can be exposed?
 >
@@ -671,7 +671,7 @@ Malibu, California · 21 February – 29 March 1970 · 8 episodes · 11 h 50 min
 >
 > Can the mind observe without comparison?
 
-- [ ] 🎬 **ML70DSG7** [What is order?](https://youtu.be/rPWePImZdXE) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-7-malibu-california-28-march-1970/) · `CC YouTube`
+- [ ] **ML70DSG7** [What is order?](https://youtu.be/rPWePImZdXE) · `video` · [t](https://kfoundation.org/transcript/small-group-discussion-7-malibu-california-28-march-1970/)
 > [!quote]- 28 March 1970
 > Order and disorder.
 >
@@ -679,7 +679,7 @@ Malibu, California · 21 February – 29 March 1970 · 8 episodes · 11 h 50 min
 >
 > How do you receive something that is not of the mind?
 
-- [ ] 🎬 **ML70DSG8** [How is one to be entirely free of fear?](https://youtu.be/Nv-o-jJRdgw) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-8-malibu-california-29-march-1970/) · `CC YouTube`
+- [ ] **ML70DSG8** [How is one to be entirely free of fear?](https://youtu.be/Nv-o-jJRdgw) · `video` · [t](https://kfoundation.org/transcript/small-group-discussion-8-malibu-california-29-march-1970/)
 > [!quote]- 29 March 1970
 > Fear.
 >
@@ -690,7 +690,7 @@ Malibu, California · 21 February – 29 March 1970 · 8 episodes · 11 h 50 min
 ### OJ70DSG1-3 · Comparison prevents looking at ‘what is’
 Ojai, California · 12 – 26 March 1970 · 3 episodes · 4 h 27 min ^oj70dsg1-3
 
-- [ ] 🎧 **OJ70DSG1** [Change and comparison](https://youtu.be/hq0_PrI3ySE) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-1-ojai-california-12-march-1970/) · `CC whisper`
+- [ ] **OJ70DSG1** [Change and comparison](https://youtu.be/hq0_PrI3ySE) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-1-ojai-california-12-march-1970/)
 > [!quote]- 12 March 1970
 > Why don’t deeply change at all?
 >
@@ -702,7 +702,7 @@ Ojai, California · 12 – 26 March 1970 · 3 episodes · 4 h 27 min ^oj70dsg1-3
 >
 > Have you ever watched the movement of comparison in yourself?
 
-- [ ] 🎧 **OJ70DSG2** [Can one free the mind of all images?](https://youtu.be/UvQSd4dcfs4) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-2-ojai-california-19-march-1970/) · `CC whisper`
+- [ ] **OJ70DSG2** [Can one free the mind of all images?](https://youtu.be/UvQSd4dcfs4) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-2-ojai-california-19-march-1970/)
 > [!quote]- 19 March 1970
 > How is one, being conditioned, to break through?
 >
@@ -720,7 +720,7 @@ Ojai, California · 12 – 26 March 1970 · 3 episodes · 4 h 27 min ^oj70dsg1-3
 >
 > The recording ends shortly before the end of the discussion.
 
-- [ ] 🎧 **OJ70DSG3** [Energy, disorder, action, meditation](https://youtu.be/1EURGBUzJRM) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-3-ojai-california-26-march-1970/) · `CC whisper`
+- [ ] **OJ70DSG3** [Energy, disorder, action, meditation](https://youtu.be/1EURGBUzJRM) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-3-ojai-california-26-march-1970/)
 > [!quote]- 26 March 1970
 > How do we waste our energy?
 >
@@ -741,7 +741,7 @@ Ojai, California · 12 – 26 March 1970 · 3 episodes · 4 h 27 min ^oj70dsg1-3
 ### SY70DSG1-2 · Action and conformity
 Sydney · 23 – 30 November 1970 · 2 episodes · 3 h 13 min ^sy70dsg1-2
 
-- [ ] 🎧 **SY70DSG1** [What does it mean to look at something as a whole?](https://youtu.be/UGlyOvmKiHU) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-1-sydney-23-november-1970/) · `CC YouTube`
+- [ ] **SY70DSG1** [What does it mean to look at something as a whole?](https://youtu.be/UGlyOvmKiHU) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-1-sydney-23-november-1970/)
 > [!quote]- 23 November 1970
 > The space between the observer and the observed.
 >
@@ -757,7 +757,7 @@ Sydney · 23 – 30 November 1970 · 2 episodes · 3 h 13 min ^sy70dsg1-2
 >
 > A total action out of emptiness.
 
-- [ ] 🎧 **SY70DSG2** [Comparison and conformity](https://youtu.be/rW7p9SWJ3to) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-2-sydney-30-november-1970/) · `CC YouTube`
+- [ ] **SY70DSG2** [Comparison and conformity](https://youtu.be/rW7p9SWJ3to) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-2-sydney-30-november-1970/)
 > [!quote]- 30 November 1970
 > Confidence.
 >
@@ -778,7 +778,7 @@ Sydney · 23 – 30 November 1970 · 2 episodes · 3 h 13 min ^sy70dsg1-2
 ### OJ72DSG1-4 · Being a light to oneself
 Ojai, California · 29 March – 1 April 1972 · 4 episodes · 6 h 14 min ^oj72dsg1-4
 
-- [ ] 🎧 **OJ72DSG1** [Conflict and choice](https://youtu.be/xbjWYUybhKQ) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-1-ojai-california-29-march-1972/) · `CC YouTube`
+- [ ] **OJ72DSG1** [Conflict and choice](https://youtu.be/xbjWYUybhKQ) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-1-ojai-california-29-march-1972/)
 > [!quote]- 29 March 1972
 > What do we mean by learning?
 >
@@ -794,7 +794,7 @@ Ojai, California · 29 March – 1 April 1972 · 4 episodes · 6 h 14 min ^oj72d
 >
 > Looking without any distortion.
 
-- [ ] 🎧 **OJ72DSG2** [A life without measurement](https://youtu.be/cfhDA8SZNg0) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-2-ojai-california-30-march-1972/) · `CC whisper`
+- [ ] **OJ72DSG2** [A life without measurement](https://youtu.be/cfhDA8SZNg0) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-2-ojai-california-30-march-1972/)
 > [!quote]- 30 March 1972
 > Human beings have tried everything to be harmonious.
 >
@@ -810,7 +810,7 @@ Ojai, California · 29 March – 1 April 1972 · 4 episodes · 6 h 14 min ^oj72d
 >
 > When you see the false, what takes place?
 
-- [ ] 🎧 **OJ72DSG3** [Direct perception](https://youtu.be/tsbY_zLK22Q) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-3-ojai-california-31-march-1972/) · `CC YouTube`
+- [ ] **OJ72DSG3** [Direct perception](https://youtu.be/tsbY_zLK22Q) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-3-ojai-california-31-march-1972/)
 > [!quote]- 31 March 1972
 > One has to be a light to oneself
 >
@@ -832,7 +832,7 @@ Ojai, California · 29 March – 1 April 1972 · 4 episodes · 6 h 14 min ^oj72d
 >
 > Is a challenge needed in order to see?
 
-- [ ] 🎧 **OJ72DSG4** [Can thought bring about a change in our daily life?](https://youtu.be/3ifGH3Z34AY) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-4-ojai-california-1-april-1972/) · `CC whisper`
+- [ ] **OJ72DSG4** [Can thought bring about a change in our daily life?](https://youtu.be/3ifGH3Z34AY) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-4-ojai-california-1-april-1972/)
 > [!quote]- 1 April 1972
 > Can thought bring about a change in our daily life?
 >
@@ -853,7 +853,7 @@ Ojai, California · 29 March – 1 April 1972 · 4 episodes · 6 h 14 min ^oj72d
 ### RO72DSG1-3 · Seeing in freedom
 Rome · 31 October – 4 November 1972 · 3 episodes · 4 h 17 min ^ro72dsg1-3
 
-- [ ] 🎧 **RO72DSG1** [Can I live a life which is totally harmonious?](https://youtu.be/iMQRGa4iPqQ) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-1-rome-31-october-1972/) · `CC YouTube`
+- [ ] **RO72DSG1** [Can I live a life which is totally harmonious?](https://youtu.be/iMQRGa4iPqQ) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-1-rome-31-october-1972/)
 > [!quote]- 31 October 1972
 > We have been cultured in conflict.
 >
@@ -869,7 +869,7 @@ Rome · 31 October – 4 November 1972 · 3 episodes · 4 h 17 min ^ro72dsg1-3
 >
 > Has your mind conclusions?
 
-- [ ] 🎧 **RO72DSG2** [The world is on fire](https://youtu.be/HsplW0zkOWM) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-2-rome-2-november-1972/) · `CC YouTube`
+- [ ] **RO72DSG2** [The world is on fire](https://youtu.be/HsplW0zkOWM) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-2-rome-2-november-1972/)
 > [!quote]- 2 November 1972
 > Putting the fire out.
 >
@@ -885,7 +885,7 @@ Rome · 31 October – 4 November 1972 · 3 episodes · 4 h 17 min ^ro72dsg1-3
 >
 > Q: Why do you use words in a talk to convey love?
 
-- [ ] 🎧 **RO72DSG3** [Is there anything new at all?](https://youtu.be/rFi4rxizekQ) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-3-rome-4-november-1972/) · `CC YouTube`
+- [ ] **RO72DSG3** [Is there anything new at all?](https://youtu.be/rFi4rxizekQ) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-3-rome-4-november-1972/)
 > [!quote]- 4 November 1972
 > Nonverbal communication.
 >
@@ -906,7 +906,7 @@ Rome · 31 October – 4 November 1972 · 3 episodes · 4 h 17 min ^ro72dsg1-3
 ### BR73DSG1-4 · Can the brain look at itself and not create the observer?
 Brockwood Park · 29 September – 7 October 1973 · 4 episodes · 7 h 10 min ^br73dsg1-4
 
-- [ ] 🎧 **BR73DSG1** [We can only learn about ourselves in the mirror of relationship](https://youtu.be/Rju186_mE20) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-1-brockwood-park-29-september-1973/) · `CC YouTube`
+- [ ] **BR73DSG1** [We can only learn about ourselves in the mirror of relationship](https://youtu.be/Rju186_mE20) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-1-brockwood-park-29-september-1973/)
 > [!quote]- 29 September 1973
 > What are the effects and the nature of acceptance of authority?
 >
@@ -928,7 +928,7 @@ Brockwood Park · 29 September – 7 October 1973 · 4 episodes · 7 h 10 min ^b
 >
 > Note: Some content is missing from the original recording.
 
-- [ ] 🎧 **BR73DSG2** [The brain trying to find security creates the image](https://youtu.be/I9gb0uFEafo) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-2-brockwood-park-30-september-1973/) · `CC YouTube`
+- [ ] **BR73DSG2** [The brain trying to find security creates the image](https://youtu.be/I9gb0uFEafo) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-2-brockwood-park-30-september-1973/)
 > [!quote]- 30 September 1973
 > Is it possible to be free of images?
 >
@@ -952,7 +952,7 @@ Brockwood Park · 29 September – 7 October 1973 · 4 episodes · 7 h 10 min ^b
 >
 > Can we live in relationship without conflict and images? This is the only thing that can produce peace in the world.
 
-- [ ] 🎧 **BR73DSG3** [Duality, envy and sorrow](https://youtu.be/cttvFVnAoUE) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-3-brockwood-park-6-october-1973/) · `CC YouTube`
+- [ ] **BR73DSG3** [Duality, envy and sorrow](https://youtu.be/cttvFVnAoUE) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-3-brockwood-park-6-october-1973/)
 > [!quote]- 6 October 1973
 > What do we mean by duality? Does it exist at all?
 >
@@ -972,7 +972,7 @@ Brockwood Park · 29 September – 7 October 1973 · 4 episodes · 7 h 10 min ^b
 >
 > Can the mind be completely without movement?
 
-- [ ] 🎧 **BR73DSG4** [Meditation, control, belief and not knowing](https://youtu.be/H4zQY65XrGQ) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-4-brockwood-park-7-october-1973/) · `CC YouTube`
+- [ ] **BR73DSG4** [Meditation, control, belief and not knowing](https://youtu.be/H4zQY65XrGQ) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-4-brockwood-park-7-october-1973/)
 > [!quote]- 7 October 1973
 > Is sitting quietly meditation?
 >
@@ -1005,7 +1005,7 @@ Rome · 30 – 31 October 1973 · 2 episodes · 2 h 54 min ^ro73dsg1-2
 
 The rest of this series, RO73T, is catalogued separately: [[01 Public Meetings#^ro73t|RO73T]] (Public Meetings).
 
-- [ ] 🎧 **RO73DSG1** [The division between the observer and the observed](https://youtu.be/23ldkQDtfvY) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-1-rome-30-october-1973/) · `CC whisper`
+- [ ] **RO73DSG1** [The division between the observer and the observed](https://youtu.be/23ldkQDtfvY) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-1-rome-30-october-1973/)
 > [!quote]- 30 October 1973
 > There is awareness of external things but what is awareness inwardly?
 >
@@ -1021,7 +1021,7 @@ The rest of this series, RO73T, is catalogued separately: [[01 Public Meetings#^
 >
 > Can the mind listen without abstraction?
 
-- [ ] 🎧 **RO73DSG2** [Ending the chattering of the mind](https://youtu.be/7sL6JkVGmXc) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-2-rome-31-october-1973/) · `CC YouTube`
+- [ ] **RO73DSG2** [Ending the chattering of the mind](https://youtu.be/7sL6JkVGmXc) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-2-rome-31-october-1973/)
 > [!quote]- 31 October 1973
 > One should know oneself, otherwise there is no foundation for clear thinking.
 >
@@ -1044,7 +1044,7 @@ The rest of this series, RO73T, is catalogued separately: [[01 Public Meetings#^
 ### BR76CTM1-7 · The transformation of man
 Brockwood Park · 17 – 21 May 1976 · 8 episodes · 6 h 52 min ^br76ctm1-7
 
-- [ ] 🎬 **BR76CTM1** [Are we aware that we are fragmented?](https://youtu.be/Dvtxu1QJHeQ) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-1-brockwood-park-17-may-1976/) · `CC YouTube`
+- [ ] **BR76CTM1** [Are we aware that we are fragmented?](https://youtu.be/Dvtxu1QJHeQ) · `video` · [t](https://kfoundation.org/transcript/small-group-discussion-1-brockwood-park-17-may-1976/)
 > [!quote]- 17 May 1976
 > How can one be aware of the wholeness of life if one is fragmented?
 >
@@ -1056,7 +1056,7 @@ Brockwood Park · 17 – 21 May 1976 · 8 episodes · 6 h 52 min ^br76ctm1-7
 >
 > Can I be free of the desire to be psychologically secure?
 
-- [ ] 🎬 **BR76CTM2** [A mechanical way of living leads to disorder](https://youtu.be/ypM8EVALvEo) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-2-brockwood-park-18-may-1976/) · `CC YouTube`
+- [ ] **BR76CTM2** [A mechanical way of living leads to disorder](https://youtu.be/ypM8EVALvEo) · `video` · [t](https://kfoundation.org/transcript/small-group-discussion-2-brockwood-park-18-may-1976/)
 > [!quote]- 18 May 1976
 > Is there psychological security at all, a sense of well-founded, deep-rooted existence?
 >
@@ -1068,7 +1068,7 @@ Brockwood Park · 17 – 21 May 1976 · 8 episodes · 6 h 52 min ^br76ctm1-7
 >
 > When the past meets the present and continues, it is one of the factors of time, bondage, fear. But when the past meets the present and I am completely aware of this moment, then it stops. Then I meet you as though for the first time.
 
-- [ ] 🎬 **BR76CTM3** [Can I completely change at the very root?](https://youtu.be/UT1gtGPBsWQ) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-3-brockwood-park-18-may-1976/) · `CC YouTube`
+- [ ] **BR76CTM3** [Can I completely change at the very root?](https://youtu.be/UT1gtGPBsWQ) · `video` · [t](https://kfoundation.org/transcript/small-group-discussion-3-brockwood-park-18-may-1976/)
 > [!quote]- 18 May 1976
 > Why do human beings live in such appalling misery, accepting it for millennia?
 >
@@ -1078,7 +1078,7 @@ Brockwood Park · 17 – 21 May 1976 · 8 episodes · 6 h 52 min ^br76ctm1-7
 >
 > What is correct action in life? I can only find that out if there is no disorder in me. ‘Me’ is the disorder. However ‘real’ the ‘me’ is, it is the source of disorder.
 
-- [ ] 🎬 **BR76CTM4** [In aloneness you can be completely secure](https://youtu.be/EDNameIJ1uY) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-4-brockwood-park-19-may-1976/) · `CC YouTube`
+- [ ] **BR76CTM4** [In aloneness you can be completely secure](https://youtu.be/EDNameIJ1uY) · `video` · [t](https://kfoundation.org/transcript/small-group-discussion-4-brockwood-park-19-may-1976/)
 > [!quote]- 19 May 1976
 > Do human beings not radically transform themselves because they are really frightened not to belong to a group, to something definite? Are they afraid to stand completely alone?
 >
@@ -1094,7 +1094,7 @@ Brockwood Park · 17 – 21 May 1976 · 8 episodes · 6 h 52 min ^br76ctm1-7
 >
 > When you are faced with fact, there is no fear.
 
-- [ ] 🎬 **BR76CTM5** [Your image of yourself prevents relationship with others](https://youtu.be/z3VmciTsopE) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-5-brockwood-park-19-may-1976/) · `CC YouTube`
+- [ ] **BR76CTM5** [Your image of yourself prevents relationship with others](https://youtu.be/z3VmciTsopE) · `video` · [t](https://kfoundation.org/transcript/small-group-discussion-5-brockwood-park-19-may-1976/)
 > [!quote]- 19 May 1976
 > Is there such a thing as the unconscious?
 >
@@ -1108,7 +1108,7 @@ Brockwood Park · 17 – 21 May 1976 · 8 episodes · 6 h 52 min ^br76ctm1-7
 >
 > If one remains with the fact there is a transformation.
 
-- [ ] 🎬 **BR76CTM6** [Any form of image prevents the beauty of relationship](https://youtu.be/iDxzB_oDPnw) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-6-brockwood-park-20-may-1976/) · `CC YouTube`
+- [ ] **BR76CTM6** [Any form of image prevents the beauty of relationship](https://youtu.be/iDxzB_oDPnw) · `video` · [t](https://kfoundation.org/transcript/small-group-discussion-6-brockwood-park-20-may-1976/)
 > [!quote]- 20 May 1976
 > What will bring about a radical transformation in the total consciousness of human beings?
 >
@@ -1120,7 +1120,7 @@ Brockwood Park · 17 – 21 May 1976 · 8 episodes · 6 h 52 min ^br76ctm1-7
 >
 > When there is no movement of thought, which is the image-making, what then takes place? When there are none of the things that create division, what comes into being?
 
-- [ ] 🎬 **BR76CTM7** [Life is sacred](https://youtu.be/V9hCYaCOGpk) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-7-brockwood-park-20-may-1976/) · `CC YouTube`
+- [ ] **BR76CTM7** [Life is sacred](https://youtu.be/V9hCYaCOGpk) · `video` · [t](https://kfoundation.org/transcript/small-group-discussion-7-brockwood-park-20-may-1976/)
 > [!quote]- 20 May 1976
 > Do you know what it means to love somebody?
 >
@@ -1132,14 +1132,14 @@ Brockwood Park · 17 – 21 May 1976 · 8 episodes · 6 h 52 min ^br76ctm1-7
 >
 > A real, penetrating meditation brings insight.
 
-- [ ] 🎬 **BR76CTM0** [Introduction to 'The transformation of man' series](https://youtu.be/UzQF09RhlaU) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-brockwood-park-21-may-1976/) · `CC YouTube`
+- [ ] **BR76CTM0** [Introduction to 'The transformation of man' series](https://youtu.be/UzQF09RhlaU) · `video` · [t](https://kfoundation.org/transcript/small-group-discussion-brockwood-park-21-may-1976/)
 > [!quote]- 21 May 1976
 > Introduction to 'The transformation of man' series
 
 ### BR77DSG · What is preventing change?
 Brockwood Park · 29 August 1977 · 1 episode · 1 h 52 min ^br77dsg
 
-- [ ] 🎧 **BR77DSG** [What is preventing change?](https://youtu.be/OaN1e4XMQAI) · [📄 transcript](https://kfoundation.org/transcript/scientists-discussion-brockwood-park-29-august-1977/) · `CC YouTube`
+- [ ] **BR77DSG** [What is preventing change?](https://youtu.be/OaN1e4XMQAI) · `audio` · [t](https://kfoundation.org/transcript/scientists-discussion-brockwood-park-29-august-1977/)
 > [!quote]- 29 August 1977
 > Does time prevent insight? Find out whether time can stop.
 >
@@ -1166,7 +1166,7 @@ Brockwood Park · 29 August 1977 · 1 episode · 1 h 52 min ^br77dsg
 ### BR7879CBS1-5 · Can humanity change?
 Brockwood Park · 22 June 1978 – 28 June 1979 · 5 episodes · 8 h 21 min ^br7879cbs1-5
 
-- [ ] 🎬 **BR7879CBS1** [Are you not saying what the Buddha said?](https://youtu.be/tdyNVFXyKF8) · [📄 transcript](https://kfoundation.org/transcript/buddhist-scholars-discussion-1-brockwood-park-22-june-1978/) · `CC YouTube`
+- [ ] **BR7879CBS1** [Are you not saying what the Buddha said?](https://youtu.be/tdyNVFXyKF8) · `video` · [t](https://kfoundation.org/transcript/buddhist-scholars-discussion-1-brockwood-park-22-june-1978/)
 > [!quote]- 22 June 1978
 > Q: Does knowledge condition human beings?
 >
@@ -1180,7 +1180,7 @@ Brockwood Park · 22 June 1978 – 28 June 1979 · 5 episodes · 8 h 21 min ^br7
 >
 > Can I look at something without the association of words and past remembrances? Then only I see the fact.
 
-- [ ] 🎬 **BR7879CBS2** [Is there a state of mind without the self?](https://youtu.be/Juv-7MY5-lQ) · [📄 transcript](https://kfoundation.org/transcript/buddhist-scholars-discussion-2-brockwood-park-23-june-1978/) · `CC YouTube`
+- [ ] **BR7879CBS2** [Is there a state of mind without the self?](https://youtu.be/Juv-7MY5-lQ) · `video` · [t](https://kfoundation.org/transcript/buddhist-scholars-discussion-2-brockwood-park-23-june-1978/)
 > [!quote]- 23 June 1978
 > Q: What is the state of the mind that is in the process of dying?
 >
@@ -1198,7 +1198,7 @@ Brockwood Park · 22 June 1978 – 28 June 1979 · 5 episodes · 8 h 21 min ^br7
 >
 > Is it possible to live a daily life with death, which is the ending of the self?
 
-- [ ] 🎬 **BR7879CBS3** [Does free will exist?](https://youtu.be/hLeQBHlWmfE) · [📄 transcript](https://kfoundation.org/transcript/buddhist-scholars-discussion-3-brockwood-park-23-june-1978/) · `CC YouTube`
+- [ ] **BR7879CBS3** [Does free will exist?](https://youtu.be/hLeQBHlWmfE) · `video` · [t](https://kfoundation.org/transcript/buddhist-scholars-discussion-3-brockwood-park-23-june-1978/)
 > [!quote]- 23 June 1978
 > We say free will exists because we can choose between this and that. Apart from material things, why is there choice?
 >
@@ -1214,7 +1214,7 @@ Brockwood Park · 22 June 1978 – 28 June 1979 · 5 episodes · 8 h 21 min ^br7
 >
 > Can you see someone as a whole being? Then there is love.
 
-- [ ] 🎬 **BR7879CBS4** [What is truth?](https://youtu.be/HhVupJ6UERY) · [📄 transcript](https://kfoundation.org/transcript/buddhist-scholars-discussion-2-brockwood-park-28-june-1979/) · `CC YouTube`
+- [ ] **BR7879CBS4** [What is truth?](https://youtu.be/HhVupJ6UERY) · `video` · [t](https://kfoundation.org/transcript/buddhist-scholars-discussion-2-brockwood-park-28-june-1979/)
 > [!quote]- 28 June 1979
 > Q: Is there a difference between reality and truth?
 >
@@ -1226,7 +1226,7 @@ Brockwood Park · 22 June 1978 – 28 June 1979 · 5 episodes · 8 h 21 min ^br7
 >
 > Without love, without compassion, truth cannot be. I cannot go to truth, I cannot see truth. Truth can only exist when the self is not.
 
-- [ ] 🎬 **BR7879CBS5** [Is there life after death?](https://youtu.be/np57tASzQyc) · [📄 transcript](https://kfoundation.org/transcript/buddhist-scholars-discussion-1-brockwood-park-28-june-1979/) · `CC YouTube`
+- [ ] **BR7879CBS5** [Is there life after death?](https://youtu.be/np57tASzQyc) · `video` · [t](https://kfoundation.org/transcript/buddhist-scholars-discussion-1-brockwood-park-28-june-1979/)
 > [!quote]- 28 June 1979
 > Q: Is there life after death?
 >
@@ -1241,7 +1241,7 @@ Brockwood Park · 22 June 1978 – 28 June 1979 · 5 episodes · 8 h 21 min ^br7
 ### OJ79DSG · Can conditioning be totally dissolved?
 Ojai, California · 16 March 1979 · 1 episode · 59 min ^oj79dsg
 
-- [ ] 🎧 **OJ79DSG** [Can conditioning be totally dissolved?](https://youtu.be/lPtLNLWNXsQ) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-ojai-california-16-march-1979/) · `CC whisper`
+- [ ] **OJ79DSG** [Can conditioning be totally dissolved?](https://youtu.be/lPtLNLWNXsQ) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-ojai-california-16-march-1979/)
 > [!quote]- 16 March 1979
 > Goodness is not born out of badness.
 >
@@ -1262,7 +1262,7 @@ Ojai, California · 16 March 1979 · 1 episode · 59 min ^oj79dsg
 ### BR80DSG1.0 · Stepping out of the stream of consciousness
 Brockwood Park · 25 May 1980 · 1 episode · 2 h 06 min ^br80dsg1-0
 
-- [ ] 🎧 **BR80DSG1.0** [Stepping out of the stream of consciousness](https://youtu.be/pujQENDkDgU) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-brockwood-park-25-may-1980/) · `CC YouTube`
+- [ ] **BR80DSG1.0** [Stepping out of the stream of consciousness](https://youtu.be/pujQENDkDgU) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-brockwood-park-25-may-1980/)
 > [!quote]- 25 May 1980
 > Our brains are not personal; the brain has evolved through millennia and is the brain of mankind.
 >
@@ -1289,7 +1289,7 @@ Brockwood Park · 25 May 1980 · 1 episode · 2 h 06 min ^br80dsg1-0
 ### BR80DCO1-2 · Why has the mind become so extraordinarily mechanical?
 Brockwood Park · 15 – 19 September 1980 · 2 episodes · 2 h 38 min ^br80dco1-2
 
-- [ ] 🎬 **BR80DCO1** [Why haven't we changed?](https://youtu.be/aZtRftMIuGo) · [📄 transcript](https://kfoundation.org/transcript/committees-discussion-1-brockwood-park-15-september-1980/) · `CC YouTube en-GB`
+- [ ] **BR80DCO1** [Why haven't we changed?](https://youtu.be/aZtRftMIuGo) · `video` · [t](https://kfoundation.org/transcript/committees-discussion-1-brockwood-park-15-september-1980/)
 > [!quote]- 15 September 1980
 > Is there a single cause or are there are many causes for the lack of deep, profound interest?
 >
@@ -1303,7 +1303,7 @@ Brockwood Park · 15 – 19 September 1980 · 2 episodes · 2 h 38 min ^br80dco1
 >
 > Can I capture the essence of what K has been saying? If I can capture the essence of it, that may really change my whole being.
 
-- [ ] 🎬 **BR80DCO2** [Are you aware that your mind is functioning in a groove?](https://youtu.be/JYyXbmEGL-A) · [📄 transcript](https://kfoundation.org/transcript/committees-discussion-2-brockwood-park-19-september-1980/) · `CC YouTube en-GB`
+- [ ] **BR80DCO2** [Are you aware that your mind is functioning in a groove?](https://youtu.be/JYyXbmEGL-A) · `video` · [t](https://kfoundation.org/transcript/committees-discussion-2-brockwood-park-19-september-1980/)
 > [!quote]- 19 September 1980
 > What do we mean by awareness?
 >
@@ -1320,7 +1320,7 @@ Brockwood Park · 15 – 19 September 1980 · 2 episodes · 2 h 38 min ^br80dco1
 ### OJ81DSG · Computers, thought and insight
 Ojai, California · 1 April 1981 · 1 episode · 1 h 28 min ^oj81dsg
 
-- [ ] 🎧 **OJ81DSG** [Computers, thought and insight](https://youtu.be/lAc2-W1qSa8) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-ojai-california-1-april-1981/) · `CC YouTube`
+- [ ] **OJ81DSG** [Computers, thought and insight](https://youtu.be/lAc2-W1qSa8) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-ojai-california-1-april-1981/)
 > [!quote]- 1 April 1981
 > If the computer can do the things thought can do, what happens to man?
 >
@@ -1343,7 +1343,7 @@ Ojai, California · 1 April 1981 · 1 episode · 1 h 28 min ^oj81dsg
 ### OJ82CNM1-4 · The nature of the mind
 Ojai, California · 16 – 18 April 1982 · 4 episodes · 3 h 50 min ^oj82cnm1-4
 
-- [ ] 🎬 **OJ82CNM1** [The roots of psychological disorder](https://youtu.be/AoMS5b2MLRc) · [📄 transcript](https://kfoundation.org/transcript/scientists-discussion-1-ojai-california-16-april-1982/) · `CC YouTube`
+- [ ] **OJ82CNM1** [The roots of psychological disorder](https://youtu.be/AoMS5b2MLRc) · `video` · [t](https://kfoundation.org/transcript/scientists-discussion-1-ojai-california-16-april-1982/)
 > [!quote]- 16 April 1982
 > Q: What is the source of psychological disorder?
 >
@@ -1359,7 +1359,7 @@ Ojai, California · 16 – 18 April 1982 · 4 episodes · 3 h 50 min ^oj82cnm1-4
 >
 > Is there a deep, abiding security?
 
-- [ ] 🎬 **OJ82CNM2** [Psychological suffering](https://youtu.be/3GLwXLr_Q8E) · [📄 transcript](https://kfoundation.org/transcript/scientists-discussion-2-ojai-california-17-april-1982/) · `CC YouTube`
+- [ ] **OJ82CNM2** [Psychological suffering](https://youtu.be/3GLwXLr_Q8E) · `video` · [t](https://kfoundation.org/transcript/scientists-discussion-2-ojai-california-17-april-1982/)
 > [!quote]- 17 April 1982
 > What is security?
 >
@@ -1375,7 +1375,7 @@ Ojai, California · 16 – 18 April 1982 · 4 episodes · 3 h 50 min ^oj82cnm1-4
 >
 > Is there a learning about oneself which is not constant accumulation about myself?
 
-- [ ] 🎬 **OJ82CNM3** [The need for security](https://youtu.be/VJs3Qr7CQsU) · [📄 transcript](https://kfoundation.org/transcript/scientists-discussion-3-ojai-california-17-april-1982/) · `CC YouTube`
+- [ ] **OJ82CNM3** [The need for security](https://youtu.be/VJs3Qr7CQsU) · `video` · [t](https://kfoundation.org/transcript/scientists-discussion-3-ojai-california-17-april-1982/)
 > [!quote]- 17 April 1982
 > Why do we want security?
 >
@@ -1391,7 +1391,7 @@ Ojai, California · 16 – 18 April 1982 · 4 episodes · 3 h 50 min ^oj82cnm1-4
 >
 > You must be free to examine. Free from your prejudice, from your previous experience, otherwise you can’t examine. You can’t investigate. Investigare means explore, push it, push it, further and further. Are you willing to do that, so that actually the self is not?
 
-- [ ] 🎬 **OJ82CNM4** [What is a healthy mind?](https://youtu.be/OYp707Fofb8) · [📄 transcript](https://kfoundation.org/transcript/scientists-discussion-4-ojai-california-18-april-1982/) · `CC YouTube`
+- [ ] **OJ82CNM4** [What is a healthy mind?](https://youtu.be/OYp707Fofb8) · `video` · [t](https://kfoundation.org/transcript/scientists-discussion-4-ojai-california-18-april-1982/)
 > [!quote]- 18 April 1982
 > What is analysis and what is observation?
 >
@@ -1414,7 +1414,7 @@ Ojai, California · 16 – 18 April 1982 · 4 episodes · 3 h 50 min ^oj82cnm1-4
 ### NY84DSG · What blocks us, and what is the ultimate fear?
 New York · 16 April 1984 · 1 episode · 1 h 58 min ^ny84dsg
 
-- [ ] 🎧 **NY84DSG** [What blocks us, and what is the ultimate fear?](https://youtu.be/DE2BseEhrog) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-new-york-city-16-april-1984/) · `CC whisper`
+- [ ] **NY84DSG** [What blocks us, and what is the ultimate fear?](https://youtu.be/DE2BseEhrog) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-new-york-city-16-april-1984/)
 > [!quote]- 16 April 1984
 > Having listened to K and read about Buddhism, I have reached a point where I am blocked.
 >
@@ -1429,7 +1429,7 @@ New York · 16 April 1984 · 1 episode · 1 h 58 min ^ny84dsg
 ### BR85DSG1-2 · Two Discussions with Mary Zimbalist and Scott Forbes
 Brockwood Park · 14 – 19 October 1985 · 2 episodes · 2 h 10 min ^br85dsg1-2
 
-- [ ] 🎬 **BR85DSG1.1** [Why don’t you listen?](https://youtu.be/IRDcsAbKqc8) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-1-brockwood-park-14-october-1985/) · `CC YouTube`
+- [ ] **BR85DSG1.1** [Why don’t you listen?](https://youtu.be/IRDcsAbKqc8) · `video` · [t](https://kfoundation.org/transcript/small-group-discussion-1-brockwood-park-14-october-1985/)
 > [!quote]- 14 October 1985
 > Why don’t you fundamentally change?
 >
@@ -1449,7 +1449,7 @@ Brockwood Park · 14 – 19 October 1985 · 2 episodes · 2 h 10 min ^br85dsg1-2
 >
 > Note: an unknown amount of footage is missing in the original recording, starting at 21m 21s.
 
-- [ ] 🎬 **BR85DSG1.2** [Will Brockwood be a place where people come to listen to something very deep?](https://youtu.be/b1OCTnNeX-k) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-2-brockwood-park-19-october-1985/) · `CC YouTube`
+- [ ] **BR85DSG1.2** [Will Brockwood be a place where people come to listen to something very deep?](https://youtu.be/b1OCTnNeX-k) · `video` · [t](https://kfoundation.org/transcript/small-group-discussion-2-brockwood-park-19-october-1985/)
 > [!quote]- 19 October 1985
 > Together we are trying to find a different way of living, a different kind of brain.
 >
@@ -1474,7 +1474,7 @@ Brockwood Park · 14 – 19 October 1985 · 2 episodes · 2 h 10 min ^br85dsg1-2
 ### ND69DSG · Inquiring into the unconscious
 New Delhi · 20 November 1969 · 1 episode · 1 h 35 min ^nd69dsg
 
-- [ ] 🎧 **ND69DSG** [Inquiring into the unconscious](https://youtu.be/bOB_T2vT_Ec) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-new-delhi-20-november-1969/) · `CC whisper`
+- [ ] **ND69DSG** [Inquiring into the unconscious](https://youtu.be/bOB_T2vT_Ec) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-new-delhi-20-november-1969/)
 > [!quote]- 20 November 1969
 > How do you penetrate or inquire into the unconscious?
 >
@@ -1497,7 +1497,7 @@ New Delhi · 20 November 1969 · 1 episode · 1 h 35 min ^nd69dsg
 ### BA71DSG · Can the past be wiped away through effort?
 Bangalore · 1 February 1971 · 1 episode · 1 h 12 min ^ba71dsg
 
-- [ ] 🎧 **BA71DSG** [Can the past be wiped away through effort?](https://youtu.be/wCaEAFVqpAM) · `CC YouTube`
+- [ ] **BA71DSG** [Can the past be wiped away through effort?](https://youtu.be/wCaEAFVqpAM) · `audio`
 > [!quote]- 1 February 1971
 > If there were no books or tradition, how would one begin inquiry?
 >
@@ -1512,7 +1512,7 @@ Bangalore · 1 February 1971 · 1 episode · 1 h 12 min ^ba71dsg
 ### MA72DSG1-2 · Two Discussions in Madras
 Madras (Chennai) · 8 – 15 December 1972 · 2 episodes · 2 h 09 min ^ma72dsg1-2
 
-- [ ] 🎧 **MA72DSG1** [There is no individuality in the stream of consciousness](https://youtu.be/Egg4MWTQC0M) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-1-madras-8-december-1972/) · `CC whisper`
+- [ ] **MA72DSG1** [There is no individuality in the stream of consciousness](https://youtu.be/Egg4MWTQC0M) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-1-madras-8-december-1972/)
 > [!quote]- 8 December 1972
 > Is there a permanent entity, a ‘me’ that continues after death?
 >
@@ -1526,7 +1526,7 @@ Madras (Chennai) · 8 – 15 December 1972 · 2 episodes · 2 h 09 min ^ma72dsg1
 >
 > My brother is dead. How do I respond to that incident?
 
-- [ ] 🎧 **MA72DSG2** [Is there a division between the mind and heart?](https://youtu.be/aTY_GdMez-4) · `CC whisper`
+- [ ] **MA72DSG2** [Is there a division between the mind and heart?](https://youtu.be/aTY_GdMez-4) · `audio`
 > [!quote]- 15 December 1972
 > Q: What is the relationship between the mind and the heart?
 >
@@ -1549,7 +1549,7 @@ Madras (Chennai) · 8 – 15 December 1972 · 2 episodes · 2 h 09 min ^ma72dsg1
 ### RV72DSG · Dreams, order and space
 Rishi Valley · 30 December 1972 · 1 episode · 44 min ^rv72dsg
 
-- [ ] 🎧 **RV72DSG** [Dreams, order and space](https://youtu.be/h6t8xHQABp0) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-rishi-valley-30-december-1972/) · `CC whisper`
+- [ ] **RV72DSG** [Dreams, order and space](https://youtu.be/h6t8xHQABp0) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-rishi-valley-30-december-1972/)
 > [!quote]- 30 December 1972
 > What are dreams?
 >
@@ -1570,7 +1570,7 @@ Rishi Valley · 30 December 1972 · 1 episode · 44 min ^rv72dsg
 ### BA73DSG1-2 · If I have a belief, I cannot inquire
 Bangalore · 11 – 12 January 1973 · 2 episodes · 2 h 57 min ^ba73dsg1-2
 
-- [ ] 🎧 **BA73DSG1** [What is the function of thought in life?](https://youtu.be/IHB90MX_fhQ) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-1-bangalore-11-january-1973/) · `CC whisper`
+- [ ] **BA73DSG1** [What is the function of thought in life?](https://youtu.be/IHB90MX_fhQ) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-1-bangalore-11-january-1973/)
 > [!quote]- 11 January 1973
 > Why does thought interfere with the quality of attention?
 >
@@ -1590,7 +1590,7 @@ Bangalore · 11 – 12 January 1973 · 2 episodes · 2 h 57 min ^ba73dsg1-2
 >
 > One must be free of time. Time is thought.
 
-- [ ] 🎧 **BA73DSG2** [Where there is division, there must be conflict](https://youtu.be/1HpHTFQLYvU) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-2-bangalore-12-january-1973/) · `CC whisper`
+- [ ] **BA73DSG2** [Where there is division, there must be conflict](https://youtu.be/1HpHTFQLYvU) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-2-bangalore-12-january-1973/)
 > [!quote]- 12 January 1973
 > How am I to understand and see the significance of the past?
 >
@@ -1609,7 +1609,7 @@ Bangalore · 11 – 12 January 1973 · 2 episodes · 2 h 57 min ^ba73dsg1-2
 ### MA73DSG1-2 · Freedom has nothing to do with the brain
 Madras (Chennai) · 21 – 24 December 1973 · 2 episodes · 2 h 57 min ^ma73dsg1-2
 
-- [ ] 🎧 **MA73DSG1** [In awareness there is no direction](https://youtu.be/xsDcqY3z5Tw) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-1-madras-21-december-1973/) · `CC whisper`
+- [ ] **MA73DSG1** [In awareness there is no direction](https://youtu.be/xsDcqY3z5Tw) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-1-madras-21-december-1973/)
 > [!quote]- 21 December 1973
 > Can violence flower without the observer?
 >
@@ -1631,7 +1631,7 @@ Madras (Chennai) · 21 – 24 December 1973 · 2 episodes · 2 h 57 min ^ma73dsg
 >
 > Listening is the absolute action.
 
-- [ ] 🎧 **MA73DSG2** [The difference between the brain and the mind](https://youtu.be/P76bwFTXwEE) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-2-madras-24-december-1973/) · `CC whisper`
+- [ ] **MA73DSG2** [The difference between the brain and the mind](https://youtu.be/P76bwFTXwEE) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-2-madras-24-december-1973/)
 > [!quote]- 24 December 1973
 > There is an awareness of consciousness when there is pain, pleasure, fear and hurt.
 >
@@ -1652,7 +1652,7 @@ Madras (Chennai) · 21 – 24 December 1973 · 2 episodes · 2 h 57 min ^ma73dsg
 ### BA75DSG · Education and the transformation of consciousness
 Bangalore · 10 January 1975 · 1 episode · 1 h 26 min ^ba75dsg
 
-- [ ] 🎧 **BA75DSG** [Education and the transformation of consciousness](https://youtu.be/id12GjD09oI) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-bangalore-10-january-1975/) · `CC whisper`
+- [ ] **BA75DSG** [Education and the transformation of consciousness](https://youtu.be/id12GjD09oI) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-bangalore-10-january-1975/)
 > [!quote]- 10 January 1975
 > What is the function of the so-called enlightened gurus and teachers?
 >
@@ -1669,7 +1669,7 @@ Bangalore · 10 January 1975 · 1 episode · 1 h 26 min ^ba75dsg
 ### BO77DSG1.1-1.5 · Holistic living without dissipation of energy
 Bombay (Mumbai) · 7 – 19 January 1977 · 5 episodes · 7 h 10 min ^bo77dsg1-1-1-5
 
-- [ ] 🎧 **BO77DSG1.1** [What is the root cause of fragmentation?](https://youtu.be/K6Bcz7GnCXU) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-1-bombay-7-january-1977/) · `CC whisper`
+- [ ] **BO77DSG1.1** [What is the root cause of fragmentation?](https://youtu.be/K6Bcz7GnCXU) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-1-bombay-7-january-1977/)
 > [!quote]- 7 January 1977
 > What brings about fragmentation?
 >
@@ -1685,7 +1685,7 @@ Bombay (Mumbai) · 7 – 19 January 1977 · 5 episodes · 7 h 10 min ^bo77dsg1-1
 >
 > Does the thinker bring about fragmentation, or is the act of thinking fragmentation?
 
-- [ ] 🎧 **BO77DSG1.2** [The self and the vast stream of sorrow](https://youtu.be/NssPPpUt4Cg) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-2-bombay-10-january-1977/) · `CC whisper`
+- [ ] **BO77DSG1.2** [The self and the vast stream of sorrow](https://youtu.be/NssPPpUt4Cg) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-2-bombay-10-january-1977/)
 > [!quote]- 10 January 1977
 > What is the momentum behind desire?
 >
@@ -1703,7 +1703,7 @@ Bombay (Mumbai) · 7 – 19 January 1977 · 5 episodes · 7 h 10 min ^bo77dsg1-1
 >
 > Is there a way of living that is non-fragmentary, holistic?’
 
-- [ ] 🎧 **BO77DSG1.3** [Self-knowing and Krishnamurti’s teachings](https://youtu.be/Ce7dWkOx0fw) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-3-bombay-14-january-1977/) · `CC whisper`
+- [ ] **BO77DSG1.3** [Self-knowing and Krishnamurti’s teachings](https://youtu.be/Ce7dWkOx0fw) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-3-bombay-14-january-1977/)
 > [!quote]- 14 January 1977
 > Q: What is the relationship between the word, the actuality and what K is talking about?
 >
@@ -1721,7 +1721,7 @@ Bombay (Mumbai) · 7 – 19 January 1977 · 5 episodes · 7 h 10 min ^bo77dsg1-1
 >
 > Self-knowledge is not knowing oneself, but watching every movement of thought.
 
-- [ ] 🎧 **BO77DSG1.4** [The holistic life and society](https://youtu.be/SlQYDYOqy6M) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-4-bombay-18-january-1977/) · `CC whisper`
+- [ ] **BO77DSG1.4** [The holistic life and society](https://youtu.be/SlQYDYOqy6M) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-4-bombay-18-january-1977/)
 > [!quote]- 18 January 1977
 > I am trying to live a holistic life. What is my relationship to society and people around me?
 >
@@ -1737,7 +1737,7 @@ Bombay (Mumbai) · 7 – 19 January 1977 · 5 episodes · 7 h 10 min ^bo77dsg1-1
 >
 > Will time help us psychologically to evolve?
 
-- [ ] 🎧 **BO77DSG1.5** [Self-centred activity and kundalini](https://youtu.be/YrhrtZ7BNQs) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-5-bombay-19-january-1977/) · `CC whisper`
+- [ ] **BO77DSG1.5** [Self-centred activity and kundalini](https://youtu.be/YrhrtZ7BNQs) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-5-bombay-19-january-1977/)
 > [!quote]- 19 January 1977
 > What is self-centred activity?
 >
@@ -1754,7 +1754,7 @@ Bombay (Mumbai) · 7 – 19 January 1977 · 5 episodes · 7 h 10 min ^bo77dsg1-1
 ### RV78DSG · The mind of Krishnamurti
 Rishi Valley · 11 December 1978 · 1 episode · 1 h 18 min ^rv78dsg
 
-- [ ] 🎧 **RV78DSG** [The mind of Krishnamurti](https://youtu.be/dO8T4yUa_VQ) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-rishi-valley-11-december-1978/) · `CC YouTube`
+- [ ] **RV78DSG** [The mind of Krishnamurti](https://youtu.be/dO8T4yUa_VQ) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-rishi-valley-11-december-1978/)
 > [!quote]- 11 December 1978
 > Q: How do you receive a question which is put to you? Could we go into the state of mind which receives?
 >
@@ -1773,7 +1773,7 @@ Rishi Valley · 11 December 1978 · 1 episode · 1 h 18 min ^rv78dsg
 ### MA79DSG1.1-1.3 · What is a religious life?
 Madras (Chennai) · 2 – 4 January 1979 · 3 episodes · 4 h 02 min ^ma79dsg1-1-1-3
 
-- [ ] 🎬 **MA79DSG1.1** [What is the nature of the religious life?](https://youtu.be/8r3Qqbc44NU) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-1-madras-2-january-1979/) · `CC YouTube`
+- [ ] **MA79DSG1.1** [What is the nature of the religious life?](https://youtu.be/8r3Qqbc44NU) · `video` · [t](https://kfoundation.org/transcript/small-group-discussion-1-madras-2-january-1979/)
 > [!quote]- 2 January 1979
 > Does knowledge interfere with a religious life?
 >
@@ -1789,7 +1789,7 @@ Madras (Chennai) · 2 – 4 January 1979 · 3 episodes · 4 h 02 min ^ma79dsg1-1
 >
 > A religious life is a life which is holistic, with total insight into the whole structure and nature of consciousness and the ending of that.
 
-- [ ] 🎬 **MA79DSG1.2** [What is a religious mind?](https://youtu.be/J-7jw9vtWdc) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-2-madras-3-january-1979/) · `CC YouTube`
+- [ ] **MA79DSG1.2** [What is a religious mind?](https://youtu.be/J-7jw9vtWdc) · `video` · [t](https://kfoundation.org/transcript/small-group-discussion-2-madras-3-january-1979/)
 > [!quote]- 3 January 1979
 > Thought in itself being a fragment, whatever it does will bring about fragmentation. A religious mind is not fragmentary.
 >
@@ -1805,7 +1805,7 @@ Madras (Chennai) · 2 – 4 January 1979 · 3 episodes · 4 h 02 min ^ma79dsg1-1
 >
 > What is the root of fragmentation?
 
-- [ ] 🎬 **MA79DSG1.3** [What is a holistic perception?](https://youtu.be/NvZ7Dg8woR8) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-3-madras-4-january-1979/) · `CC YouTube`
+- [ ] **MA79DSG1.3** [What is a holistic perception?](https://youtu.be/NvZ7Dg8woR8) · `video` · [t](https://kfoundation.org/transcript/small-group-discussion-3-madras-4-january-1979/)
 > [!quote]- 4 January 1979
 > Is it possible to find a religious way in a modern world with all the technological advancement and crumbling relationship?
 >
@@ -1826,7 +1826,7 @@ Madras (Chennai) · 2 – 4 January 1979 · 3 episodes · 4 h 02 min ^ma79dsg1-1
 ### ND81DTV · About God
 New Delhi · 1 December 1981 · 1 episode · 46 min ^nd81dtv
 
-- [ ] 🎬 **ND81DTV** [About God](https://youtu.be/YfwhVh3G-vc) · `CC YouTube`
+- [ ] **ND81DTV** [About God](https://youtu.be/YfwhVh3G-vc) · `video`
 > [!quote]- 1 December 1981
 > Q: You say that gods are man-made and that the gods that we have made did not make us. Does that mean that in your teaching God does not exist? And yet you are not a materialist. How do you explain this paradox?
 >
@@ -1843,7 +1843,7 @@ New Delhi · 1 December 1981 · 1 episode · 46 min ^nd81dtv
 ### MA82DSG · Is it possible for the brain to act totally?
 Madras (Chennai) · 1 January 1982 · 1 episode · 1 h 23 min ^ma82dsg
 
-- [ ] 🎬 **MA82DSG** [Is it possible for the brain to act totally?](https://youtu.be/Jj1b2Spzr94) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-madras-1-january-1982/) · `CC YouTube`
+- [ ] **MA82DSG** [Is it possible for the brain to act totally?](https://youtu.be/Jj1b2Spzr94) · `video` · [t](https://kfoundation.org/transcript/small-group-discussion-madras-1-january-1982/)
 > [!quote]- 1 January 1982
 > The movement of the brain.
 >
@@ -1868,7 +1868,7 @@ Madras (Chennai) · 1 January 1982 · 1 episode · 1 h 23 min ^ma82dsg
 ### RV82CPA · Reading the book of mankind
 Rishi Valley · 18 December 1982 · 1 episode · 1 h 03 min ^rv82cpa
 
-- [ ] 🎬 **RV82CPA** [Reading the book of mankind](https://youtu.be/SqPzNRShhAE) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-rishi-valley-18-december-1982/) · `CC YouTube`
+- [ ] **RV82CPA** [Reading the book of mankind](https://youtu.be/SqPzNRShhAE) · `video` · [t](https://kfoundation.org/transcript/small-group-discussion-rishi-valley-18-december-1982/)
 > [!quote]- 18 December 1982
 > As a human being, do you admit or see the truth that you are the result of the history of the world and that you hold the whole human heritage and the vast, complex book of the story of man?
 >
@@ -1891,7 +1891,7 @@ Rishi Valley · 18 December 1982 · 1 episode · 1 h 03 min ^rv82cpa
 ### MA84DSG1.1-1.2 · Living and dying at the same time
 Madras (Chennai) · 2 – 4 January 1984 · 2 episodes · 3 h 24 min ^ma84dsg1-1-1-2
 
-- [ ] 🎬 **MA84DSG1.1** [Living is a constant movement](https://youtu.be/juWdObfkAqc) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-1-madras-2-january-1984/) · `CC YouTube`
+- [ ] **MA84DSG1.1** [Living is a constant movement](https://youtu.be/juWdObfkAqc) · `video` · [t](https://kfoundation.org/transcript/small-group-discussion-1-madras-2-january-1984/)
 > [!quote]- 2 January 1984
 > Would you agree that matter is solidified energy?
 >
@@ -1913,7 +1913,7 @@ Madras (Chennai) · 2 – 4 January 1984 · 2 episodes · 3 h 24 min ^ma84dsg1-1
 >
 > Note: One participant speaks in Hindi and is translated.
 
-- [ ] 🎬 **MA84DSG1.2** [Understanding death](https://youtu.be/3MqLSU_gI9I) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-2-madras-4-january-1984/) · `CC YouTube`
+- [ ] **MA84DSG1.2** [Understanding death](https://youtu.be/3MqLSU_gI9I) · `video` · [t](https://kfoundation.org/transcript/small-group-discussion-2-madras-4-january-1984/)
 > [!quote]- 4 January 1984
 > Is there a movement totally different from the movement of time and thought?
 >
@@ -1936,7 +1936,7 @@ Madras (Chennai) · 2 – 4 January 1984 · 2 episodes · 3 h 24 min ^ma84dsg1-1
 ### MA84DSG1.0 · Ideas have divided people
 Madras (Chennai) · 11 January 1984 · 1 episode · 1 h 32 min ^ma84dsg1-0
 
-- [ ] 🎬 **MA84DSG1.0** [Ideas have divided people](https://youtu.be/ZEoro_ArgPg) · `CC YouTube`
+- [ ] **MA84DSG1.0** [Ideas have divided people](https://youtu.be/ZEoro_ArgPg) · `video`
 > [!quote]- 11 January 1984
 > What do we mean by social change?
 >
@@ -1963,7 +1963,7 @@ Madras (Chennai) · 11 January 1984 · 1 episode · 1 h 32 min ^ma84dsg1-0
 ### MA84DSG3.0 · Knowledge is the enemy of love
 Madras (Chennai) · 19 January 1984 · 1 episode · 1 h 35 min ^ma84dsg3-0
 
-- [ ] 🎧 **MA84DSG3.0** [Knowledge is the enemy of love](https://youtu.be/06Fg2uge-xQ) · `CC whisper`
+- [ ] **MA84DSG3.0** [Knowledge is the enemy of love](https://youtu.be/06Fg2uge-xQ) · `audio`
 > [!quote]- 19 January 1984
 > Why has knowledge become so important?
 >
@@ -1986,7 +1986,7 @@ Madras (Chennai) · 19 January 1984 · 1 episode · 1 h 35 min ^ma84dsg3-0
 ### RV84DSG1.1-1.2 · What will change man?
 Rishi Valley · 16 – 19 December 1984 · 2 episodes · 1 h 36 min ^rv84dsg1-1-1-2
 
-- [ ] 🎧 **RV84DSG1.1** [Have you ever looked with all your senses?](https://youtu.be/zTSDkkwuPV0) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-1-rishi-valley-16-december-1984/) · `CC YouTube`
+- [ ] **RV84DSG1.1** [Have you ever looked with all your senses?](https://youtu.be/zTSDkkwuPV0) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-1-rishi-valley-16-december-1984/)
 > [!quote]- 16 December 1984
 > Q: How is a new mind and a new culture to come about?
 >
@@ -1996,7 +1996,7 @@ Rishi Valley · 16 – 19 December 1984 · 2 episodes · 1 h 36 min ^rv84dsg1-1-
 >
 > Is it possible to be fully aware of the particular limited senses and become attentive to the unfolding of all the senses, without suppressing any sense?
 
-- [ ] 🎬 **RV84DSG1.2** [Why have I not radically changed?](https://youtu.be/u64zCv4yXic) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-2-rishi-valley-19-december-1984/) · `CC YouTube`
+- [ ] **RV84DSG1.2** [Why have I not radically changed?](https://youtu.be/u64zCv4yXic) · `video` · [t](https://kfoundation.org/transcript/small-group-discussion-2-rishi-valley-19-december-1984/)
 > [!quote]- 19 December 1984
 > Q: We started discussing the ground of the mind from which a new mind can flower. You also spoke about the senses operating at their highest, simultaneously. As a newcomer, where do I begin?
 >

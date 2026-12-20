@@ -20,7 +20,7 @@ Plain CSV and JSON, readable without any software.
 | `event_codes.csv` | The code of every KFT transcript and whether it is KFT's or provisional |
 | `crosswalk.csv` | Recording code <-> KFT transcript, with how sure the match is (`exact`, `probable`, `date differs`) |
 | `kft_transcripts.json` | The titles and links of KFT's transcripts, from kfoundation.org |
-| `kft_directory_codes.csv` | Every code in KFT's full-length directories 2021–2026 and the editions it appears in |
+| `kft_directory_codes.csv` | Every code in KFT's full-length directories 2021–2027 and the editions it appears in |
 | `code_aliases.csv` | Every other spelling of a code met in any source, with the code it stands for |
 | `provisional_codes.csv` | Recordings published since the 2026 directory, with their provisional codes |
 | `kft_unreleased_extracts.csv` | Extracts KFT marks as "from a full recording not yet on YouTube" |

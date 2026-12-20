@@ -2,21 +2,22 @@
 
 [[Home]] › **Recordings outside the YouTube directory**
 
-> **50** recordings in **16** series · 🎧 50 audio · **0** done · ▱▱▱▱▱▱▱▱▱▱ 0%
+> **54** recordings in **20** series · 54 audio · **0** done · ▱▱▱▱▱▱▱▱▱▱ 0%
 
-Full-length recordings that are not in the 2026 full-length YouTube directory. Section 11A: recordings on J. Krishnamurti - Official Channel, most of them weekly audio releases published after the directory was compiled (December 2025); new ones are added every Wednesday. Section 11B: recordings published only in the official podcasts. `CC whisper` marks the ones with locally made subtitles; the rest have no published captions yet. The dates come from KFT's transcripts on kfoundation.org. Codes in this collection are provisional: built the KFT way until a KFT directory lists them (see `catalog/provisional_codes.csv`).
+Full-length recordings that are not in the 2026 full-length YouTube directory. Section 11A: recordings on J. Krishnamurti - Official Channel, most of them weekly audio releases published after the directory was compiled (December 2025); new ones are added every Wednesday. Section 11B: recordings published only in the official podcasts. Section 11D: recordings published only on jkrishnamurti.org, the foundations' website. They have no published captions yet. The dates come from KFT's transcripts on kfoundation.org. Codes in this collection are provisional: built the KFT way until a KFT directory lists them (see `catalog/provisional_codes.csv`).
 
 | Section | Series | Recordings | Done |
 | --- | --: | --: | :-: |
-| [[#11A Channel recordings\|11A Channel recordings]] | 13 | 44 |  |
-| [[#11B Podcast recordings\|11B Podcast recordings]] | 3 | 6 |  |
+| [[#11A Channel recordings\|11A Channel recordings]] | 14 | 45 |  |
+| [[#11B Podcast recordings\|11B Podcast recordings]] | 5 | 8 |  |
+| [[#11D Website recordings\|11D Website recordings]] | 1 | 1 |  |
 
 ## 11A Channel recordings
 
 ### LO62D1-2
 London · 10 – 17 June 1962 · 2 episodes · 1 h 21 min ^lo62d1-2
 
-- [ ] 🎧 **LO62D1** [On conflict, permanency and being nothing](https://youtu.be/p88vh_WVXLs) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-london-10-june-1962/) · `CC whisper`
+- [ ] **LO62D1** [On conflict, permanency and being nothing](https://youtu.be/p88vh_WVXLs) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-1-london-10-june-1962/)
 > [!quote]- 10 June 1962
 > Q: Is seeing a gradual process, an analytical examination, or an immediate perception?
 >
@@ -38,7 +39,7 @@ London · 10 – 17 June 1962 · 2 episodes · 1 h 21 min ^lo62d1-2
 >
 > Q: I find it impossible to be aware all the time.
 
-- [ ] 🎧 **LO62D2** [Awareness is a state of choiceless attention](https://youtu.be/jmd2-GbKcG4) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-london-17-june-1962/) · `CC whisper`
+- [ ] **LO62D2** [Awareness is a state of choiceless attention](https://youtu.be/jmd2-GbKcG4) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-2-london-17-june-1962/)
 > [!quote]- 17 June 1962
 > How can a confused mind seek clarity?
 >
@@ -55,7 +56,7 @@ London · 10 – 17 June 1962 · 2 episodes · 1 h 21 min ^lo62d1-2
 ### LO62DSG1-9
 London · 20 May – 18 June 1962 · 9 episodes · 13 h 43 min ^lo62dsg1-9
 
-- [ ] 🎧 **LO62DSG1** [How am I to be free from...](https://youtu.be/ubIHvg_Licc) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-1-london-20-may-1962/) · `CC whisper`
+- [ ] **LO62DSG1** [How am I to be free from...](https://youtu.be/ubIHvg_Licc) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-1-london-20-may-1962/)
 > [!quote]- 20 May 1962
 > What am I to do with an utterly superficial mind?
 >
@@ -73,7 +74,7 @@ London · 20 May – 18 June 1962 · 9 episodes · 13 h 43 min ^lo62dsg1-9
 >
 > Why do we make a problem of anything?
 
-- [ ] 🎧 **LO62DSG2** [Denying the psychological...](https://youtu.be/lMkV5GY_k-I) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-2-london-22-may-1962/) · `CC whisper`
+- [ ] **LO62DSG2** [Denying the psychological...](https://youtu.be/lMkV5GY_k-I) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-2-london-22-may-1962/)
 > [!quote]- 22 May 1962
 > Total freedom from all conditioning.
 >
@@ -87,7 +88,7 @@ London · 20 May – 18 June 1962 · 9 episodes · 13 h 43 min ^lo62dsg1-9
 >
 > To listen implies that you and I meet intellectually, verbally, emotionally, at the same level, at the same time.
 
-- [ ] 🎧 **LO62DSG3** [The poisonous nature of ambition](https://youtu.be/q6UC0FlWdZk) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-3-london-24-may-1962/) · `CC whisper`
+- [ ] **LO62DSG3** [The poisonous nature of ambition](https://youtu.be/q6UC0FlWdZk) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-3-london-24-may-1962/)
 > [!quote]- 24 May 1962
 > Without humility, one cannot see the significance of the psychological structure of society.
 >
@@ -105,7 +106,7 @@ London · 20 May – 18 June 1962 · 9 episodes · 13 h 43 min ^lo62dsg1-9
 >
 > What will make you see the immediate danger of something?
 
-- [ ] 🎧 **LO62DSG4** [A mature mind has no problems](https://youtu.be/aOY_zpH9TMQ) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-4-london-27-may-1962/) · `CC whisper`
+- [ ] **LO62DSG4** [A mature mind has no problems](https://youtu.be/aOY_zpH9TMQ) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-4-london-27-may-1962/)
 > [!quote]- 27 May 1962
 > Can we jump to a timeless maturity immediately?
 >
@@ -123,7 +124,7 @@ London · 20 May – 18 June 1962 · 9 episodes · 13 h 43 min ^lo62dsg1-9
 >
 > A problem is a poison.
 
-- [ ] 🎧 **LO62DSG5** [Awareness, attention and...](https://youtu.be/m1qFxsepIbQ) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-5-london-29-may-1962/) · `CC whisper`
+- [ ] **LO62DSG5** [Awareness, attention and...](https://youtu.be/m1qFxsepIbQ) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-5-london-29-may-1962/)
 > [!quote]- 29 May 1962
 > How is one to be aware of the unconscious?
 >
@@ -141,7 +142,7 @@ London · 20 May – 18 June 1962 · 9 episodes · 13 h 43 min ^lo62dsg1-9
 >
 > The ending of the known is terribly important.
 
-- [ ] 🎧 **LO62DSG6** [Seeing fear, loneliness and...](https://youtu.be/BDZwrRI7nGA) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-6-london-31-may-1962/) · `CC whisper`
+- [ ] **LO62DSG6** [Seeing fear, loneliness and...](https://youtu.be/BDZwrRI7nGA) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-6-london-31-may-1962/)
 > [!quote]- 31 May 1962
 > Does thought create fear?
 >
@@ -161,7 +162,7 @@ London · 20 May – 18 June 1962 · 9 episodes · 13 h 43 min ^lo62dsg1-9
 >
 > Is beauty a response, a reaction of thought and feeling?
 
-- [ ] 🎧 **LO62DSG7** [Do I need challenges to keep...](https://youtu.be/c1zYomORf0k) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-7-london-3-june-1962/) · `CC whisper`
+- [ ] **LO62DSG7** [Do I need challenges to keep...](https://youtu.be/c1zYomORf0k) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-7-london-3-june-1962/)
 > [!quote]- 3 June 1962
 > Why do we divide the outer and inner?
 >
@@ -175,7 +176,7 @@ London · 20 May – 18 June 1962 · 9 episodes · 13 h 43 min ^lo62dsg1-9
 >
 > Is it possible to find oneself out of time? That state is creation.
 
-- [ ] 🎧 **LO62DSG8** [A way of living without effort](https://youtu.be/HZzm7cNMkfc) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-8-london-11-june-1962/) · `CC whisper`
+- [ ] **LO62DSG8** [A way of living without effort](https://youtu.be/HZzm7cNMkfc) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-8-london-11-june-1962/)
 > [!quote]- 11 June 1962
 > At what level and depth do we compromise?
 >
@@ -191,7 +192,7 @@ London · 20 May – 18 June 1962 · 9 episodes · 13 h 43 min ^lo62dsg1-9
 >
 > Accepting effort as necessary is a tremendous unconscious conditioning.
 
-- [ ] 🎧 **LO62DSG9** [What is necessary for a...](https://youtu.be/4dNj3JH-p2A) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-9-london-18-june-1962/) · `CC whisper`
+- [ ] **LO62DSG9** [What is necessary for a...](https://youtu.be/4dNj3JH-p2A) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-9-london-18-june-1962/)
 > [!quote]- 18 June 1962
 > What gives us the energy, impetus, vitality to do something totally? Is it interest?
 >
@@ -208,7 +209,7 @@ London · 20 May – 18 June 1962 · 9 episodes · 13 h 43 min ^lo62dsg1-9
 ### LO62T1-5
 London · 5 – 19 June 1962 · 5 episodes · 6 h 7 min ^lo62t1-5
 
-- [ ] 🎧 **LO62T1** [Psychological freedom from the structure...](https://youtu.be/Sv4W7lAoCYk) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-london-5-june-1962/) · `CC whisper`
+- [ ] **LO62T1** [Psychological freedom from the structure...](https://youtu.be/Sv4W7lAoCYk) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-london-5-june-1962/)
 > [!quote]- 5 June 1962
 > Radical revolution, conscious and unconscious, without effort.
 >
@@ -224,7 +225,7 @@ London · 5 – 19 June 1962 · 5 episodes · 6 h 7 min ^lo62t1-5
 >
 > Approaching the unconscious with empty hands.
 
-- [ ] 🎧 **LO62T2** [On fear, sorrow and innocency](https://youtu.be/nwcWmjwjB64) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-london-7-june-1962/) · `CC whisper`
+- [ ] **LO62T2** [On fear, sorrow and innocency](https://youtu.be/nwcWmjwjB64) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-london-7-june-1962/)
 > [!quote]- 7 June 1962
 > Innocency is essential. Dying to everything known, the mind is young, fresh and innocent.
 >
@@ -242,7 +243,7 @@ London · 5 – 19 June 1962 · 5 episodes · 6 h 7 min ^lo62t1-5
 >
 > Q: If there is complete attention, in which there is no word, what happens to poetry and art?
 
-- [ ] 🎧 **LO62T3** [In the understanding of death is the...](https://youtu.be/rqD8vi_WC-8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-london-12-june-1962/) · `CC whisper`
+- [ ] **LO62T3** [In the understanding of death is the...](https://youtu.be/rqD8vi_WC-8) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-london-12-june-1962/)
 > [!quote]- 12 June 1962
 > One must approach death negatively as we don’t know what it is.
 >
@@ -262,7 +263,7 @@ London · 5 – 19 June 1962 · 5 episodes · 6 h 7 min ^lo62t1-5
 >
 > Q: Would it be better to use the word ‘psychological tranquillity’ instead of ‘death’?
 
-- [ ] 🎧 **LO62T4** [The foundations of meditation](https://youtu.be/UkWOAsrm7fk) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-london-14-june-1962/) · `CC whisper`
+- [ ] **LO62T4** [The foundations of meditation](https://youtu.be/UkWOAsrm7fk) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-london-14-june-1962/)
 > [!quote]- 14 June 1962
 > In meditation it is absolutely necessary to know oneself.
 >
@@ -284,7 +285,7 @@ London · 5 – 19 June 1962 · 5 episodes · 6 h 7 min ^lo62t1-5
 >
 > Q: The purpose of life is to do the will of God.
 
-- [ ] 🎧 **LO62T5** [Revolution in the psyche](https://youtu.be/sGV_StV1ISg) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-london-19-june-1962/)
+- [ ] **LO62T5** [Revolution in the psyche](https://youtu.be/sGV_StV1ISg) · `audio` · [t](https://kfoundation.org/transcript/public-talk-5-london-19-june-1962/)
 > [!quote]- 19 June 1962
 > Is it possible to bring about a revolution in the psyche without effort?
 >
@@ -311,7 +312,7 @@ London · 5 – 19 June 1962 · 5 episodes · 6 h 7 min ^lo62t1-5
 ### MA6970TS · Can the brain bring about a change in itself?
 Madras (Chennai), India · 9 January 1970 · 1 episode · 1 h 45 min ^ma6970ts
 
-- [ ] 🎧 **MA6970TS** [Can the brain bring about a change in itself?](https://youtu.be/bUpHpdTNd9A) · [📄 transcript](https://kfoundation.org/transcript/students-talk-madras-9-january-1970/)
+- [ ] **MA6970TS** [Can the brain bring about a change in itself?](https://youtu.be/bUpHpdTNd9A) · `audio` · [t](https://kfoundation.org/transcript/students-talk-madras-9-january-1970/)
 > [!quote]- 9 January 1970
 > Can there be a radical mutation in the whole structure of our life?
 >
@@ -336,7 +337,7 @@ Madras (Chennai), India · 9 January 1970 · 1 episode · 1 h 45 min ^ma6970ts
 ### MA76DSG1-4
 Madras (Chennai), India · 5 – 20 December 1976 · 4 episodes · 5 h 35 min ^ma76dsg1-4
 
-- [ ] 🎧 **MA76DSG1** [What is matter?](https://youtu.be/Hj8EkUnhVaI) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-1-madras-5-december-1976/)
+- [ ] **MA76DSG1** [What is matter?](https://youtu.be/Hj8EkUnhVaI) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-1-madras-5-december-1976/)
 > [!quote]- 5 December 1976
 > Is everything matter?
 >
@@ -358,7 +359,7 @@ Madras (Chennai), India · 5 – 20 December 1976 · 4 episodes · 5 h 35 min ^m
 >
 > Can you see the enormous danger of acting mechanically?
 
-- [ ] 🎧 **MA76DSG2** [Listening with the heart](https://youtu.be/aSMBS7y9N7c) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-2-madras-7-december-1976/)
+- [ ] **MA76DSG2** [Listening with the heart](https://youtu.be/aSMBS7y9N7c) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-2-madras-7-december-1976/)
 > [!quote]- 7 December 1976
 > What does it mean to listen with compassion?
 >
@@ -378,7 +379,7 @@ Madras (Chennai), India · 5 – 20 December 1976 · 4 episodes · 5 h 35 min ^m
 >
 > Is there a crisis in you?
 
-- [ ] 🎧 **MA76DSG3** [Ending the recording of hurt and fear](https://youtu.be/ZA96KwyFLgg) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-3-madras-13-december-1976/)
+- [ ] **MA76DSG3** [Ending the recording of hurt and fear](https://youtu.be/ZA96KwyFLgg) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-3-madras-13-december-1976/)
 > [!quote]- 13 December 1976
 > Q: What does it mean to hold a feeling without the word?
 >
@@ -392,7 +393,7 @@ Madras (Chennai), India · 5 – 20 December 1976 · 4 episodes · 5 h 35 min ^m
 >
 > Do you see the danger of the momentum of the past meeting the present?
 
-- [ ] 🎧 **MA76DSG4** [The nature of despair and sorrow](https://youtu.be/RnU3g7MnrgQ) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-4-madras-20-december-1976/)
+- [ ] **MA76DSG4** [The nature of despair and sorrow](https://youtu.be/RnU3g7MnrgQ) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-4-madras-20-december-1976/)
 > [!quote]- 20 December 1976
 > Do you know what despair is?
 >
@@ -411,7 +412,7 @@ Madras (Chennai), India · 5 – 20 December 1976 · 4 episodes · 5 h 35 min ^m
 ### MA85DSG1-2
 Madras (Chennai), India · 18 – 19 January 1985 · 2 episodes · 3 h 8 min ^ma85dsg1-2
 
-- [ ] 🎧 **MA85DSG1** [Seeking help, and freedom from problems](https://youtu.be/Bne3vHhm7KI) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-1-madras-18-january-1985/)
+- [ ] **MA85DSG1** [Seeking help, and freedom from problems](https://youtu.be/Bne3vHhm7KI) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-1-madras-18-january-1985/)
 > [!quote]- 18 January 1985
 > Why do we feel the need to seek psychological help from somebody?
 >
@@ -427,7 +428,7 @@ Madras (Chennai), India · 18 – 19 January 1985 · 2 episodes · 3 h 8 min ^ma
 >
 > What is confusion?
 
-- [ ] 🎧 **MA85DSG2** [Are we wasting our lives, and can the brain stop recording?](https://youtu.be/AB-ygM9j23Y) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-2-madras-19-january-1985/)
+- [ ] **MA85DSG2** [Are we wasting our lives, and can the brain stop recording?](https://youtu.be/AB-ygM9j23Y) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-2-madras-19-january-1985/)
 > [!quote]- 19 January 1985
 > Is your life being wasted?
 >
@@ -450,7 +451,7 @@ Madras (Chennai), India · 18 – 19 January 1985 · 2 episodes · 3 h 8 min ^ma
 ### NY74DSG · Change and transformation
 New York · 24 April 1974 · 1 episode · 1 h 35 min ^ny74dsg
 
-- [ ] 🎧 **NY74DSG** [Change and transformation](https://youtu.be/26P_H9j4MkA) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-new-york-city-24-april-1974/)
+- [ ] **NY74DSG** [Change and transformation](https://youtu.be/26P_H9j4MkA) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-new-york-city-24-april-1974/)
 > [!quote]- 24 April 1974
 > Q: What motivates you?
 >
@@ -473,7 +474,7 @@ New York · 24 April 1974 · 1 episode · 1 h 35 min ^ny74dsg
 ### OJ79S1-7
 Ojai, California · 24 – 30 March 1979 · 7 episodes · 10 h 51 min ^oj79s1-7
 
-- [ ] 🎧 **OJ79S1** [Why do human beings live in chaos?](https://youtu.be/si4rPGI6H8g) · [📄 transcript](https://kfoundation.org/transcript/seminar-1-ojai-california-24-march-1979/)
+- [ ] **OJ79S1** [Why do human beings live in chaos?](https://youtu.be/si4rPGI6H8g) · `audio` · [t](https://kfoundation.org/transcript/seminar-1-ojai-california-24-march-1979/)
 > [!quote]- 24 March 1979
 > What is the world demanding of each of us?
 >
@@ -491,7 +492,7 @@ Ojai, California · 24 – 30 March 1979 · 7 episodes · 10 h 51 min ^oj79s1-7
 >
 > Note: There are pauses in the original recording.
 
-- [ ] 🎧 **OJ79S2** [Living in chaos, how do we bring about goodness?](https://youtu.be/tbVp23k_hvo) · [📄 transcript](https://kfoundation.org/transcript/seminar-2-ojai-california-25-march-1979/)
+- [ ] **OJ79S2** [Living in chaos, how do we bring about goodness?](https://youtu.be/tbVp23k_hvo) · `audio` · [t](https://kfoundation.org/transcript/seminar-2-ojai-california-25-march-1979/)
 > [!quote]- 25 March 1979
 > How do you bring about a good person?
 >
@@ -511,7 +512,7 @@ Ojai, California · 24 – 30 March 1979 · 7 episodes · 10 h 51 min ^oj79s1-7
 >
 > Why do we desire to identify ourselves with something?
 
-- [ ] 🎧 **OJ79S3** [Insight into the cause of confusion](https://youtu.be/Jy_z4oGtIdQ) · [📄 transcript](https://kfoundation.org/transcript/seminar-3-ojai-california-26-march-1979/)
+- [ ] **OJ79S3** [Insight into the cause of confusion](https://youtu.be/Jy_z4oGtIdQ) · `audio` · [t](https://kfoundation.org/transcript/seminar-3-ojai-california-26-march-1979/)
 > [!quote]- 26 March 1979
 > What is the root cause of the world’s confusion?
 >
@@ -529,7 +530,7 @@ Ojai, California · 24 – 30 March 1979 · 7 episodes · 10 h 51 min ^oj79s1-7
 >
 > Is there any part of relationship that is not conceptual?
 
-- [ ] 🎧 **OJ79S4** [Do we live in concepts and conclusions, or with actualities?](https://youtu.be/3IDesNhgqMk) · [📄 transcript](https://kfoundation.org/transcript/seminar-4-ojai-california-27-march-1979/)
+- [ ] **OJ79S4** [Do we live in concepts and conclusions, or with actualities?](https://youtu.be/3IDesNhgqMk) · `audio` · [t](https://kfoundation.org/transcript/seminar-4-ojai-california-27-march-1979/)
 > [!quote]- 27 March 1979
 > When goodness is an actuality, there can’t be opinions about it.
 >
@@ -549,7 +550,7 @@ Ojai, California · 24 – 30 March 1979 · 7 episodes · 10 h 51 min ^oj79s1-7
 >
 > Are God, the world, science and history conceptual?
 
-- [ ] 🎧 **OJ79S5** [What does the mirror of relationship show us?](https://youtu.be/XHGo_gY92WQ) · [📄 transcript](https://kfoundation.org/transcript/seminar-5-ojai-california-28-march-1979/)
+- [ ] **OJ79S5** [What does the mirror of relationship show us?](https://youtu.be/XHGo_gY92WQ) · `audio` · [t](https://kfoundation.org/transcript/seminar-5-ojai-california-28-march-1979/)
 > [!quote]- 28 March 1979
 > Why don’t we change?
 >
@@ -569,7 +570,7 @@ Ojai, California · 24 – 30 March 1979 · 7 episodes · 10 h 51 min ^oj79s1-7
 >
 > Is fear preventing me seeing things clearly?
 
-- [ ] 🎧 **OJ79S6** [Intellect, emotion and senses operating as a whole](https://youtu.be/Adb1Wec2rlY) · [📄 transcript](https://kfoundation.org/transcript/seminar-6-ojai-california-29-march-1979/)
+- [ ] **OJ79S6** [Intellect, emotion and senses operating as a whole](https://youtu.be/Adb1Wec2rlY) · `audio` · [t](https://kfoundation.org/transcript/seminar-6-ojai-california-29-march-1979/)
 > [!quote]- 29 March 1979
 > Why should I read somebody’s books telling me how to look at or know myself?
 >
@@ -583,7 +584,7 @@ Ojai, California · 24 – 30 March 1979 · 7 episodes · 10 h 51 min ^oj79s1-7
 >
 > What is the key to this?
 
-- [ ] 🎧 **OJ79S7** [What is the essence of consciousness?](https://youtu.be/iuKcMNDqWVA) · [📄 transcript](https://kfoundation.org/transcript/seminar-7-ojai-california-30-march-1979/)
+- [ ] **OJ79S7** [What is the essence of consciousness?](https://youtu.be/iuKcMNDqWVA) · `audio` · [t](https://kfoundation.org/transcript/seminar-7-ojai-california-30-march-1979/)
 > [!quote]- 30 March 1979
 > Why does consciousness have this collection of sorrow, pleasure, pain, fear and anxiety?
 >
@@ -600,7 +601,7 @@ Ojai, California · 24 – 30 March 1979 · 7 episodes · 10 h 51 min ^oj79s1-7
 ### PA65DSG · Concentration, attention, ambition and thought
 Paris, France · 29 May 1965 · 1 episode · 1 h 36 min ^pa65dsg
 
-- [ ] 🎧 **PA65DSG** [Concentration, attention, ambition and thought](https://youtu.be/urVA9TDNjM0) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-paris-29-may-1965/)
+- [ ] **PA65DSG** [Concentration, attention, ambition and thought](https://youtu.be/urVA9TDNjM0) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-paris-29-may-1965/)
 > [!quote]- 29 May 1965
 > Does one learn through concentration or through attention?
 >
@@ -625,7 +626,7 @@ Paris, France · 29 May 1965 · 1 episode · 1 h 36 min ^pa65dsg
 ### PA65T1-5
 Paris, France · 16 – 30 May 1965 · 5 episodes · 5 h 43 min ^pa65t1-5
 
-- [ ] 🎧 **PA65T1** [Clearing the mind of all problems](https://youtu.be/OEQGs-wTVT8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-paris-16-may-1965/)
+- [ ] **PA65T1** [Clearing the mind of all problems](https://youtu.be/OEQGs-wTVT8) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-paris-16-may-1965/)
 > [!quote]- 16 May 1965
 > It is necessary that we solve our human problems.
 >
@@ -645,7 +646,7 @@ Paris, France · 16 – 30 May 1965 · 5 episodes · 5 h 43 min ^pa65t1-5
 >
 > Q: How do you define the word ‘fact’?
 
-- [ ] 🎧 **PA65T2** [Why do we accept the continuity of fear?](https://youtu.be/QoYluTR4Y2g) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-paris-20-may-1965/)
+- [ ] **PA65T2** [Why do we accept the continuity of fear?](https://youtu.be/QoYluTR4Y2g) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-paris-20-may-1965/)
 > [!quote]- 20 May 1965
 > Bringing about a radical revolution within oneself.
 >
@@ -663,7 +664,7 @@ Paris, France · 16 – 30 May 1965 · 5 episodes · 5 h 43 min ^pa65t1-5
 >
 > Q: What about fear relating to the facts of daily life?
 
-- [ ] 🎧 **PA65T3** [Seeing the limitations of pleasure and desire](https://youtu.be/w1BbGwCjzAE) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-paris-23-may-1965/)
+- [ ] **PA65T3** [Seeing the limitations of pleasure and desire](https://youtu.be/w1BbGwCjzAE) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-paris-23-may-1965/)
 > [!quote]- 23 May 1965
 > Life is a movement in action and relationship.
 >
@@ -683,7 +684,7 @@ Paris, France · 16 – 30 May 1965 · 5 episodes · 5 h 43 min ^pa65t1-5
 >
 > Q: Who understands a problem?
 
-- [ ] 🎧 **PA65T4** [The process of meditation](https://youtu.be/PAoiDrJqvsw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-paris-27-may-1965/)
+- [ ] **PA65T4** [The process of meditation](https://youtu.be/PAoiDrJqvsw) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-paris-27-may-1965/)
 > [!quote]- 27 May 1965
 > To be sane is one of the most difficult things.
 >
@@ -701,7 +702,7 @@ Paris, France · 16 – 30 May 1965 · 5 episodes · 5 h 43 min ^pa65t1-5
 >
 > Q: The knowledge of impermanency brings suffering.
 
-- [ ] 🎧 **PA65T5** [The root of contradiction is the division between thinker and thought](https://youtu.be/Sc-7Dixd2bU) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-paris-30-may-1965/)
+- [ ] **PA65T5** [The root of contradiction is the division between thinker and thought](https://youtu.be/Sc-7Dixd2bU) · `audio` · [t](https://kfoundation.org/transcript/public-talk-5-paris-30-may-1965/)
 > [!quote]- 30 May 1965
 > We cannot act when there is contradiction within ourselves.
 >
@@ -724,7 +725,7 @@ Paris, France · 16 – 30 May 1965 · 5 episodes · 5 h 43 min ^pa65t1-5
 ### RO68DSG · Why are we not aware of the danger of violence?
 Rome, Italy · 24 February 1968 · 1 episode · 1 h 21 min ^ro68dsg
 
-- [ ] 🎧 **RO68DSG** [Why are we not aware of the danger of violence?](https://youtu.be/ocRWW0u_JWU) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-rome-24-february-1968/)
+- [ ] **RO68DSG** [Why are we not aware of the danger of violence?](https://youtu.be/ocRWW0u_JWU) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-rome-24-february-1968/)
 > [!quote]- 24 February 1968
 > Can we uncondition ourselves from the causes of violent spirit?
 >
@@ -745,7 +746,7 @@ Rome, Italy · 24 February 1968 · 1 episode · 1 h 21 min ^ro68dsg
 ### RO68T1-2
 Rome, Italy · 10 – 12 March 1968 · 2 episodes · 2 h 15 min ^ro68t1-2
 
-- [ ] 🎧 **RO68T1** [Looking at violence in a totally new way](https://youtu.be/jN1D2uXDyEo) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-rome-10-march-1968/)
+- [ ] **RO68T1** [Looking at violence in a totally new way](https://youtu.be/jN1D2uXDyEo) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-rome-10-march-1968/)
 > [!quote]- 10 March 1968
 > There is tremendous violence, uncertainty and fear in society.
 >
@@ -761,7 +762,7 @@ Rome, Italy · 10 – 12 March 1968 · 2 episodes · 2 h 15 min ^ro68t1-2
 >
 > Do you ever give complete attention to anything?
 
-- [ ] 🎧 **RO68T2** [To be free of violence, understand fear, thought and death](https://youtu.be/y-SHooYLhq4) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-rome-12-march-1968/)
+- [ ] **RO68T2** [To be free of violence, understand fear, thought and death](https://youtu.be/y-SHooYLhq4) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-rome-12-march-1968/)
 > [!quote]- 12 March 1968
 > Is fear related to violence?
 >
@@ -781,10 +782,33 @@ Rome, Italy · 10 – 12 March 1968 · 2 episodes · 2 h 15 min ^ro68t1-2
 >
 > Freedom from the known.
 
+### RV66TS1 · Another form of learning
+Rishi Valley, India · 1966 · 1 episode · 53 min ^rv66ts1
+
+- [ ] **RV66TS1** [Another form of learning](https://youtu.be/6HB2CL-f18w) · `audio` · [t](https://kfoundation.org/transcript/k-school-students-talk-1-rishi-valley-18-january-1966/)
+> [!quote]- 1966
+> Q: You said education is something ‘much more’ – what do you mean by this?
+>
+> Q: What is shyness?
+>
+> Q: Why must we learn?
+>
+> Is there an action that is free?
+>
+> Is there a different kind of learning that is acting?
+>
+> Q: By saying one has learnt, is that the end and one will learn no more?
+>
+> How can one be free of fear?
+>
+> What is nationalism?
+>
+> Q: When a child burns his hand, isn’t he learning from fear?
+
 ### SM71T1-4
 Santa Monica, California · 6 – 14 March 1971 · 4 episodes · 6 h 20 min ^sm71t1-4
 
-- [ ] 🎧 **SM71T1** [Attention implies the total...](https://youtu.be/UeYUJkdMeBk) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-santa-monica-california-6-march-1971/) · `CC whisper`
+- [ ] **SM71T1** [Attention implies the total...](https://youtu.be/UeYUJkdMeBk) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-santa-monica-california-6-march-1971/)
 > [!quote]- 6 March 1971
 > Can the mind undergo a radical revolution?
 >
@@ -796,7 +820,7 @@ Santa Monica, California · 6 – 14 March 1971 · 4 episodes · 6 h 20 min ^sm7
 >
 > © 1971 Krishnamurti Foundation of America
 
-- [ ] 🎧 **SM71T2** [Violence, pleasure and fear](https://youtu.be/V3CQsOScPss) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-santa-monica-california-7-march-1971/) · `CC whisper`
+- [ ] **SM71T2** [Violence, pleasure and fear](https://youtu.be/V3CQsOScPss) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-santa-monica-california-7-march-1971/)
 > [!quote]- 7 March 1971
 > We have accepted violence as a way of life and yet at the same time we want peace.
 >
@@ -810,7 +834,7 @@ Santa Monica, California · 6 – 14 March 1971 · 4 episodes · 6 h 20 min ^sm7
 >
 > © 1971 Krishnamurti Foundation of America
 
-- [ ] 🎧 **SM71T3** [Is pleasure love](https://youtu.be/0n5lbCT9VAw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-santa-monica-california-13-march-1971/) · `CC whisper`
+- [ ] **SM71T3** [Is pleasure love](https://youtu.be/0n5lbCT9VAw) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-santa-monica-california-13-march-1971/)
 > [!quote]- 13 March 1971
 > Can thought ever solve the whole problem of existence?
 >
@@ -828,7 +852,7 @@ Santa Monica, California · 6 – 14 March 1971 · 4 episodes · 6 h 20 min ^sm7
 >
 > © 1971 Krishnamurti Foundation of America
 
-- [ ] 🎧 **SM71T4** [Meditation means a life that is...](https://youtu.be/ZvgmuIiXflo) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-santa-monica-california-14-march-1971/) · `CC whisper`
+- [ ] **SM71T4** [Meditation means a life that is...](https://youtu.be/ZvgmuIiXflo) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-santa-monica-california-14-march-1971/)
 > [!quote]- 14 March 1971
 > A mind that inquires into this whole question of meditation must have tremendous discipline.
 >
@@ -848,12 +872,38 @@ Santa Monica, California · 6 – 14 March 1971 · 4 episodes · 6 h 20 min ^sm7
 
 ## 11B Podcast recordings
 
-Full-length recordings published only in the official podcasts: The Krishnamurti Collection (Krishnamurti Foundation Trust) and The Immeasurable Podcast (Krishnamurti Center, Ojai). The Keith Berwick conversations are dated 1981 and 1983 by KFT; the Ojai podcast gives the years the other way round.
+Full-length recordings published only in the official podcasts: Urgency of Change and The Krishnamurti Collection (Krishnamurti Foundation Trust) and The Immeasurable Podcast (Krishnamurti Center, Ojai). The Keith Berwick conversations are dated 1981 and 1983 by KFT; the Ojai podcast gives the years the other way round.
+
+### BR70IOH · Interview by Oliver Hunkin
+Brockwood Park · 1970 · 1 episode · 27 min ^br70ioh
+
+- [ ] **BR70IOH** [Interview by Oliver Hunkin](https://krishnamurti.podbean.com/e/interview-by-oliver-hunkin/) · `audio`
+> [!quote]- 1970
+> Oliver Hunkin, head of religious programmes at the BBC.
+>
+> Authority has crippled the mind; one relies on authority because one is afraid to stand alone.
+>
+> Fear and pleasure, two sides of one coin. Are we seeing each other with an image?
+>
+> Love, effort as a contradiction of energies, and the silent, meditative mind.
+
+### BR84IER · Interview by Eric Robson
+Brockwood Park · 1984 · 1 episode · 28 min ^br84ier
+
+- [ ] **BR84IER** [Interview by Eric Robson (Revelations)](https://krishnamurti.podbean.com/e/interview-by-eric-robson/) · `audio`
+> [!quote]- 1984
+> For Eric Robson's television series *Revelations*.
+>
+> Did you ever believe you were some sort of messiah? Why are you so against organised religion?
+>
+> How do you strip away conditioning? Is there one truth or many?
+>
+> If the world is sliding to the edge of an abyss, won't personal transformation come too late?
 
 ### LA81IKB · Why belief atrophies the mind
 Los Angeles, California · 1981 · 1 episode · 27 min ^la81ikb
 
-- [ ] 🎧 **LA81IKB** [Why belief atrophies the mind – Krishnamurti in conversation with Keith Berwick](https://www.buzzsprout.com/826528/episodes/18483186)
+- [ ] **LA81IKB** [Why belief atrophies the mind – Krishnamurti in conversation with Keith Berwick](https://www.buzzsprout.com/826528/episodes/18483186) · `audio`
 > [!quote]- 1981
 > Keith Berwick asks why Krishnamurti dissolved the Order of the Star in 1929.
 >
@@ -864,7 +914,7 @@ Los Angeles, California · 1981 · 1 episode · 27 min ^la81ikb
 ### LA83IKB · Is there an instrument other than thought?
 Los Angeles, California · 1983 · 1 episode · 54 min ^la83ikb
 
-- [ ] 🎧 **LA83IKB** [Is there an instrument other than thought? – Krishnamurti in conversation with Keith Berwick](https://www.buzzsprout.com/826528/episodes/18543731)
+- [ ] **LA83IKB** [Is there an instrument other than thought? – Krishnamurti in conversation with Keith Berwick](https://www.buzzsprout.com/826528/episodes/18543731) · `audio`
 > [!quote]- 1983
 > Authority in all its forms: religious, political, psychological.
 >
@@ -875,7 +925,7 @@ Los Angeles, California · 1983 · 1 episode · 54 min ^la83ikb
 ### SZ69TS1-4 · The enlightenment of understanding oneself
 Santa Cruz, California · 16 – 20 February 1969 · 4 episodes · 6 h 14 min ^sz69ts1-4
 
-- [ ] 🎧 **SZ69TS1** [Freeing the mind of fear is part of meditation](https://krishnamurticollection.podbean.com/e/290-%e2%80%a2-santa-cruz-1969-14-%e2%80%a2-students-talk-1-freeing-the-mind-of-fear-is-part-of-meditation/) · [📄 transcript](https://kfoundation.org/transcript/students-talk-1-santa-cruz-california-16-february-1969/)
+- [ ] **SZ69TS1** [Freeing the mind of fear is part of meditation](https://krishnamurticollection.podbean.com/e/290-%e2%80%a2-santa-cruz-1969-14-%e2%80%a2-students-talk-1-freeing-the-mind-of-fear-is-part-of-meditation/) · `audio` · [t](https://kfoundation.org/transcript/students-talk-1-santa-cruz-california-16-february-1969/)
 > [!quote]- 16 February 1969
 > The truly religious have no psychological fear. Can this be done?
 >
@@ -889,7 +939,7 @@ Santa Cruz, California · 16 – 20 February 1969 · 4 episodes · 6 h 14 min ^s
 >
 > Is there a division between the observer and the thing called fear, or are they one?
 
-- [ ] 🎧 **SZ69TS2** [Is fear something separate from the observer?](https://krishnamurticollection.podbean.com/e/291-%e2%80%a2-santa-cruz-1969-24-%e2%80%a2-students-talk-2-is-fear-something-separate-from-the-observer/) · [📄 transcript](https://kfoundation.org/transcript/students-talk-2-santa-cruz-california-17-february-1969/)
+- [ ] **SZ69TS2** [Is fear something separate from the observer?](https://krishnamurticollection.podbean.com/e/291-%e2%80%a2-santa-cruz-1969-24-%e2%80%a2-students-talk-2-is-fear-something-separate-from-the-observer/) · `audio` · [t](https://kfoundation.org/transcript/students-talk-2-santa-cruz-california-17-february-1969/)
 > [!quote]- 17 February 1969
 > Are the thinker and thought different from fear?
 >
@@ -907,7 +957,7 @@ Santa Cruz, California · 16 – 20 February 1969 · 4 episodes · 6 h 14 min ^s
 >
 > Q: What is one to do if you or someone is brutally attacked?
 
-- [ ] 🎧 **SZ69TS3** [The purpose of life; asking the impossible](https://krishnamurticollection.podbean.com/e/292-%e2%80%a2-santa-cruz-1969-34-%e2%80%a2-students-talk-3-the-purpose-of-life-asking-the-impossible/) · [📄 transcript](https://kfoundation.org/transcript/students-talk-3-santa-cruz-california-19-february-1969/)
+- [ ] **SZ69TS3** [The purpose of life; asking the impossible](https://krishnamurticollection.podbean.com/e/292-%e2%80%a2-santa-cruz-1969-34-%e2%80%a2-students-talk-3-the-purpose-of-life-asking-the-impossible/) · `audio` · [t](https://kfoundation.org/transcript/students-talk-3-santa-cruz-california-19-february-1969/)
 > [!quote]- 19 February 1969
 > Can one take part in the whole of life?
 >
@@ -925,7 +975,7 @@ Santa Cruz, California · 16 – 20 February 1969 · 4 episodes · 6 h 14 min ^s
 >
 > Q: When does thought end and silence begin?
 
-- [ ] 🎧 **SZ69TS4** [Putting aside all seeking; understanding oneself](https://krishnamurticollection.podbean.com/e/293-%e2%80%a2-santa-cruz-1969-44-%e2%80%a2-students-talk-4-putting-aside-all-seeking-understanding-oneself/) · [📄 transcript](https://kfoundation.org/transcript/students-talk-4-santa-cruz-california-20-february-1969/)
+- [ ] **SZ69TS4** [Putting aside all seeking; understanding oneself](https://krishnamurticollection.podbean.com/e/293-%e2%80%a2-santa-cruz-1969-44-%e2%80%a2-students-talk-4-putting-aside-all-seeking-understanding-oneself/) · `audio` · [t](https://kfoundation.org/transcript/students-talk-4-santa-cruz-california-20-february-1969/)
 > [!quote]- 20 February 1969
 > What does it mean to seek?
 >
@@ -942,4 +992,28 @@ Santa Cruz, California · 16 – 20 February 1969 · 4 episodes · 6 h 14 min ^s
 > Q: If we follow your teachings, will we get to know you?
 >
 > Q: Can the saints and gurus aid the devotee?
+
+
+## 11D Website recordings
+
+Full-length recordings published on jkrishnamurti.org, the Krishnamurti Foundations' website, but not on the official channel or in the podcasts. The file names carry KFT's codes, which are used here; the summaries are the site's.
+
+### SY70IRS · Interview by Ross Saunders
+Sydney · 26 November 1970 · 1 episode · 27 min ^sy70irs
+
+- [ ] **SY70IRS** [Interview by Ross Saunders](https://jkrishnamurti.org/content/interview-ross-saunders-1) · `audio` · [t](https://kfoundation.org/transcript/interview-sydney-26-november-1970/)
+> [!quote]- 26 November 1970
+> Q: Is it possible for a mind to be free from yesterday and from belief?
+>
+> Q: How can an individual, who is part of the system, get outside the system in order to observe it and himself?
+>
+> Q: In your travels around the world have you found that the younger generation have a thirst for awareness and self-knowledge?
+>
+> Q: You have been rather critical of religions. You yourself must have a religious view of life. Could you tell me your own particular outlook on religion?
+>
+> Q: What do you make of death?
+>
+> Q: Forty-one years after you dissolved the Order of the Star, how would you summarise your aims?
+>
+> Audio: From jkrishnamurti.org: `701126 J. Krishnamurti SY70IRS.mp3`, 27 min ([archived page](https://web.archive.org/web/20220721011513/https://jkrishnamurti.org/content/interview-ross-saunders-1)).
 

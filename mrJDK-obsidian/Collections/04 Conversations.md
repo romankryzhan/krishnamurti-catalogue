@@ -2,7 +2,7 @@
 
 [[Home]] › **Conversations**
 
-> **99** recordings in **37** series · 🎬 49 video · 🎧 50 audio · **0** done · ▱▱▱▱▱▱▱▱▱▱ 0%
+> **99** recordings in **37** series · 49 video · 50 audio · **0** done · ▱▱▱▱▱▱▱▱▱▱ 0%
 
 | Section | Series | Recordings | Done |
 | --- | --: | --: | :-: |
@@ -16,7 +16,7 @@
 ### SD72CA1-2 · It’s only when the mind is quiet you see things clearly
 San Diego, California · 16 February 1972 · 2 episodes · 1 h 57 min ^sd72ca1-2
 
-- [ ] 🎬 **SD72CA1** [Listening is a great miracle](https://youtu.be/Vgu8-31SJiw) · [📄 transcript](https://kfoundation.org/transcript/dialogue-1-san-diego-california-16-february-1972/) · `CC YouTube`
+- [ ] **SD72CA1** [Listening is a great miracle](https://youtu.be/Vgu8-31SJiw) · `video` · [t](https://kfoundation.org/transcript/dialogue-1-san-diego-california-16-february-1972/)
 > [!quote]- 16 February 1972
 > Q: What is it that, as a renowned spiritual teacher, you would care to say you teach?
 >
@@ -28,7 +28,7 @@ San Diego, California · 16 February 1972 · 2 episodes · 1 h 57 min ^sd72ca1-2
 >
 > Must one go through life with sorrow?
 
-- [ ] 🎬 **SD72CA2** [What is the point of education?](https://youtu.be/-zRqzcvJxAU) · [📄 transcript](https://kfoundation.org/transcript/dialogue-2-san-diego-california-16-february-1972/) · `CC YouTube`
+- [ ] **SD72CA2** [What is the point of education?](https://youtu.be/-zRqzcvJxAU) · `video` · [t](https://kfoundation.org/transcript/dialogue-2-san-diego-california-16-february-1972/)
 > [!quote]- 16 February 1972
 > What is the function of an educator?
 >
@@ -49,7 +49,7 @@ San Diego, California · 16 February 1972 · 2 episodes · 1 h 57 min ^sd72ca1-2
 ### SD74CA1-18 · A wholly different way of living
 San Diego, California · 18 – 28 February 1974 · 18 episodes · 17 h 43 min ^sd74ca1-18
 
-- [ ] 🎬 **SD74CA1** [Knowledge and the transformation of man](https://youtu.be/ux-1aRB8Res) · [📄 transcript](https://kfoundation.org/transcript/dialogue-1-san-diego-california-18-february-1974/) · `CC YouTube`
+- [ ] **SD74CA1** [Knowledge and the transformation of man](https://youtu.be/ux-1aRB8Res) · `video` · [t](https://kfoundation.org/transcript/dialogue-1-san-diego-california-18-february-1974/)
 > [!quote]- 18 February 1974
 > Q: Is there freedom in knowledge?
 >
@@ -61,7 +61,7 @@ San Diego, California · 18 – 28 February 1974 · 18 episodes · 17 h 43 min ^
 >
 > What are the limits of knowledge? Can the mind be free from the known, not verbally but actually?
 
-- [ ] 🎬 **SD74CA2** [Knowledge and conflict in human relationships](https://youtu.be/xvVL3tT5hZM) · [📄 transcript](https://kfoundation.org/transcript/dialogue-2-san-diego-california-18-february-1974/) · `CC YouTube`
+- [ ] **SD74CA2** [Knowledge and conflict in human relationships](https://youtu.be/xvVL3tT5hZM) · `video` · [t](https://kfoundation.org/transcript/dialogue-2-san-diego-california-18-february-1974/)
 > [!quote]- 18 February 1974
 > Q: What place has knowledge in relationship?
 >
@@ -73,7 +73,7 @@ San Diego, California · 18 – 28 February 1974 · 18 episodes · 17 h 43 min ^
 >
 > Whenever man operates with that knowledge in relationships there is division and therefore conflict.
 
-- [ ] 🎬 **SD74CA3** [What is communication with others?](https://youtu.be/pmDUDo_YFoU) · [📄 transcript](https://kfoundation.org/transcript/dialogue-3-san-diego-california-19-february-1974/) · `CC YouTube`
+- [ ] **SD74CA3** [What is communication with others?](https://youtu.be/pmDUDo_YFoU) · `video` · [t](https://kfoundation.org/transcript/dialogue-3-san-diego-california-19-february-1974/)
 > [!quote]- 19 February 1974
 > Q: What does it mean to be serious?
 >
@@ -85,7 +85,7 @@ San Diego, California · 18 – 28 February 1974 · 18 episodes · 17 h 43 min ^
 >
 > Responsibility means total commitment. The world is in a mess and it's my responsibility, living in this world as a human being who has created this mess, to be serious about its resolution.
 
-- [ ] 🎬 **SD74CA4** [What is a responsible human being?](https://youtu.be/bUuvpNuX4rM) · [📄 transcript](https://kfoundation.org/transcript/dialogue-4-san-diego-california-19-february-1974/) · `CC YouTube`
+- [ ] **SD74CA4** [What is a responsible human being?](https://youtu.be/bUuvpNuX4rM) · `video` · [t](https://kfoundation.org/transcript/dialogue-4-san-diego-california-19-february-1974/)
 > [!quote]- 19 February 1974
 > Q: What is responsibility in human relationship?
 >
@@ -97,7 +97,7 @@ San Diego, California · 18 – 28 February 1974 · 18 episodes · 17 h 43 min ^
 >
 > If you show me how irresponsible I am, what responsibility means, you care for me. When there is total responsibility in which freedom and care go together, the mind has no image in relationship.
 
-- [ ] 🎬 **SD74CA5** [Order comes from the understanding of our disorder](https://youtu.be/z46n67DiiLg) · [📄 transcript](https://kfoundation.org/transcript/dialogue-5-san-diego-california-20-february-1974/) · `CC YouTube`
+- [ ] **SD74CA5** [Order comes from the understanding of our disorder](https://youtu.be/z46n67DiiLg) · `video` · [t](https://kfoundation.org/transcript/dialogue-5-san-diego-california-20-february-1974/)
 > [!quote]- 20 February 1974
 > Q: What is order in freedom?
 >
@@ -109,7 +109,7 @@ San Diego, California · 18 – 28 February 1974 · 18 episodes · 17 h 43 min ^
 >
 > Is it possible to live a life, the whole of life, acting, laughing, crying, without a shadow of comparison?
 
-- [ ] 🎬 **SD74CA6** [The nature and total eradication of fear](https://youtu.be/50eS3GZS6lk) · [📄 transcript](https://kfoundation.org/transcript/dialogue-6-san-diego-california-20-february-1974/) · `CC YouTube`
+- [ ] **SD74CA6** [The nature and total eradication of fear](https://youtu.be/50eS3GZS6lk) · `video` · [t](https://kfoundation.org/transcript/dialogue-6-san-diego-california-20-february-1974/)
 > [!quote]- 20 February 1974
 > Q: Can the mind be free of fear?
 >
@@ -123,7 +123,7 @@ San Diego, California · 18 – 28 February 1974 · 18 episodes · 17 h 43 min ^
 >
 > Behind the words, the descriptions, the explanations, what is fear?
 
-- [ ] 🎬 **SD74CA7** [Understanding, not controlling, desire](https://youtu.be/WwL39WoQcEM) · [📄 transcript](https://kfoundation.org/transcript/dialogue-7-san-diego-california-21-february-1974/) · `CC YouTube`
+- [ ] **SD74CA7** [Understanding, not controlling, desire](https://youtu.be/WwL39WoQcEM) · `video` · [t](https://kfoundation.org/transcript/dialogue-7-san-diego-california-21-february-1974/)
 > [!quote]- 21 February 1974
 > Q: What is pleasure? What is desire?
 >
@@ -133,7 +133,7 @@ San Diego, California · 18 – 28 February 1974 · 18 episodes · 17 h 43 min ^
 >
 > Why has pleasure, whether of sex, possession, power, knowledge or enlightenment, become so extraordinarily important in life? Pleasure is an extraordinary thing. To see a beautiful thing and to enjoy it, what is wrong with that?
 
-- [ ] 🎬 **SD74CA8** [Does pleasure bring happiness?](https://youtu.be/pg6xdfYe6To) · [📄 transcript](https://kfoundation.org/transcript/dialogue-8-san-diego-california-21-february-1974/) · `CC YouTube`
+- [ ] **SD74CA8** [Does pleasure bring happiness?](https://youtu.be/pg6xdfYe6To) · `video` · [t](https://kfoundation.org/transcript/dialogue-8-san-diego-california-21-february-1974/)
 > [!quote]- 21 February 1974
 > Q: What relationship has pleasure to joy? Is pleasure happiness?
 >
@@ -143,7 +143,7 @@ San Diego, California · 18 – 28 February 1974 · 18 episodes · 17 h 43 min ^
 >
 > Does thought then come along and say how extraordinary it was, what a delight it was? Isn't there then desire for repetition? So thought gives nourishment, sustains it and gives a direction to pleasure. Why should thought come into it at all?
 
-- [ ] 🎬 **SD74CA10** [The art of listening](https://youtu.be/3QpZqgTqlEk) · [📄 transcript](https://kfoundation.org/transcript/dialogue-10-san-diego-california-22-february-1974/) · `CC YouTube`
+- [ ] **SD74CA10** [The art of listening](https://youtu.be/3QpZqgTqlEk) · `video` · [t](https://kfoundation.org/transcript/dialogue-10-san-diego-california-22-february-1974/)
 > [!quote]- 22 February 1974
 > Q: What is seeing? What is listening? What is learning?
 >
@@ -155,7 +155,7 @@ San Diego, California · 18 – 28 February 1974 · 18 episodes · 17 h 43 min ^
 >
 > Have we learned anything from sorrow? What is there to learn?
 
-- [ ] 🎬 **SD74CA9** [Sorrow, passion and beauty](https://youtu.be/LO-oBa-ZKqQ) · [📄 transcript](https://kfoundation.org/transcript/dialogue-9-san-diego-california-22-february-1974/) · `CC YouTube`
+- [ ] **SD74CA9** [Sorrow, passion and beauty](https://youtu.be/LO-oBa-ZKqQ) · `video` · [t](https://kfoundation.org/transcript/dialogue-9-san-diego-california-22-february-1974/)
 > [!quote]- 22 February 1974
 > Q: What is beauty?
 >
@@ -165,7 +165,7 @@ San Diego, California · 18 – 28 February 1974 · 18 episodes · 17 h 43 min ^
 >
 > Without passion you can't have beauty. Passion comes when there is suffering. Remaining with that suffering, not escaping from it, brings passion. Passion means the complete abandonment of the ‘me’, the self, the ego, and therefore the austerity of great beauty.
 
-- [ ] 🎬 **SD74CA11** [Being hurt and hurting others](https://youtu.be/6NnbKd8_Q28) · [📄 transcript](https://kfoundation.org/transcript/dialogue-11-san-diego-california-25-february-1974/) · `CC YouTube`
+- [ ] **SD74CA11** [Being hurt and hurting others](https://youtu.be/6NnbKd8_Q28) · `video` · [t](https://kfoundation.org/transcript/dialogue-11-san-diego-california-25-february-1974/)
 > [!quote]- 25 February 1974
 > Q: What is a religious life?
 >
@@ -175,7 +175,7 @@ San Diego, California · 18 – 28 February 1974 · 18 episodes · 17 h 43 min ^
 >
 > In discussing religion we ought to inquire into the nature of hurt, because a mind that is not hurt is an innocent mind. Can our hurts be healed so that not a mark is left and can future hurts be prevented, without any resistance?
 
-- [ ] 🎬 **SD74CA12** [Love, sex and pleasure](https://youtu.be/V2G-j-2v3FU) · [📄 transcript](https://kfoundation.org/transcript/dialogue-12-san-diego-california-25-february-1974/) · `CC YouTube`
+- [ ] **SD74CA12** [Love, sex and pleasure](https://youtu.be/V2G-j-2v3FU) · `video` · [t](https://kfoundation.org/transcript/dialogue-12-san-diego-california-25-february-1974/)
 > [!quote]- 25 February 1974
 > Q: What is love?
 >
@@ -187,7 +187,7 @@ San Diego, California · 18 – 28 February 1974 · 18 episodes · 17 h 43 min ^
 >
 > To come upon this thing called love you must understand the place of pleasure. A mind that has been trained, sustained in this rotten social conditioning must first free itself before it can talk about love.
 
-- [ ] 🎬 **SD74CA13** [A different way of living](https://youtu.be/huxxLqcZqCw) · [📄 transcript](https://kfoundation.org/transcript/dialogue-13-san-diego-california-26-february-1974/) · `CC YouTube`
+- [ ] **SD74CA13** [A different way of living](https://youtu.be/huxxLqcZqCw) · `video` · [t](https://kfoundation.org/transcript/dialogue-13-san-diego-california-26-february-1974/)
 > [!quote]- 26 February 1974
 > Q: What is living?
 >
@@ -197,7 +197,7 @@ San Diego, California · 18 – 28 February 1974 · 18 episodes · 17 h 43 min ^
 >
 > As a human being am I ever conscious? And what is consciousness? Is consciousness its content? Is death a continuity of that consciousness, or the ending of consciousness with its content?
 
-- [ ] 🎬 **SD74CA14** [Death, life and love are indivisible](https://youtu.be/0D_1XdYRtI4) · [📄 transcript](https://kfoundation.org/transcript/dialogue-14-san-diego-california-26-february-1974/) · `CC YouTube`
+- [ ] **SD74CA14** [Death, life and love are indivisible](https://youtu.be/0D_1XdYRtI4) · `video` · [t](https://kfoundation.org/transcript/dialogue-14-san-diego-california-26-february-1974/)
 > [!quote]- 26 February 1974
 > Q: What is death?
 >
@@ -211,7 +211,7 @@ San Diego, California · 18 – 28 February 1974 · 18 episodes · 17 h 43 min ^
 >
 > Living, love and death are one, moving and indivisible, and that is immortal.
 
-- [ ] 🎬 **SD74CA15** [Religion, authority and education - Part 1](https://youtu.be/cdvb92kSmAE) · [📄 transcript](https://kfoundation.org/transcript/dialogue-15-san-diego-california-27-february-1974/) · `CC YouTube`
+- [ ] **SD74CA15** [Religion, authority and education - Part 1](https://youtu.be/cdvb92kSmAE) · `video` · [t](https://kfoundation.org/transcript/dialogue-15-san-diego-california-27-february-1974/)
 > [!quote]- 27 February 1974
 > Q: What is religion?
 >
@@ -221,7 +221,7 @@ San Diego, California · 18 – 28 February 1974 · 18 episodes · 17 h 43 min ^
 >
 > What is the importance of authority? What is behind this acceptance of authority?
 
-- [ ] 🎬 **SD74CA16** [Religion, authority and education - Part 2](https://youtu.be/SJ1q9KeGdwI) · [📄 transcript](https://kfoundation.org/transcript/dialogue-16-san-diego-california-27-february-1974/) · `CC YouTube`
+- [ ] **SD74CA16** [Religion, authority and education - Part 2](https://youtu.be/SJ1q9KeGdwI) · `video` · [t](https://kfoundation.org/transcript/dialogue-16-san-diego-california-27-february-1974/)
 > [!quote]- 27 February 1974
 > How am I to inquire into religion?
 >
@@ -233,7 +233,7 @@ San Diego, California · 18 – 28 February 1974 · 18 episodes · 17 h 43 min ^
 >
 > Your thoughts, speech and behaviour are the very essence of religion. If they are not, religion can't exist.
 
-- [ ] 🎬 **SD74CA17** [Meditation, a quality of attention that pervades all of one’s life](https://youtu.be/HhMVrr7-JEk) · [📄 transcript](https://kfoundation.org/transcript/dialogue-17-san-diego-california-28-february-1974/) · `CC YouTube`
+- [ ] **SD74CA17** [Meditation, a quality of attention that pervades all of one’s life](https://youtu.be/HhMVrr7-JEk) · `video` · [t](https://kfoundation.org/transcript/dialogue-17-san-diego-california-28-february-1974/)
 > [!quote]- 28 February 1974
 > Q: What is meditation?
 >
@@ -247,7 +247,7 @@ San Diego, California · 18 – 28 February 1974 · 18 episodes · 17 h 43 min ^
 >
 > Is there a way of living without control? Can I live a life of meditation in which there is no control?
 
-- [ ] 🎬 **SD74CA18** [Meditation and the sacred mind](https://youtu.be/HMyX2FXE9S4) · [📄 transcript](https://kfoundation.org/transcript/dialogue-18-san-diego-california-28-february-1974/) · `CC YouTube`
+- [ ] **SD74CA18** [Meditation and the sacred mind](https://youtu.be/HMyX2FXE9S4) · `video` · [t](https://kfoundation.org/transcript/dialogue-18-san-diego-california-28-february-1974/)
 > [!quote]- 28 February 1974
 > Q: What place has will in meditation?
 >
@@ -262,7 +262,7 @@ San Diego, California · 18 – 28 February 1974 · 18 episodes · 17 h 43 min ^
 ### BR72CB · On intelligence
 Brockwood Park · 7 October 1972 · 1 episode · 1 h 30 min ^br72cb
 
-- [ ] 🎧 **BR72CB** [On intelligence](https://youtu.be/tIcFiw_bjt8) · [📄 transcript](https://kfoundation.org/transcript/dialogue-1-brockwood-park-7-october-1972/) · `CC YouTube`
+- [ ] **BR72CB** [On intelligence](https://youtu.be/tIcFiw_bjt8) · `audio` · [t](https://kfoundation.org/transcript/dialogue-1-brockwood-park-7-october-1972/)
 > [!quote]- 7 October 1972
 > Q: Thought is a material process. What is the relationship between that and intelligence?
 >
@@ -285,7 +285,7 @@ Brockwood Park · 7 October 1972 · 1 episode · 1 h 30 min ^br72cb
 ### BRGS75CB1-12 · Truth, actuality, and the limits of thought
 Brockwood Park & Gstaad · 18 May – 11 October 1975 · 12 episodes · 20 h 11 min ^brgs75cb1-12
 
-- [ ] 🎧 **BRGS75CB1** [What is truth and what is reality?](https://youtu.be/smX2UtdJFq8) · [📄 transcript](https://kfoundation.org/transcript/dialogue-1-brockwood-park-18-may-1975/) · `CC whisper`
+- [ ] **BRGS75CB1** [What is truth and what is reality?](https://youtu.be/smX2UtdJFq8) · `audio` · [t](https://kfoundation.org/transcript/dialogue-1-brockwood-park-18-may-1975/)
 > [!quote]- 18 May 1975
 > What is truth and what is reality?
 >
@@ -295,7 +295,7 @@ Brockwood Park & Gstaad · 18 May – 11 October 1975 · 12 episodes · 20 h 11 
 >
 > How am I to empty that consciousness and yet retain knowledge – otherwise I couldn’t function – and reach a state which will comprehend reality?
 
-- [ ] 🎧 **BRGS75CB2** [Seeing 'what is' is action](https://youtu.be/F93MUnyAhNQ) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-2-brockwood-park-24-may-1975/) · `CC YouTube`
+- [ ] **BRGS75CB2** [Seeing 'what is' is action](https://youtu.be/F93MUnyAhNQ) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-2-brockwood-park-24-may-1975/)
 > [!quote]- 24 May 1975
 > If truth is something totally different from reality then what place has action in daily life, in relation to truth and reality?
 >
@@ -311,7 +311,7 @@ Brockwood Park & Gstaad · 18 May – 11 October 1975 · 12 episodes · 20 h 11 
 >
 > When the mind is empty, when the mind is nothing, not a thing, in that there is perception.
 
-- [ ] 🎧 **BRGS75CB3** [Thought cannot bring about an insight](https://youtu.be/2fFnrZMlMlk) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-3-brockwood-park-31-may-1975/) · `CC YouTube`
+- [ ] **BRGS75CB3** [Thought cannot bring about an insight](https://youtu.be/2fFnrZMlMlk) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-3-brockwood-park-31-may-1975/)
 > [!quote]- 31 May 1975
 > Is there a thinking without the word?
 >
@@ -325,7 +325,7 @@ Brockwood Park & Gstaad · 18 May – 11 October 1975 · 12 episodes · 20 h 11 
 >
 > In nothingness there is complete security and stability.
 
-- [ ] 🎧 **BRGS75CB4** [How does desire arise from perception?](https://youtu.be/2w7-XLfA5L8) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-4-brockwood-park-14-june-1975/) · `CC YouTube`
+- [ ] **BRGS75CB4** [How does desire arise from perception?](https://youtu.be/2w7-XLfA5L8) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-4-brockwood-park-14-june-1975/)
 > [!quote]- 14 June 1975
 > Why has desire become such an extraordinarily important thing in life?
 >
@@ -339,7 +339,7 @@ Brockwood Park & Gstaad · 18 May – 11 October 1975 · 12 episodes · 20 h 11 
 >
 > In dying to the reality only then there is nothingness.
 
-- [ ] 🎧 **BRGS75CB5** [Attention implies that there is no centre](https://youtu.be/FkLdqOJK-J8) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-5-brockwood-park-22-june-1975/) · `CC YouTube`
+- [ ] **BRGS75CB5** [Attention implies that there is no centre](https://youtu.be/FkLdqOJK-J8) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-5-brockwood-park-22-june-1975/)
 > [!quote]- 22 June 1975
 > Consciousness, because it is in constant movement, has never found an energy which is not contradictory, which is not produced by desire and thought.
 >
@@ -359,7 +359,7 @@ Brockwood Park & Gstaad · 18 May – 11 October 1975 · 12 episodes · 20 h 11 
 >
 > Order and disorder
 
-- [ ] 🎧 **BRGS75CB6** [Perceiving without the perceiver](https://youtu.be/cLVn0Rg9gIU) · [📄 transcript](https://kfoundation.org/transcript/dialogue-6-brockwood-park-28-june-1975/) · `CC YouTube`
+- [ ] **BRGS75CB6** [Perceiving without the perceiver](https://youtu.be/cLVn0Rg9gIU) · `audio` · [t](https://kfoundation.org/transcript/dialogue-6-brockwood-park-28-june-1975/)
 > [!quote]- 28 June 1975
 > Can thought naturally cease?
 >
@@ -381,7 +381,7 @@ Brockwood Park & Gstaad · 18 May – 11 October 1975 · 12 episodes · 20 h 11 
 >
 > When the mind, with all the confusion, is nothing, not a thing, then perhaps there is the other.
 
-- [ ] 🎧 **BRGS75CB7** [If thought cannot achieve, why should it suffer?](https://youtu.be/6OTlejeYiIA) · [📄 transcript](https://kfoundation.org/transcript/dialogue-7-gstaad-18-july-1975/) · `CC YouTube`
+- [ ] **BRGS75CB7** [If thought cannot achieve, why should it suffer?](https://youtu.be/6OTlejeYiIA) · `audio` · [t](https://kfoundation.org/transcript/dialogue-7-gstaad-18-july-1975/)
 > [!quote]- 18 July 1975
 > How does science investigate the mysterious?
 >
@@ -395,7 +395,7 @@ Brockwood Park & Gstaad · 18 May – 11 October 1975 · 12 episodes · 20 h 11 
 >
 > Krishnamurti’s early years.
 
-- [ ] 🎧 **BRGS75CB8** [What is the substance of thought?](https://youtu.be/_nY-Si7YhKY) · [📄 transcript](https://kfoundation.org/transcript/dialogue-8-gstaad-25-july-1975/) · `CC YouTube`
+- [ ] **BRGS75CB8** [What is the substance of thought?](https://youtu.be/_nY-Si7YhKY) · `audio` · [t](https://kfoundation.org/transcript/dialogue-8-gstaad-25-july-1975/)
 > [!quote]- 25 July 1975
 > What is the basic reason for thought to be fragmented?
 >
@@ -409,7 +409,7 @@ Brockwood Park & Gstaad · 18 May – 11 October 1975 · 12 episodes · 20 h 11 
 >
 > Total perception can only exist when the centre is not.
 
-- [ ] 🎧 **BRGS75CB9** [Is there in the brain anything untouched by culture?](https://youtu.be/7DdCS_jBvcM) · [📄 transcript](https://kfoundation.org/transcript/dialogue-9-gstaad-6-august-1975/) · `CC YouTube`
+- [ ] **BRGS75CB9** [Is there in the brain anything untouched by culture?](https://youtu.be/7DdCS_jBvcM) · `audio` · [t](https://kfoundation.org/transcript/dialogue-9-gstaad-6-august-1975/)
 > [!quote]- 6 August 1975
 > Can there be a total perception which completely heals the brain?
 >
@@ -427,7 +427,7 @@ Brockwood Park & Gstaad · 18 May – 11 October 1975 · 12 episodes · 20 h 11 
 >
 > You explain all this, and you say that whatever the damaged brain – which is the result of thought and tradition and all the rest of it – whatever it does will produce further damage. So, because you point it out, I realise that. That is the first necessity – I realise it. Then, after I’ve realised it, you talk to me at a depth which thought has not touched. You planted a seed.
 
-- [ ] 🎧 **BRGS75CB10** [Truth does not belong to an individual](https://youtu.be/9o_L_6qVHX8) · [📄 transcript](https://kfoundation.org/transcript/dialogue-10-brockwood-park-27-september-1975/) · `CC whisper`
+- [ ] **BRGS75CB10** [Truth does not belong to an individual](https://youtu.be/9o_L_6qVHX8) · `audio` · [t](https://kfoundation.org/transcript/dialogue-10-brockwood-park-27-september-1975/)
 > [!quote]- 27 September 1975
 > Krishnamurti’s ‘process’ and his early years.
 >
@@ -441,7 +441,7 @@ Brockwood Park & Gstaad · 18 May – 11 October 1975 · 12 episodes · 20 h 11 
 >
 > To stay with – not the word, not the description, not the person – but to stay with that penetrating truth.
 
-- [ ] 🎧 **BRGS75CB11** [What is wisdom which is not a movement of thought?](https://youtu.be/wn0LcNn97fM) · [📄 transcript](https://kfoundation.org/transcript/dialogue-11-brockwood-park-4-october-1975/) · `CC YouTube`
+- [ ] **BRGS75CB11** [What is wisdom which is not a movement of thought?](https://youtu.be/wn0LcNn97fM) · `audio` · [t](https://kfoundation.org/transcript/dialogue-11-brockwood-park-4-october-1975/)
 > [!quote]- 4 October 1975
 > Wisdom, intelligence and truth.
 >
@@ -459,7 +459,7 @@ Brockwood Park & Gstaad · 18 May – 11 October 1975 · 12 episodes · 20 h 11 
 >
 > Consciousness.
 
-- [ ] 🎧 **BRGS75CB12** [Can the brain free itself from all self-delusion?](https://youtu.be/9447s-qM2b0) · [📄 transcript](https://kfoundation.org/transcript/dialogue-12-brockwood-park-11-october-1975/) · `CC YouTube`
+- [ ] **BRGS75CB12** [Can the brain free itself from all self-delusion?](https://youtu.be/9447s-qM2b0) · `audio` · [t](https://kfoundation.org/transcript/dialogue-12-brockwood-park-11-october-1975/)
 > [!quote]- 11 October 1975
 > Thought and the brain.
 >
@@ -480,7 +480,7 @@ Brockwood Park & Gstaad · 18 May – 11 October 1975 · 12 episodes · 20 h 11 
 ### OJBR80CB1-15 · The ending of time
 Ojai, California & Brockwood Park · 1 April – 27 September 1980 · 15 episodes · 19 h 00 min ^ojbr80cb1-15
 
-- [ ] 🎧 **OJBR80CB1** [The roots of psychological conflict](https://youtu.be/SqYCFRzqNoA) · [📄 transcript](https://kfoundation.org/transcript/dialogue-1-ojai-california-1-april-1980/) · `CC YouTube`
+- [ ] **OJBR80CB1** [The roots of psychological conflict](https://youtu.be/SqYCFRzqNoA) · `audio` · [t](https://kfoundation.org/transcript/dialogue-1-ojai-california-1-april-1980/)
 > [!quote]- 1 April 1980
 > Has humanity taken a wrong turn?
 >
@@ -494,7 +494,7 @@ Ojai, California & Brockwood Park · 1 April – 27 September 1980 · 15 episode
 >
 > Has mankind journeyed through millennia to come to this: that I am nothing and therefore I am everything and all energy?
 
-- [ ] 🎧 **OJBR80CB2** [Cleansing the mind of the accumulation of time](https://youtu.be/e1_5aRk9Yhc) · [📄 transcript](https://kfoundation.org/transcript/dialogue-2-ojai-california-2-april-1980/) · `CC YouTube`
+- [ ] **OJBR80CB2** [Cleansing the mind of the accumulation of time](https://youtu.be/e1_5aRk9Yhc) · `audio` · [t](https://kfoundation.org/transcript/dialogue-2-ojai-california-2-april-1980/)
 > [!quote]- 2 April 1980
 > Time is the enemy of man.
 >
@@ -506,7 +506,7 @@ Ojai, California & Brockwood Park · 1 April – 27 September 1980 · 15 episode
 >
 > That emptiness can only exist when there is death of the particular.
 
-- [ ] 🎧 **OJBR80CB3** [Why has man given supreme importance to thought?](https://youtu.be/pqxYhj1ZLUU) · [📄 transcript](https://kfoundation.org/transcript/dialogue-3-ojai-california-8-april-1980/) · `CC YouTube`
+- [ ] **OJBR80CB3** [Why has man given supreme importance to thought?](https://youtu.be/pqxYhj1ZLUU) · `audio` · [t](https://kfoundation.org/transcript/dialogue-3-ojai-california-8-april-1980/)
 > [!quote]- 8 April 1980
 > Q: Is the 'ground' indifferent to mankind, as the physical universe appears to be?
 >
@@ -520,7 +520,7 @@ Ojai, California & Brockwood Park · 1 April – 27 September 1980 · 15 episode
 >
 > If I accept I am irrational completely, I am rational.
 
-- [ ] 🎧 **OJBR80CB4** [Breaking the pattern of egocentric activity](https://youtu.be/U7MF7qxUAOE) · [📄 transcript](https://kfoundation.org/transcript/dialogue-4-ojai-california-10-april-1980/) · `CC YouTube`
+- [ ] **OJBR80CB4** [Breaking the pattern of egocentric activity](https://youtu.be/U7MF7qxUAOE) · `audio` · [t](https://kfoundation.org/transcript/dialogue-4-ojai-california-10-april-1980/)
 > [!quote]- 10 April 1980
 > What will make a human being change, deeply, fundamentally, radically?
 >
@@ -534,7 +534,7 @@ Ojai, California & Brockwood Park · 1 April – 27 September 1980 · 15 episode
 >
 > Psychological knowledge has made us dull.
 
-- [ ] 🎧 **OJBR80CB5** [The ground of being, and the mind of man](https://youtu.be/Z_qogRi7YLY) · [📄 transcript](https://kfoundation.org/transcript/dialogue-5-ojai-california-12-april-1980/) · `CC YouTube`
+- [ ] **OJBR80CB5** [The ground of being, and the mind of man](https://youtu.be/Z_qogRi7YLY) · `audio` · [t](https://kfoundation.org/transcript/dialogue-5-ojai-california-12-april-1980/)
 > [!quote]- 12 April 1980
 > Why has having ideas become so important?
 >
@@ -548,7 +548,7 @@ Ojai, California & Brockwood Park · 1 April – 27 September 1980 · 15 episode
 >
 > There is only one thing and that is to discover that what I have done is useless, ashes. You see, that doesn’t depress one. That is the beauty of it. It is like the Phoenix, born out of ashes.
 
-- [ ] 🎧 **OJBR80CB6** [Can insight bring about a mutation of the brain cells?](https://youtu.be/6LNqW2BUasY) · [📄 transcript](https://kfoundation.org/transcript/dialogue-6-ojai-california-15-april-1980/) · `CC YouTube`
+- [ ] **OJBR80CB6** [Can insight bring about a mutation of the brain cells?](https://youtu.be/6LNqW2BUasY) · `audio` · [t](https://kfoundation.org/transcript/dialogue-6-ojai-california-15-april-1980/)
 > [!quote]- 15 April 1980
 > Can insight change the brain cells?
 >
@@ -560,7 +560,7 @@ Ojai, California & Brockwood Park · 1 April – 27 September 1980 · 15 episode
 >
 > The material process acts in ignorance, in darkness. This flash of insight enlightens the whole field, which means ignorance, darkness has been dispelled.
 
-- [ ] 🎧 **OJBR80CB7** [Death has very little meaning](https://youtu.be/M1yd7XSOjV4) · [📄 transcript](https://kfoundation.org/transcript/dialogue-7-ojai-california-17-april-1980/) · `CC YouTube`
+- [ ] **OJBR80CB7** [Death has very little meaning](https://youtu.be/M1yd7XSOjV4) · `audio` · [t](https://kfoundation.org/transcript/dialogue-7-ojai-california-17-april-1980/)
 > [!quote]- 17 April 1980
 > Is there a totally different way of approaching the whole turmoil of life?
 >
@@ -574,7 +574,7 @@ Ojai, California & Brockwood Park · 1 April – 27 September 1980 · 15 episode
 >
 > What happens to a mind that has no conflict?
 
-- [ ] 🎧 **OJBR80CB8** [Can insight be awakened in another?](https://youtu.be/XkAHBxAPTyk) · [📄 transcript](https://kfoundation.org/transcript/dialogue-8-ojai-california-19-april-1980/) · `CC YouTube`
+- [ ] **OJBR80CB8** [Can insight be awakened in another?](https://youtu.be/XkAHBxAPTyk) · `audio` · [t](https://kfoundation.org/transcript/dialogue-8-ojai-california-19-april-1980/)
 > [!quote]- 19 April 1980
 > What is the relationship to society of a man who has insight? What is his action with regard to war and the whole world?
 >
@@ -586,7 +586,7 @@ Ojai, California & Brockwood Park · 1 April – 27 September 1980 · 15 episode
 >
 > To divert the course of man’s destruction somebody must listen.
 
-- [ ] 🎬 **OJBR80CB9** [Senility and the brain cells](https://youtu.be/CmN3XStKAb0) · [📄 transcript](https://kfoundation.org/transcript/dialogue-9-brockwood-park-1-june-1980/) · `CC YouTube`
+- [ ] **OJBR80CB9** [Senility and the brain cells](https://youtu.be/CmN3XStKAb0) · `video` · [t](https://kfoundation.org/transcript/dialogue-9-brockwood-park-1-june-1980/)
 > [!quote]- 1 June 1980
 > Is the human brain deteriorating?
 >
@@ -602,7 +602,7 @@ Ojai, California & Brockwood Park · 1 April – 27 September 1980 · 15 episode
 >
 > Meditation is insight.
 
-- [ ] 🎬 **OJBR80CB10** [Cosmic order](https://youtu.be/mxoe9IrLdfo) · [📄 transcript](https://kfoundation.org/transcript/dialogue-10-brockwood-park-7-june-1980/) · `CC YouTube`
+- [ ] **OJBR80CB10** [Cosmic order](https://youtu.be/mxoe9IrLdfo) · `video` · [t](https://kfoundation.org/transcript/dialogue-10-brockwood-park-7-june-1980/)
 > [!quote]- 7 June 1980
 > Is there an order which is not man-made?
 >
@@ -614,7 +614,7 @@ Ojai, California & Brockwood Park · 1 April – 27 September 1980 · 15 episode
 >
 > If the universe is not of time, can the mind which has been entangled in time, unravel itself and so be the universe?
 
-- [ ] 🎬 **OJBR80CB11** [The liberation of insight](https://youtu.be/oTXwO5CXZ6c) · [📄 transcript](https://kfoundation.org/transcript/dialogue-11-brockwood-park-14-september-1980/) · `CC YouTube`
+- [ ] **OJBR80CB11** [The liberation of insight](https://youtu.be/oTXwO5CXZ6c) · `video` · [t](https://kfoundation.org/transcript/dialogue-11-brockwood-park-14-september-1980/)
 > [!quote]- 14 September 1980
 > Can insight wipe away, banish or dissolve the whole movement of being tied, attached, dependent and lonely?
 >
@@ -626,7 +626,7 @@ Ojai, California & Brockwood Park · 1 April – 27 September 1980 · 15 episode
 >
 > What is the relationship between love and hatred?
 
-- [ ] 🎬 **OJBR80CB12** [The intelligence of love](https://youtu.be/92S1bRx2R6Q) · [📄 transcript](https://kfoundation.org/transcript/dialogue-12-brockwood-park-16-september-1980/) · `CC YouTube`
+- [ ] **OJBR80CB12** [The intelligence of love](https://youtu.be/92S1bRx2R6Q) · `video` · [t](https://kfoundation.org/transcript/dialogue-12-brockwood-park-16-september-1980/)
 > [!quote]- 16 September 1980
 > Can the mind, brain, the whole psychological structure ever be free from all conflict, from all shadow of disturbance?
 >
@@ -638,7 +638,7 @@ Ojai, California & Brockwood Park · 1 April – 27 September 1980 · 15 episode
 >
 > Perception without any motive, without any direction, perception of the wall which has been brought into being by this movement of accumulation, the very perception of that is intelligence and love.
 
-- [ ] 🎬 **OJBR80CB13** [The ending of psychological knowledge](https://youtu.be/AHWyxci5egg) · [📄 transcript](https://kfoundation.org/transcript/dialogue-13-brockwood-park-18-september-1980/) · `CC YouTube`
+- [ ] **OJBR80CB13** [The ending of psychological knowledge](https://youtu.be/AHWyxci5egg) · `video` · [t](https://kfoundation.org/transcript/dialogue-13-brockwood-park-18-september-1980/)
 > [!quote]- 18 September 1980
 > Why are our minds always operating in a certain direction?
 >
@@ -650,7 +650,7 @@ Ojai, California & Brockwood Park · 1 April – 27 September 1980 · 15 episode
 >
 > We have tried everything – fasting, every kind of thing to get rid of the ‘me’ with all its knowledge, with all its illusions. One tries to identify with something else, which is the same. A serious man has done all this and comes back to the fundamental question: what will make this wall totally disappear?
 
-- [ ] 🎬 **OJBR80CB14** [The mind in the universe](https://youtu.be/Ivs6o7M45Es) · [📄 transcript](https://kfoundation.org/transcript/dialogue-14-brockwood-park-20-september-1980/) · `CC YouTube`
+- [ ] **OJBR80CB14** [The mind in the universe](https://youtu.be/Ivs6o7M45Es) · `video` · [t](https://kfoundation.org/transcript/dialogue-14-brockwood-park-20-september-1980/)
 > [!quote]- 20 September 1980
 > Is thought a material process?
 >
@@ -666,7 +666,7 @@ Ojai, California & Brockwood Park · 1 April – 27 September 1980 · 15 episode
 >
 > There is the universal mind, and the human mind can be of that when there is freedom.
 
-- [ ] 🎬 **OJBR80CB15** [Can human problems be solved?](https://youtu.be/aU5WXHdFaic) · [📄 transcript](https://kfoundation.org/transcript/dialogue-15-brockwood-park-27-september-1980/) · `CC YouTube`
+- [ ] **OJBR80CB15** [Can human problems be solved?](https://youtu.be/aU5WXHdFaic) · `video` · [t](https://kfoundation.org/transcript/dialogue-15-brockwood-park-27-september-1980/)
 > [!quote]- 27 September 1980
 > Why have human beings throughout the world not been able to resolve human, daily problems of life? What are the things that prevent the solution of these problems completely?
 >
@@ -681,7 +681,7 @@ Ojai, California & Brockwood Park · 1 April – 27 September 1980 · 15 episode
 ### OJ81CB · A feeling for something sacred
 Ojai, California · 14 April 1981 · 1 episode · 1 h 32 min ^oj81cb
 
-- [ ] 🎧 **OJ81CB** [A feeling for something sacred](https://youtu.be/3CqmEc-pmOQ) · [📄 transcript](https://kfoundation.org/transcript/dialogue-ojai-california-14-april-1981/) · `CC YouTube`
+- [ ] **OJ81CB** [A feeling for something sacred](https://youtu.be/3CqmEc-pmOQ) · `audio` · [t](https://kfoundation.org/transcript/dialogue-ojai-california-14-april-1981/)
 > [!quote]- 14 April 1981
 > The origin is really sacred, which gives one tremendous passion and energy.
 >
@@ -698,7 +698,7 @@ Ojai, California · 14 April 1981 · 1 episode · 1 h 32 min ^oj81cb
 ### BR83CB1-2 · The future of humanity
 Brockwood Park · 11 – 20 June 1983 · 2 episodes · 2 h 26 min ^br83cb1-2
 
-- [ ] 🎬 **BR83CB1** [Is there an action not touched by thought?](https://youtu.be/CvL4uNA4U-k) · [📄 transcript](https://kfoundation.org/transcript/dialogue-1-brockwood-park-11-june-1983/) · `CC YouTube`
+- [ ] **BR83CB1** [Is there an action not touched by thought?](https://youtu.be/CvL4uNA4U-k) · `video` · [t](https://kfoundation.org/transcript/dialogue-1-brockwood-park-11-june-1983/)
 > [!quote]- 11 June 1983
 > Q: What is the future of man?
 >
@@ -718,7 +718,7 @@ Brockwood Park · 11 – 20 June 1983 · 2 episodes · 2 h 26 min ^br83cb1-2
 >
 > Why is there division?
 
-- [ ] 🎬 **BR83CB2** [Is there evolution of consciousness?](https://youtu.be/VVTiAw7K-bw) · [📄 transcript](https://kfoundation.org/transcript/dialogue-2-brockwood-park-20-june-1983/) · `CC YouTube`
+- [ ] **BR83CB2** [Is there evolution of consciousness?](https://youtu.be/VVTiAw7K-bw) · `video` · [t](https://kfoundation.org/transcript/dialogue-2-brockwood-park-20-june-1983/)
 > [!quote]- 20 June 1983
 > Can the consciousness of mankind be changed through time?
 >
@@ -741,7 +741,7 @@ Brockwood Park · 11 – 20 June 1983 · 2 episodes · 2 h 26 min ^br83cb1-2
 ### BR78CPJ1-2 · Two Conversations with Pupul Jayakar, 1978
 Brockwood Park · 11 – 12 June 1978 · 2 episodes · 2 h 44 min ^br78cpj1-2
 
-- [ ] 🎧 **BR78CPJ1** [Has there been a radical change in Krishnamurti’s teaching?](https://youtu.be/kthJTbi8zZs) · [📄 transcript](https://kfoundation.org/transcript/dialogue-1-brockwood-park-11-june-1978/) · `CC YouTube`
+- [ ] **BR78CPJ1** [Has there been a radical change in Krishnamurti’s teaching?](https://youtu.be/kthJTbi8zZs) · `audio` · [t](https://kfoundation.org/transcript/dialogue-1-brockwood-park-11-june-1978/)
 > [!quote]- 11 June 1978
 > Q: Has there been a radical change in your teaching?
 >
@@ -757,7 +757,7 @@ Brockwood Park · 11 – 12 June 1978 · 2 episodes · 2 h 44 min ^br78cpj1-2
 >
 > Will the mind, being so heavily conditioned by the tradition of growth, listen?
 
-- [ ] 🎧 **BR78CPJ2** [Thought cannot fundamentally perceive or comprehend the totality of consciousness](https://youtu.be/8yakUEbG1rk) · [📄 transcript](https://kfoundation.org/transcript/dialogue-2-brockwood-park-12-june-1978/) · `CC YouTube`
+- [ ] **BR78CPJ2** [Thought cannot fundamentally perceive or comprehend the totality of consciousness](https://youtu.be/8yakUEbG1rk) · `audio` · [t](https://kfoundation.org/transcript/dialogue-2-brockwood-park-12-june-1978/)
 > [!quote]- 12 June 1978
 > What does the word ‘conscious’ mean to you?
 >
@@ -782,7 +782,7 @@ Brockwood Park · 11 – 12 June 1978 · 2 episodes · 2 h 44 min ^br78cpj1-2
 ### MA79CPJ · Is there a way which will make man free of suffering?
 Madras (Chennai) · 19 December 1979 · 1 episode · 1 h 00 min ^ma79cpj
 
-- [ ] 🎧 **MA79CPJ** [Is there a way which will make man free of suffering?](https://youtu.be/M5rwfD7SMEM) · [📄 transcript](https://kfoundation.org/transcript/dialogue-madras-19-december-1979/) · `CC YouTube`
+- [ ] **MA79CPJ** [Is there a way which will make man free of suffering?](https://youtu.be/M5rwfD7SMEM) · `audio` · [t](https://kfoundation.org/transcript/dialogue-madras-19-december-1979/)
 > [!quote]- 19 December 1979
 > Q: Is there a way that will make man free of the load of suffering he has carried through centuries?
 >
@@ -801,7 +801,7 @@ Madras (Chennai) · 19 December 1979 · 1 episode · 1 h 00 min ^ma79cpj
 ### BR81CPJ1-2 · Two Conversations with Pupul Jayakar, 1981
 Brockwood Park · 27 May – 7 June 1981 · 2 episodes · 2 h 23 min ^br81cpj1-2
 
-- [ ] 🎧 **BR81CPJ1** [On God](https://youtu.be/ugGIhre4nwk) · [📄 transcript](https://kfoundation.org/transcript/dialogue-1-brockwood-park-27-may-1981/) · `CC whisper`
+- [ ] **BR81CPJ1** [On God](https://youtu.be/ugGIhre4nwk) · `audio` · [t](https://kfoundation.org/transcript/dialogue-1-brockwood-park-27-may-1981/)
 > [!quote]- 27 May 1981
 > Q: Can we discuss and investigate into the nature of God?
 >
@@ -817,7 +817,7 @@ Brockwood Park · 27 May – 7 June 1981 · 2 episodes · 2 h 23 min ^br81cpj1-2
 >
 > Is it possible to be free of the meditator? Then there is no problem. Then there is no question whether there is God or no God – who cares? Then that meditation is the meditation of the universe.
 
-- [ ] 🎬 **BR81CPJ2** [Living with death](https://youtu.be/ukYSadESMoc) · [📄 transcript](https://kfoundation.org/transcript/dialogue-2-brockwood-park-7-june-1981/) · `CC YouTube`
+- [ ] **BR81CPJ2** [Living with death](https://youtu.be/ukYSadESMoc) · `video` · [t](https://kfoundation.org/transcript/dialogue-2-brockwood-park-7-june-1981/)
 > [!quote]- 7 June 1981
 > What is ending?
 >
@@ -836,7 +836,7 @@ Brockwood Park · 27 May – 7 June 1981 · 2 episodes · 2 h 23 min ^br81cpj1-2
 ### BR82CPJ1-2 · Two Conversations with Pupul Jayakar, 1982
 Brockwood Park · 21 – 23 June 1982 · 2 episodes · 2 h 35 min ^br82cpj1-2
 
-- [ ] 🎬 **BR82CPJ1** [How does one inquire into the source of all life?](https://youtu.be/MQ0xBfI-tb4) · [📄 transcript](https://kfoundation.org/transcript/dialogue-1-brockwood-park-21-june-1982/) · `CC YouTube`
+- [ ] **BR82CPJ1** [How does one inquire into the source of all life?](https://youtu.be/MQ0xBfI-tb4) · `video` · [t](https://kfoundation.org/transcript/dialogue-1-brockwood-park-21-june-1982/)
 > [!quote]- 21 June 1982
 > What is the source of all existence, all life, all action?
 >
@@ -852,7 +852,7 @@ Brockwood Park · 21 – 23 June 1982 · 2 episodes · 2 h 35 min ^br82cpj1-2
 >
 > Any person who gives attention, who wants to hear, who really says, 'I must find the source of life,' who is passionate about it, not just casual, then he will listen. Not to me – he will listen. It is in the air.
 
-- [ ] 🎬 **BR82CPJ2** [Can we live without the burden of a thousand yesterdays?](https://youtu.be/LjNsrVHbctU) · [📄 transcript](https://kfoundation.org/transcript/dialogue-2-brockwood-park-23-june-1982/) · `CC YouTube`
+- [ ] **BR82CPJ2** [Can we live without the burden of a thousand yesterdays?](https://youtu.be/LjNsrVHbctU) · `video` · [t](https://kfoundation.org/transcript/dialogue-2-brockwood-park-23-june-1982/)
 > [!quote]- 23 June 1982
 > Is it possible to keep the mind very young, and yet ancient?
 >
@@ -869,7 +869,7 @@ Brockwood Park · 21 – 23 June 1982 · 2 episodes · 2 h 35 min ^br82cpj1-2
 ### BR83CPJ1-2 · Two Conversations with Pupul Jayakar, 1983
 Brockwood Park · 24 – 25 June 1983 · 2 episodes · 2 h 22 min ^br83cpj1-2
 
-- [ ] 🎬 **BR83CPJ1** [What will bring about change in the brain?](https://youtu.be/3Mja_RM0xhA) · [📄 transcript](https://kfoundation.org/transcript/dialogue-1-brockwood-park-24-june-1983/) · `CC YouTube`
+- [ ] **BR83CPJ1** [What will bring about change in the brain?](https://youtu.be/3Mja_RM0xhA) · `video` · [t](https://kfoundation.org/transcript/dialogue-1-brockwood-park-24-june-1983/)
 > [!quote]- 24 June 1983
 > There is only thought, it is not Eastern thought or Western thought. The expression of thought may be different in India and in the West but it is still a process of thought.
 >
@@ -885,7 +885,7 @@ Brockwood Park · 24 – 25 June 1983 · 2 episodes · 2 h 22 min ^br83cpj1-2
 >
 > How do you have a sustained movement of energy that is not dissipated by thought, by any kind of activity?
 
-- [ ] 🎬 **BR83CPJ2** [Why are we frightened to be nothing?](https://youtu.be/S5DieVFRmXI) · [📄 transcript](https://kfoundation.org/transcript/dialogue-2-brockwood-park-25-june-1983/) · `CC YouTube`
+- [ ] **BR83CPJ2** [Why are we frightened to be nothing?](https://youtu.be/S5DieVFRmXI) · `video` · [t](https://kfoundation.org/transcript/dialogue-2-brockwood-park-25-june-1983/)
 > [!quote]- 25 June 1983
 > Is there, or can there be, in the human brain a space without end, an eternity out of time?
 >
@@ -902,7 +902,7 @@ Brockwood Park · 24 – 25 June 1983 · 2 episodes · 2 h 22 min ^br83cpj1-2
 ### OJ84CPJ · What is the summation of Krishnamurti’s teaching and who are you?
 Ojai, California · 28 April 1984 · 1 episode · 57 min ^oj84cpj
 
-- [ ] 🎧 **OJ84CPJ** [What is the summation of Krishnamurti’s teaching and who are you?](https://youtu.be/JnbePJ2bSow) · [📄 transcript](https://kfoundation.org/transcript/dialogue-ojai-california-28-april-1984/) · `CC whisper`
+- [ ] **OJ84CPJ** [What is the summation of Krishnamurti’s teaching and who are you?](https://youtu.be/JnbePJ2bSow) · `audio` · [t](https://kfoundation.org/transcript/dialogue-ojai-california-28-april-1984/)
 > [!quote]- 28 April 1984
 > Q: What would you say is the summation of your teaching? Who and what are you?
 >
@@ -925,7 +925,7 @@ Ojai, California · 28 April 1984 · 1 episode · 57 min ^oj84cpj
 ### CL68CHS · Authority is destructive
 Claremont, California · 15 November 1968 · 1 episode · 1 h 02 min ^cl68chs
 
-- [ ] 🎬 **CL68CHS** [Authority is destructive](https://youtu.be/EPgbKfsyTUU) · [📄 transcript](https://kfoundation.org/transcript/interview-claremont-california-15-november-1968/) · `CC YouTube`
+- [ ] **CL68CHS** [Authority is destructive](https://youtu.be/EPgbKfsyTUU) · `video` · [t](https://kfoundation.org/transcript/interview-claremont-california-15-november-1968/)
 > [!quote]- 15 November 1968
 > Q: In this confused and confusing world, torn by conflicting voices without and within, with hearts that seem star-crossed and tensions that never go, is it possible to live with total lucidity?
 >
@@ -946,7 +946,7 @@ Claremont, California · 15 November 1968 · 1 episode · 1 h 02 min ^cl68chs
 ### SA69CV1-2 · Two conversations with Swami Venkatesananda
 Saanen & Gstaad · 25 – 26 July 1969 · 2 episodes · 2 h 15 min ^sa69cv1-2
 
-- [ ] 🎧 **SA69CV1** [Can another dispel the darkness in oneself?](https://youtu.be/oByk2UgRkzc) · [📄 transcript](https://kfoundation.org/transcript/dialogue-1-saanen-25-july-1969/) · `CC YouTube`
+- [ ] **SA69CV1** [Can another dispel the darkness in oneself?](https://youtu.be/oByk2UgRkzc) · `audio` · [t](https://kfoundation.org/transcript/dialogue-1-saanen-25-july-1969/)
 > [!quote]- 25 July 1969
 > Q: What is the role of a guru?
 >
@@ -958,7 +958,7 @@ Saanen & Gstaad · 25 – 26 July 1969 · 2 episodes · 2 h 15 min ^sa69cv1-2
 >
 > How do I know if a teacher is right? Why should I accept a teacher?
 
-- [ ] 🎧 **SA69CV2** [Can one experience the infinite?](https://youtu.be/dV4uDaWhguw) · [📄 transcript](https://kfoundation.org/transcript/dialogue-2-gstaad-26-july-1969/) · `CC YouTube`
+- [ ] **SA69CV2** [Can one experience the infinite?](https://youtu.be/dV4uDaWhguw) · `audio` · [t](https://kfoundation.org/transcript/dialogue-2-gstaad-26-july-1969/)
 > [!quote]- 26 July 1969
 > Why do we always attach ourselves to something which we suppose to be the highest?
 >
@@ -977,7 +977,7 @@ Saanen & Gstaad · 25 – 26 July 1969 · 2 episodes · 2 h 15 min ^sa69cv1-2
 ### RA69CDI · Flowering is only possible in freedom
 Rajghat · 1 December 1969 · 1 episode · 44 min ^ra69cdi
 
-- [ ] 🎧 **RA69CDI** [Flowering is only possible in freedom](https://youtu.be/EXzeeoBnccU) · [📄 transcript](https://kfoundation.org/transcript/dialogue-rajghat-1-december-1969/) · `CC whisper`
+- [ ] **RA69CDI** [Flowering is only possible in freedom](https://youtu.be/EXzeeoBnccU) · `audio` · [t](https://kfoundation.org/transcript/dialogue-rajghat-1-december-1969/)
 > [!quote]- 1 December 1969
 > Q: Is it possible to flower into wholeness within the framework of society?
 >
@@ -996,7 +996,7 @@ Rajghat · 1 December 1969 · 1 episode · 44 min ^ra69cdi
 ### ML71CJN1-2 · The state of not-knowing is intelligence
 Malibu, California · 26 March 1971 · 2 episodes · 1 h 57 min ^ml71cjn1-2
 
-- [ ] 🎧 **ML71CJN1** [The role of the teacher](https://youtu.be/hhfdRE1wONY) · [📄 transcript](https://kfoundation.org/transcript/dialogue-1-malibu-california-26-march-1971/) · `CC YouTube`
+- [ ] **ML71CJN1** [The role of the teacher](https://youtu.be/hhfdRE1wONY) · `audio` · [t](https://kfoundation.org/transcript/dialogue-1-malibu-california-26-march-1971/)
 > [!quote]- 26 March 1971
 > Q: There is much talk of a spiritual revolution among young people. Do you see in this very mixed phenomenon any hope of a new flowering for civilisation or possibility of growth?
 >
@@ -1014,7 +1014,7 @@ Malibu, California · 26 March 1971 · 2 episodes · 1 h 57 min ^ml71cjn1-2
 >
 > The state of not-knowing is intelligence.
 
-- [ ] 🎧 **ML71CJN2** [Inner space](https://youtu.be/LD7_Lp9XrTQ) · [📄 transcript](https://kfoundation.org/transcript/dialogue-2-malibu-california-26-march-1971/) · `CC YouTube`
+- [ ] **ML71CJN2** [Inner space](https://youtu.be/LD7_Lp9XrTQ) · `audio` · [t](https://kfoundation.org/transcript/dialogue-2-malibu-california-26-march-1971/)
 > [!quote]- 26 March 1971
 > Is it possible to be free of the centre, so that the centre doesn’t create space around itself and build a wall?
 >
@@ -1033,7 +1033,7 @@ Malibu, California · 26 March 1971 · 2 episodes · 1 h 57 min ^ml71cjn1-2
 ### ML7172CAN1-7 · A religious life is a life in which the self is not
 Malibu, California · 27 March 1971 – 28 January 1972 · 7 episodes · 6 h 36 min ^ml7172can1-7
 
-- [ ] 🎧 **ML7172CAN1** [The circus of man’s struggle](https://youtu.be/zsJckds1KfY) · [📄 transcript](https://kfoundation.org/transcript/dialogue-1-malibu-california-27-march-1971/) · `CC YouTube`
+- [ ] **ML7172CAN1** [The circus of man’s struggle](https://youtu.be/zsJckds1KfY) · `audio` · [t](https://kfoundation.org/transcript/dialogue-1-malibu-california-27-march-1971/)
 > [!quote]- 27 March 1971
 > Why do we divide the world, the human being and the divine?
 >
@@ -1055,7 +1055,7 @@ Malibu, California · 27 March 1971 – 28 January 1972 · 7 episodes · 6 h 36 
 >
 > Radical revolution in consciousness and of consciousness takes place when there is no conflict at all.
 
-- [ ] 🎧 **ML7172CAN2** [On good and evil](https://youtu.be/hgMWhwB9upA) · [📄 transcript](https://kfoundation.org/transcript/dialogue-2-malibu-california-28-march-1971/) · `CC YouTube`
+- [ ] **ML7172CAN2** [On good and evil](https://youtu.be/hgMWhwB9upA) · `audio` · [t](https://kfoundation.org/transcript/dialogue-2-malibu-california-28-march-1971/)
 > [!quote]- 28 March 1971
 > Q: Do good and evil really exist or are they simply conditioned points of view?
 >
@@ -1075,7 +1075,7 @@ Malibu, California · 27 March 1971 – 28 January 1972 · 7 episodes · 6 h 36 
 >
 > Order means behaviour in freedom. Freedom means love, not pleasure. When one observes all this, one sees very clearly that there is a marvellous sense of absolute order.
 
-- [ ] 🎧 **ML7172CAN3** [Is there a permanent ego?](https://youtu.be/b-C0XoBtLD8) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-malibu-california-24-january-1972/) · `CC YouTube`
+- [ ] **ML7172CAN3** [Is there a permanent ego?](https://youtu.be/b-C0XoBtLD8) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-malibu-california-24-january-1972/)
 > [!quote]- 24 January 1972
 > Is there a permanent ‘me’?
 >
@@ -1095,7 +1095,7 @@ Malibu, California · 27 March 1971 – 28 January 1972 · 7 episodes · 6 h 36 
 >
 > When the man of the stream steps out and looks, he has compassion.
 
-- [ ] 🎧 **ML7172CAN4** [Masters and hierarchy](https://youtu.be/zGE0_pVquT4) · [📄 transcript](https://kfoundation.org/transcript/dialogue-1-malibu-california-25-january-1972/) · `CC YouTube`
+- [ ] **ML7172CAN4** [Masters and hierarchy](https://youtu.be/zGE0_pVquT4) · `audio` · [t](https://kfoundation.org/transcript/dialogue-1-malibu-california-25-january-1972/)
 > [!quote]- 25 January 1972
 > Q: One finds in various teachings the idea of masters, conscious entities who work for the good of mankind. Is there a reservoir of wisdom? Do such entities exist, or does man want to have myths?
 >
@@ -1109,7 +1109,7 @@ Malibu, California · 27 March 1971 – 28 January 1972 · 7 episodes · 6 h 36 
 >
 > What is the relationship between the current of vulgarity and that which is beyond and above the opposites?
 
-- [ ] 🎧 **ML7172CAN5** [Stepping out of the stream of the self](https://youtu.be/FZz7qfs7Lqs) · [📄 transcript](https://kfoundation.org/transcript/dialogue-2-malibu-california-26-january-1972/) · `CC YouTube en-GB`
+- [ ] **ML7172CAN5** [Stepping out of the stream of the self](https://youtu.be/FZz7qfs7Lqs) · `audio` · [t](https://kfoundation.org/transcript/dialogue-2-malibu-california-26-january-1972/)
 > [!quote]- 26 January 1972
 > Is there in me a place where there is no corruption, where there is real, absolute peace, order?
 >
@@ -1125,7 +1125,7 @@ Malibu, California · 27 March 1971 – 28 January 1972 · 7 episodes · 6 h 36 
 >
 > Can the mind, without any motive, negate the self?
 
-- [ ] 🎧 **ML7172CAN6** [A mind that is not empty can never find truth](https://youtu.be/qxlhTgCeA4w) · [📄 transcript](https://kfoundation.org/transcript/dialogue-3-malibu-california-27-january-1972/) · `CC YouTube`
+- [ ] **ML7172CAN6** [A mind that is not empty can never find truth](https://youtu.be/qxlhTgCeA4w) · `audio` · [t](https://kfoundation.org/transcript/dialogue-3-malibu-california-27-january-1972/)
 > [!quote]- 27 January 1972
 > Q: Are the various scriptures of India and the Middle East similar to or in contradiction to your teaching?
 >
@@ -1147,7 +1147,7 @@ Malibu, California · 27 March 1971 – 28 January 1972 · 7 episodes · 6 h 36 
 >
 > Inquiry is different from effort, from seeking, from achievement.
 
-- [ ] 🎧 **ML7172CAN7** [Religion and meditation](https://youtu.be/pEFAFWP525E) · [📄 transcript](https://kfoundation.org/transcript/dialogue-5-malibu-california-28-january-1972/) · `CC YouTube`
+- [ ] **ML7172CAN7** [Religion and meditation](https://youtu.be/pEFAFWP525E) · `audio` · [t](https://kfoundation.org/transcript/dialogue-5-malibu-california-28-january-1972/)
 > [!quote]- 28 January 1972
 > Q: Is there any connection between the supernatural and religion?
 >
@@ -1176,7 +1176,7 @@ Malibu, California · 27 March 1971 – 28 January 1972 · 7 episodes · 6 h 36 
 ### SD72CCTR · J. Krishnamurti What is meditation?
 San Diego, California · 15 February 1972 · 1 episode · 38 min ^sd72cctr
 
-- [ ] 🎬 **SD72CCTR** [J. Krishnamurti What is meditation?](https://youtu.be/1SjnCFi8lhA) · [📄 transcript](https://kfoundation.org/transcript/dialogue-san-diego-california-15-february-1972/) · `CC YouTube`
+- [ ] **SD72CCTR** [J. Krishnamurti What is meditation?](https://youtu.be/1SjnCFi8lhA) · `video` · [t](https://kfoundation.org/transcript/dialogue-san-diego-california-15-february-1972/)
 > [!quote]- 15 February 1972
 > What is the quality of the mind that is no longer held in the matrix of experience?
 >
@@ -1193,7 +1193,7 @@ San Diego, California · 15 February 1972 · 1 episode · 38 min ^sd72cctr
 ### SD72CES1-2 · Goodness only flowers in freedom
 San Diego, California · 17 February 1972 · 2 episodes · 1 h 51 min ^sd72ces1-2
 
-- [ ] 🎬 **SD72CES1** [Goodness only flowers in freedom](https://youtu.be/cwZ1pXrtWas) · [📄 transcript](https://kfoundation.org/transcript/dialogue-1-san-diego-california-17-february-1972/) · `CC YouTube`
+- [ ] **SD72CES1** [Goodness only flowers in freedom](https://youtu.be/cwZ1pXrtWas) · `video` · [t](https://kfoundation.org/transcript/dialogue-1-san-diego-california-17-february-1972/)
 > [!quote]- 17 February 1972
 > Freedom is the negation of being conditioned by any culture, religious or political division.
 >
@@ -1205,7 +1205,7 @@ San Diego, California · 17 February 1972 · 2 episodes · 1 h 51 min ^sd72ces1-
 >
 > How is the content to be emptied in one stroke, so that the mind is really empty, active and therefore capable of perception?
 
-- [ ] 🎬 **SD72CES2** [Ending disorder is the ending of death](https://youtu.be/9hfcJMe0LVw) · [📄 transcript](https://kfoundation.org/transcript/dialogue-2-san-diego-california-17-february-1972/) · `CC YouTube`
+- [ ] **SD72CES2** [Ending disorder is the ending of death](https://youtu.be/9hfcJMe0LVw) · `video` · [t](https://kfoundation.org/transcript/dialogue-2-san-diego-california-17-february-1972/)
 > [!quote]- 17 February 1972
 > Inwardly we are all in a state of confusion.
 >
@@ -1224,7 +1224,7 @@ San Diego, California · 17 February 1972 · 2 episodes · 1 h 51 min ^sd72ces1-
 ### ML72CDO · Beyond organised religion
 Malibu, California · 18 February 1972 · 1 episode · 1 h 26 min ^ml72cdo
 
-- [ ] 🎧 **ML72CDO** [Beyond organised religion](https://youtu.be/X1EY4G41144) · [📄 transcript](https://kfoundation.org/transcript/dialogue-malibu-california-18-february-1972/) · `CC whisper`
+- [ ] **ML72CDO** [Beyond organised religion](https://youtu.be/X1EY4G41144) · `audio` · [t](https://kfoundation.org/transcript/dialogue-malibu-california-18-february-1972/)
 > [!quote]- 18 February 1972
 > Does organised religion bring about real depth of understanding?
 >
@@ -1243,7 +1243,7 @@ Malibu, California · 18 February 1972 · 1 episode · 1 h 26 min ^ml72cdo
 ### OJ77CDI · Awareness is a mirror in which the movement of thought is perceived
 Ojai, California · 14 April 1977 · 1 episode · 52 min ^oj77cdi
 
-- [ ] 🎧 **OJ77CDI** [Awareness is a mirror in which the movement of thought is perceived](https://youtu.be/L7aNW0f_334) · [📄 transcript](https://kfoundation.org/transcript/interview-ojai-california-14-april-1977/) · `CC whisper`
+- [ ] **OJ77CDI** [Awareness is a mirror in which the movement of thought is perceived](https://youtu.be/L7aNW0f_334) · `audio` · [t](https://kfoundation.org/transcript/interview-ojai-california-14-april-1977/)
 > [!quote]- 14 April 1977
 > Is not all consciousness made up of its content?
 >
@@ -1260,7 +1260,7 @@ Ojai, California · 14 April 1977 · 1 episode · 52 min ^oj77cdi
 ### BR79CJLD1-2 · Conversations with Jean-Louis Dewez
 Brockwood Park · 28 September 1979 · 2 episodes · 1 h 51 min ^br79cjld1-2
 
-- [ ] 🎬 **BR79CJLD1** [Thought and observation](https://youtu.be/8_fCCl1WbvM) · [📄 transcript](https://kfoundation.org/transcript/dialogue-1-brockwood-park-28-september-1979/) · `CC YouTube`
+- [ ] **BR79CJLD1** [Thought and observation](https://youtu.be/8_fCCl1WbvM) · `video` · [t](https://kfoundation.org/transcript/dialogue-1-brockwood-park-28-september-1979/)
 > [!quote]- 28 September 1979
 > What is thought?
 >
@@ -1272,7 +1272,7 @@ Brockwood Park · 28 September 1979 · 2 episodes · 1 h 51 min ^br79cjld1-2
 >
 > What is creativity ?
 
-- [ ] 🎬 **BR79CJLD2** [Why do we get educated?](https://youtu.be/thOufJNJJ20) · [📄 transcript](https://kfoundation.org/transcript/dialogue-2-brockwood-park-28-september-1979/) · `CC YouTube`
+- [ ] **BR79CJLD2** [Why do we get educated?](https://youtu.be/thOufJNJJ20) · `video` · [t](https://kfoundation.org/transcript/dialogue-2-brockwood-park-28-september-1979/)
 > [!quote]- 28 September 1979
 > Can we bring about right education so that the educator and the educated bring about a good society?
 >
@@ -1291,7 +1291,7 @@ Brockwood Park · 28 September 1979 · 2 episodes · 1 h 51 min ^br79cjld1-2
 ### OJ80CDI · What is living, actually?
 Ojai, California · 14 May 1980 · 1 episode · 45 min ^oj80cdi
 
-- [ ] 🎧 **OJ80CDI** [What is living, actually?](https://youtu.be/TWEyZSDRVCw) · `CC whisper`
+- [ ] **OJ80CDI** [What is living, actually?](https://youtu.be/TWEyZSDRVCw) · `audio`
 > [!quote]- 14 May 1980
 > Our conditioning is irrational.
 >
@@ -1308,7 +1308,7 @@ Ojai, California · 14 May 1980 · 1 episode · 45 min ^oj80cdi
 ### BR80CJLD · What is it to be serious?
 Brockwood Park · 6 October 1980 · 1 episode · 58 min ^br80cjld
 
-- [ ] 🎬 **BR80CJLD** [What is it to be serious?](https://youtu.be/os8XIBoRpJU) · [📄 transcript](https://kfoundation.org/transcript/dialogue-1-brockwood-park-6-october-1980/) · `CC YouTube`
+- [ ] **BR80CJLD** [What is it to be serious?](https://youtu.be/os8XIBoRpJU) · `video` · [t](https://kfoundation.org/transcript/dialogue-1-brockwood-park-6-october-1980/)
 > [!quote]- 6 October 1980
 > What is it to be serious?
 >
@@ -1327,7 +1327,7 @@ Brockwood Park · 6 October 1980 · 1 episode · 58 min ^br80cjld
 ### RV80TSS · Short talks given by Krishnamurti and Indira Gandhi
 Rishi Valley · 20 December 1980 · 1 episode · 15 min ^rv80tss
 
-- [ ] 🎧 **RV80TSS** [Short talks given by Krishnamurti and Indira Gandhi](https://youtu.be/nCoXpqlFBK8) · [📄 transcript](https://kfoundation.org/transcript/dialogue-rishi-valley-20-december-1980/) · `CC whisper`
+- [ ] **RV80TSS** [Short talks given by Krishnamurti and Indira Gandhi](https://youtu.be/nCoXpqlFBK8) · `audio` · [t](https://kfoundation.org/transcript/dialogue-rishi-valley-20-december-1980/)
 > [!quote]- 20 December 1980
 > Rishi Valley came into existence for education.
 >
@@ -1346,7 +1346,7 @@ Rishi Valley · 20 December 1980 · 1 episode · 15 min ^rv80tss
 ### BR82CAC · Thought cannot investigate into intelligence
 Brockwood Park · 24 June 1982 · 1 episode · 1 h 08 min ^br82cac
 
-- [ ] 🎧 **BR82CAC** [Thought cannot investigate into intelligence](https://youtu.be/KTmczmk1LaU) · [📄 transcript](https://kfoundation.org/transcript/dialogue-brockwood-park-24-june-1982/) · `CC whisper`
+- [ ] **BR82CAC** [Thought cannot investigate into intelligence](https://youtu.be/KTmczmk1LaU) · `audio` · [t](https://kfoundation.org/transcript/dialogue-brockwood-park-24-june-1982/)
 > [!quote]- 24 June 1982
 > Do you accept that intelligence is not the product of thought?
 >
@@ -1359,7 +1359,7 @@ Brockwood Park · 24 June 1982 · 1 episode · 1 h 08 min ^br82cac
 ### OJ83CJS · What makes us change?
 Ojai, California · 27 March 1983 · 1 episode · 1 h 04 min ^oj83cjs
 
-- [ ] 🎬 **OJ83CJS** [What makes us change?](https://youtu.be/iIyL2qcResY) · [📄 transcript](https://kfoundation.org/transcript/dialogue-ojai-california-27-march-1983/) · `CC YouTube`
+- [ ] **OJ83CJS** [What makes us change?](https://youtu.be/iIyL2qcResY) · `video` · [t](https://kfoundation.org/transcript/dialogue-ojai-california-27-march-1983/)
 > [!quote]- 27 March 1983
 > If one has children, will they repeat the same old pattern or will there be a fundamental change in their whole consciousness?
 >
@@ -1384,7 +1384,7 @@ Ojai, California · 27 March 1983 · 1 episode · 1 h 04 min ^oj83cjs
 ### NY83CDS · Memory, thought and the illusion of continuity
 New York · 14 April 1983 · 1 episode · 1 h 00 min ^ny83cds
 
-- [ ] 🎬 **NY83CDS** [Memory, thought and the illusion of continuity](https://youtu.be/XCtGnCRd5QU) · [📄 transcript](https://kfoundation.org/transcript/dialogue-new-york-city-14-april-1983/) · `CC YouTube`
+- [ ] **NY83CDS** [Memory, thought and the illusion of continuity](https://youtu.be/XCtGnCRd5QU) · `video` · [t](https://kfoundation.org/transcript/dialogue-new-york-city-14-april-1983/)
 > [!quote]- 14 April 1983
 > Q: Why is it that illusion and what thought creates have such power and immediacy? What can a person do for another person who is caught up in their illusions?
 >
@@ -1401,7 +1401,7 @@ New York · 14 April 1983 · 1 episode · 1 h 00 min ^ny83cds
 ### MA84DSG2.0 · On beauty and creation
 Madras (Chennai) · 27 January 1984 · 1 episode · 57 min ^ma84dsg2-0
 
-- [ ] 🎧 **MA84DSG2.0** [On beauty and creation](https://youtu.be/ZUjDGGtjYAg) · [📄 transcript](https://kfoundation.org/transcript/small-group-dialogue-madras-27-january-1984/) · `CC whisper`
+- [ ] **MA84DSG2.0** [On beauty and creation](https://youtu.be/ZUjDGGtjYAg) · `audio` · [t](https://kfoundation.org/transcript/small-group-dialogue-madras-27-january-1984/)
 > [!quote]- 27 January 1984
 > Must one be an artist to appreciate beauty?
 >
@@ -1416,7 +1416,7 @@ Madras (Chennai) · 27 January 1984 · 1 episode · 57 min ^ma84dsg2-0
 ### OJ84CLS · We live in conflict with everything
 Ojai, California · 1 May 1984 · 1 episode · 1 h 36 min ^oj84cls
 
-- [ ] 🎧 **OJ84CLS** [We live in conflict with everything](https://youtu.be/xt7Llu2AFjk) · `CC whisper`
+- [ ] **OJ84CLS** [We live in conflict with everything](https://youtu.be/xt7Llu2AFjk) · `audio`
 > [!quote]- 1 May 1984
 > Q: Is it possible to look at the external and internal simultaneously?
 >
@@ -1439,7 +1439,7 @@ Ojai, California · 1 May 1984 · 1 episode · 1 h 36 min ^oj84cls
 ### BR84CRE · Can fear be completely wiped away?
 Brockwood Park · 24 June 1984 · 1 episode · 1 h 25 min ^br84cre
 
-- [ ] 🎬 **BR84CRE** [Can fear be completely wiped away?](https://youtu.be/hhSaBccnzGo) · [📄 transcript](https://kfoundation.org/transcript/dialogue-brockwood-park-24-june-1984/) · `CC YouTube`
+- [ ] **BR84CRE** [Can fear be completely wiped away?](https://youtu.be/hhSaBccnzGo) · `video` · [t](https://kfoundation.org/transcript/dialogue-brockwood-park-24-june-1984/)
 > [!quote]- 24 June 1984
 > I am forced to concentrate in the office and the job forces me to distraction. Distraction is not the same as play. There is a cycle of fear.
 >
@@ -1456,7 +1456,7 @@ Brockwood Park · 24 June 1984 · 1 episode · 1 h 25 min ^br84cre
 ### SC84CRB1-2 · Thought cannot achieve silence
 Schönried · 12 – 13 August 1984 · 2 episodes · 2 h 12 min ^sc84crb1-2
 
-- [ ] 🎧 **SC84CRB1** [Sound and silence](https://youtu.be/_IMlkr5DjHA) · [📄 transcript](https://kfoundation.org/transcript/dialogue-1-sch-nried-12-august-1984/) · `CC whisper`
+- [ ] **SC84CRB1** [Sound and silence](https://youtu.be/_IMlkr5DjHA) · `audio` · [t](https://kfoundation.org/transcript/dialogue-1-sch-nried-12-august-1984/)
 > [!quote]- 12 August 1984
 > What is silence? Is it the absence of noise?
 >
@@ -1470,7 +1470,7 @@ Schönried · 12 – 13 August 1984 · 2 episodes · 2 h 12 min ^sc84crb1-2
 >
 > Love has no causation.
 
-- [ ] 🎧 **SC84CRB2** [The holistic way of life is outside of the brain](https://youtu.be/zire4GAQHik) · [📄 transcript](https://kfoundation.org/transcript/dialogue-2-sch-nried-13-august-1984/) · `CC whisper`
+- [ ] **SC84CRB2** [The holistic way of life is outside of the brain](https://youtu.be/zire4GAQHik) · `audio` · [t](https://kfoundation.org/transcript/dialogue-2-sch-nried-13-august-1984/)
 > [!quote]- 13 August 1984
 > The brain is the centre of all responses, biological, physiological, subjective.
 >
@@ -1483,7 +1483,7 @@ Schönried · 12 – 13 August 1984 · 2 episodes · 2 h 12 min ^sc84crb1-2
 ### BR84CCT · Inquiring into meditation
 Brockwood Park · 26 September 1984 · 1 episode · 43 min ^br84cct
 
-- [ ] 🎧 **BR84CCT** [Inquiring into meditation](https://youtu.be/NjQtnz0dvEw) · [📄 transcript](https://kfoundation.org/transcript/dialogue-brockwood-park-26-september-1984/) · `CC whisper`
+- [ ] **BR84CCT** [Inquiring into meditation](https://youtu.be/NjQtnz0dvEw) · `audio` · [t](https://kfoundation.org/transcript/dialogue-brockwood-park-26-september-1984/)
 > [!quote]- 26 September 1984
 > What do we mean by the word ‘meditation’?
 >
@@ -1498,7 +1498,7 @@ Brockwood Park · 26 September 1984 · 1 episode · 43 min ^br84cct
 ### BR84CMZ1-3 · Knowledge is conditioning
 Brockwood Park · 5 – 14 October 1984 · 3 episodes · 1 h 25 min ^br84cmz1-3
 
-- [ ] 🎬 **BR84CMZ1** [What do we mean by conditioning?](https://youtu.be/ge00lMQ4mTc) · [📄 transcript](https://kfoundation.org/transcript/dialogue-1-brockwood-park-5-october-1984/) · `CC YouTube`
+- [ ] **BR84CMZ1** [What do we mean by conditioning?](https://youtu.be/ge00lMQ4mTc) · `video` · [t](https://kfoundation.org/transcript/dialogue-1-brockwood-park-5-october-1984/)
 > [!quote]- 5 October 1984
 > Can the brain ever be free from all the programming it has received?
 >
@@ -1508,13 +1508,13 @@ Brockwood Park · 5 – 14 October 1984 · 3 episodes · 1 h 25 min ^br84cmz1-3
 >
 > This clarity is freedom.
 
-- [ ] 🎬 **BR84CMZ2** [What is the fact of fear?](https://youtu.be/uCC48pXmlPc) · [📄 transcript](https://kfoundation.org/transcript/dialogue-2-brockwood-park-5-october-1984/) · `CC YouTube`
+- [ ] **BR84CMZ2** [What is the fact of fear?](https://youtu.be/uCC48pXmlPc) · `video` · [t](https://kfoundation.org/transcript/dialogue-2-brockwood-park-5-october-1984/)
 > [!quote]- 5 October 1984
 > Can we look at fear and in the very act of looking discover the origin of it?
 >
 > Not look at a particular branch or leaf, but the whole nature, structure and quality of fear.
 
-- [ ] 🎬 **BR84CMZ3** [What is religion to you?](https://youtu.be/fhrKhukwQos) · [📄 transcript](https://kfoundation.org/transcript/small-group-discussion-3-brockwood-park-14-october-1984/) · `CC YouTube`
+- [ ] **BR84CMZ3** [What is religion to you?](https://youtu.be/fhrKhukwQos) · `video` · [t](https://kfoundation.org/transcript/small-group-discussion-3-brockwood-park-14-october-1984/)
 > [!quote]- 14 October 1984
 > Are human beings searching for something other than their petty self-centred activity?
 >
@@ -1523,7 +1523,7 @@ Brockwood Park · 5 – 14 October 1984 · 3 episodes · 1 h 25 min ^br84cmz1-3
 ### BR84CIM1-2 · Why are we fragmented?
 Brockwood Park · 18 October 1984 · 2 episodes · 1 h 39 min ^br84cim1-2
 
-- [ ] 🎬 **BR84CIM1** [Where there is self-interest love is not](https://youtu.be/uDnwK-383Qs) · [📄 transcript](https://kfoundation.org/transcript/dialogue-1-brockwood-park-18-october-1984/) · `CC YouTube`
+- [ ] **BR84CIM1** [Where there is self-interest love is not](https://youtu.be/uDnwK-383Qs) · `video` · [t](https://kfoundation.org/transcript/dialogue-1-brockwood-park-18-october-1984/)
 > [!quote]- 18 October 1984
 > Q: Can love be experienced?
 >
@@ -1535,7 +1535,7 @@ Brockwood Park · 18 October 1984 · 2 episodes · 1 h 39 min ^br84cim1-2
 >
 > Love can never bring conflict.
 
-- [ ] 🎬 **BR84CIM2** [When there is love there is truth and beauty](https://youtu.be/AYl8DX46VBc) · [📄 transcript](https://kfoundation.org/transcript/dialogue-2-brockwood-park-18-october-1984/) · `CC YouTube`
+- [ ] **BR84CIM2** [When there is love there is truth and beauty](https://youtu.be/AYl8DX46VBc) · `video` · [t](https://kfoundation.org/transcript/dialogue-2-brockwood-park-18-october-1984/)
 > [!quote]- 18 October 1984
 > Q: Why are we fragmented?
 >
@@ -1546,7 +1546,7 @@ Brockwood Park · 18 October 1984 · 2 episodes · 1 h 39 min ^br84cim1-2
 ### OJ85CRR · Is death a matter of continuity, or ending?
 Ojai, California · 29 April 1985 · 1 episode · 1 h 05 min ^oj85crr
 
-- [ ] 🎧 **OJ85CRR** [Is death a matter of continuity, or ending?](https://youtu.be/Bm_KBtFNtXY) · [📄 transcript](https://kfoundation.org/transcript/dialogue-ojai-california-29-april-1985/) · `CC whisper`
+- [ ] **OJ85CRR** [Is death a matter of continuity, or ending?](https://youtu.be/Bm_KBtFNtXY) · `audio` · [t](https://kfoundation.org/transcript/dialogue-ojai-california-29-april-1985/)
 > [!quote]- 29 April 1985
 > What do we mean by energy?
 >

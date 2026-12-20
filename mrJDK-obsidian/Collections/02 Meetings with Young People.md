@@ -2,7 +2,7 @@
 
 [[Home]] › **Meetings with Young People**
 
-> **71** recordings in **25** series · 🎬 4 video · 🎧 67 audio · **0** done · ▱▱▱▱▱▱▱▱▱▱ 0%
+> **71** recordings in **25** series · 4 video · 67 audio · **0** done · ▱▱▱▱▱▱▱▱▱▱ 0%
 
 | Section | Series | Recordings | Done |
 | --- | --: | --: | :-: |
@@ -14,7 +14,7 @@
 ### GS66DYP1-3 · Ideas increase confusion
 Gstaad · 15 – 29 July 1966 · 3 episodes · 4 h 22 min ^gs66dyp1-3
 
-- [ ] 🎧 **GS66DYP1** [Is it possible to be free of fear?](https://youtu.be/OuQpx4zzmYI) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-1-gstaad-15-july-1966/) · `CC whisper`
+- [ ] **GS66DYP1** [Is it possible to be free of fear?](https://youtu.be/OuQpx4zzmYI) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-1-gstaad-15-july-1966/)
 > [!quote]- 15 July 1966
 > What causes fear?
 >
@@ -30,7 +30,7 @@ Gstaad · 15 – 29 July 1966 · 3 episodes · 4 h 22 min ^gs66dyp1-3
 >
 > Here is a new question: how do I look? How do I receive?
 
-- [ ] 🎧 **GS66DYP2** [Why don’t you see violence as danger?](https://youtu.be/kBuV6MqGYHo) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-2-gstaad-22-july-1966/) · `CC whisper`
+- [ ] **GS66DYP2** [Why don’t you see violence as danger?](https://youtu.be/kBuV6MqGYHo) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-2-gstaad-22-july-1966/)
 > [!quote]- 22 July 1966
 > If a nation is forcing you to war, what will you do?
 >
@@ -44,7 +44,7 @@ Gstaad · 15 – 29 July 1966 · 3 episodes · 4 h 22 min ^gs66dyp1-3
 >
 > I can only know what love is when there is no jealousy, violence or ambition.
 
-- [ ] 🎧 **GS66DYP3** [Why don’t you stop when you are confused?](https://youtu.be/rT8KnEAy6RA) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-3-gstaad-29-july-1966/) · `CC whisper`
+- [ ] **GS66DYP3** [Why don’t you stop when you are confused?](https://youtu.be/rT8KnEAy6RA) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-3-gstaad-29-july-1966/)
 > [!quote]- 29 July 1966
 > Amidst this turmoil, is it possible for each of us to see things very clearly as they are?
 >
@@ -63,7 +63,7 @@ Gstaad · 15 – 29 July 1966 · 3 episodes · 4 h 22 min ^gs66dyp1-3
 ### OJ66TYP1 · Education is the cultivation of the total person
 Ojai, California · 3 November 1966 · 1 episode · 1 h 05 min ^oj66typ1
 
-- [ ] 🎧 **OJ66TYP1** [Education is the cultivation of the total person](https://youtu.be/uyYYsw7xbVw) · [📄 transcript](https://kfoundation.org/transcript/students-talk-1-ojai-california-3-november-1966/) · `CC whisper`
+- [ ] **OJ66TYP1** [Education is the cultivation of the total person](https://youtu.be/uyYYsw7xbVw) · `audio` · [t](https://kfoundation.org/transcript/students-talk-1-ojai-california-3-november-1966/)
 > [!quote]- 3 November 1966
 > Education has not stopped wars.
 >
@@ -82,7 +82,7 @@ Ojai, California · 3 November 1966 · 1 episode · 1 h 05 min ^oj66typ1
 ### AM67DYP1-3 · One sees or understands only when the mind is quiet
 Amsterdam · 24 – 31 May 1967 · 3 episodes · 4 h 18 min ^am67dyp1-3
 
-- [ ] 🎧 **AM67DYP1** [What does it mean to be totally free?](https://youtu.be/6u4hB0bAecM) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-1-huizen-24-may-1967/) · `CC whisper`
+- [ ] **AM67DYP1** [What does it mean to be totally free?](https://youtu.be/6u4hB0bAecM) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-1-huizen-24-may-1967/)
 > [!quote]- 24 May 1967
 > What takes place when one falls in love?
 >
@@ -96,7 +96,7 @@ Amsterdam · 24 – 31 May 1967 · 3 episodes · 4 h 18 min ^am67dyp1-3
 >
 > One takes a drug and has an extraordinary experience. At the base of this is the demand for wider and deeper experiences. Why do you want experience?
 
-- [ ] 🎧 **AM67DYP2** [When one observes a fact without knowledge then one can learn](https://youtu.be/CjmrmieJN6o) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-2-huizen-28-may-1967/) · `CC whisper`
+- [ ] **AM67DYP2** [When one observes a fact without knowledge then one can learn](https://youtu.be/CjmrmieJN6o) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-2-huizen-28-may-1967/)
 > [!quote]- 28 May 1967
 > Why do we dream at all?
 >
@@ -112,7 +112,7 @@ Amsterdam · 24 – 31 May 1967 · 3 episodes · 4 h 18 min ^am67dyp1-3
 >
 > The more we talk together, the more we communicate together, the clearer it becomes.
 
-- [ ] 🎧 **AM67DYP3** [Is there such thing as free will?](https://youtu.be/8CNBuWSxbT8) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-3-huizen-31-may-1967/) · `CC whisper`
+- [ ] **AM67DYP3** [Is there such thing as free will?](https://youtu.be/8CNBuWSxbT8) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-3-huizen-31-may-1967/)
 > [!quote]- 31 May 1967
 > Is freedom partial?
 >
@@ -133,7 +133,7 @@ Amsterdam · 24 – 31 May 1967 · 3 episodes · 4 h 18 min ^am67dyp1-3
 ### GS67DYP1-2 · Can the mind move like a river, without anchorage?
 Gstaad · 13 – 15 August 1967 · 2 episodes · 1 h 37 min ^gs67dyp1-2
 
-- [ ] 🎧 **GS67DYP1** [A state which is always moving](https://youtu.be/GiaFj3gk7ko) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-1-gstaad-13-august-1967/) · `CC whisper`
+- [ ] **GS67DYP1** [A state which is always moving](https://youtu.be/GiaFj3gk7ko) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-1-gstaad-13-august-1967/)
 > [!quote]- 13 August 1967
 > What do you want to do in life, what interests you?
 >
@@ -153,7 +153,7 @@ Gstaad · 13 – 15 August 1967 · 2 episodes · 1 h 37 min ^gs67dyp1-2
 >
 > When you eat, eat, don’t think of anything else. When you walk, walk, look at the trees and light. When you read, read. Don’t have a divided mind.
 
-- [ ] 🎧 **GS67DYP2** [An action that is not a projection of the past](https://youtu.be/a0xoAKvFx6g) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-2-gstaad-15-august-1967/) · `CC whisper`
+- [ ] **GS67DYP2** [An action that is not a projection of the past](https://youtu.be/a0xoAKvFx6g) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-2-gstaad-15-august-1967/)
 > [!quote]- 15 August 1967
 > What is order?
 >
@@ -178,7 +178,7 @@ Gstaad · 13 – 15 August 1967 · 2 episodes · 1 h 37 min ^gs67dyp1-2
 ### AM68DYP1-4 · Can thought become quiet?
 Amsterdam · 14 – 23 May 1968 · 4 episodes · 5 h 29 min ^am68dyp1-4
 
-- [ ] 🎧 **AM68DYP1** [When I say I must know myself, what is ‘myself’?](https://youtu.be/LLzAx8zpFhg) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-1-amsterdam-14-may-1968/) · `CC whisper`
+- [ ] **AM68DYP1** [When I say I must know myself, what is ‘myself’?](https://youtu.be/LLzAx8zpFhg) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-1-amsterdam-14-may-1968/)
 > [!quote]- 14 May 1968
 > When we say, ‘I know,’ what does that mean? What does ‘knowledge’ mean and what does ‘self’ mean?
 >
@@ -194,7 +194,7 @@ Amsterdam · 14 – 23 May 1968 · 4 episodes · 5 h 29 min ^am68dyp1-4
 >
 > Can I look with such complete quietness of the mind that I am in direct relationship?
 
-- [ ] 🎧 **AM68DYP2** [To change without effort](https://youtu.be/x-sJpDGTjQI) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-2-amsterdam-16-may-1968/) · `CC whisper`
+- [ ] **AM68DYP2** [To change without effort](https://youtu.be/x-sJpDGTjQI) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-2-amsterdam-16-may-1968/)
 > [!quote]- 16 May 1968
 > Why does a human being think about himself?
 >
@@ -204,7 +204,7 @@ Amsterdam · 14 – 23 May 1968 · 4 episodes · 5 h 29 min ^am68dyp1-4
 >
 > When I look at something with the light of silence, I see things very clearly, there is no conflict or fear - there is freedom. It is then possible to live without conflict.
 
-- [ ] 🎧 **AM68DYP3** [Thought operates in the present having its root in the past](https://youtu.be/5B2astfwmUg) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-3-amsterdam-21-may-1968/) · `CC whisper`
+- [ ] **AM68DYP3** [Thought operates in the present having its root in the past](https://youtu.be/5B2astfwmUg) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-3-amsterdam-21-may-1968/)
 > [!quote]- 21 May 1968
 > Why has man throughout the world given so much importance to thought?
 >
@@ -218,7 +218,7 @@ Amsterdam · 14 – 23 May 1968 · 4 episodes · 5 h 29 min ^am68dyp1-4
 >
 > Love is something that is not contaminated or touched by thought.
 
-- [ ] 🎧 **AM68DYP4** [It is only in freedom that there can be love](https://youtu.be/n_5z0OmiY5g) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-4-amsterdam-23-may-1968/) · `CC whisper`
+- [ ] **AM68DYP4** [It is only in freedom that there can be love](https://youtu.be/n_5z0OmiY5g) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-4-amsterdam-23-may-1968/)
 > [!quote]- 23 May 1968
 > When there is a response to a challenge, is that response free, in the sense unconditioned, or are all our responses conditioned?
 >
@@ -233,7 +233,7 @@ Amsterdam · 14 – 23 May 1968 · 4 episodes · 5 h 29 min ^am68dyp1-4
 ### SA68DYP1-4 · Without images we are capable of listening to each other
 Saanen · 17 – 26 July 1968 · 4 episodes · 4 h 53 min ^sa68dyp1-4
 
-- [ ] 🎧 **SA68DYP1** [Why do I want to fulfil myself?](https://youtu.be/JXL6eVE5nzA) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-1-saanen-17-july-1968/) · `CC whisper`
+- [ ] **SA68DYP1** [Why do I want to fulfil myself?](https://youtu.be/JXL6eVE5nzA) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-1-saanen-17-july-1968/)
 > [!quote]- 17 July 1968
 > What are psychological needs?
 >
@@ -251,7 +251,7 @@ Saanen · 17 – 26 July 1968 · 4 episodes · 4 h 53 min ^sa68dyp1-4
 >
 > When there is complete attention there is no thought.
 
-- [ ] 🎧 **SA68DYP2** [When are we aware of the image-making process?](https://youtu.be/RvtxZ_djuWg) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-2-saanen-19-july-1968/) · `CC whisper`
+- [ ] **SA68DYP2** [When are we aware of the image-making process?](https://youtu.be/RvtxZ_djuWg) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-2-saanen-19-july-1968/)
 > [!quote]- 19 July 1968
 > When you look, are you aware that you are the observer, or are you merely looking?
 >
@@ -271,7 +271,7 @@ Saanen · 17 – 26 July 1968 · 4 episodes · 4 h 53 min ^sa68dyp1-4
 >
 > When you have leisure you begin to see.
 
-- [ ] 🎧 **SA68DYP3** [Non-fragmentary action in a fragmented world](https://youtu.be/x9aYq3gh208) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-3-saanen-24-july-1968/) · `CC whisper`
+- [ ] **SA68DYP3** [Non-fragmentary action in a fragmented world](https://youtu.be/x9aYq3gh208) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-3-saanen-24-july-1968/)
 > [!quote]- 24 July 1968
 > Is total revolution possible, psychologically, socially and politically, without falling back into reactions?
 >
@@ -291,7 +291,7 @@ Saanen · 17 – 26 July 1968 · 4 episodes · 4 h 53 min ^sa68dyp1-4
 >
 > I don’t belong. I am an outsider. From the outside I act or don’t act.
 
-- [ ] 🎧 **SA68DYP4** [Do we build images to protect ourselves?](https://youtu.be/pmi_u9VNFDE) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-4-saanen-26-july-1968/) · `CC whisper`
+- [ ] **SA68DYP4** [Do we build images to protect ourselves?](https://youtu.be/pmi_u9VNFDE) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-4-saanen-26-july-1968/)
 > [!quote]- 26 July 1968
 > Is it a biological necessity to have inward and outward images?
 >
@@ -312,7 +312,7 @@ Saanen · 17 – 26 July 1968 · 4 episodes · 4 h 53 min ^sa68dyp1-4
 ### BN68TYP1-3 · A mind purged of the past knows love
 Brandeis, Massachusetts · 18 – 22 October 1968 · 5 episodes · 6 h 12 min ^bn68typ1-3
 
-- [ ] 🎧 **BN68TYP1** [Psychological revolution without time](https://youtu.be/ETQMyw2l0Wc) · [📄 transcript](https://kfoundation.org/transcript/students-talk-1-brandeis-massachusetts-18-october-1968/) · `CC whisper`
+- [ ] **BN68TYP1** [Psychological revolution without time](https://youtu.be/ETQMyw2l0Wc) · `audio` · [t](https://kfoundation.org/transcript/students-talk-1-brandeis-massachusetts-18-october-1968/)
 > [!quote]- 18 October 1968
 > Why have we given such importance to thought?
 >
@@ -332,7 +332,7 @@ Brandeis, Massachusetts · 18 – 22 October 1968 · 5 episodes · 6 h 12 min ^b
 >
 > Q: What is it in me that sees conceptualising take place?
 
-- [ ] 🎧 **BN68DYP1** [A mind caught in thought](https://youtu.be/RdSyxl7xjf4) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-1-brandeis-massachusetts-21-october-1968/) · `CC whisper`
+- [ ] **BN68DYP1** [A mind caught in thought](https://youtu.be/RdSyxl7xjf4) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-1-brandeis-massachusetts-21-october-1968/)
 > [!quote]- 21 October 1968
 > Q: What do we mean by being alert? What does it mean to be aware?
 >
@@ -348,7 +348,7 @@ Brandeis, Massachusetts · 18 – 22 October 1968 · 5 episodes · 6 h 12 min ^b
 >
 > Innocency is where meditation begins.
 
-- [ ] 🎧 **BN68TYP2** [Fear and awareness](https://youtu.be/lywlwOi82WE) · [📄 transcript](https://kfoundation.org/transcript/students-talk-2-brandeis-massachusetts-21-october-1968/) · `CC whisper`
+- [ ] **BN68TYP2** [Fear and awareness](https://youtu.be/lywlwOi82WE) · `audio` · [t](https://kfoundation.org/transcript/students-talk-2-brandeis-massachusetts-21-october-1968/)
 > [!quote]- 21 October 1968
 > We have so many complex problems; one has to find the answer oneself.
 >
@@ -366,7 +366,7 @@ Brandeis, Massachusetts · 18 – 22 October 1968 · 5 episodes · 6 h 12 min ^b
 >
 > Q: Is awareness the solution to the problem?
 
-- [ ] 🎧 **BN68DYP2** [A life without fragmentation](https://youtu.be/aWRNURDAdyA) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-2-brandeis-massachusetts-22-october-1968/) · `CC whisper`
+- [ ] **BN68DYP2** [A life without fragmentation](https://youtu.be/aWRNURDAdyA) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-2-brandeis-massachusetts-22-october-1968/)
 > [!quote]- 22 October 1968
 > Why should one have a concept of a total way of existence?
 >
@@ -382,7 +382,7 @@ Brandeis, Massachusetts · 18 – 22 October 1968 · 5 episodes · 6 h 12 min ^b
 >
 > Can the mind be free of all experience, which is the past, and therefore be innocent?
 
-- [ ] 🎧 **BN68TYP3** [Meditation, virtue, love and order](https://youtu.be/N8EEmL31Jr4) · [📄 transcript](https://kfoundation.org/transcript/students-talk-3-brandeis-massachusetts-22-october-1968/) · `CC whisper`
+- [ ] **BN68TYP3** [Meditation, virtue, love and order](https://youtu.be/N8EEmL31Jr4) · `audio` · [t](https://kfoundation.org/transcript/students-talk-3-brandeis-massachusetts-22-october-1968/)
 > [!quote]- 22 October 1968
 > What is meditation, if it is not an escape?
 >
@@ -405,7 +405,7 @@ Brandeis, Massachusetts · 18 – 22 October 1968 · 5 episodes · 6 h 12 min ^b
 ### BN68S · A way of living that cannot be taught by another
 Brandeis, Massachusetts · 23 October 1968 · 1 episode · 1 h 28 min ^bn68s
 
-- [ ] 🎧 **BN68S** [A way of living that cannot be taught by another](https://youtu.be/40hoolW_uyk) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-3-brandeis-massachusetts-23-october-1968/) · `CC whisper`
+- [ ] **BN68S** [A way of living that cannot be taught by another](https://youtu.be/40hoolW_uyk) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-3-brandeis-massachusetts-23-october-1968/)
 > [!quote]- 23 October 1968
 > Has education any significance?
 >
@@ -434,7 +434,7 @@ Brandeis, Massachusetts · 23 October 1968 · 1 episode · 1 h 28 min ^bn68s
 ### CL68TYP1-3 · Knowledge and learning are two different things
 Claremont, California · 8 – 17 November 1968 · 8 episodes · 10 h 07 min ^cl68typ1-3
 
-- [ ] 🎧 **CL68TYP1** [A radical transformation in the psyche itself](https://youtu.be/0hdrNsTgtjk) · [📄 transcript](https://kfoundation.org/transcript/students-talk-1-claremont-california-8-november-1968/) · `CC YouTube`
+- [ ] **CL68TYP1** [A radical transformation in the psyche itself](https://youtu.be/0hdrNsTgtjk) · `audio` · [t](https://kfoundation.org/transcript/students-talk-1-claremont-california-8-november-1968/)
 > [!quote]- 8 November 1968
 > To communicate we must know that the word is not the thing and also be in that state of mind whose quality is attention, care. That can only take place if we are serious.
 >
@@ -450,7 +450,7 @@ Claremont, California · 8 – 17 November 1968 · 8 episodes · 10 h 07 min ^cl
 >
 > Q: Could we discuss what the observed is without the observer? Could we discuss observation without the observer?
 
-- [ ] 🎧 **CL68TYP2** [Thought is the cause of fear](https://youtu.be/Fr_DEBYq7GI) · [📄 transcript](https://kfoundation.org/transcript/students-talk-2-claremont-california-10-november-1968/) · `CC YouTube`
+- [ ] **CL68TYP2** [Thought is the cause of fear](https://youtu.be/Fr_DEBYq7GI) · `audio` · [t](https://kfoundation.org/transcript/students-talk-2-claremont-california-10-november-1968/)
 > [!quote]- 10 November 1968
 > Though we have plenty of energy, apparently we lack the drive, enthusiasm, vitality to bring about a change in ourselves.
 >
@@ -464,7 +464,7 @@ Claremont, California · 8 – 17 November 1968 · 8 episodes · 10 h 07 min ^cl
 >
 > Q: How do we get rid of this separation, division in ourselves?
 
-- [ ] 🎧 **CL68DYP1** [Freedom of choice is not freedom](https://youtu.be/a-hnc14mwKY) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-1-claremont-california-11-november-1968/) · `CC YouTube`
+- [ ] **CL68DYP1** [Freedom of choice is not freedom](https://youtu.be/a-hnc14mwKY) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-1-claremont-california-11-november-1968/)
 > [!quote]- 11 November 1968
 > What do we mean by free will? Is there such thing?
 >
@@ -478,7 +478,7 @@ Claremont, California · 8 – 17 November 1968 · 8 episodes · 10 h 07 min ^cl
 >
 > To find out what truth is you must be free of propaganda: the propaganda of the Church, the propaganda of literature, propaganda of tradition, so that you see things clearly for yourself.
 
-- [ ] 🎧 **CL68DYP2** [Learning is action](https://youtu.be/3Onr6lA1w4c) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-2-claremont-california-12-november-1968/) · `CC YouTube`
+- [ ] **CL68DYP2** [Learning is action](https://youtu.be/3Onr6lA1w4c) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-2-claremont-california-12-november-1968/)
 > [!quote]- 12 November 1968
 > Our education is concerned with the accumulation of knowledge. Very few of us are capable of living a life without the influence of specialists.
 >
@@ -494,7 +494,7 @@ Claremont, California · 8 – 17 November 1968 · 8 episodes · 10 h 07 min ^cl
 >
 > We observe through our imagination, through our image, through our knowledge.
 
-- [ ] 🎧 **CL68DYP3** [Is it possible to end the thousand yesterdays?](https://youtu.be/uz1HFwedEEE) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-3-claremont-california-13-november-1968/) · `CC YouTube`
+- [ ] **CL68DYP3** [Is it possible to end the thousand yesterdays?](https://youtu.be/uz1HFwedEEE) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-3-claremont-california-13-november-1968/)
 > [!quote]- 13 November 1968
 > Living together amicably, creatively, in complete relationship with one another – if that is what is essential then we need not only a different kind of mind but also a different quality of affection, love.
 >
@@ -514,7 +514,7 @@ Claremont, California · 8 – 17 November 1968 · 8 episodes · 10 h 07 min ^cl
 >
 > There is no ‘how’.
 
-- [ ] 🎧 **CL68DYP4** [Can the mind be free of thought?](https://youtu.be/IWOwGFrxZUc) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-4-claremont-california-14-november-1968/) · `CC YouTube`
+- [ ] **CL68DYP4** [Can the mind be free of thought?](https://youtu.be/IWOwGFrxZUc) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-4-claremont-california-14-november-1968/)
 > [!quote]- 14 November 1968
 > What is a human being to do living in this world which is extraordinarily confused, contradictory, fragmentary?
 >
@@ -532,7 +532,7 @@ Claremont, California · 8 – 17 November 1968 · 8 episodes · 10 h 07 min ^cl
 >
 > The ending of sorrow is meditation, therefore meditation is wisdom.
 
-- [ ] 🎧 **CL68DYP5** [The mind that is free of authority is a very intense, alive mind](https://youtu.be/udeBpLKNrDw) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-5-claremont-california-15-november-1968/) · `CC YouTube`
+- [ ] **CL68DYP5** [The mind that is free of authority is a very intense, alive mind](https://youtu.be/udeBpLKNrDw) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-5-claremont-california-15-november-1968/)
 > [!quote]- 15 November 1968
 > Can a mind be free of authority so that there is no impingement of the past, so that the mind is always alert, learning in the present?
 >
@@ -548,7 +548,7 @@ Claremont, California · 8 – 17 November 1968 · 8 episodes · 10 h 07 min ^cl
 >
 > What is wisdom?
 
-- [ ] 🎧 **CL68TYP3** [The benediction of meditation](https://youtu.be/uOKEklNPGy8) · [📄 transcript](https://kfoundation.org/transcript/students-talk-3-claremont-california-17-november-1968/) · `CC YouTube`
+- [ ] **CL68TYP3** [The benediction of meditation](https://youtu.be/uOKEklNPGy8) · `audio` · [t](https://kfoundation.org/transcript/students-talk-3-claremont-california-17-november-1968/)
 > [!quote]- 17 November 1968
 > We shall explore together into this life, existence, in which is included relationship, love and death, not merely as a phenomenon but as something tremendously significant, to be cherished, deeply lived. Meditation is the approach to this problem of living.
 >
@@ -563,7 +563,7 @@ Claremont, California · 8 – 17 November 1968 · 8 episodes · 10 h 07 min ^cl
 ### ML6869DYP1-14 · Can the mind function out of silence?
 Malibu, California · 14 December 1968 – 26 January 1969 · 14 episodes · 19 h 28 min ^ml6869dyp1-14
 
-- [ ] 🎧 **ML6869DYP1** [Is analysis the way for the mind to learn about itself?](https://youtu.be/oKYU5M9skSI) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-1-malibu-california-14-december-1968/) · `CC whisper`
+- [ ] **ML6869DYP1** [Is analysis the way for the mind to learn about itself?](https://youtu.be/oKYU5M9skSI) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-1-malibu-california-14-december-1968/)
 > [!quote]- 14 December 1968
 > What is the state of the mind that learns?
 >
@@ -583,7 +583,7 @@ Malibu, California · 14 December 1968 – 26 January 1969 · 14 episodes · 19 
 >
 > All problems are interrelated; there is no isolated problem.
 
-- [ ] 🎧 **ML6869DYP2** [How do I become aware of my conditioning?](https://youtu.be/oPjJIuOAruw) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-2-malibu-california-15-december-1968/) · `CC whisper`
+- [ ] **ML6869DYP2** [How do I become aware of my conditioning?](https://youtu.be/oPjJIuOAruw) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-2-malibu-california-15-december-1968/)
 > [!quote]- 15 December 1968
 > Is it possible to put aside all analysis?
 >
@@ -605,7 +605,7 @@ Malibu, California · 14 December 1968 – 26 January 1969 · 14 episodes · 19 
 >
 > Can the mind be without an image?
 
-- [ ] 🎧 **ML6869DYP3** [Thought creates fear of the pain of tomorrow](https://youtu.be/vQ7dD1OjUhQ) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-3-malibu-california-21-december-1968/) · `CC whisper`
+- [ ] **ML6869DYP3** [Thought creates fear of the pain of tomorrow](https://youtu.be/vQ7dD1OjUhQ) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-3-malibu-california-21-december-1968/)
 > [!quote]- 21 December 1968
 > Any demand, question or perception from conditioning is still conditioning.
 >
@@ -631,7 +631,7 @@ Malibu, California · 14 December 1968 – 26 January 1969 · 14 episodes · 19 
 >
 > Thought creates both pleasure and pain.
 
-- [ ] 🎧 **ML6869DYP4** [A brain overcrowded with memories becomes confused](https://youtu.be/ZM-_GomZmWc) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-4-malibu-california-22-december-1968/) · `CC whisper`
+- [ ] **ML6869DYP4** [A brain overcrowded with memories becomes confused](https://youtu.be/ZM-_GomZmWc) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-4-malibu-california-22-december-1968/)
 > [!quote]- 22 December 1968
 > What is the factor that causes fear?
 >
@@ -647,7 +647,7 @@ Malibu, California · 14 December 1968 – 26 January 1969 · 14 episodes · 19 
 >
 > Why is thought always giving a continuity to pleasure and to fear?
 
-- [ ] 🎧 **ML6869DYP5** [Can the mind be free of fear, pain and pleasure?](https://youtu.be/F93_IGkHV7w) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-5-malibu-california-28-december-1968/) · `CC whisper`
+- [ ] **ML6869DYP5** [Can the mind be free of fear, pain and pleasure?](https://youtu.be/F93_IGkHV7w) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-5-malibu-california-28-december-1968/)
 > [!quote]- 28 December 1968
 > Thought creates pain and pleasure, but where thought functions objectively it becomes extraordinarily effective.
 >
@@ -667,7 +667,7 @@ Malibu, California · 14 December 1968 – 26 January 1969 · 14 episodes · 19 
 >
 > The mind is quiet when it is intelligent.
 
-- [ ] 🎧 **ML6869DYP6** [Can the mind look at violence as it arises, as though for the first time?](https://youtu.be/vKk3z3Xqwwo) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-6-malibu-california-29-december-1968/) · `CC whisper`
+- [ ] **ML6869DYP6** [Can the mind look at violence as it arises, as though for the first time?](https://youtu.be/vKk3z3Xqwwo) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-6-malibu-california-29-december-1968/)
 > [!quote]- 29 December 1968
 > Can anger, jealousy, greed, despair, guilt and anxiety be tackled in one go, or must they be examined one by one?
 >
@@ -687,7 +687,7 @@ Malibu, California · 14 December 1968 – 26 January 1969 · 14 episodes · 19 
 >
 > Can the mind look at its own violence without labelling it?
 
-- [ ] 🎧 **ML6869DYP7** [Is there a discipline without the act of will?](https://youtu.be/Q1RVJzXE0Yg) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-7-malibu-california-4-january-1969/) · `CC whisper`
+- [ ] **ML6869DYP7** [Is there a discipline without the act of will?](https://youtu.be/Q1RVJzXE0Yg) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-7-malibu-california-4-january-1969/)
 > [!quote]- 4 January 1969
 > Is there a way of living which is free and at the same time completely disciplined?
 >
@@ -711,7 +711,7 @@ Malibu, California · 14 December 1968 – 26 January 1969 · 14 episodes · 19 
 >
 > It is only a silent mind that can learn, not a mind that is crowded.
 
-- [ ] 🎧 **ML6869DYP8** [What is the state of a mind that is necessary to learn?](https://youtu.be/kOIfEtu9etM) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-8-malibu-california-5-january-1969/) · `CC whisper`
+- [ ] **ML6869DYP8** [What is the state of a mind that is necessary to learn?](https://youtu.be/kOIfEtu9etM) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-8-malibu-california-5-january-1969/)
 > [!quote]- 5 January 1969
 > All that we know is not learning but a process of accumulating.
 >
@@ -735,7 +735,7 @@ Malibu, California · 14 December 1968 – 26 January 1969 · 14 episodes · 19 
 >
 > Can the mind look at itself quietly?
 
-- [ ] 🎧 **ML6869DYP9** [Loneliness and intelligence](https://youtu.be/b87VjtgSxuw) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-9-malibu-california-11-january-1969/) · `CC whisper`
+- [ ] **ML6869DYP9** [Loneliness and intelligence](https://youtu.be/b87VjtgSxuw) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-9-malibu-california-11-january-1969/)
 > [!quote]- 11 January 1969
 > How do I know I am in conflict?
 >
@@ -757,7 +757,7 @@ Malibu, California · 14 December 1968 – 26 January 1969 · 14 episodes · 19 
 >
 > When the mind has intelligence, this intelligence is free, not the mind is free.
 
-- [ ] 🎧 **ML6869DYP10** [What is the relationship between a free mind and an organized mind?](https://youtu.be/EqCDN99nwxE) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-10-malibu-california-12-january-1969/) · `CC whisper`
+- [ ] **ML6869DYP10** [What is the relationship between a free mind and an organized mind?](https://youtu.be/EqCDN99nwxE) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-10-malibu-california-12-january-1969/)
 > [!quote]- 12 January 1969
 > What do we mean by indifference?
 >
@@ -773,7 +773,7 @@ Malibu, California · 14 December 1968 – 26 January 1969 · 14 episodes · 19 
 >
 > To find out a way of life in which there is no division there must be deep meditation.
 
-- [ ] 🎧 **ML6869DYP11** [Living without assumption](https://youtu.be/YZyfftjSqBU) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-11-malibu-california-18-january-1969/) · `CC whisper`
+- [ ] **ML6869DYP11** [Living without assumption](https://youtu.be/YZyfftjSqBU) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-11-malibu-california-18-january-1969/)
 > [!quote]- 18 January 1969
 > Do we act through words or formulas?
 >
@@ -797,7 +797,7 @@ Malibu, California · 14 December 1968 – 26 January 1969 · 14 episodes · 19 
 >
 > Keeping awake makes me learn. The learning is the doing.
 
-- [ ] 🎧 **ML6869DYP12** [What is the element that brings about a tremendous instant revolution?](https://youtu.be/DyxLGqrUw4M) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-12-malibu-california-19-january-1969/) · `CC whisper`
+- [ ] **ML6869DYP12** [What is the element that brings about a tremendous instant revolution?](https://youtu.be/DyxLGqrUw4M) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-12-malibu-california-19-january-1969/)
 > [!quote]- 19 January 1969
 > When am I conscious of myself?
 >
@@ -811,7 +811,7 @@ Malibu, California · 14 December 1968 – 26 January 1969 · 14 episodes · 19 
 >
 > If there is no movement of thought at all, no direction, nothing, there must be a totally different action.
 
-- [ ] 🎧 **ML6869DYP13** [How do we gather the energy needed to change?](https://youtu.be/KGcAQ-qbxzs) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-13-malibu-california-25-january-1969/) · `CC whisper`
+- [ ] **ML6869DYP13** [How do we gather the energy needed to change?](https://youtu.be/KGcAQ-qbxzs) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-13-malibu-california-25-january-1969/)
 > [!quote]- 25 January 1969
 > We are in a state of constant conflict, which is dissipation of energy.
 >
@@ -835,7 +835,7 @@ Malibu, California · 14 December 1968 – 26 January 1969 · 14 episodes · 19 
 >
 > Can the mind live without division?
 
-- [ ] 🎧 **ML6869DYP14** [The possible and the impossible](https://youtu.be/SHckm0EqOWI) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-14-malibu-california-26-january-1969/) · `CC whisper`
+- [ ] **ML6869DYP14** [The possible and the impossible](https://youtu.be/SHckm0EqOWI) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-14-malibu-california-26-january-1969/)
 > [!quote]- 26 January 1969
 > Why don’t we see the danger of the way we are living now, and act?
 >
@@ -856,7 +856,7 @@ Paris · 12 – 22 April 1969 · 4 episodes · 5 h 05 min ^pa69dyp1-4
 
 The rest of this series, PA69T1-5, is catalogued separately: [[01 Public Meetings#^pa69t1-5|PA69T1-5]] (Public Meetings).
 
-- [ ] 🎧 **PA69DYP1** [What is the state of the mind when the observer is not?](https://youtu.be/lXvTSFf9pZc) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-1-paris-12-april-1969/) · `CC whisper`
+- [ ] **PA69DYP1** [What is the state of the mind when the observer is not?](https://youtu.be/lXvTSFf9pZc) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-1-paris-12-april-1969/)
 > [!quote]- 12 April 1969
 > Is it possible to remove the space between the observer and the observed? Then only is there peace between you and me.
 >
@@ -874,7 +874,7 @@ The rest of this series, PA69T1-5, is catalogued separately: [[01 Public Meeting
 >
 > As long as there is the observer there is no love and therefore no attention or clarity, and so all relationship is broken up.
 
-- [ ] 🎧 **PA69DYP2** [What am I to do in life?](https://youtu.be/ZkUCGthU4HI) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-2-paris-16-april-1969/) · `CC whisper`
+- [ ] **PA69DYP2** [What am I to do in life?](https://youtu.be/ZkUCGthU4HI) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-2-paris-16-april-1969/)
 > [!quote]- 16 April 1969
 > What is the right thing to do amongst all the mess in the world?
 >
@@ -892,7 +892,7 @@ The rest of this series, PA69T1-5, is catalogued separately: [[01 Public Meeting
 >
 > To be nothing is to love.
 
-- [ ] 🎧 **PA69DYP3** [Why are we confused?](https://youtu.be/GLSJxkEISLA) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-3-paris-19-april-1969/) · `CC whisper`
+- [ ] **PA69DYP3** [Why are we confused?](https://youtu.be/GLSJxkEISLA) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-3-paris-19-april-1969/)
 > [!quote]- 19 April 1969
 > To transform the world, which is so necessary, I must transform myself.
 >
@@ -914,7 +914,7 @@ The rest of this series, PA69T1-5, is catalogued separately: [[01 Public Meeting
 >
 > Can one be free completely of fear so that the mind is never afraid?
 
-- [ ] 🎧 **PA69DYP4** [Looking at pleasure and pain](https://youtu.be/9XYB_Tv2sHM) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-4-paris-22-april-1969/) · `CC whisper`
+- [ ] **PA69DYP4** [Looking at pleasure and pain](https://youtu.be/9XYB_Tv2sHM) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-4-paris-22-april-1969/)
 > [!quote]- 22 April 1969
 > Can we keep the pleasure principle and pain separate, or do they always go together?
 >
@@ -933,7 +933,7 @@ The rest of this series, PA69T1-5, is catalogued separately: [[01 Public Meeting
 ### AM69DYP1-4 · Can the mind bring in itself the flame of change?
 Amsterdam · 6 – 15 May 1969 · 4 episodes · 5 h 32 min ^am69dyp1-4
 
-- [ ] 🎧 **AM69DYP1** [Can I live harmoniously?](https://youtu.be/tMdw_DuNjlw) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-1-amsterdam-6-may-1969/) · `CC whisper`
+- [ ] **AM69DYP1** [Can I live harmoniously?](https://youtu.be/tMdw_DuNjlw) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-1-amsterdam-6-may-1969/)
 > [!quote]- 6 May 1969
 > What is one to do in the world so that one lives completely harmoniously within himself?
 >
@@ -947,7 +947,7 @@ Amsterdam · 6 – 15 May 1969 · 4 episodes · 5 h 32 min ^am69dyp1-4
 >
 > The entity that fights nationalism, being conditioned, is part of nationalism. What happens if you realise both are conditioned?
 
-- [ ] 🎧 **AM69DYP2** [What am I to watch when all is me?](https://youtu.be/9JT2EQSWyBM) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-2-amsterdam-8-may-1969/) · `CC whisper`
+- [ ] **AM69DYP2** [What am I to watch when all is me?](https://youtu.be/9JT2EQSWyBM) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-2-amsterdam-8-may-1969/)
 > [!quote]- 8 May 1969
 > What shall a human being do in the world?
 >
@@ -965,7 +965,7 @@ Amsterdam · 6 – 15 May 1969 · 4 episodes · 5 h 32 min ^am69dyp1-4
 >
 > If I am greedy and you are greedy, the watcher is the watched. If I am not greedy, what happens?
 
-- [ ] 🎧 **AM69DYP3** [Learning has nothing to do with criticism or experiencing](https://youtu.be/NtAtvCi-biQ) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-3-amsterdam-13-may-1969/) · `CC whisper`
+- [ ] **AM69DYP3** [Learning has nothing to do with criticism or experiencing](https://youtu.be/NtAtvCi-biQ) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-3-amsterdam-13-may-1969/)
 > [!quote]- 13 May 1969
 > What place has learning in criticism?
 >
@@ -981,7 +981,7 @@ Amsterdam · 6 – 15 May 1969 · 4 episodes · 5 h 32 min ^am69dyp1-4
 >
 > If there is no resistance to what is called fear, is there fear?
 
-- [ ] 🎧 **AM69DYP4** [Thought is a movement in fear and pleasure](https://youtu.be/t7ZpGq4XEMw) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-4-amsterdam-15-may-1969/) · `CC whisper`
+- [ ] **AM69DYP4** [Thought is a movement in fear and pleasure](https://youtu.be/t7ZpGq4XEMw) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-4-amsterdam-15-may-1969/)
 > [!quote]- 15 May 1969
 > What are psychological fears?
 >
@@ -1000,7 +1000,7 @@ Amsterdam · 6 – 15 May 1969 · 4 episodes · 5 h 32 min ^am69dyp1-4
 ### BR69DSG · The central cause of all conflict
 Brockwood Park · 22 June 1969 · 1 episode · 1 h 17 min ^br69dsg
 
-- [ ] 🎧 **BR69DSG** [The central cause of all conflict](https://youtu.be/XUN0AhKGAH0) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-brockwood-park-22-june-1969/) · `CC whisper`
+- [ ] **BR69DSG** [The central cause of all conflict](https://youtu.be/XUN0AhKGAH0) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-brockwood-park-22-june-1969/)
 > [!quote]- 22 June 1969
 > Can one utterly, deeply, radically transform oneself?
 >
@@ -1019,7 +1019,7 @@ Brockwood Park · 22 June 1969 · 1 episode · 1 h 17 min ^br69dsg
 ### SC69DYP1-3 · Freedom from conflict
 Schönried · 8 – 13 July 1969 · 3 episodes · 4 h 15 min ^sc69dyp1-3
 
-- [ ] 🎧 **SC69DYP1** [Conflict and meditation](https://youtu.be/lw_Be_qPCs8) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-1-sch-nried-8-july-1969/) · `CC whisper`
+- [ ] **SC69DYP1** [Conflict and meditation](https://youtu.be/lw_Be_qPCs8) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-1-sch-nried-8-july-1969/)
 > [!quote]- 8 July 1969
 > Meditation is a part of cooperation, part of relationship.
 >
@@ -1033,7 +1033,7 @@ Schönried · 8 – 13 July 1969 · 3 episodes · 4 h 15 min ^sc69dyp1-3
 >
 > Meditation is not possible if I don’t understand conflict.
 
-- [ ] 🎧 **SC69DYP2** [Conflict and conclusions](https://youtu.be/zbQUkqufkUQ) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-2-sch-nried-10-july-1969/) · `CC whisper`
+- [ ] **SC69DYP2** [Conflict and conclusions](https://youtu.be/zbQUkqufkUQ) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-2-sch-nried-10-july-1969/)
 > [!quote]- 10 July 1969
 > A mind in conflict is an immature mind.
 >
@@ -1049,7 +1049,7 @@ Schönried · 8 – 13 July 1969 · 3 episodes · 4 h 15 min ^sc69dyp1-3
 >
 > Find out how to look at a tree without a conclusion.
 
-- [ ] 🎧 **SC69DYP3** [On religious life, change and fear](https://youtu.be/OrRt_rE9xfI) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-3-sch-nried-13-july-1969/) · `CC whisper`
+- [ ] **SC69DYP3** [On religious life, change and fear](https://youtu.be/OrRt_rE9xfI) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-3-sch-nried-13-july-1969/)
 > [!quote]- 13 July 1969
 > What do you think is the religious life?
 >
@@ -1068,7 +1068,7 @@ San Diego, California · 8 April 1970 · 1 episode · 1 h 32 min ^sd70dyp
 
 The rest of this series, SD70DYP, is catalogued separately: [[01 Public Meetings#^sd70t1-4|SD70T1-4]] (Public Meetings).
 
-- [ ] 🎧 **SD70DYP** [How can the mind free itself of its accumulated violence?](https://youtu.be/MV0tuEXTA-A) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-san-diego-california-8-april-1970/) · `CC whisper`
+- [ ] **SD70DYP** [How can the mind free itself of its accumulated violence?](https://youtu.be/MV0tuEXTA-A) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-san-diego-california-8-april-1970/)
 > [!quote]- 8 April 1970
 > Killing each other has been a kind of peculiar, monstrous game throughout the centuries, and though so-called educated, cultured, we are still indulging in the most savage form of butchery.
 >
@@ -1089,7 +1089,7 @@ The rest of this series, SD70DYP, is catalogued separately: [[01 Public Meetings
 ### ML70DYP · Relationship without the past interfering
 Malibu, California · 14 April 1970 · 1 episode · 1 h 20 min ^ml70dyp
 
-- [ ] 🎧 **ML70DYP** [Relationship without the past interfering](https://youtu.be/YL6wrK1pE7Q) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-malibu-california-14-april-1970/) · `CC whisper`
+- [ ] **ML70DYP** [Relationship without the past interfering](https://youtu.be/YL6wrK1pE7Q) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-malibu-california-14-april-1970/)
 > [!quote]- 14 April 1970
 > What is it to listen?
 >
@@ -1110,7 +1110,7 @@ Malibu, California · 14 April 1970 · 1 episode · 1 h 20 min ^ml70dyp
 ### SA70DYP1-2 · What am I to do in this world?
 Saanen · 24 – 31 July 1970 · 2 episodes · 2 h 27 min ^sa70dyp1-2
 
-- [ ] 🎧 **SA70DYP1** [What is your vocation?](https://youtu.be/uP_vb9u7XUs) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-1-saanen-24-july-1970/) · `CC whisper`
+- [ ] **SA70DYP1** [What is your vocation?](https://youtu.be/uP_vb9u7XUs) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-1-saanen-24-july-1970/)
 > [!quote]- 24 July 1970
 > Being young, what am I going to do with my life?
 >
@@ -1132,7 +1132,7 @@ Saanen · 24 – 31 July 1970 · 2 episodes · 2 h 27 min ^sa70dyp1-2
 >
 > Awareness in which there is no justification, condemnation or identification.
 
-- [ ] 🎧 **SA70DYP2** [How do you know you are confused?](https://youtu.be/Y9RggEIwmR4) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-2-saanen-31-july-1970/) · `CC whisper`
+- [ ] **SA70DYP2** [How do you know you are confused?](https://youtu.be/Y9RggEIwmR4) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-2-saanen-31-july-1970/)
 > [!quote]- 31 July 1970
 > What do we mean by the word ‘confusion’?
 >
@@ -1159,7 +1159,7 @@ Florence · 27 October 1970 · 1 episode · 1 h 13 min ^fl70typ
 
 The rest of this series, FL70T, is catalogued separately: [[01 Public Meetings#^fl70t|FL70T]] (Public Meetings).
 
-- [ ] 🎧 **FL70TYP** [What is totally harmonious action?](https://youtu.be/1W3bOOwrYCM) · [📄 transcript](https://kfoundation.org/transcript/students-talk-florence-27-october-1970/) · `CC whisper`
+- [ ] **FL70TYP** [What is totally harmonious action?](https://youtu.be/1W3bOOwrYCM) · `audio` · [t](https://kfoundation.org/transcript/students-talk-florence-27-october-1970/)
 > [!quote]- 27 October 1970
 > What is non-fragmentary action applicable in any movement of life?
 >
@@ -1180,7 +1180,7 @@ The rest of this series, FL70T, is catalogued separately: [[01 Public Meetings#^
 ### SD71DYP1-2 · Unless we change, the world cannot possibly change
 San Diego, California · 25 – 29 March 1971 · 2 episodes · 2 h 01 min ^sd71dyp1-2
 
-- [ ] 🎬 **SD71DYP1** [Can human beings radically bring about in themselves a psychological revolution?](https://youtu.be/1BlHybQJvfg) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-1-san-diego-california-25-march-1971/) · `CC YouTube`
+- [ ] **SD71DYP1** [Can human beings radically bring about in themselves a psychological revolution?](https://youtu.be/1BlHybQJvfg) · `video` · [t](https://kfoundation.org/transcript/students-discussion-1-san-diego-california-25-march-1971/)
 > [!quote]- 25 March 1971
 > How do you change yourself?
 >
@@ -1198,7 +1198,7 @@ San Diego, California · 25 – 29 March 1971 · 2 episodes · 2 h 01 min ^sd71d
 >
 > Note: a total of 5 minutes and 41 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **SD71DYP2** [A possibility of change](https://youtu.be/ZRa3v7uHK1k) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-2-san-diego-california-29-march-1971/) · `CC YouTube`
+- [ ] **SD71DYP2** [A possibility of change](https://youtu.be/ZRa3v7uHK1k) · `video` · [t](https://kfoundation.org/transcript/students-discussion-2-san-diego-california-29-march-1971/)
 > [!quote]- 29 March 1971
 > Q: How to make the mind sensitive? How to see the whole problem totally?
 >
@@ -1219,7 +1219,7 @@ Amsterdam · 26 May 1971 · 1 episode · 1 h 37 min ^am71dyp
 
 The rest of this series, AM71DYP, is catalogued separately: [[01 Public Meetings#^am71t1-4|AM71T1-4]] (Public Meetings).
 
-- [ ] 🎧 **AM71DYP** [What is the root of isolation?](https://youtu.be/6yh9suwxQLU) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-amsterdam-26-may-1971/) · `CC YouTube`
+- [ ] **AM71DYP** [What is the root of isolation?](https://youtu.be/6yh9suwxQLU) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-amsterdam-26-may-1971/)
 > [!quote]- 26 May 1971
 > How do you proceed to break down the wall of isolation?
 >
@@ -1236,7 +1236,7 @@ The rest of this series, AM71DYP, is catalogued separately: [[01 Public Meetings
 ### OJ72DYP · Questioning everything
 Ojai, California · 23 January 1972 · 1 episode · 1 h 31 min ^oj72dyp
 
-- [ ] 🎧 **OJ72DYP** [Questioning everything](https://youtu.be/l0wc4qr1DfA) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-ojai-california-23-january-1972/) · `CC YouTube`
+- [ ] **OJ72DYP** [Questioning everything](https://youtu.be/l0wc4qr1DfA) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-ojai-california-23-january-1972/)
 > [!quote]- 23 January 1972
 > Are there paths to truth?
 >
@@ -1257,7 +1257,7 @@ Ojai, California · 23 January 1972 · 1 episode · 1 h 31 min ^oj72dyp
 ### MA71DYP · Looking without conclusion
 Madras (Chennai) · 18 January 1971 · 1 episode · 1 h 16 min ^ma71dyp
 
-- [ ] 🎧 **MA71DYP** [Looking without conclusion](https://youtu.be/hX5q0lTZpQ0) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-madras-18-january-1971/) · `CC YouTube`
+- [ ] **MA71DYP** [Looking without conclusion](https://youtu.be/hX5q0lTZpQ0) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-madras-18-january-1971/)
 > [!quote]- 18 January 1971
 > Why does one get hurt?
 >
@@ -1274,7 +1274,7 @@ Madras (Chennai) · 18 January 1971 · 1 episode · 1 h 16 min ^ma71dyp
 ### MA84DYP1-2 · A brain full of knowledge is not sensitive to learn something new
 Madras (Chennai) · 10 – 18 January 1984 · 2 episodes · 3 h 02 min ^ma84dyp1-2
 
-- [ ] 🎧 **MA84DYP1** [It is more important to understand violence than to become non- violent](https://youtu.be/02EPvVK5aAE) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-1-madras-10-january-1984/) · `CC whisper`
+- [ ] **MA84DYP1** [It is more important to understand violence than to become non- violent](https://youtu.be/02EPvVK5aAE) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-1-madras-10-january-1984/)
 > [!quote]- 10 January 1984
 > What are your motives?
 >
@@ -1292,7 +1292,7 @@ Madras (Chennai) · 10 – 18 January 1984 · 2 episodes · 3 h 02 min ^ma84dyp1
 >
 > Can you see violence as a whole, not bit by bit?
 
-- [ ] 🎬 **MA84DYP2** [What is the relationship between highly educated, specialised people and the rest of the world?](https://youtu.be/Zm-PYa0Ojmw) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-2-madras-18-january-1984/) · `CC YouTube`
+- [ ] **MA84DYP2** [What is the relationship between highly educated, specialised people and the rest of the world?](https://youtu.be/Zm-PYa0Ojmw) · `video` · [t](https://kfoundation.org/transcript/students-discussion-2-madras-18-january-1984/)
 > [!quote]- 18 January 1984
 > Why are we being educated?
 >
@@ -1317,7 +1317,7 @@ Madras (Chennai) · 10 – 18 January 1984 · 2 episodes · 3 h 02 min ^ma84dyp1
 ### BO84IIT · What place has knowledge in human relationship?
 Bombay (Mumbai) · 7 February 1984 · 1 episode · 1 h 26 min ^bo84iit
 
-- [ ] 🎬 **BO84IIT** [What place has knowledge in human relationship?](https://youtu.be/NDPUOaY3qIk) · [📄 transcript](https://kfoundation.org/transcript/seminar-bombay-7-february-1984/) · `CC YouTube`
+- [ ] **BO84IIT** [What place has knowledge in human relationship?](https://youtu.be/NDPUOaY3qIk) · `video` · [t](https://kfoundation.org/transcript/seminar-bombay-7-february-1984/)
 > [!quote]- 7 February 1984
 > We have given tremendous importance to the technological world and we seem to neglect, perhaps totally, the human way of living, what is happening to man.
 >
@@ -1336,7 +1336,7 @@ Bombay (Mumbai) · 7 February 1984 · 1 episode · 1 h 26 min ^bo84iit
 ### MA85DYP · What causes war? A discussion with IIT students
 Madras (Chennai) · 16 January 1985 · 1 episode · 1 h 25 min ^ma85dyp
 
-- [ ] 🎧 **MA85DYP** [What causes war? A discussion with IIT students](https://youtu.be/EpiNM3_oU8k) · [📄 transcript](https://kfoundation.org/transcript/students-discussion-madras-16-january-1985/) · `CC whisper`
+- [ ] **MA85DYP** [What causes war? A discussion with IIT students](https://youtu.be/EpiNM3_oU8k) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-madras-16-january-1985/)
 > [!quote]- 16 January 1985
 > What are you first, technicians or human beings?
 >

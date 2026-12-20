@@ -216,6 +216,7 @@ BR74DSS1.5,69709,"K School Discussion 5, Brockwood Park, 16 June 1974",https://k
 BR74DSS1.6,69710,"K School Discussion 6, Brockwood Park, 20 June 1974",https://kfoundation.org/transcript/k-school-discussion-6-brockwood-park-20-june-1974/,"probable: KFT names the event ""K School Discussion 6"""
 BR74DSS1.7,69711,"K School Discussion 7, Brockwood Park, 23 June 1974",https://kfoundation.org/transcript/k-school-discussion-7-brockwood-park-23-june-1974/,"probable: KFT names the event ""K School Discussion 7"""
 BR74DSS1.8,69712,"K School Discussion 8, Brockwood Park, 27 June 1974",https://kfoundation.org/transcript/k-school-discussion-8-brockwood-park-27-june-1974/,"probable: KFT names the event ""K School Discussion 8"""
+BR74FPL,69741,"Film, Brockwood Park, 1 October 1974",https://kfoundation.org/transcript/film-brockwood-park-1-october-1974/,exact (checked by hand)
 BR74S1,69742,"Scientists Seminar 1, Brockwood Park, 13 October 1974",https://kfoundation.org/transcript/scientists-seminar-1-brockwood-park-13-october-1974/,exact
 BR74S10,69751,"Scientists Seminar 10, Brockwood Park, 18 October 1974",https://kfoundation.org/transcript/scientists-seminar-10-brockwood-park-18-october-1974/,exact
 BR74S11,69752,"Scientists Seminar 11, Brockwood Park, 19 October 1974",https://kfoundation.org/transcript/scientists-seminar-11-brockwood-park-19-october-1974/,exact
@@ -453,7 +454,8 @@ BR84T1,70783,"Public Talk 1, Brockwood Park, 25 August 1984",https://kfoundation
 BR84T2,70784,"Public Talk 2, Brockwood Park, 26 August 1984",https://kfoundation.org/transcript/public-talk-2-brockwood-park-26-august-1984/,exact
 BR84T3,70787,"Public Talk 3, Brockwood Park, 1 September 1984",https://kfoundation.org/transcript/public-talk-3-brockwood-park-1-september-1984/,exact
 BR84T4,70788,"Public Talk 4, Brockwood Park, 2 September 1984",https://kfoundation.org/transcript/public-talk-4-brockwood-park-2-september-1984/,exact
-BR85DS1.3,70864,"K School Discussion, Brockwood Park, 20 June 1985",https://kfoundation.org/transcript/k-school-discussion-brockwood-park-20-june-1985/,"date differs: library 1985-06-18, KFT transcript 1985-06-20"
+BR85DS1.1,jko:what-was-your-background,"K School – Students Discussion 1, Brockwood Park, 2 June 1985",https://web.archive.org/web/20220712024020/https://jkrishnamurti.org/content/what-was-your-background,exact
+BR85DS1.3,jko:isnt-comparison-form-violence,"K School – Students Discussion 3, Brockwood Park, 18 June 1985",https://web.archive.org/web/20230401181400/https://www.jkrishnamurti.org/content/isnt-comparison-form-violence?qt-general_browse=2,"probable: KFT names the event ""K School – Students Discussion 3"""
 BR85DSG1.1,70886,"Small Group Discussion 1, Brockwood Park, 14 October 1985",https://kfoundation.org/transcript/small-group-discussion-1-brockwood-park-14-october-1985/,exact
 BR85DSG1.2,70887,"Small Group Discussion 2, Brockwood Park, 19 October 1985",https://kfoundation.org/transcript/small-group-discussion-2-brockwood-park-19-october-1985/,"probable: KFT names the event ""Small Group Discussion 2"""
 BR85IRF,70881,"Interview, Brockwood Park, 10 September 1985",https://kfoundation.org/transcript/interview-brockwood-park-10-september-1985/,exact
@@ -1055,6 +1057,7 @@ RO72T,69523,"Public Talk, Rome, 29 October 1972",https://kfoundation.org/transcr
 RO73DSG1,69636,"Small Group Discussion 1, Rome, 30 October 1973",https://kfoundation.org/transcript/small-group-discussion-1-rome-30-october-1973/,exact
 RO73DSG2,69637,"Small Group Discussion 2, Rome, 31 October 1973",https://kfoundation.org/transcript/small-group-discussion-2-rome-31-october-1973/,exact
 RO73T,69635,"Public Talk, Rome, 28 October 1973",https://kfoundation.org/transcript/public-talk-rome-28-october-1973/,exact
+RV66TS1,68858,"K School – Students Talk 1, Rishi Valley, 18 January 1966",https://kfoundation.org/transcript/k-school-students-talk-1-rishi-valley-18-january-1966/,exact (dated from the KFT transcript)
 RV72DSG,69553,"Small Group Discussion, Rishi Valley, 30 December 1972",https://kfoundation.org/transcript/small-group-discussion-rishi-valley-30-december-1972/,exact
 RV77T1,70070,"Public Talk 1, Rishi Valley, 3 December 1977",https://kfoundation.org/transcript/public-talk-1-rishi-valley-3-december-1977/,exact
 RV77T2,70071,"Public Talk 2, Rishi Valley, 5 December 1977",https://kfoundation.org/transcript/public-talk-2-rishi-valley-5-december-1977/,exact
@@ -1472,6 +1475,7 @@ SY70D1,69320,"Public Discussion 1, Sydney, 17 November 1970",https://kfoundation
 SY70D2,69321,"Public Discussion 2, Sydney, 19 November 1970",https://kfoundation.org/transcript/public-discussion-2-sydney-19-november-1970/,exact
 SY70DSG1,69324,"Small Group Discussion 1, Sydney, 23 November 1970",https://kfoundation.org/transcript/small-group-discussion-1-sydney-23-november-1970/,exact
 SY70DSG2,69329,"Small Group Discussion 2, Sydney, 30 November 1970",https://kfoundation.org/transcript/small-group-discussion-2-sydney-30-november-1970/,exact
+SY70IRS,69326,"Interview, Sydney, 26 November 1970",https://kfoundation.org/transcript/interview-sydney-26-november-1970/,exact
 SY70T1,69322,"Public Talk 1, Sydney, 21 November 1970",https://kfoundation.org/transcript/public-talk-1-sydney-21-november-1970/,exact
 SY70T2,69323,"Public Talk 2, Sydney, 22 November 1970",https://kfoundation.org/transcript/public-talk-2-sydney-22-november-1970/,exact
 SY70T3,69325,"Public Talk 3, Sydney, 25 November 1970",https://kfoundation.org/transcript/public-talk-3-sydney-25-november-1970/,exact

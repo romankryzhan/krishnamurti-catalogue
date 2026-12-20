@@ -12,13 +12,13 @@ same way, so a recording published later lines up with them.
 
 ## What is here
 
-* **`obsidian-library/`**: the catalogue as notes (readable on GitHub or in [Obsidian](https://obsidian.md)).
+* **`mrJDK-obsidian/`**: the catalogue as notes (readable on GitHub or in [Obsidian](https://obsidian.md)).
   * `Collections/`: one page per collection of KFT's directory. Every recording has its code,
     date, a link to the official YouTube upload or podcast and a link to KFT's transcript.
     Collection 11 adds the full-length recordings published since the 2026 directory.
-  * `Transcripts.md`: all 3,014 events KFT has transcribed, in date order, each with its code.
+  * `Transcripts.md`: all 3,031 events with a transcript, in date order, each with its code.
   * `Not yet released.md`: the events with a transcript but no published recording
-    (906 from 1961–1986, when most talks were recorded), the recordings KFT's own directories show
+    (911 from 1961–1986, when most talks were recorded), the recordings KFT's own directories show
     to exist but has not published, and corrections to the directories.
 * **`catalog/`**: the same as CSV and JSON (see `catalog/README.md`): every recording, every event,
   the crosswalk between them, the code aliases.
@@ -30,10 +30,10 @@ and are published by them: [kfoundation.org](https://kfoundation.org), [kfa.org]
 [kfionline.org](https://www.kfionline.org), [jkrishnamurti.org](https://www.jkrishnamurti.org) and the
 [official YouTube channel](https://www.youtube.com/@KFoundation). Every link here goes to them.
 
-## Numbers (27 November 2026)
+## Numbers (21 December 2026)
 
-* 1,573 full-length recordings published (582 video, 991 audio only)
-* 3,014 events known from KFT's transcripts; 1,497 of them matched to a recording
-* 906 transcribed events from 1961–1986 without a published recording
+* 1,577 full-length recordings published (582 video, 995 audio only)
+* 3,031 events known from transcripts (KFT's, and a few only jkrishnamurti.org published); 1,501 of them matched to a recording
+* 911 transcribed events from 1961–1986 without a published recording
 
 Corrections and additions are welcome as issues.

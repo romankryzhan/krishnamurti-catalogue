@@ -2,11 +2,11 @@
 
 [[Home]] › **Not yet released**
 
-> **11** recordings KFT says exist but has not published · **906** transcribed events from 1961–1986 without a published recording · **611** earlier events known from transcripts · every transcript is saved in [[Transcripts]]
+> **8** recordings KFT says exist but has not published · **911** transcribed events from 1961–1986 without a published recording · **619** earlier events known from transcripts · every transcript is saved in [[Transcripts]]
 
-Everything Krishnamurti is known to have said in public, compared with the library. The list of events is KFT's list of transcripts on kfoundation.org (one per talk, discussion, dialogue or interview, 1933–1986); a transcript that matches no recording in the library is listed here with its text, so it can at least be read. Each event has a code in KFT's style (provisional where KFT has not given one, `catalog/event_codes.csv`), so a recording published later lines up with it. Most talks from 1961 onwards were recorded, and KFT holds about 2,500 audio recordings, so most events in the second list probably survive in its archive and may still be published. The tables behind it are in `catalog/`.
+Everything Krishnamurti is known to have said in public, compared with the library. The list of events is KFT's list of transcripts on kfoundation.org (one per talk, discussion, dialogue or interview, 1933–1986), with 17 more that kfoundation.org has no transcript of but jkrishnamurti.org published the text of (`catalog/jko_texts.csv`); a transcript that matches no recording in the library is listed here with its text, so it can at least be read. Each event has a code in KFT's style (provisional where KFT has not given one, `catalog/event_codes.csv`), so a recording published later lines up with it. Most talks from 1961 onwards were recorded, and KFT holds about 2,500 audio recordings, so most events in the second list probably survive in its archive and may still be published. The tables behind it are in `catalog/`.
 
-In the library: 1588 recordings, of which 1497 are matched to a KFT transcript.
+In the library: 1606 recordings, of which 1501 are matched to a KFT transcript.
 
 ## Confirmed by KFT
 
@@ -14,12 +14,9 @@ Recordings that KFT's own directories show to exist, but that are not published 
 
 | Code | Media | Evidence | What can be heard now |
 | --- | --- | --- | --- |
-| **BR70IOH** | Video | KFT Extracts Directory 2026: "from a full recording not yet on YouTube" | [EX10 Division implies sorrow](https://youtu.be/lyjeRyGCR3s) · 1 min<br>[EX07 Is effort necessary?](https://youtu.be/kA2LPDazhMc) · 1 min<br>[EX04 Do we look at anyone with fresh eyes?](https://youtu.be/3dz9wBEaTWs) · 2 min<br>[EX05 What love is not](https://youtu.be/fsMFPC5dKRM) · 3 min<br>[EX06 When does love come into being?](https://youtu.be/CHo_by3IW60) · 1 min<br>[EX09 Why can't we love?](https://youtu.be/a-3_xc_pPSE) · 1 min<br>[EX10 Love and Relationship](https://youtu.be/iTK4NBTuVSQ) · 3 min<br>[EX08 What meditation is not](https://youtu.be/xpqC24LxWus) · 6 min<br>[EX03 Thought is responsible for pleasure and fear](https://youtu.be/vvBfQuM0j1M) · 1 min<br>[EX01 Where is wisdom found?](https://youtu.be/fC0CYPsHexQ) · 2 min |
 | **BR73DT1.1** | — | KFT Full-Length Directory 2026 series "BR73DT1.1-1.4 A seed of sanity" lists no episode BR73DT1.1 | — |
 | **BR78DT2** | — | KFT Full-Length Directory 2026 series "BR78DT1-2 Is it possible to educate the students to be totally non-selfish?" lists no episode BR78DT2 | — |
 | **BR82IR** | Video | KFT Extracts Directory 2026: "from a full recording not yet on YouTube" | [SQ01 What is right education?](https://youtu.be/-nj9u-GPSg0) · 4 min<br>[SQ02 What are we doing at Brockwood?](https://youtu.be/gUomGVUUVLU) · 4 min |
-| **BR84IER** | Video | KFT Extracts Directory 2026: "from a full recording not yet on YouTube" | [EX02 How do I strip away my conditioning?](https://youtu.be/Zc_m1EiykSc) · 4 min<br>[EX03 I am not your guru](https://youtu.be/Prxnv407E9Y) · 2 min<br>[EX01 Know thyself](https://youtu.be/T15-4B6zMuA) · 7 min |
-| **CL68DYP6** | — | KFT Full-Length Directory 2026 series "CL68TYP1-3 DYP1-6 Knowledge and learning are two different things" lists no episode CL68DYP6 | [clip "Claremont 1968 - Students Discussion - Ideologies divide people"](https://youtu.be/OMn3uUJiI20) · 23 min |
 | **CO80I** | Video | KFT Extracts Directory 2026: "from a full recording not yet on YouTube" | [EX05 We crave to be free but get trapped](https://youtu.be/3nvct6lV5Kk) · 10 min |
 | **GS78COC** | Audio | KFT Extracts Directory 2026: "from a full recording not yet on YouTube" | [EX01 Have we lost touch with nature?](https://youtu.be/yfyqhTpmBJQ) · 4 min |
 | **MA67T3** | Audio | KFT Extracts Directory 2026: "from a full recording not yet on YouTube" | [EX01 An indescribable silence](https://youtu.be/uTWHZVefKvw) · 9 min |
@@ -234,14 +231,13 @@ Events with a KFT transcript and no recording in the library. Matching is by dat
 - 29 December 1965 · **MA6566T3** · Public Talk 3 · Madras · [transcript](https://kfoundation.org/transcript/public-talk-3-madras-29-december-1965/)
 - 31 December 1965 · **MA6566D2** · Public Discussion 2 · Madras · [transcript](https://kfoundation.org/transcript/public-discussion-2-madras-31-december-1965/)
 
-### 1966 · 70
+### 1966 · 69
 
 - 2 January 1966 · **MA6566T4** · Public Talk 4 · Madras · [transcript](https://kfoundation.org/transcript/public-talk-4-madras-2-january-1966/)
 - 4 January 1966 · **MA6566D3** · Public Discussion 3 · Madras · [transcript](https://kfoundation.org/transcript/public-discussion-3-madras-4-january-1966/)
 - 5 January 1966 · **MA6566T5** · Public Talk 5 · Madras · [transcript](https://kfoundation.org/transcript/public-talk-5-madras-5-january-1966/)
 - 7 January 1966 · **MA6566D4** · Public Discussion 4 · Madras · [transcript](https://kfoundation.org/transcript/public-discussion-4-madras-7-january-1966/)
 - 9 January 1966 · **MA6566T6** · Public Talk 6 · Madras · [transcript](https://kfoundation.org/transcript/public-talk-6-madras-9-january-1966/)
-- 18 January 1966 · **RV66TS1** · K School – Students Talk 1 · Rishi Valley · [transcript](https://kfoundation.org/transcript/k-school-students-talk-1-rishi-valley-18-january-1966/)
 - 19 January 1966 · **RV66TT1** · K School – Adults Talk 1 · Rishi Valley · [transcript](https://kfoundation.org/transcript/k-school-adults-talk-1-rishi-valley-19-january-1966/)
 - 22 January 1966 · **RV66TS2** · K School – Students Talk 2 · Rishi Valley · [transcript](https://kfoundation.org/transcript/k-school-students-talk-2-rishi-valley-22-january-1966/)
 - 23 January 1966 · **RV66TT2** · K School – Adults Talk 2 · Rishi Valley · [transcript](https://kfoundation.org/transcript/k-school-adults-talk-2-rishi-valley-23-january-1966/)
@@ -307,7 +303,7 @@ Events with a KFT transcript and no recording in the library. Matching is by dat
 - 7 October 1966 · **NY66T6** · Public Talk 6 · New York City · [transcript](https://kfoundation.org/transcript/public-talk-6-new-york-city-7-october-1966/)
 - 9 November 1966 · **OJ66TYP2** · Students Talk 2 · Ojai, California · [transcript](https://kfoundation.org/transcript/students-talk-2-ojai-california-9-november-1966/)
 
-### 1967 · 43
+### 1967 · 44
 
 - 15 January 1967 · **MA67T1** · Public Talk 1 · Madras · [transcript](https://kfoundation.org/transcript/public-talk-1-madras-15-january-1967/)
 - 17 January 1967 · **MA67D1** · Public Discussion 1 · Madras · [transcript](https://kfoundation.org/transcript/public-discussion-1-madras-17-january-1967/)
@@ -335,6 +331,7 @@ Events with a KFT transcript and no recording in the library. Matching is by dat
 - 1 April 1967 · **RO67T2** · Public Talk 2 · Rome · [transcript](https://kfoundation.org/transcript/public-talk-2-rome-1-april-1967/)
 - 6 April 1967 · **RO67T3** · Public Talk 3 · Rome · [transcript](https://kfoundation.org/transcript/public-talk-3-rome-6-april-1967/)
 - 21 April 1967 · **PA67DYP1** · Students Discussion 1 · Paris · [transcript](https://kfoundation.org/transcript/students-discussion-1-paris-21-april-1967/)
+- 23 April 1967 · **PA67T3** · Public Talk 3 · Paris · [transcript](https://web.archive.org/web/20230327115935/https://www.jkrishnamurti.org/content/3rd-public-talk-paris-23rd-april-1967)
 - 25 April 1967 · **PA67DYP2** · Students Discussion 2 · Paris · [transcript](https://kfoundation.org/transcript/students-discussion-2-paris-25-april-1967/)
 - 30 April 1967 · **PA67T5** · Public Talk 5 · Paris · [transcript](https://kfoundation.org/transcript/public-talk-5-paris-30-april-1967/)
 - 16 September 1967 · **LO67T1** · Public Talk 1 · London · [transcript](https://kfoundation.org/transcript/public-talk-1-london-16-september-1967/)
@@ -416,7 +413,7 @@ Events with a KFT transcript and no recording in the library. Matching is by dat
 - 22 December 1969 · **BO69TYP2** · Students Talk 2 · Bombay · [transcript](https://kfoundation.org/transcript/students-talk-2-bombay-22-december-1969/)
 - 29 December 1969 · **MA6970DYP1** · Students Discussion 1 · Madras · [transcript](https://kfoundation.org/transcript/students-discussion-1-madras-29-december-1969/)
 
-### 1970 · 49
+### 1970 · 50
 
 - 1 January 1970 · **MA6970DYP2** · Students Discussion 2 · Madras · [transcript](https://kfoundation.org/transcript/students-discussion-2-madras-1-january-1970/)
 - 5 January 1970 · **MA6970DYP3** · Students Discussion 3 · Madras · [transcript](https://kfoundation.org/transcript/students-discussion-3-madras-5-january-1970/)
@@ -440,6 +437,8 @@ Events with a KFT transcript and no recording in the library. Matching is by dat
 - 27 May 1970 · **LO70T3** · Public Talk 3 · London · [transcript](https://kfoundation.org/transcript/public-talk-3-london-27-may-1970/)
 - 30 May 1970 · **LO70T4** · Public Talk 4 · London · [transcript](https://kfoundation.org/transcript/public-talk-4-london-30-may-1970/)
 - 8 June 1970 · **BR70DSS2.9** · K School Discussion 9 · Brockwood Park · [transcript](https://kfoundation.org/transcript/k-school-discussion-9-brockwood-park-8-june-1970/)
+- 8 September 1970 · **BR70DSS3.1** · K School Discussion 1 · Brockwood Park · [transcript](https://web.archive.org/web/20221207195413/https://jkrishnamurti.org/content/part-i-chapter-4-school-dialogue-brockwood-park-8th-september-1970)
+- 9 September 1970 · **BR70DSS3.2** · K School Discussion 2 · Brockwood Park · [transcript](https://web.archive.org/web/20221207191126/https://jkrishnamurti.org/content/part-i-chapter-3-school-dialogue-brockwood-park-9th-september-1970)
 - 15 September 1970 · **BR70DSS3.3** · K School Discussion 3 · Brockwood Park · [transcript](https://kfoundation.org/transcript/k-school-discussion-3-brockwood-park-15-september-1970/)
 - 18 September 1970 · **BR70DSS3.4** · K School Discussion 4 · Brockwood Park · [transcript](https://kfoundation.org/transcript/k-school-discussion-4-brockwood-park-18-september-1970/)
 - 20 September 1970 · **BR70DSS3.5** · K School Discussion 5 · Brockwood Park · [transcript](https://kfoundation.org/transcript/k-school-discussion-5-brockwood-park-20-september-1970/)
@@ -453,7 +452,6 @@ Events with a KFT transcript and no recording in the library. Matching is by dat
 - 17 October 1970 · **PG70T** · Public Talk · Perugia · [transcript](https://kfoundation.org/transcript/public-talk-perugia-17-october-1970/)
 - 21 October 1970 · **RO70T1** · Public Talk 1 · Rome · [transcript](https://kfoundation.org/transcript/public-talk-1-rome-21-october-1970/)
 - 24 October 1970 · **RO70T2** · Public Talk 2 · Rome · [transcript](https://kfoundation.org/transcript/public-talk-2-rome-24-october-1970/)
-- 26 November 1970 · **SY70I** · Interview · Sydney · [transcript](https://kfoundation.org/transcript/interview-sydney-26-november-1970/)
 - 6 December 1970 · **ND70DSG1.1** · Small Group Discussion 1 · New Delhi · [transcript](https://kfoundation.org/transcript/small-group-discussion-1-new-delhi-6-december-1970/)
 - 12 December 1970 · **ND70DSG1.2** · Small Group Dialogue 2 · New Delhi · [transcript](https://kfoundation.org/transcript/small-group-dialogue-2-new-delhi-12-december-1970/)
 - 14 December 1970 · **ND70DSG1.3** · Small Group Dialogue 3 · New Delhi · [transcript](https://kfoundation.org/transcript/small-group-dialogue-3-new-delhi-14-december-1970/)
@@ -468,7 +466,7 @@ Events with a KFT transcript and no recording in the library. Matching is by dat
 - 28 December 1970 · **ND70DSG2.12** · Small Group Discussion 12 · New Delhi · [transcript](https://kfoundation.org/transcript/small-group-discussion-12-new-delhi-28-december-1970/)
 - 29 December 1970 · **ND70DSG2.13** · Small Group Discussion 13 · New Delhi · [transcript](https://kfoundation.org/transcript/small-group-discussion-13-new-delhi-29-december-1970/)
 
-### 1971 · 55
+### 1971 · 56
 
 - 3 January 1971 · **MA71DSG14** · Small Group Discussion 14 · Madras · [transcript](https://kfoundation.org/transcript/small-group-discussion-14-madras-3-january-1971/)
 - 4 January 1971 · **MA71DSG15** · Small Group Discussion 15 · Madras · [transcript](https://kfoundation.org/transcript/small-group-discussion-15-madras-4-january-1971/)
@@ -489,6 +487,7 @@ Events with a KFT transcript and no recording in the library. Matching is by dat
 - 26 January 1971 · **RV71DSG3** · Small Group Discussion 3 · Rishi Valley · [transcript](https://kfoundation.org/transcript/small-group-discussion-3-rishi-valley-26-january-1971/)
 - 27 January 1971 · **RV71TT2** · K School – Adults Talk 2 · Rishi Valley · [transcript](https://kfoundation.org/transcript/k-school-adults-talk-2-rishi-valley-27-january-1971/)
 - 27 January 1971 · **RV71TS3** · K School – Students Talk 3 · Rishi Valley · [transcript](https://kfoundation.org/transcript/k-school-students-talk-3-rishi-valley-27-january-1971/)
+- 6 February 1971 · **BO71DSG1** · Small Group Discussion 1 · Bombay · [transcript](https://web.archive.org/web/20220817223225/https://jkrishnamurti.org/content/dialogue-24-bombay-6th-february-1971-brain-cells-and-mutation?qt-general_browse=1)
 - 8 February 1971 · **BO71DSG2** · Small Group Discussion 2 · Bombay · [transcript](https://kfoundation.org/transcript/small-group-discussion-2-bombay-8-february-1971/)
 - 9 February 1971 · **BO71DSG3** · Small Group Discussion 3 · Bombay · [transcript](https://kfoundation.org/transcript/small-group-discussion-3-bombay-9-february-1971/)
 - 11 February 1971 · **BO71DSG4** · Small Group Discussion 4 · Bombay · [transcript](https://kfoundation.org/transcript/small-group-discussion-4-bombay-11-february-1971/)
@@ -584,7 +583,7 @@ Events with a KFT transcript and no recording in the library. Matching is by dat
 - 28 November 1973 · **ND73DSG2** · Small Group Discussion 2 · New Delhi · [transcript](https://kfoundation.org/transcript/small-group-discussion-2-new-delhi-28-november-1973/)
 - 29 November 1973 · **ND73DYP** · Students Discussion · New Delhi · [transcript](https://kfoundation.org/transcript/students-discussion-new-delhi-29-november-1973/)
 
-### 1974 · 26
+### 1974 · 28
 
 - 4 February 1974 · **BR74DSS1** · K School Discussion · Brockwood Park · [transcript](https://kfoundation.org/transcript/k-school-discussion-brockwood-park-4-february-1974/)
 - 8 March 1974 · **ML74DT1** · K School – Adults Discussion 1 · Malibu, California · [transcript](https://kfoundation.org/transcript/k-school-adults-discussion-1-malibu-california-8-march-1974/)
@@ -599,7 +598,9 @@ Events with a KFT transcript and no recording in the library. Matching is by dat
 - 9 April 1974 · **OJ74DTR3** · Trustees Discussion 3 · Ojai, California · [transcript](https://kfoundation.org/transcript/trustees-discussion-3-ojai-california-9-april-1974/)
 - 11 April 1974 · **ML74DTR4** · Trustees Discussion 4 · Malibu, California · [transcript](https://kfoundation.org/transcript/trustees-discussion-4-malibu-california-11-april-1974/)
 - 11 April 1974 · **ML74DTR5** · Trustees Discussion 5 · Malibu, California · [transcript](https://kfoundation.org/transcript/trustees-discussion-5-malibu-california-11-april-1974/)
-- 1 October 1974 · **BR74F** · Film · Brockwood Park · [transcript](https://kfoundation.org/transcript/film-brockwood-park-1-october-1974/)
+- 20 April 1974 · **NY74T1** · Public Talk 1 · New York City · [transcript](https://web.archive.org/web/20200803181333/https://jkrishnamurti.org/content/public-talk-1-new-york-usa-20-april-1974)
+- 21 April 1974 · **NY74T2** · Public Talk 2 · New York City · [transcript](https://web.archive.org/web/20220501170011/https://jkrishnamurti.org/content/public-talk-2-new-york-usa-21-april-1974)
+- 28 April 1974 · **NY74T4** · Public Talk 4 · New York City · [transcript](https://web.archive.org/web/20230314133958/https://www.jkrishnamurti.org/content/public-talk-4-new-york-usa-28-april-1974)
 - 20 October 1974 · **BR74DSS3.5** · K School Discussion 5 · Brockwood Park · [transcript](https://kfoundation.org/transcript/k-school-discussion-5-brockwood-park-20-october-1974/)
 - 24 October 1974 · **BR74DSS3.6** · K School Discussion 6 · Brockwood Park · [transcript](https://kfoundation.org/transcript/k-school-discussion-6-brockwood-park-24-october-1974/)
 - 16 November 1974 · **RA74TS1** · K School – Students Talk 1 · Rajghat · [transcript](https://kfoundation.org/transcript/k-school-students-talk-1-rajghat-16-november-1974/)
@@ -983,7 +984,7 @@ Events with a KFT transcript and no recording in the library. Matching is by dat
 - 15 December 1984 · **RV84DT4** · K School – Adults Discussion 4 · Rishi Valley · [transcript](https://kfoundation.org/transcript/k-school-adults-discussion-4-rishi-valley-15-december-1984/)
 - 17 December 1984 · **RV84DSG3** · Small Group Discussion · Rishi Valley · [transcript](https://kfoundation.org/transcript/small-group-discussion-rishi-valley-17-december-1984/)
 
-### 1985 · 25
+### 1985 · 26
 
 - 12 January 1985 · **MA8485DBS1** · Buddhist Scholars Discussion 1 · Madras · [transcript](https://kfoundation.org/transcript/buddhist-scholars-discussion-1-madras-12-january-1985/)
 - 13 January 1985 · **MA8485DBS2** · Buddhist Scholars Discussion 2 · Madras · [transcript](https://kfoundation.org/transcript/buddhist-scholars-discussion-2-madras-13-january-1985/)
@@ -1000,6 +1001,7 @@ Events with a KFT transcript and no recording in the library. Matching is by dat
 - 16 April 1985 · **WA85I2** · Interview · Washington, D.C. · [transcript](https://kfoundation.org/transcript/interview-washington-d-c-16-april-1985/)
 - 6 June 1985 · **BR85DT1.1** · K School – Adults Discussion 1 · Brockwood Park · [transcript](https://kfoundation.org/transcript/k-school-adults-discussion-1-brockwood-park-6-june-1985/)
 - 13 June 1985 · **BR85DT1.2** · K School – Adults Discussion 2 · Brockwood Park · [transcript](https://kfoundation.org/transcript/k-school-adults-discussion-2-brockwood-park-13-june-1985/)
+- 20 June 1985 · **BR85DSS1** · K School Discussion · Brockwood Park · [transcript](https://kfoundation.org/transcript/k-school-discussion-brockwood-park-20-june-1985/)
 - 15 July 1985 · **RG85DTR2** · Trustees Discussion · Rougemont · [transcript](https://kfoundation.org/transcript/trustees-discussion-rougemont-15-july-1985-2/)
 - 15 July 1985 · **RG85DTR1** · Trustees Discussion · Rougemont · [transcript](https://kfoundation.org/transcript/trustees-discussion-rougemont-15-july-1985/)
 - 15 September 1985 · **BR85DT2.4** · K School – Adults Discussion · Brockwood Park · [transcript](https://kfoundation.org/transcript/k-school-adults-discussion-brockwood-park-15-september-1985/)
@@ -1202,6 +1204,19 @@ Talks from before regular recording (the first surviving recordings are from Oja
 - 9 July 1944 · **OJ44T9** · Public Talk 9 · Ojai, California · [transcript](https://kfoundation.org/transcript/public-talk-9-ojai-california-9-july-1944/)
 - 16 July 1944 · **OJ44T10** · Public Talk 10 · Ojai, California · [transcript](https://kfoundation.org/transcript/public-talk-10-ojai-california-16-july-1944/)
 
+### 1945 · 6
+
+- 27 May 1945 · **OJ45T1** · Public Talk 1 · Ojai, California · [transcript](https://web.archive.org/web/20220129013126/https://jkrishnamurti.org/content/ojai-1st-public-talk-1945?qt-general_browse=4)
+- 3 June 1945 · **OJ45T2** · Public Talk 2 · Ojai, California · [transcript](https://web.archive.org/web/20211017160516/https://jkrishnamurti.org/content/ojai-2nd-public-talk-1945?qt-general_browse=4)
+- 24 June 1945 · **OJ45T5** · Public Talk 5 · Ojai, California · [transcript](https://web.archive.org/web/20211207154802/https://jkrishnamurti.org/content/ojai-5th-public-talk-1945)
+- 8 July 1945 · **OJ45T7** · Public Talk 7 · Ojai, California · [transcript](https://web.archive.org/web/20230326213922/https://www.jkrishnamurti.org/content/ojai-7th-public-talk-1945)
+- 22 July 1945 · **OJ45T9** · Public Talk 9 · Ojai, California · [transcript](https://web.archive.org/web/20201014202323/https://jkrishnamurti.org/content/ojai-9th-public-talk-1945)
+- 29 July 1945 · **OJ45T10** · Public Talk 10 · Ojai, California · [transcript](https://web.archive.org/web/20200803172628/https://jkrishnamurti.org/content/ojai-10th-public-talk-1945)
+
+### 1946 · 1
+
+- 7 April 1946 · **OJ46T1** · Public Talk 1 · Ojai, California · [transcript](https://web.archive.org/web/20220423173202/https://jkrishnamurti.org/content/ojai-1st-public-talk-1946)
+
 ### 1947 · 42
 
 - 22 October 1947 · **MA47T1** · Public Talk 1 · Madras · [transcript](https://kfoundation.org/transcript/public-talk-1-madras-22-october-1947/)
@@ -1247,7 +1262,7 @@ Talks from before regular recording (the first surviving recordings are from Oja
 - 28 December 1947 · **MA47T11** · Public Talk 11 · Madras · [transcript](https://kfoundation.org/transcript/public-talk-11-madras-28-december-1947/)
 - 30 December 1947 · **MA47DSG30** · Small Group Discussion 30 · Madras · [transcript](https://kfoundation.org/transcript/small-group-discussion-30-madras-30-december-1947/)
 
-### 1948 · 41
+### 1948 · 42
 
 - 18 January 1948 · **BO48T1** · Public Talk 1 · Bombay · [transcript](https://kfoundation.org/transcript/public-talk-1-bombay-18-january-1948/)
 - 25 January 1948 · **BO48T2** · Public Talk 2 · Bombay · [transcript](https://kfoundation.org/transcript/public-talk-2-bombay-25-january-1948/)
@@ -1287,6 +1302,7 @@ Talks from before regular recording (the first surviving recordings are from Oja
 - 3 October 1948 · **PO48T6** · Public Talk 6 · Poona · [transcript](https://kfoundation.org/transcript/public-talk-6-poona-3-october-1948/)
 - 10 October 1948 · **PO48T7** · Public Talk 7 · Poona · [transcript](https://kfoundation.org/transcript/public-talk-7-poona-10-october-1948/)
 - 17 October 1948 · **PO48T8** · Public Talk 8 · Poona · [transcript](https://kfoundation.org/transcript/public-talk-8-poona-17-october-1948/)
+- 6 November 1948 · **ND48RT** · Radio Talk · New Delhi · [transcript](https://web.archive.org/web/20220719114217/https://jkrishnamurti.org/content/new-delhi-radio-talk-6th-november-1948)
 - 14 November 1948 · **ND48T1** · Public Talk 1 · New Delhi · [transcript](https://kfoundation.org/transcript/public-talk-1-new-delhi-14-november-1948/)
 - 28 November 1948 · **ND48T2** · Public Talk 2 · New Delhi · [transcript](https://kfoundation.org/transcript/public-talk-2-new-delhi-28-november-1948/)
 - 19 December 1948 · **ND48T3** · Public Talk 3 · New Delhi · [transcript](https://kfoundation.org/transcript/public-talk-3-new-delhi-19-december-1948/)
@@ -1699,18 +1715,52 @@ Talks from before regular recording (the first surviving recordings are from Oja
 | Apple Music | [Mind in Meditation (2 parts, 52 min)](https://music.apple.com/us/album/mind-in-meditation/1211644250) | ℗ 1994 Sony Music Entertainment India; source talk not stated |
 | Apple Music | [Religious Life (2 parts, 58 min)](https://music.apple.com/us/album/religious-life/1211253261) | ℗ 1994 Sony Music Entertainment India; source talk not stated |
 | Apple Music | [The Religious Mind (50 min, dated 1965)](https://music.apple.com/us/album/the-religious-mind/1690358328) | ℗ 2023 Tin Toy; source talk not stated |
-| Podcast | [J. Krishnamurti: The Freedom From the Known (Be Here Now Network, 18 episodes of ~59 min)](https://rss.art19.com/the-freedom-from-the-known) | thematic titles, sources not stated; compare with the library |
-| kfoundation.org | [KFT media catalogue: 3,326 records (talks, discussions, Q&A, dialogues, seminars, films, interviews, extracts)](https://kfoundation.org/wp-json/wp/v2/kft_media) | each page shows date and kind (e.g. "VIDEO EXTRACT"); not yet compared record by record |
+| Podcast | [J. Krishnamurti: The Freedom From the Known (Be Here Now Network, 18 episodes of ~59 min)](https://rss.art19.com/the-freedom-from-the-known) | checked 2026-11-29: the 18 episodes are the San Diego 1974 Anderson dialogues SD74CA1-18, all held |
+| kfoundation.org | [KFT media catalogue: 3,326 records (talks, discussions, Q&A, dialogues, seminars, films, interviews, extracts)](https://kfoundation.org/wp-json/wp/v2/kft_media) | checked 2026-11-29 page by page (YouTube id and transcript link): all full recordings are held; only 56 short extracts are not, all cut from held recordings (US66FRR, US84FCC, SD74CA, MA82, BO84, BR70IOH, BR84IER, BR82IR, CO80I…) |
 | jkrishnamurti.org | [832 audio, 520 video and 2,588 text items](https://www.jkrishnamurti.org/teachings) | the site's bot protection stopped an automated listing; the KFT transcript list covers the same events |
 | KFT archive | [about 2,500 audio recordings (KFT), about 1,000 published so far](https://kfoundation.org/video/) | ask KFT for the list of holdings |
 | Internet Archive | [KFA film masters digitised for California Revealed: Santa Monica 1970 Talks 1-4, San Diego State University Talks 1-4 (2-7 GB each)](https://archive.org/search?query=caojkfa) | archival-quality scans of recordings the library has from YouTube; an optional quality upgrade (about 45 GB) |
+| Mäya Films | [Krishnamurti, la révolution du silence (Ferraton, 2024/25, 79 min)](https://www.maya-films.com/en/) | documentary; cinema and paid video on demand only |
+| IMDb | [Krishnamurti: The Chosen One (2013, Netherlands)](https://www.imdb.com/title/tt2642192/) | documentary; no copy or details found online |
+| Swiss television | [GS80I, Swiss TV interview 1980]() | no video found online |
+| Beeld en Geluid (Schatkamer) | [Sterkamp te Ommen 1932 (Orion-Profilti, 2 min 14 s, sound): K speaks in English at a microphone, 01:16-02:10](https://schatkamer.beeldengeluid.nl/serie/2101608030021641631/sterkamp-te-ommen/aflevering/2101608050034297431) | public domain, plays on the site without login; longer than the KFT OM32F extract (1 min); stream is a signed HLS, not fetched |
+| Beeld en Geluid (Schatkamer) | [Het Sterkamp te Ommen 1933 (Nederland in Klank en Beeld C32, 2 min 11 s, sound): K gives a speech in English](https://schatkamer.beeldengeluid.nl/programma/2101608080068039531/het-sterkamp-te-ommen) | Out of Commerce, viewable online; reuse needs a licence; probably overlaps the 1932 item |
+| Beeld en Geluid (Schatkamer) | [Sterkamp te Ommen 1928 (Orion Filmfabriek, 1 min 5 s): visit of K and Annie Besant, K at 00:29](https://schatkamer.beeldengeluid.nl/serie/2101608030021641631/sterkamp-te-ommen/aflevering/2101608040030617131) | public domain; sound not stated |
+| Beeld en Geluid (Schatkamer) | [PANORAMIEK, NOS, 23 May 1971 (video, 24 min 22 s): interview with K on authority, wisdom, fear and love](https://schatkamer.beeldengeluid.nl/serie/2101608030021496931/panoramiek/aflevering/2101608060043753431) | not in the library or the KFT directories; Out of Commerce, viewable online; reuse needs a licence |
+| Beeld en Geluid (Schatkamer) | [VPRO-VRIJDAG, VPRO radio, 21 May 1971 (audio, 6 min 56 s): conversation with K (Wim Noordhoek, Hans Paardekoper)](https://schatkamer.beeldengeluid.nl/serie/2101608030021830131/vpro-vrijdag/aflevering/2101608090078348831) | not in the library; Out of Commerce, listenable online |
+| Beeld en Geluid (Schatkamer) | [MEER OVER MINDER, NTR/NOS radio, 19 Apr 1983 (audio, 39 min 42 s): documentary with K voice fragments, Jan Foudraine](https://schatkamer.beeldengeluid.nl/serie/2101608030022783431/meer-over-minder/aflevering/2101608090076953631) | about K, K only in fragments; Out of Commerce |
+| Beeld en Geluid (Schatkamer) | [Krishnamurti, messias in Ommen (De 747 Documentaire, NCRV radio, 29 Jan 2003, 60 min)](https://schatkamer.beeldengeluid.nl/serie/2101608030022797431/de-747-documentaire/aflevering/2101608090075921631) | documentary with witnesses; K voice not confirmed; licensed stream |
+| Internet Archive | ["Krishnamurti Jiddu - Dipolelo kua Paris, 1961" (8-jk-bvp), 9 MP3s](https://archive.org/details/8-jk-bvp) | dead end, checked 2026-11-29: a Russian audiobook reading (Беседы в Париже, read by Rumata, 2014), not K's recordings of PA61T1-9 |
+| KFT archive | [CO80I, interview by Sri Lankan broadcasting, Colombo, 6 Nov 1980]() | KFT holds the full tape; only the 10-min extract EX05 is public; ask KFT |
+| kfoundation.org | [OJ30FTPL, the dissolution speech ('Truth is a Pathless Land'), Ommen 1929](https://kfoundation.org/dissolution-speech/) | official text, checked 2026-11-29; K reads a slightly different version on the recording |
+| kfoundation.org | [BR81IBL, Bernard Levin interview: first part of the text only](https://kfoundation.org/questioning-krishnamurti-what-is-your-secret/) | checked 2026-11-29; the full text is in Questioning Krishnamurti (1996) |
+| New Dimensions | [SF83IMT, Meditation Mastery (MP3)](https://programs.newdimensions.org/products/meditation-mastery-a-dialogue-with-krishnamurti-with-j-krishnamurti) | from the rights holder |
+| New Dimensions | [SF84IMT1, Truth is a Pathless Land (MP3)](https://programs.newdimensions.org/products/truth-is-a-pathless-land-a-dialogue-with-j-krishnamurti) | from the rights holder; dated 2 May 1984 there, 3 May in KFT's transcript |
+| INA | [Entretien avec Jiddu Krishnamurti (Roger Maria, 1967 broadcast)](https://www.ina.fr/ina-eclaire-actu/audio/p12047331/entretien-avec-jiddu-krishnamurti) | the original broadcast; streaming only |
+| INA | [Jiddu Krishnamurti sur l'importance de l'art (Marianne Monestier, French radio, 1964 or earlier)](https://www.ina.fr/ina-eclaire-actu/audio/phd99000309/jiddu-krishnamurti-sur-l-importance-de-l-art) | not in the library or the KFT directories; streaming only |
+| Pacifica Radio Archives | [BB2206.01-.04 "Krishnamurti at Stanford": 4 talks, 6 reels, 283 min (pt.1 The division man creates between himself and others, 59 min; pt.2 Fear, 76; pt.3 Love is not thought or pleasure, 79; pt.4 Meditative process and passion and beauty, 69); broadcast KPFA 5 Oct 1969](https://pacificaradioarchives.org/recording/bb220601-04/) | no recording date given; themes and lengths match the KFT transcripts ST69TYP1-4 (Stanford, 11-14 Feb 1969), which have no published recording; 1/4-inch tape, 7 1/2 ips, mono; checked 2026-12-04 |
+| Pacifica Radio Archives | [BB2256 "The Quiet Mind", Sonoma ("Sanoma") State College, 10 Feb 1969, 53 min; broadcast KPFA 14 Nov 1969](https://pacificaradioarchives.org/recording/bb2256/) | matches the KFT transcript SF69TYP (Students Talk, Rohnert Park, 10 Feb 1969, about 52 min of text), which has no published recording; checked 2026-12-04 |
+| Pacifica Radio Archives | [BB5081 "Krishnamurti III", recorded 28 Sep 1966, 2 reels (ca. 45 min, reel 1 missing); broadcast KPFK 15 Apr 1967](https://pacificaradioarchives.org/recording/bb5081/) | probably NY66T2 (New York, 28 Sep 1966), incomplete; checked 2026-12-04 |
+| Pacifica Radio Archives | [BC1492.02-.06 "J. Krishnamurti: the 2nd educational meeting", Saanen, 26 Jul 1967, 4 reels (ca. 200 min); broadcast KPFA 8 Feb 1969](https://pacificaradioarchives.org/recording/bc149202-06/) | "three of eight Krishnamurti speeches made in Europe", parts 1, 3 and 5 missing; 26 Jul 1967 = SA67DT1 (KFT: Discussion with Teachers 2, 54 min); the other two speeches are not identified |
+| Pacifica Radio Archives | [BB5101 "The Religious Mind", recorded 16 Dec 1965, 50 min; broadcast KPFK 6 Apr 1966](https://pacificaradioarchives.org/recording/bb5101/) | not identified: KFT has no event on 16 Dec 1965 (Rajghat 1965 ends 14 Dec, Madras 1965-66 begins 22 Dec); probably the same recording as the Apple Music album "The Religious Mind" (50 min, dated 1965) |
+| Pacifica Radio Archives | [BB0353 and BB0369, Ojai 16 and 17 Jul 1949: 66 min and 2 reels (83 min); both broadcast KPFA 25 Jul 1963](https://pacificaradioarchives.org/recording/bb0353/) | longer than KFT's OJ49T1 (59 min) and OJ49T2 (37 min); the catalogue may describe them loosely; worth comparing |
+| Pacifica Radio Archives | [BC1132 "J. Krishnamurti in New York", 58 min, no date; broadcast KPFK 23 Sep 1972](https://pacificaradioarchives.org/recording/bc1132/) | not identified (New York 1971 talks NY71T1-4 run 91-98 min, so at most an edit of one of them) |
+| Pacifica Radio Archives | [BC1214-BC1216 "J. Krishnamurti: the second / third / fourth talk", 56, 54 and 60 min, no place or date; broadcast KPFK 9 Sep, 2 Sep and 16 Aug 1972](https://pacificaradioarchives.org/recording/bc1214/) | not identified; broadcast edits of a series of talks, perhaps Santa Monica 1972 (SM72T2-4) |
+| Pacifica Radio Archives | [Other Krishnamurti tapes: Berkeley 1969 (BB2137), Santa Cruz 1969 (BB2295), Saanen 1968 (BB4459), San Diego State 1970 (BC0086), New York 1971 (BC0498), Ojai 1972 (BC1280), Ojai 1976 (KZ0252), Ojai 1977 (KZ0574)](https://pacificaradioarchives.org/?s=krishnamurti) | all published by KFT or already in the library; Pacifica holds broadcast copies on 1/4-inch tape, a second source if a master is damaged; programmes about K: KZ0379 (1977), KZ2234 (1995), KZ2365 (1997), PZ0673.021 (2006) |
+| Prasar Bharati Archives | [1982 - J Krishnamurti in Conversation with Pupul Jayakar & Achyut Patwardhan (Doordarshan, 22 min, video; title card "That Was – J Krishnamurti in Conversation with Pupul Jayakar and Achyut Patwardhan", produced by Sharad Dutt)](https://www.youtube.com/watch?v=knPsG6ZzJIw) | filmed outdoors under a banyan tree, unlike RV82CPA and ND81DTV; place and day not given; the archive's own upload is 640x480 at 735 kb/s, the master is with Prasar Bharati Archives; checked 2026-12-08 |
+| BBC | [The Levin Interview (series 2, episode 8), broadcast 20 Jun 1981, recorded at Brockwood Park](https://thetvdb.com/series/the-levin-interviews/episodes/10187860) | the original broadcast, with picture; KFT's podcast episode has the sound only; TheTVDB gives 40 min; checked 2026-12-08 |
+| Films Division (NFDC) | [The Seer Who Walks Alone (G. Aravindan, 1986, 49 min 40 s; Films Division no. 006933)](https://filmsdivision.nfdcindia.com/iyesha/archives/the-seer-who-walks-alone.html) | the film master; dated 1986 by Films Division and Indiancine.ma; checked 2026-12-08 |
+| INA | [Les conteurs: Krishnamurti interviewed by André Voisin (ORTF, 17 Oct 1972, 73 min)]() | the original broadcast, which should be in INA's ORTF holdings; no INA page found; checked 2026-12-08 |
+| Swiss television | [Weltrevolution in Saanen (1967 report, 3 min 29 s)]() | the original should be in the Swiss TV archive (SRF); no archive page found; checked 2026-12-08 |
+| International Theosophical Centre, Naarden | [Selleger family home movie (c. 1927, 17 min 36 s, silent), and a 1920s film of Leadbeater, Besant and Krishnamurti (4 min 41 s)](https://www.youtube.com/watch?v=WfpFIaBmJVE) | the centre owns the original film (its own upload says so); a scan of the film would be the better source; checked 2026-12-08 |
+| Thames Television archive (Fremantle) | [Afternoon Plus, October 1980: Elaine Grand's interview with Krishnamurti at Brockwood Park (about 9 min)](https://www.youtube.com/watch?v=Nu7pFirNSGo) | the broadcast master may survive in the Thames archive, now held by Fremantle; KFT's upload of 19 February 2024 is from a VHS recording of the broadcast; checked 2026-12-09 |
 
 ## Corrections to the KFT directories
 
 | Item | Issue | Source |
 | --- | --- | --- |
 | MA6970D1 | Full-Length Directory 2026 dates it 30 December 1970; the KFT transcript "Public Discussion 1, Madras, 30 December 1969" belongs to the 1969-70 season | KFT directory vs kfoundation.org transcript |
-| BR85DS1.3 | Full-Length Directory 2026 dates it 18 June 1985; the matching KFT transcript is dated 20 June 1985 | KFT directory vs kfoundation.org transcript |
+| BR85DS1.3 | Withdrawn, our mistake: the directory's date, 18 June 1985, is right. KFT's transcript of 20 June 1985 is another discussion, with the whole school | KFT directory vs kfoundation.org transcript |
 | BRGS75CB7-9, OJBR80CB9-15 | Translations Directory 2026 spells them BR75CB7-9 and OJ80CB9-15 | KFT Translations Directory 2026 |
 | US80WOL | Full-Length Directory 2025 prints the code as "US80J. Krishnamurti WOL" | KFT Full-Length Directory 2025 |
 | BR74FPL | Extracts Directory 2026 marks BR74FPL-EX01 as "from a full recording not yet on YouTube", but BR74FPL (Problems of living) is in the Full-Length Directory | KFT Extracts Directory 2026 |

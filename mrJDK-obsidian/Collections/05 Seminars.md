@@ -2,7 +2,7 @@
 
 [[Home]] › **Seminars**
 
-> **69** recordings in **16** series · 🎬 40 video · 🎧 29 audio · **0** done · ▱▱▱▱▱▱▱▱▱▱ 0%
+> **69** recordings in **16** series · 40 video · 29 audio · **0** done · ▱▱▱▱▱▱▱▱▱▱ 0%
 
 | Section | Series | Recordings | Done |
 | --- | --: | --: | :-: |
@@ -14,7 +14,7 @@
 ### BR70S1-6 · Freedom means a quality of mind which has no division in itself
 Brockwood Park · 6 – 21 June 1970 · 6 episodes · 8 h 45 min ^br70s1-6
 
-- [ ] 🎬 **BR70S1** [Violence and the ‘me’](https://youtu.be/Th-VVCTOfYc) · [📄 transcript](https://kfoundation.org/transcript/seminar-1-brockwood-park-6-june-1970/) · `CC YouTube`
+- [ ] **BR70S1** [Violence and the ‘me’](https://youtu.be/Th-VVCTOfYc) · `video` · [t](https://kfoundation.org/transcript/seminar-1-brockwood-park-6-june-1970/)
 > [!quote]- 6 June 1970
 > Can the human mind solve our social and inward problems without any kind of violence?
 >
@@ -30,7 +30,7 @@ Brockwood Park · 6 – 21 June 1970 · 6 episodes · 8 h 45 min ^br70s1-6
 >
 > Note: a total of 15 minutes and 49 seconds of missing video is replaced by audio only.
 
-- [ ] 🎧 **BR70S2** [Is there a living in which there is no violence?](https://youtu.be/XnHPOkQvaIY) · [📄 transcript](https://kfoundation.org/transcript/seminar-2-brockwood-park-7-june-1970/) · `CC YouTube`
+- [ ] **BR70S2** [Is there a living in which there is no violence?](https://youtu.be/XnHPOkQvaIY) · `audio` · [t](https://kfoundation.org/transcript/seminar-2-brockwood-park-7-june-1970/)
 > [!quote]- 7 June 1970
 > Can one look without a purpose, without a direction, without a sense of duality?
 >
@@ -44,7 +44,7 @@ Brockwood Park · 6 – 21 June 1970 · 6 episodes · 8 h 45 min ^br70s1-6
 >
 > One has to learn how to watch without duality.
 
-- [ ] 🎧 **BR70S3** [When there is complete attention thought does not interfere](https://youtu.be/882-Qqx59js) · [📄 transcript](https://kfoundation.org/transcript/seminar-3-brockwood-park-13-june-1970/) · `CC YouTube`
+- [ ] **BR70S3** [When there is complete attention thought does not interfere](https://youtu.be/882-Qqx59js) · `audio` · [t](https://kfoundation.org/transcript/seminar-3-brockwood-park-13-june-1970/)
 > [!quote]- 13 June 1970
 > Why is there this tremendous activity of division in our lives?
 >
@@ -58,7 +58,7 @@ Brockwood Park · 6 – 21 June 1970 · 6 episodes · 8 h 45 min ^br70s1-6
 >
 > There can be attention without the movement of the senses.
 
-- [ ] 🎧 **BR70S4** [Can a mind in contradiction know what harmony is?](https://youtu.be/xjy8aErdgfE) · [📄 transcript](https://kfoundation.org/transcript/seminar-4-brockwood-park-14-june-1970/) · `CC YouTube`
+- [ ] **BR70S4** [Can a mind in contradiction know what harmony is?](https://youtu.be/xjy8aErdgfE) · `audio` · [t](https://kfoundation.org/transcript/seminar-4-brockwood-park-14-june-1970/)
 > [!quote]- 14 June 1970
 > To live a harmonious life attention must be non-contradictory.
 >
@@ -74,7 +74,7 @@ Brockwood Park · 6 – 21 June 1970 · 6 episodes · 8 h 45 min ^br70s1-6
 >
 > A mind that is incessantly active, can it ever create?
 
-- [ ] 🎧 **BR70S5** [Can a divided mind perceive the wholeness of life?](https://youtu.be/j92itJW9E00) · [📄 transcript](https://kfoundation.org/transcript/seminar-5-brockwood-park-20-june-1970/) · `CC YouTube`
+- [ ] **BR70S5** [Can a divided mind perceive the wholeness of life?](https://youtu.be/j92itJW9E00) · `audio` · [t](https://kfoundation.org/transcript/seminar-5-brockwood-park-20-june-1970/)
 > [!quote]- 20 June 1970
 > Is it possible to look at everything as a whole?
 >
@@ -92,7 +92,7 @@ Brockwood Park · 6 – 21 June 1970 · 6 episodes · 8 h 45 min ^br70s1-6
 >
 > How can there be separation when the mind looks without any movement of choice?
 
-- [ ] 🎧 **BR70S6** [What is the quality of the mind that has seen the effects of division?](https://youtu.be/3HtJYwI73NE) · [📄 transcript](https://kfoundation.org/transcript/seminar-6-brockwood-park-21-june-1970/) · `CC YouTube`
+- [ ] **BR70S6** [What is the quality of the mind that has seen the effects of division?](https://youtu.be/3HtJYwI73NE) · `audio` · [t](https://kfoundation.org/transcript/seminar-6-brockwood-park-21-june-1970/)
 > [!quote]- 21 June 1970
 > Are we aware of the many fragments of which we are?
 >
@@ -113,7 +113,7 @@ Brockwood Park · 6 – 21 June 1970 · 6 episodes · 8 h 45 min ^br70s1-6
 ### BR74S1-12 · The place of knowledge in the transformation of man and society
 Brockwood Park · 13 – 19 October 1974 · 12 episodes · 22 h 18 min ^br74s1-12
 
-- [ ] 🎧 **BR74S1** [Preparatory meeting (without Krishnamurti)](https://youtu.be/9zRSVrad4nc) · [📄 transcript](https://kfoundation.org/transcript/scientists-seminar-1-brockwood-park-13-october-1974/) · `CC whisper`
+- [ ] **BR74S1** [Preparatory meeting (without Krishnamurti)](https://youtu.be/9zRSVrad4nc) · `audio` · [t](https://kfoundation.org/transcript/scientists-seminar-1-brockwood-park-13-october-1974/)
 > [!quote]- 13 October 1974
 > Introductory talk given by David Bohm (Physicist).
 >
@@ -129,7 +129,7 @@ Brockwood Park · 13 – 19 October 1974 · 12 episodes · 22 h 18 min ^br74s1-1
 >
 > DB: Is there a difference between the technical approach and the artistic approach to the world?
 
-- [ ] 🎧 **BR74S2** [Modern physics and Eastern mysticism, the self and seeing](https://youtu.be/QI9QdshjAEQ) · [📄 transcript](https://kfoundation.org/transcript/scientists-seminar-2-brockwood-park-14-october-1974/) · `CC YouTube`
+- [ ] **BR74S2** [Modern physics and Eastern mysticism, the self and seeing](https://youtu.be/QI9QdshjAEQ) · `audio` · [t](https://kfoundation.org/transcript/scientists-seminar-2-brockwood-park-14-october-1974/)
 > [!quote]- 14 October 1974
 > Introductory talk given by Fritjof Capra (Physicist).
 >
@@ -147,7 +147,7 @@ Brockwood Park · 13 – 19 October 1974 · 12 episodes · 22 h 18 min ^br74s1-1
 >
 > K: When you see something as being true or false, can that be changed?
 
-- [ ] 🎧 **BR74S3** [Defining being human, compassion, feeling special](https://youtu.be/GKLpHjJcLCU) · [📄 transcript](https://kfoundation.org/transcript/scientists-seminar-3-brockwood-park-14-october-1974/) · `CC YouTube`
+- [ ] **BR74S3** [Defining being human, compassion, feeling special](https://youtu.be/GKLpHjJcLCU) · `audio` · [t](https://kfoundation.org/transcript/scientists-seminar-3-brockwood-park-14-october-1974/)
 > [!quote]- 14 October 1974
 > Introductory talk given by Julian Melzack (Philosopher).
 >
@@ -171,7 +171,7 @@ Brockwood Park · 13 – 19 October 1974 · 12 episodes · 22 h 18 min ^br74s1-1
 >
 > K: Why this desire to be something special?
 
-- [ ] 🎧 **BR74S4** [The brain, images in relationship, yoga](https://youtu.be/iabR_D_uxXI) · [📄 transcript](https://kfoundation.org/transcript/scientists-seminar-4-brockwood-park-15-october-1974/) · `CC YouTube`
+- [ ] **BR74S4** [The brain, images in relationship, yoga](https://youtu.be/iabR_D_uxXI) · `audio` · [t](https://kfoundation.org/transcript/scientists-seminar-4-brockwood-park-15-october-1974/)
 > [!quote]- 15 October 1974
 > Introductory talk given by Karl Pribram (Psychiatrist).
 >
@@ -193,7 +193,7 @@ Brockwood Park · 13 – 19 October 1974 · 12 episodes · 22 h 18 min ^br74s1-1
 >
 > K: I’ve never made an effort about anything: being, not being, achieving, not achieving.
 
-- [ ] 🎧 **BR74S5** [Transformation, feeling responsible, being attached](https://youtu.be/WAgXGkQz9_Y) · [📄 transcript](https://kfoundation.org/transcript/scientists-seminar-5-brockwood-park-15-october-1974/) · `CC YouTube`
+- [ ] **BR74S5** [Transformation, feeling responsible, being attached](https://youtu.be/WAgXGkQz9_Y) · `audio` · [t](https://kfoundation.org/transcript/scientists-seminar-5-brockwood-park-15-october-1974/)
 > [!quote]- 15 October 1974
 > Introductory talk given by George Sudarshan (Physicist).
 >
@@ -213,7 +213,7 @@ Brockwood Park · 13 – 19 October 1974 · 12 episodes · 22 h 18 min ^br74s1-1
 >
 > K: What am I without my country, my prejudices, superstitions, fears and pleasures?
 
-- [ ] 🎧 **BR74S6** [Dreaming, meditation and laziness](https://youtu.be/TS5hrVXtbIE) · [📄 transcript](https://kfoundation.org/transcript/scientists-seminar-6-brockwood-park-16-october-1974/) · `CC YouTube`
+- [ ] **BR74S6** [Dreaming, meditation and laziness](https://youtu.be/TS5hrVXtbIE) · `audio` · [t](https://kfoundation.org/transcript/scientists-seminar-6-brockwood-park-16-october-1974/)
 > [!quote]- 16 October 1974
 > Introductory talk given by Montague Ullman (Psychiatrist).
 >
@@ -239,7 +239,7 @@ Brockwood Park · 13 – 19 October 1974 · 12 episodes · 22 h 18 min ^br74s1-1
 >
 > K: I am unhappy with my laziness. I remain with my unhappiness, not wanting to be happy.
 
-- [ ] 🎧 **BR74S7** [The brain, meditation, compassion in science](https://youtu.be/35XW_AZSXdU) · [📄 transcript](https://kfoundation.org/transcript/scientists-seminar-7-brockwood-park-17-october-1974/) · `CC YouTube`
+- [ ] **BR74S7** [The brain, meditation, compassion in science](https://youtu.be/35XW_AZSXdU) · `audio` · [t](https://kfoundation.org/transcript/scientists-seminar-7-brockwood-park-17-october-1974/)
 > [!quote]- 17 October 1974
 > K: Is the brain ever still?
 >
@@ -267,7 +267,7 @@ Brockwood Park · 13 – 19 October 1974 · 12 episodes · 22 h 18 min ^br74s1-1
 >
 > George Sudarshan: How can we talk about a peaceful, harmonious world when there is such strong iniquity with regard to distribution?
 
-- [ ] 🎧 **BR74S8** [Alternative medicine and holism](https://youtu.be/fJG7lbv96Ac) · [📄 transcript](https://kfoundation.org/transcript/scientists-seminar-8-brockwood-park-17-october-1974/) · `CC YouTube`
+- [ ] **BR74S8** [Alternative medicine and holism](https://youtu.be/fJG7lbv96Ac) · `audio` · [t](https://kfoundation.org/transcript/scientists-seminar-8-brockwood-park-17-october-1974/)
 > [!quote]- 17 October 1974
 > Introductory talk given by Elizabeth Ferris (Medical Doctor).
 >
@@ -285,7 +285,7 @@ Brockwood Park · 13 – 19 October 1974 · 12 episodes · 22 h 18 min ^br74s1-1
 >
 > David Shainberg: If we understand what we mean by holism, we will move to a different perspective, a deeper ground, not in terms of action and reaction.
 
-- [ ] 🎧 **BR74S9** [The immeasurable, non-verbal communication, love, Krishnamurti’s youth](https://youtu.be/avHqYCJaikE) · [📄 transcript](https://kfoundation.org/transcript/scientists-seminar-9-brockwood-park-18-october-1974/) · `CC YouTube`
+- [ ] **BR74S9** [The immeasurable, non-verbal communication, love, Krishnamurti’s youth](https://youtu.be/avHqYCJaikE) · `audio` · [t](https://kfoundation.org/transcript/scientists-seminar-9-brockwood-park-18-october-1974/)
 > [!quote]- 18 October 1974
 > Introductory talk given by David Bohm (Physicist).
 >
@@ -307,7 +307,7 @@ Brockwood Park · 13 – 19 October 1974 · 12 episodes · 22 h 18 min ^br74s1-1
 >
 > K: There must be an understanding of death, love and daily living, as a unitary movement.
 
-- [ ] 🎧 **BR74S10** [The masters, Krishnamurti, meditation and silence](https://youtu.be/WkM-zbuvGfc) · [📄 transcript](https://kfoundation.org/transcript/scientists-seminar-10-brockwood-park-18-october-1974/) · `CC YouTube`
+- [ ] **BR74S10** [The masters, Krishnamurti, meditation and silence](https://youtu.be/WkM-zbuvGfc) · `audio` · [t](https://kfoundation.org/transcript/scientists-seminar-10-brockwood-park-18-october-1974/)
 > [!quote]- 18 October 1974
 > Introductory talk given by Krishnamurti.
 >
@@ -333,7 +333,7 @@ Brockwood Park · 13 – 19 October 1974 · 12 episodes · 22 h 18 min ^br74s1-1
 >
 > K: Find out what meditation means.
 
-- [ ] 🎧 **BR74S11** [Meditation, death, the mind when the self is not](https://youtu.be/XaLSeUt1j68) · [📄 transcript](https://kfoundation.org/transcript/scientists-seminar-11-brockwood-park-19-october-1974/) · `CC YouTube`
+- [ ] **BR74S11** [Meditation, death, the mind when the self is not](https://youtu.be/XaLSeUt1j68) · `audio` · [t](https://kfoundation.org/transcript/scientists-seminar-11-brockwood-park-19-october-1974/)
 > [!quote]- 19 October 1974
 > K: Unless we understand extrasensory perception, healing and thought over matter, we won’t get the whole picture of meditation.
 >
@@ -353,7 +353,7 @@ Brockwood Park · 13 – 19 October 1974 · 12 episodes · 22 h 18 min ^br74s1-1
 >
 > K: When I drop my burdens I may have an abundance of love, then I’ll act.
 
-- [ ] 🎧 **BR74S12** [Cooperation and action not based on ideals](https://youtu.be/yEzyyz4dJ9M) · [📄 transcript](https://kfoundation.org/transcript/scientists-seminar-12-brockwood-park-19-october-1974/) · `CC YouTube`
+- [ ] **BR74S12** [Cooperation and action not based on ideals](https://youtu.be/yEzyyz4dJ9M) · `audio` · [t](https://kfoundation.org/transcript/scientists-seminar-12-brockwood-park-19-october-1974/)
 > [!quote]- 19 October 1974
 > K: The self, a series of words, a structure of ideas, prejudices, conclusions, attachments, ambition, greed, arrogance, hurts, can be ended by being free now.
 >
@@ -372,7 +372,7 @@ Brockwood Park · 13 – 19 October 1974 · 12 episodes · 22 h 18 min ^br74s1-1
 ### BR75S1-8 · A new quality of energy is needed for transformation
 Brockwood Park · 6 – 9 June 1975 · 8 episodes · 14 h 03 min ^br75s1-8
 
-- [ ] 🎧 **BR75S1** [Reality, actuality and truth](https://youtu.be/dHl8GjvCRJs) · [📄 transcript](https://kfoundation.org/transcript/scientists-seminar-1-brockwood-park-6-june-1975/) · `CC whisper`
+- [ ] **BR75S1** [Reality, actuality and truth](https://youtu.be/dHl8GjvCRJs) · `audio` · [t](https://kfoundation.org/transcript/scientists-seminar-1-brockwood-park-6-june-1975/)
 > [!quote]- 6 June 1975
 > What relationship has reality to truth?
 >
@@ -388,7 +388,7 @@ Brockwood Park · 6 – 9 June 1975 · 8 episodes · 14 h 03 min ^br75s1-8
 >
 > How do you receive or listen to a statement like ‘thought is a movement in time’?
 
-- [ ] 🎧 **BR75S2** [Holistic energy](https://youtu.be/CtTvdThjKgI) · [📄 transcript](https://kfoundation.org/transcript/scientists-seminar-2-brockwood-park-6-june-1975/) · `CC whisper`
+- [ ] **BR75S2** [Holistic energy](https://youtu.be/CtTvdThjKgI) · `audio` · [t](https://kfoundation.org/transcript/scientists-seminar-2-brockwood-park-6-june-1975/)
 > [!quote]- 6 June 1975
 > What place has love in reality and truth?
 >
@@ -404,7 +404,7 @@ Brockwood Park · 6 – 9 June 1975 · 8 episodes · 14 h 03 min ^br75s1-8
 >
 > How is consciousness with its content to be changed?
 
-- [ ] 🎧 **BR75S3** [Becoming implies time and fear](https://youtu.be/22xa8LkACRk) · [📄 transcript](https://kfoundation.org/transcript/scientists-seminar-3-brockwood-park-7-june-1975/) · `CC whisper`
+- [ ] **BR75S3** [Becoming implies time and fear](https://youtu.be/22xa8LkACRk) · `audio` · [t](https://kfoundation.org/transcript/scientists-seminar-3-brockwood-park-7-june-1975/)
 > [!quote]- 7 June 1975
 > I come to you with a heavy burden – how will you free me from it?
 >
@@ -422,7 +422,7 @@ Brockwood Park · 6 – 9 June 1975 · 8 episodes · 14 h 03 min ^br75s1-8
 >
 > Is silence put together by thought?
 
-- [ ] 🎧 **BR75S4** [Is creation in or out of time; is love in the field of reality?](https://youtu.be/_vjJ5AaZ1xE) · [📄 transcript](https://kfoundation.org/transcript/scientists-seminar-4-brockwood-park-7-june-1975/) · `CC whisper`
+- [ ] **BR75S4** [Is creation in or out of time; is love in the field of reality?](https://youtu.be/_vjJ5AaZ1xE) · `audio` · [t](https://kfoundation.org/transcript/scientists-seminar-4-brockwood-park-7-june-1975/)
 > [!quote]- 7 June 1975
 > What is creativity?
 >
@@ -444,7 +444,7 @@ Brockwood Park · 6 – 9 June 1975 · 8 episodes · 14 h 03 min ^br75s1-8
 >
 > Is relationship static?
 
-- [ ] 🎧 **BR75S5** [Beauty, love, reality and suffering](https://youtu.be/Oz5wSbNCkx8) · [📄 transcript](https://kfoundation.org/transcript/scientists-seminar-5-brockwood-park-8-june-1975/) · `CC whisper`
+- [ ] **BR75S5** [Beauty, love, reality and suffering](https://youtu.be/Oz5wSbNCkx8) · `audio` · [t](https://kfoundation.org/transcript/scientists-seminar-5-brockwood-park-8-june-1975/)
 > [!quote]- 8 June 1975
 > Can the mind come upon a timeless quality?
 >
@@ -464,7 +464,7 @@ Brockwood Park · 6 – 9 June 1975 · 8 episodes · 14 h 03 min ^br75s1-8
 >
 > What am I to do to stop suffering in myself and mankind, not theoretically or verbally?
 
-- [ ] 🎧 **BR75S6** [Can suffering be solved?](https://youtu.be/iRvBLAMqKtg) · [📄 transcript](https://kfoundation.org/transcript/scientists-seminar-6-brockwood-park-8-june-1975/) · `CC whisper`
+- [ ] **BR75S6** [Can suffering be solved?](https://youtu.be/iRvBLAMqKtg) · `audio` · [t](https://kfoundation.org/transcript/scientists-seminar-6-brockwood-park-8-june-1975/)
 > [!quote]- 8 June 1975
 > Will inquiry into the cause of suffering dispel it?
 >
@@ -478,7 +478,7 @@ Brockwood Park · 6 – 9 June 1975 · 8 episodes · 14 h 03 min ^br75s1-8
 >
 > I have investigated what sorrow is and its cause. Is the observer different from the observed?
 
-- [ ] 🎧 **BR75S7** [Can thought discover something non-mechanical?](https://youtu.be/dChPKTFlDt0) · [📄 transcript](https://kfoundation.org/transcript/scientists-seminar-7-brockwood-park-9-june-1975/) · `CC whisper`
+- [ ] **BR75S7** [Can thought discover something non-mechanical?](https://youtu.be/dChPKTFlDt0) · `audio` · [t](https://kfoundation.org/transcript/scientists-seminar-7-brockwood-park-9-june-1975/)
 > [!quote]- 9 June 1975
 > If I am not attached, what takes place? Am I then callous, irresponsible?
 >
@@ -494,7 +494,7 @@ Brockwood Park · 6 – 9 June 1975 · 8 episodes · 14 h 03 min ^br75s1-8
 >
 > Can disorder originate order?
 
-- [ ] 🎧 **BR75S8** [Am I aware of the centre from which I operate?](https://youtu.be/JM22OJId0Fg) · [📄 transcript](https://kfoundation.org/transcript/scientists-seminar-8-brockwood-park-9-june-1975/) · `CC whisper`
+- [ ] **BR75S8** [Am I aware of the centre from which I operate?](https://youtu.be/JM22OJId0Fg) · `audio` · [t](https://kfoundation.org/transcript/scientists-seminar-8-brockwood-park-9-june-1975/)
 > [!quote]- 9 June 1975
 > Can non-mechanical energy be found in the field of reality?
 >
@@ -515,7 +515,7 @@ Brockwood Park · 6 – 9 June 1975 · 8 episodes · 14 h 03 min ^br75s1-8
 ### BR78S1-7 · How can one be a light to oneself if there is any kind of dependence?
 Brockwood Park · 12 – 19 September 1978 · 7 episodes · 11 h 23 min ^br78s1-7
 
-- [ ] 🎬 **BR78S1** [The art of questioning](https://youtu.be/JR68c8kKsVw) · [📄 transcript](https://kfoundation.org/transcript/seminar-1-brockwood-park-12-september-1978/) · `CC YouTube`
+- [ ] **BR78S1** [The art of questioning](https://youtu.be/JR68c8kKsVw) · `video` · [t](https://kfoundation.org/transcript/seminar-1-brockwood-park-12-september-1978/)
 > [!quote]- 12 September 1978
 > Q: How can one be a light to oneself?
 >
@@ -525,7 +525,7 @@ Brockwood Park · 12 – 19 September 1978 · 7 episodes · 11 h 23 min ^br78s1-
 >
 > Can I differentiate the word from the fact? How can one approach something without any knowledge? How do I actually approach a problem? Can we find out the right way of questioning so that intelligence can arise?
 
-- [ ] 🎬 **BR78S2** [Is it possible never to be hurt?](https://youtu.be/DH695Wr3rGQ) · [📄 transcript](https://kfoundation.org/transcript/seminar-2-brockwood-park-13-september-1978/) · `CC YouTube`
+- [ ] **BR78S2** [Is it possible never to be hurt?](https://youtu.be/DH695Wr3rGQ) · `video` · [t](https://kfoundation.org/transcript/seminar-2-brockwood-park-13-september-1978/)
 > [!quote]- 13 September 1978
 > Q: What do we mean by relationship?
 >
@@ -539,7 +539,7 @@ Brockwood Park · 12 – 19 September 1978 · 7 episodes · 11 h 23 min ^br78s1-
 >
 > Do we actually want to find a way of living in which there is no possibility of being hurt?
 
-- [ ] 🎬 **BR78S3** [Can you face the fact that you are absolutely nothing?](https://youtu.be/IwGEqHnrHTk) · [📄 transcript](https://kfoundation.org/transcript/seminar-3-brockwood-park-14-september-1978/) · `CC YouTube`
+- [ ] **BR78S3** [Can you face the fact that you are absolutely nothing?](https://youtu.be/IwGEqHnrHTk) · `video` · [t](https://kfoundation.org/transcript/seminar-3-brockwood-park-14-september-1978/)
 > [!quote]- 14 September 1978
 > Q: Is it possible to be completely free of fear?
 >
@@ -553,7 +553,7 @@ Brockwood Park · 12 – 19 September 1978 · 7 episodes · 11 h 23 min ^br78s1-
 >
 > You are investigating, exploring, and you understand it, have an insight into it, and resolve it completely.
 
-- [ ] 🎬 **BR78S4** [Observing fear as it happens](https://youtu.be/PNJsa67z4vs) · [📄 transcript](https://kfoundation.org/transcript/seminar-4-brockwood-park-16-september-1978/) · `CC YouTube`
+- [ ] **BR78S4** [Observing fear as it happens](https://youtu.be/PNJsa67z4vs) · `video` · [t](https://kfoundation.org/transcript/seminar-4-brockwood-park-16-september-1978/)
 > [!quote]- 16 September 1978
 > Q: What is the root of fear?
 >
@@ -567,7 +567,7 @@ Brockwood Park · 12 – 19 September 1978 · 7 episodes · 11 h 23 min ^br78s1-
 >
 > Only when there is inattention fear comes. Does attention contain or hold thought? What is the quality of the brain when there is total attention? Is there any registration at all?
 
-- [ ] 🎬 **BR78S5** [Pain is the reaction to attachment](https://youtu.be/PrK3V0-1xnQ) · [📄 transcript](https://kfoundation.org/transcript/seminar-5-brockwood-park-17-september-1978/) · `CC YouTube`
+- [ ] **BR78S5** [Pain is the reaction to attachment](https://youtu.be/PrK3V0-1xnQ) · `video` · [t](https://kfoundation.org/transcript/seminar-5-brockwood-park-17-september-1978/)
 > [!quote]- 17 September 1978
 > Q: Can we observe the actual implications of attachment?
 >
@@ -577,7 +577,7 @@ Brockwood Park · 12 – 19 September 1978 · 7 episodes · 11 h 23 min ^br78s1-
 >
 > Why do we find it so difficult to remain with a fact?
 
-- [ ] 🎬 **BR78S6** [Can I be a light globally?](https://youtu.be/LeEVMJfaSiI) · [📄 transcript](https://kfoundation.org/transcript/seminar-6-brockwood-park-18-september-1978/) · `CC YouTube`
+- [ ] **BR78S6** [Can I be a light globally?](https://youtu.be/LeEVMJfaSiI) · `video` · [t](https://kfoundation.org/transcript/seminar-6-brockwood-park-18-september-1978/)
 > [!quote]- 18 September 1978
 > Q: Is it possible to be a light to oneself, not dependent on anybody?
 >
@@ -589,7 +589,7 @@ Brockwood Park · 12 – 19 September 1978 · 7 episodes · 11 h 23 min ^br78s1-
 >
 > There must be freedom from the known. The known is the memory, the past. To be a light to oneself, the past with all its tradition must totally vanish. What has been registered on the brain must end and no present or future registration take place.
 
-- [ ] 🎬 **BR78S7** [What is it that flowers?](https://youtu.be/OZG8l4l4XKc) · [📄 transcript](https://kfoundation.org/transcript/seminar-7-brockwood-park-19-september-1978/) · `CC YouTube`
+- [ ] **BR78S7** [What is it that flowers?](https://youtu.be/OZG8l4l4XKc) · `video` · [t](https://kfoundation.org/transcript/seminar-7-brockwood-park-19-september-1978/)
 > [!quote]- 19 September 1978
 > Q: Can a mind that is committed flower at all?
 >
@@ -602,7 +602,7 @@ Brockwood Park · 12 – 19 September 1978 · 7 episodes · 11 h 23 min ^br78s1-
 ### BR79S1-6 · What is correct action in a deteriorating world?
 Brockwood Park · 13 – 18 September 1979 · 6 episodes · 8 h 45 min ^br79s1-6
 
-- [ ] 🎬 **BR79S1** [What is one to do in a world of increasing violence?](https://youtu.be/GYkOS1x-BPc) · [📄 transcript](https://kfoundation.org/transcript/seminar-1-brockwood-park-13-september-1979/) · `CC YouTube`
+- [ ] **BR79S1** [What is one to do in a world of increasing violence?](https://youtu.be/GYkOS1x-BPc) · `video` · [t](https://kfoundation.org/transcript/seminar-1-brockwood-park-13-september-1979/)
 > [!quote]- 13 September 1979
 > Q: What am I to do to change this world of increasing violence and disorder?
 >
@@ -614,7 +614,7 @@ Brockwood Park · 13 – 18 September 1979 · 6 episodes · 8 h 45 min ^br79s1-6
 >
 > Do we see the fact that there is terror, violence and disintegration? The fact is what is actually happening, not opinion. Why is it so difficult to see a simple fact?
 
-- [ ] 🎬 **BR79S2** [Observing my prejudice](https://youtu.be/UBwPTl1QN1g) · [📄 transcript](https://kfoundation.org/transcript/seminar-2-brockwood-park-14-september-1979/) · `CC YouTube`
+- [ ] **BR79S2** [Observing my prejudice](https://youtu.be/UBwPTl1QN1g) · `video` · [t](https://kfoundation.org/transcript/seminar-2-brockwood-park-14-september-1979/)
 > [!quote]- 14 September 1979
 > Q: What is correct action in a deteriorating world?
 >
@@ -626,7 +626,7 @@ Brockwood Park · 13 – 18 September 1979 · 6 episodes · 8 h 45 min ^br79s1-6
 >
 > Is the observer different from the bundle of prejudices? I change completely when I see the truth that the observer is that bundle.
 
-- [ ] 🎬 **BR79S3** [What is the root cause of the disorder in the world?](https://youtu.be/BHFwyN1HnE4) · [📄 transcript](https://kfoundation.org/transcript/seminar-3-brockwood-park-15-september-1979/) · `CC YouTube`
+- [ ] **BR79S3** [What is the root cause of the disorder in the world?](https://youtu.be/BHFwyN1HnE4) · `video` · [t](https://kfoundation.org/transcript/seminar-3-brockwood-park-15-september-1979/)
 > [!quote]- 15 September 1979
 > Q: Is there an area in my consciousness not put there by thought?
 >
@@ -636,7 +636,7 @@ Brockwood Park · 13 – 18 September 1979 · 6 episodes · 8 h 45 min ^br79s1-6
 >
 > Are you observing all this as an idea or as truth that you are an integral part of this whole, vast, decaying humanity? If you realize that, there comes quite a different state and from that there is action.
 
-- [ ] 🎬 **BR79S4** [When the illusion of individuality ends](https://youtu.be/2afvEYImqCQ) · [📄 transcript](https://kfoundation.org/transcript/seminar-4-brockwood-park-16-september-1979/) · `CC YouTube`
+- [ ] **BR79S4** [When the illusion of individuality ends](https://youtu.be/2afvEYImqCQ) · `video` · [t](https://kfoundation.org/transcript/seminar-4-brockwood-park-16-september-1979/)
 > [!quote]- 16 September 1979
 > Q: What takes place in the mind that sees that it is part of the whole?
 >
@@ -646,7 +646,7 @@ Brockwood Park · 13 – 18 September 1979 · 6 episodes · 8 h 45 min ^br79s1-6
 >
 > When you drop the illusion of individuality do you still carry the memories, the structure, your past in your mind or have you lost the remembrance of sorrow? Is your individuality dead? Then what is action?
 
-- [ ] 🎬 **BR79S5** [What do I do in a deteriorating world?](https://youtu.be/LfAVen_kj0U) · [📄 transcript](https://kfoundation.org/transcript/seminar-5-brockwood-park-17-september-1979/) · `CC YouTube`
+- [ ] **BR79S5** [What do I do in a deteriorating world?](https://youtu.be/LfAVen_kj0U) · `video` · [t](https://kfoundation.org/transcript/seminar-5-brockwood-park-17-september-1979/)
 > [!quote]- 17 September 1979
 > Q: Can the individual love? Where there is separation there must be the expression of individuality. Can this entity that thinks it is separate, which is essentially an illusion, can this entity love?
 >
@@ -654,7 +654,7 @@ Brockwood Park · 13 – 18 September 1979 · 6 episodes · 8 h 45 min ^br79s1-6
 >
 > Can separativeness come to an end through immediate perception which brings about intelligence that is love? When there is love there is care, there is attention, responsibility. An action will arise from your new state of mind which is a state of compassion.
 
-- [ ] 🎬 **BR79S6** [Can you have insight if there is a centre?](https://youtu.be/P9f2_S6zhFo) · [📄 transcript](https://kfoundation.org/transcript/seminar-6-brockwood-park-18-september-1979/) · `CC YouTube`
+- [ ] **BR79S6** [Can you have insight if there is a centre?](https://youtu.be/P9f2_S6zhFo) · `video` · [t](https://kfoundation.org/transcript/seminar-6-brockwood-park-18-september-1979/)
 > [!quote]- 18 September 1979
 > Q: Can the individual ever be complete, whole?
 >
@@ -671,7 +671,7 @@ Brockwood Park · 13 – 18 September 1979 · 6 episodes · 8 h 45 min ^br79s1-6
 ### OJ81S2.1-2.3 · The crisis in human consciousness
 Ojai, California · 3 – 5 April 1981 · 3 episodes · 5 h 02 min ^oj81s2-1-2-3
 
-- [ ] 🎧 **OJ81S2.1** [There is no individual consciousness](https://youtu.be/Ztffwnkn5Bo) · [📄 transcript](https://kfoundation.org/transcript/seminar-1-ojai-california-3-april-1981/) · `CC whisper`
+- [ ] **OJ81S2.1** [There is no individual consciousness](https://youtu.be/Ztffwnkn5Bo) · `audio` · [t](https://kfoundation.org/transcript/seminar-1-ojai-california-3-april-1981/)
 > [!quote]- 3 April 1981
 > It is possible to change radically, bringing about a mutation in consciousness?
 >
@@ -695,7 +695,7 @@ Ojai, California · 3 – 5 April 1981 · 3 episodes · 5 h 02 min ^oj81s2-1-2-3
 >
 > Loneliness is the essence of separation.
 
-- [ ] 🎧 **OJ81S2.2** [Consciousness and learning](https://youtu.be/pzE4TFCWrXY) · [📄 transcript](https://kfoundation.org/transcript/seminar-2-ojai-california-4-april-1981/) · `CC YouTube`
+- [ ] **OJ81S2.2** [Consciousness and learning](https://youtu.be/pzE4TFCWrXY) · `audio` · [t](https://kfoundation.org/transcript/seminar-2-ojai-california-4-april-1981/)
 > [!quote]- 4 April 1981
 > How do you approach a problem when you’re not seeking an answer?
 >
@@ -719,7 +719,7 @@ Ojai, California · 3 – 5 April 1981 · 3 episodes · 5 h 02 min ^oj81s2-1-2-3
 >
 > The act of learning is a mind which is free from any bondage or blockage.
 
-- [ ] 🎧 **OJ81S2.3** [Have we lost all sense of religion?](https://youtu.be/Am9kQWWgC_s) · [📄 transcript](https://kfoundation.org/transcript/seminar-3-ojai-california-5-april-1981/) · `CC YouTube`
+- [ ] **OJ81S2.3** [Have we lost all sense of religion?](https://youtu.be/Am9kQWWgC_s) · `audio` · [t](https://kfoundation.org/transcript/seminar-3-ojai-california-5-april-1981/)
 > [!quote]- 5 April 1981
 > What is missing in the world?
 >
@@ -740,7 +740,7 @@ Ojai, California · 3 – 5 April 1981 · 3 episodes · 5 h 02 min ^oj81s2-1-2-3
 ### BR81S1-5 · I am the rest of mankind
 Brockwood Park · 11 – 15 September 1981 · 5 episodes · 8 h 05 min ^br81s1-5
 
-- [ ] 🎬 **BR81S1** [Immediate change](https://youtu.be/xf0VqXLHqRs) · [📄 transcript](https://kfoundation.org/transcript/seminar-1-brockwood-park-11-september-1981/) · `CC YouTube`
+- [ ] **BR81S1** [Immediate change](https://youtu.be/xf0VqXLHqRs) · `video` · [t](https://kfoundation.org/transcript/seminar-1-brockwood-park-11-september-1981/)
 > [!quote]- 11 September 1981
 > Do I educate my child to conform to the pattern of society or to move totally in a different direction?
 >
@@ -760,7 +760,7 @@ Brockwood Park · 11 – 15 September 1981 · 5 episodes · 8 h 05 min ^br81s1-5
 >
 > Note: a total of 42 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **BR81S2** [The division between the observer and the observed is illusory](https://youtu.be/IwHOVMOLzUs) · [📄 transcript](https://kfoundation.org/transcript/seminar-2-brockwood-park-12-september-1981/) · `CC YouTube`
+- [ ] **BR81S2** [The division between the observer and the observed is illusory](https://youtu.be/IwHOVMOLzUs) · `video` · [t](https://kfoundation.org/transcript/seminar-2-brockwood-park-12-september-1981/)
 > [!quote]- 12 September 1981
 > Biologically there is growth but is there growth psychologically?
 >
@@ -776,7 +776,7 @@ Brockwood Park · 11 – 15 September 1981 · 5 episodes · 8 h 05 min ^br81s1-5
 >
 > What relationship has love to memory?
 
-- [ ] 🎬 **BR81S3** [Can thought see itself?](https://youtu.be/HveJd4sMclg) · [📄 transcript](https://kfoundation.org/transcript/seminar-3-brockwood-park-13-september-1981/) · `CC YouTube`
+- [ ] **BR81S3** [Can thought see itself?](https://youtu.be/HveJd4sMclg) · `video` · [t](https://kfoundation.org/transcript/seminar-3-brockwood-park-13-september-1981/)
 > [!quote]- 13 September 1981
 > Can we educate ourselves to bring about a transformation, a mutation of our whole behaviour?
 >
@@ -792,7 +792,7 @@ Brockwood Park · 11 – 15 September 1981 · 5 episodes · 8 h 05 min ^br81s1-5
 >
 > Why is my mind occupied?
 
-- [ ] 🎬 **BR81S4** [You are humanity](https://youtu.be/rxFrw9yu-FY) · [📄 transcript](https://kfoundation.org/transcript/seminar-4-brockwood-park-14-september-1981/) · `CC YouTube`
+- [ ] **BR81S4** [You are humanity](https://youtu.be/rxFrw9yu-FY) · `video` · [t](https://kfoundation.org/transcript/seminar-4-brockwood-park-14-september-1981/)
 > [!quote]- 14 September 1981
 > What is education?
 >
@@ -812,7 +812,7 @@ Brockwood Park · 11 – 15 September 1981 · 5 episodes · 8 h 05 min ^br81s1-5
 >
 > Is there something that is absolutely irrevocable, immovable?
 
-- [ ] 🎬 **BR81S5** [Communication](https://youtu.be/Gtx_B7QLLCU) · [📄 transcript](https://kfoundation.org/transcript/seminar-5-brockwood-park-15-september-1981/) · `CC YouTube`
+- [ ] **BR81S5** [Communication](https://youtu.be/Gtx_B7QLLCU) · `video` · [t](https://kfoundation.org/transcript/seminar-5-brockwood-park-15-september-1981/)
 > [!quote]- 15 September 1981
 > What is one to do with what is going on in this nuclear age?
 >
@@ -829,7 +829,7 @@ Brockwood Park · 11 – 15 September 1981 · 5 episodes · 8 h 05 min ^br81s1-5
 ### LS84S1-2 · Creativity in science
 Los Alamos, New Mexico · 20 – 21 March 1984 · 2 episodes · 3 h 01 min ^ls84s1-2
 
-- [ ] 🎬 **LS84S1** [Can thought be creative?](https://youtu.be/3O0t5hgKn1g) · [📄 transcript](https://kfoundation.org/transcript/scientists-talk-los-alamos-new-mexico-20-march-1984/) · `CC YouTube`
+- [ ] **LS84S1** [Can thought be creative?](https://youtu.be/3O0t5hgKn1g) · `video` · [t](https://kfoundation.org/transcript/scientists-talk-los-alamos-new-mexico-20-march-1984/)
 > [!quote]- 20 March 1984
 > What is knowledge?
 >
@@ -849,7 +849,7 @@ Los Alamos, New Mexico · 20 – 21 March 1984 · 2 episodes · 3 h 01 min ^ls84
 >
 > Note: a total of 39 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **LS84S2** [Creation comes out of meditation](https://youtu.be/D-Zu-Vs4R2M) · [📄 transcript](https://kfoundation.org/transcript/scientists-questions-los-alamos-new-mexico-21-march-1984/) · `CC YouTube`
+- [ ] **LS84S2** [Creation comes out of meditation](https://youtu.be/D-Zu-Vs4R2M) · `video` · [t](https://kfoundation.org/transcript/scientists-questions-los-alamos-new-mexico-21-march-1984/)
 > [!quote]- 21 March 1984
 > Q: What is meditation and how is it related to creativity?
 >
@@ -870,7 +870,7 @@ Los Alamos, New Mexico · 20 – 21 March 1984 · 2 episodes · 3 h 01 min ^ls84
 ### BR84SBR1-3 · Can the brain ever be quiet?
 Brockwood Park · 8 – 10 June 1984 · 3 episodes · 4 h 04 min ^br84sbr1-3
 
-- [ ] 🎬 **BR84SBR1** [What is thought?](https://youtu.be/aFNDl83W67U) · [📄 transcript](https://kfoundation.org/transcript/scientists-seminar-1-brockwood-park-8-june-1984/) · `CC YouTube`
+- [ ] **BR84SBR1** [What is thought?](https://youtu.be/aFNDl83W67U) · `video` · [t](https://kfoundation.org/transcript/scientists-seminar-1-brockwood-park-8-june-1984/)
 > [!quote]- 8 June 1984
 > Can one observe the structure and nature of the brain in oneself, rather than externally?
 >
@@ -892,7 +892,7 @@ Brockwood Park · 8 – 10 June 1984 · 3 episodes · 4 h 04 min ^br84sbr1-3
 >
 > I have an insight that going north is futile, and the insight says go east, and I move. There is no interval in this movement.
 
-- [ ] 🎬 **BR84SBR2** [Is there an action in which there is no limitation?](https://youtu.be/efqtQfxBMcE) · [📄 transcript](https://kfoundation.org/transcript/scientists-seminar-2-brockwood-park-9-june-1984/) · `CC YouTube`
+- [ ] **BR84SBR2** [Is there an action in which there is no limitation?](https://youtu.be/efqtQfxBMcE) · `video` · [t](https://kfoundation.org/transcript/scientists-seminar-2-brockwood-park-9-june-1984/)
 > [!quote]- 9 June 1984
 > Are we discussing speculatively, theoretically, or actually?
 >
@@ -910,7 +910,7 @@ Brockwood Park · 8 – 10 June 1984 · 3 episodes · 4 h 04 min ^br84sbr1-3
 >
 > If we are functioning all the time within the field of knowledge it is very limited. Is there an end to something?
 
-- [ ] 🎬 **BR84SBR3** [Can thought come to an end?](https://youtu.be/TgWvc9mPeTs) · [📄 transcript](https://kfoundation.org/transcript/scientists-seminar-3-brockwood-park-10-june-1984/) · `CC YouTube`
+- [ ] **BR84SBR3** [Can thought come to an end?](https://youtu.be/TgWvc9mPeTs) · `video` · [t](https://kfoundation.org/transcript/scientists-seminar-3-brockwood-park-10-june-1984/)
 > [!quote]- 10 June 1984
 > How would you inquire into that intelligence which is not the product of thought?
 >
@@ -931,7 +931,7 @@ Brockwood Park · 8 – 10 June 1984 · 3 episodes · 4 h 04 min ^br84sbr1-3
 ### BA74S · Is it possible for the mind not to be hurt?
 Bangalore · 9 January 1974 · 1 episode · 1 h 34 min ^ba74s
 
-- [ ] 🎧 **BA74S** [Is it possible for the mind not to be hurt?](https://youtu.be/nu1bty6L_58) · [📄 transcript](https://kfoundation.org/transcript/scientists-discussion-bangalore-9-january-1974/) · `CC whisper`
+- [ ] **BA74S** [Is it possible for the mind not to be hurt?](https://youtu.be/nu1bty6L_58) · `audio` · [t](https://kfoundation.org/transcript/scientists-discussion-bangalore-9-january-1974/)
 > [!quote]- 9 January 1974
 > Consciousness is its content, and we are moving in that field all the time.
 >
@@ -954,7 +954,7 @@ Bangalore · 9 January 1974 · 1 episode · 1 h 34 min ^ba74s
 ### MA79S1-4 · Can the mind, without any pressure or motive, transform itself?
 Madras (Chennai) · 26 – 27 December 1979 · 4 episodes · 5 h 11 min ^ma79s1-4
 
-- [ ] 🎬 **MA79S1** [How can a human being bring about a radical change, not only in himself but outside?](https://youtu.be/YFQ60-04lG0) · [📄 transcript](https://kfoundation.org/transcript/seminar-1-madras-26-december-1979/) · `CC YouTube`
+- [ ] **MA79S1** [How can a human being bring about a radical change, not only in himself but outside?](https://youtu.be/YFQ60-04lG0) · `video` · [t](https://kfoundation.org/transcript/seminar-1-madras-26-december-1979/)
 > [!quote]- 26 December 1979
 > What is the source of this general human disintegration?
 >
@@ -976,7 +976,7 @@ Madras (Chennai) · 26 – 27 December 1979 · 4 episodes · 5 h 11 min ^ma79s1-
 >
 > Note: a total of 1 minute and 27 seconds of missing video is replaced by audio only. Poor picture and audio quality from original recording
 
-- [ ] 🎬 **MA79S2** [As a human being caught in the structure of society what is right action?](https://youtu.be/uImZLwcQRks) · [📄 transcript](https://kfoundation.org/transcript/seminar-2-madras-26-december-1979/) · `CC YouTube`
+- [ ] **MA79S2** [As a human being caught in the structure of society what is right action?](https://youtu.be/uImZLwcQRks) · `video` · [t](https://kfoundation.org/transcript/seminar-2-madras-26-december-1979/)
 > [!quote]- 26 December 1979
 > Is it possible to bring about a deep psychological revolution?
 >
@@ -994,7 +994,7 @@ Madras (Chennai) · 26 – 27 December 1979 · 4 episodes · 5 h 11 min ^ma79s1-
 >
 > Note: Poor picture and audio quality from original recording
 
-- [ ] 🎬 **MA79S3** [Can you give all your energy to understanding the image-making machinery?](https://youtu.be/LMAFFtyoWDo) · [📄 transcript](https://kfoundation.org/transcript/seminar-3-madras-27-december-1979/) · `CC YouTube`
+- [ ] **MA79S3** [Can you give all your energy to understanding the image-making machinery?](https://youtu.be/LMAFFtyoWDo) · `video` · [t](https://kfoundation.org/transcript/seminar-3-madras-27-december-1979/)
 > [!quote]- 27 December 1979
 > Can the brain in itself undergo a fundamental revolution?
 >
@@ -1016,7 +1016,7 @@ Madras (Chennai) · 26 – 27 December 1979 · 4 episodes · 5 h 11 min ^ma79s1-
 >
 > Note: Poor picture and audio quality from original recording
 
-- [ ] 🎬 **MA79S4** [Can a human problem be resolved instantly?](https://youtu.be/SjDiKxB7YkA) · [📄 transcript](https://kfoundation.org/transcript/seminar-4-madras-27-december-1979/) · `CC YouTube`
+- [ ] **MA79S4** [Can a human problem be resolved instantly?](https://youtu.be/SjDiKxB7YkA) · `video` · [t](https://kfoundation.org/transcript/seminar-4-madras-27-december-1979/)
 > [!quote]- 27 December 1979
 > Is it possible to bring about a deep change in the mind?
 >
@@ -1033,7 +1033,7 @@ Madras (Chennai) · 26 – 27 December 1979 · 4 episodes · 5 h 11 min ^ma79s1-
 ### MA81S1-3 · Why is the brain incapable of perceiving the whole?
 Madras (Chennai) · 14 – 16 January 1981 · 3 episodes · 5 h 59 min ^ma81s1-3
 
-- [ ] 🎬 **MA81S1** [What will break the chain in which the brain is caught?](https://youtu.be/4qM6uWCzM0U) · [📄 transcript](https://kfoundation.org/transcript/seminar-1-madras-14-january-1981/) · `CC YouTube`
+- [ ] **MA81S1** [What will break the chain in which the brain is caught?](https://youtu.be/4qM6uWCzM0U) · `video` · [t](https://kfoundation.org/transcript/seminar-1-madras-14-january-1981/)
 > [!quote]- 14 January 1981
 > What is the root cause of the chaos in the world?
 >
@@ -1053,7 +1053,7 @@ Madras (Chennai) · 14 – 16 January 1981 · 3 episodes · 5 h 59 min ^ma81s1-3
 >
 > Note: One participant speaks in Hindi and is translated. A total of 5 minutes and 26 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **MA81S2** [Remaining with the stream of sorrow](https://youtu.be/cIesLYMLfjQ) · [📄 transcript](https://kfoundation.org/transcript/seminar-2-madras-15-january-1981/) · `CC YouTube`
+- [ ] **MA81S2** [Remaining with the stream of sorrow](https://youtu.be/cIesLYMLfjQ) · `video` · [t](https://kfoundation.org/transcript/seminar-2-madras-15-january-1981/)
 > [!quote]- 15 January 1981
 > Can the enormous river of sorrow be ended? If it ends, what is the result on society?
 >
@@ -1075,7 +1075,7 @@ Madras (Chennai) · 14 – 16 January 1981 · 3 episodes · 5 h 59 min ^ma81s1-3
 >
 > Note: One participant speaks in Hindi and is translated. Note: a total of 39 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **MA81S3** [Do you ever come to a point where your brain is in a state of not knowing?](https://youtu.be/8Vf0b57K7EU) · [📄 transcript](https://kfoundation.org/transcript/seminar-3-madras-16-january-1981/) · `CC YouTube`
+- [ ] **MA81S3** [Do you ever come to a point where your brain is in a state of not knowing?](https://youtu.be/8Vf0b57K7EU) · `video` · [t](https://kfoundation.org/transcript/seminar-3-madras-16-january-1981/)
 > [!quote]- 16 January 1981
 > What blocks us?
 >
@@ -1096,7 +1096,7 @@ Madras (Chennai) · 14 – 16 January 1981 · 3 episodes · 5 h 59 min ^ma81s1-3
 ### ND81S1-3 · Fear will continue as long as there is a division between you and fear
 New Delhi · 4 – 5 November 1981 · 3 episodes · 5 h 06 min ^nd81s1-3
 
-- [ ] 🎬 **ND81S1** [The crisis in consciousness](https://youtu.be/7oE7JJOse-s) · [📄 transcript](https://kfoundation.org/transcript/seminar-1-new-delhi-4-november-1981/) · `CC YouTube`
+- [ ] **ND81S1** [The crisis in consciousness](https://youtu.be/7oE7JJOse-s) · `video` · [t](https://kfoundation.org/transcript/seminar-1-new-delhi-4-november-1981/)
 > [!quote]- 4 November 1981
 > The crisis is in consciousness and knowledge. Unless human beings radically transform this consciousness we are going to end up in war.
 >
@@ -1116,7 +1116,7 @@ New Delhi · 4 – 5 November 1981 · 3 episodes · 5 h 06 min ^nd81s1-3
 >
 > Note: a total of about a minute of missing footage is replaced by on-screen text.
 
-- [ ] 🎬 **ND81S2** [Can fear come to an end?](https://youtu.be/yZfPtu44egY) · [📄 transcript](https://kfoundation.org/transcript/seminar-2-new-delhi-5-november-1981/) · `CC YouTube`
+- [ ] **ND81S2** [Can fear come to an end?](https://youtu.be/yZfPtu44egY) · `video` · [t](https://kfoundation.org/transcript/seminar-2-new-delhi-5-november-1981/)
 > [!quote]- 5 November 1981
 > What is the future of mankind when the computer can outdo everything that man has done or will do?
 >
@@ -1142,7 +1142,7 @@ New Delhi · 4 – 5 November 1981 · 3 episodes · 5 h 06 min ^nd81s1-3
 >
 > Note: a total of about a minute of missing footage is replaced by on-screen text.
 
-- [ ] 🎬 **ND81S3** [When I observe fear, that fear is me](https://youtu.be/yJdIuAPkgtc) · [📄 transcript](https://kfoundation.org/transcript/seminar-3-new-delhi-5-november-1981/) · `CC YouTube`
+- [ ] **ND81S3** [When I observe fear, that fear is me](https://youtu.be/yJdIuAPkgtc) · `video` · [t](https://kfoundation.org/transcript/seminar-3-new-delhi-5-november-1981/)
 > [!quote]- 5 November 1981
 > Is it possible to observe purely, clearly, without any conclusions, direction or motive?
 >
@@ -1171,7 +1171,7 @@ New Delhi · 4 – 5 November 1981 · 3 episodes · 5 h 06 min ^nd81s1-3
 ### MA82S1-2 · Time and thought are not different
 Madras (Chennai) · 5 – 6 January 1982 · 2 episodes · 3 h 31 min ^ma82s1-2
 
-- [ ] 🎬 **MA82S1** [Is there a movement totally apart from time?](https://youtu.be/SMUPRUC4gg4) · [📄 transcript](https://kfoundation.org/transcript/seminar-1-madras-5-january-1982/) · `CC YouTube`
+- [ ] **MA82S1** [Is there a movement totally apart from time?](https://youtu.be/SMUPRUC4gg4) · `video` · [t](https://kfoundation.org/transcript/seminar-1-madras-5-january-1982/)
 > [!quote]- 5 January 1982
 > Can we only observe ‘what is’ and not ‘what should be’?
 >
@@ -1187,7 +1187,7 @@ Madras (Chennai) · 5 – 6 January 1982 · 2 episodes · 3 h 31 min ^ma82s1-2
 >
 > Note: a total of 54 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **MA82S2** [Desire, time and thought are the basic elements of fear](https://youtu.be/E5KLlMIlmww) · [📄 transcript](https://kfoundation.org/transcript/small-group-seminar-2-madras-6-january-1982/) · `CC YouTube`
+- [ ] **MA82S2** [Desire, time and thought are the basic elements of fear](https://youtu.be/E5KLlMIlmww) · `video` · [t](https://kfoundation.org/transcript/small-group-seminar-2-madras-6-january-1982/)
 > [!quote]- 6 January 1982
 > When a human being is the past, the present and the future, he is time bound, the result of all human endeavour.
 >
@@ -1214,7 +1214,7 @@ Madras (Chennai) · 5 – 6 January 1982 · 2 episodes · 3 h 31 min ^ma82s1-2
 ### MA83S1-2 · Conditioning is broken down when there is no interference of thought or time
 Madras (Chennai) · 4 – 5 January 1983 · 2 episodes · 3 h 38 min ^ma83s1-2
 
-- [ ] 🎬 **MA83S1** [What creates division?](https://youtu.be/fm3SgDCHuoE) · [📄 transcript](https://kfoundation.org/transcript/seminar-1-madras-4-january-1983/) · `CC YouTube`
+- [ ] **MA83S1** [What creates division?](https://youtu.be/fm3SgDCHuoE) · `video` · [t](https://kfoundation.org/transcript/seminar-1-madras-4-january-1983/)
 > [!quote]- 4 January 1983
 > Why is there fragmentation in us which causes so much misery?
 >
@@ -1238,7 +1238,7 @@ Madras (Chennai) · 4 – 5 January 1983 · 2 episodes · 3 h 38 min ^ma83s1-2
 >
 > Note: a total of 1 minute and 27 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **MA83S2** [What is intelligence?](https://youtu.be/N7njrP-cTp8) · [📄 transcript](https://kfoundation.org/transcript/seminar-2-madras-5-january-1983/) · `CC YouTube`
+- [ ] **MA83S2** [What is intelligence?](https://youtu.be/N7njrP-cTp8) · `video` · [t](https://kfoundation.org/transcript/seminar-2-madras-5-january-1983/)
 > [!quote]- 5 January 1983
 > What is intelligence?
 >
@@ -1259,7 +1259,7 @@ Madras (Chennai) · 4 – 5 January 1983 · 2 episodes · 3 h 38 min ^ma83s1-2
 ### RV83S1-2 · Rishi Valley Educational Conference
 Rishi Valley · 24 – 26 November 1983 · 2 episodes · 3 h 17 min ^rv83s1-2
 
-- [ ] 🎬 **RV83S1** [Why are you educating your children?](https://youtu.be/MUTyG8EphzI) · [📄 transcript](https://kfoundation.org/transcript/seminar-1-rishi-valley-24-november-1983/) · `CC YouTube`
+- [ ] **RV83S1** [Why are you educating your children?](https://youtu.be/MUTyG8EphzI) · `video` · [t](https://kfoundation.org/transcript/seminar-1-rishi-valley-24-november-1983/)
 > [!quote]- 24 November 1983
 > Our education is bringing about fragmentation of human action, and one questions why we educate our children, what the point of it is.
 >
@@ -1277,7 +1277,7 @@ Rishi Valley · 24 – 26 November 1983 · 2 episodes · 3 h 17 min ^rv83s1-2
 >
 > The word ‘school’ means leisure originally, to have leisure to inquire.
 
-- [ ] 🎬 **RV83S2** [From whom are we learning?](https://youtu.be/BshO7Sw1BZ4) · [📄 transcript](https://kfoundation.org/transcript/seminar-2-rishi-valley-26-november-1983/) · `CC YouTube`
+- [ ] **RV83S2** [From whom are we learning?](https://youtu.be/BshO7Sw1BZ4) · `video` · [t](https://kfoundation.org/transcript/seminar-2-rishi-valley-26-november-1983/)
 > [!quote]- 26 November 1983
 > What does it mean to learn?
 >

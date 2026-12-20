@@ -2,14 +2,14 @@
 
 [[Home]] › **Excerpts**
 
-> **12** recordings in **1** series · 🎬 12 video · **0** done · ▱▱▱▱▱▱▱▱▱▱ 0%
+> **12** recordings in **1** series · 12 video · **0** done · ▱▱▱▱▱▱▱▱▱▱ 0%
 
 ## 8A Excerpts
 
 ### US97EBM1-12 · Beyond myth & tradition
 Ojai, California · 1 January 1997 · 12 episodes · 5 h 48 min ^us97ebm1-12
 
-- [ ] 🎬 **US97EBM1** [Conflict](https://youtu.be/DKUTL4ebr38) · `CC YouTube`
+- [ ] **US97EBM1** [Conflict](https://youtu.be/DKUTL4ebr38) · `video`
 > [!quote]- 1 January 1997
 > Conflict is between the actual and the myth. To understand that which you are, the myth, the ideal, the self projected future state, must entirely cease.
 >
@@ -17,7 +17,7 @@ Ojai, California · 1 January 1997 · 12 episodes · 5 h 48 min ^us97ebm1-12
 >
 > Beyond Myth and Tradition is a twelve-part series made by the Krishnamurti Foundation of America. Each programme focuses on a particular aspect of life and presents relevant excerpts from Krishnamurti's Talks and Discussions filmed at different times around the world. Produced and Directed by Evelyn Blau and Michael Mendizza (The Challenge of Change), this series offers a very good introduction to Krishnamurti's teachings, whilst also conveying their scope, depth and relevancy in today's world.
 
-- [ ] 🎬 **US97EBM2** [Change](https://youtu.be/ePJul7c4_as) · `CC YouTube`
+- [ ] **US97EBM2** [Change](https://youtu.be/ePJul7c4_as) · `video`
 > [!quote]- 1 January 1997
 > Unless there is a radical revolution in relationship between two human beings, talking about God or about the scriptures or going back to the Vedas, the Bible, and the rest of it, is sheer nonsense.
 >
@@ -25,7 +25,7 @@ Ojai, California · 1 January 1997 · 12 episodes · 5 h 48 min ^us97ebm1-12
 >
 > Beyond Myth and Tradition is a twelve-part series made by the Krishnamurti Foundation of America. Each programme focuses on a particular aspect of life and presents relevant excerpts from Krishnamurti's Talks and Discussions filmed at different times around the world. Produced and Directed by Evelyn Blau and Michael Mendizza (The Challenge of Change), this series offers a very good introduction to Krishnamurti's teachings, whilst also conveying their scope, depth and relevancy in today's world.
 
-- [ ] 🎬 **US97EBM3** [Freedom and authority](https://youtu.be/wm0lN9K8GNc) · `CC YouTube en-GB`
+- [ ] **US97EBM3** [Freedom and authority](https://youtu.be/wm0lN9K8GNc) · `video`
 > [!quote]- 1 January 1997
 > Under no circumstances accept what the speaker says at any time. There is no authority; neither you nor the speaker have authority; both of us are investigating, observing, looking, learning.
 >
@@ -33,7 +33,7 @@ Ojai, California · 1 January 1997 · 12 episodes · 5 h 48 min ^us97ebm1-12
 >
 > Beyond Myth and Tradition is a twelve-part series made by the Krishnamurti Foundation of America. Each programme focuses on a particular aspect of life and presents relevant excerpts from Krishnamurti's Talks and Discussions filmed at different times around the world. Produced and Directed by Evelyn Blau and Michael Mendizza (The Challenge of Change), this series offers a very good introduction to Krishnamurti's teachings, whilst also conveying their scope, depth and relevancy in today's world.
 
-- [ ] 🎬 **US97EBM4** [The sacred](https://youtu.be/H8W0wvN_BoM) · `CC YouTube en-GB`
+- [ ] **US97EBM4** [The sacred](https://youtu.be/H8W0wvN_BoM) · `video`
 > [!quote]- 1 January 1997
 > The many religions throughout the world have said that there is an enduring, everlasting truth, but the mere assertion of truth has very little significance. One has to discover it for oneself.
 >
@@ -41,7 +41,7 @@ Ojai, California · 1 January 1997 · 12 episodes · 5 h 48 min ^us97ebm1-12
 >
 > Beyond Myth and Tradition is a twelve-part series made by the Krishnamurti Foundation of America. Each programme focuses on a particular aspect of life and presents relevant excerpts from Krishnamurti's Talks and Discussions filmed at different times around the world. Produced and Directed by Evelyn Blau and Michael Mendizza (The Challenge of Change), this series offers a very good introduction to Krishnamurti's teachings, whilst also conveying their scope, depth and relevancy in today's world.
 
-- [ ] 🎬 **US97EBM5** [Choiceless awareness](https://youtu.be/7UzXw8KV5QM) · `CC YouTube en-GB`
+- [ ] **US97EBM5** [Choiceless awareness](https://youtu.be/7UzXw8KV5QM) · `video`
 > [!quote]- 1 January 1997
 > Awareness is the silent and choiceless observation of ‘what is’. In this awareness the problem unrolls itself and therefore is completely understood.
 >
@@ -49,7 +49,7 @@ Ojai, California · 1 January 1997 · 12 episodes · 5 h 48 min ^us97ebm1-12
 >
 > Beyond Myth and Tradition is a twelve-part series made by the Krishnamurti Foundation of America. Each programme focuses on a particular aspect of life and presents relevant excerpts from Krishnamurti's Talks and Discussions filmed at different times around the world. Produced and Directed by Evelyn Blau and Michael Mendizza (The Challenge of Change), this series offers a very good introduction to Krishnamurti's teachings, whilst also conveying their scope, depth and relevancy in today's world.
 
-- [ ] 🎬 **US97EBM6** [Meditation](https://youtu.be/QkE4awH0HIw) · `CC YouTube en-GB`
+- [ ] **US97EBM6** [Meditation](https://youtu.be/QkE4awH0HIw) · `video`
 > [!quote]- 1 January 1997
 > A meditative mind is silent. Not the silence which thought can conceive. It is not the silence of a still evening. It is the silence when thought, with all its images, its words and perceptions, has entirely ceased.
 >
@@ -59,7 +59,7 @@ Ojai, California · 1 January 1997 · 12 episodes · 5 h 48 min ^us97ebm1-12
 >
 > Beyond Myth and Tradition is a twelve-part series made by the Krishnamurti Foundation of America. Each programme focuses on a particular aspect of life and presents relevant excerpts from Krishnamurti's Talks and Discussions filmed at different times around the world. Produced and Directed by Evelyn Blau and Michael Mendizza (The Challenge of Change), this series offers a very good introduction to Krishnamurti's teachings, whilst also conveying their scope, depth and relevancy in today's world.
 
-- [ ] 🎬 **US97EBM7** [Mirror of relationship](https://youtu.be/Bx2mAv8nVnU) · `CC YouTube en-GB`
+- [ ] **US97EBM7** [Mirror of relationship](https://youtu.be/Bx2mAv8nVnU) · `video`
 > [!quote]- 1 January 1997
 > Relationship is the mirror in which we see ourselves as we are. All life is a movement in relationship. Even the hermit is related to the past, to those around him. There is no escape from relationship.
 >
@@ -67,7 +67,7 @@ Ojai, California · 1 January 1997 · 12 episodes · 5 h 48 min ^us97ebm1-12
 >
 > Beyond Myth and Tradition is a twelve-part series made by the Krishnamurti Foundation of America. Each programme focuses on a particular aspect of life and presents relevant excerpts from Krishnamurti's Talks and Discussions filmed at different times around the world. Produced and Directed by Evelyn Blau and Michael Mendizza (The Challenge of Change), this series offers a very good introduction to Krishnamurti's teachings, whilst also conveying their scope, depth and relevancy in today's world.
 
-- [ ] 🎬 **US97EBM8** [Conditioning: Prisoners of the past](https://youtu.be/gTUB9l6nduc) · `CC YouTube en-GB`
+- [ ] **US97EBM8** [Conditioning: Prisoners of the past](https://youtu.be/gTUB9l6nduc) · `video`
 > [!quote]- 1 January 1997
 > Our human brain is a mechanical process. Thought is a materialistic process, and that thought has been conditioned to think as a Buddhist, as a Hindu, as a Christian. Is it possible to be free from that conditioning?
 >
@@ -75,7 +75,7 @@ Ojai, California · 1 January 1997 · 12 episodes · 5 h 48 min ^us97ebm1-12
 >
 > Beyond Myth and Tradition is a twelve-part series made by the Krishnamurti Foundation of America. Each programme focuses on a particular aspect of life and presents relevant excerpts from Krishnamurti's Talks and Discussions filmed at different times around the world. Produced and Directed by Evelyn Blau and Michael Mendizza (The Challenge of Change), this series offers a very good introduction to Krishnamurti's teachings, whilst also conveying their scope, depth and relevancy in today's world.
 
-- [ ] 🎬 **US97EBM9** [The violent self](https://youtu.be/GdE89RnA0XI) · `CC YouTube en-GB`
+- [ ] **US97EBM9** [The violent self](https://youtu.be/GdE89RnA0XI) · `video`
 > [!quote]- 1 January 1997
 > The source of violence is the ‘me’, the ego, the self, which expresses itself in so many ways – division, in trying to be or become somebody – which divides itself as the ‘me’ and the ‘not me’, as the unconscious and the conscious, the ‘me’ that identifies with the family or not with the family, with the community or not with the community…
 >
@@ -83,7 +83,7 @@ Ojai, California · 1 January 1997 · 12 episodes · 5 h 48 min ^us97ebm1-12
 >
 > Beyond Myth and Tradition is a twelve-part series made by the Krishnamurti Foundation of America. Each programme focuses on a particular aspect of life and presents relevant excerpts from Krishnamurti's Talks and Discussions filmed at different times around the world. Produced and Directed by Evelyn Blau and Michael Mendizza (The Challenge of Change), this series offers a very good introduction to Krishnamurti's teachings, whilst also conveying their scope, depth and relevancy in today's world.
 
-- [ ] 🎬 **US97EBM10** [Death: Leaving the stream](https://youtu.be/X0B0gOKb1Vs) · `CC YouTube en-GB`
+- [ ] **US97EBM10** [Death: Leaving the stream](https://youtu.be/X0B0gOKb1Vs) · `video`
 > [!quote]- 1 January 1997
 > We are like the rest of the world. It is a vast endless river. And when we die we’ll be like the rest, moving in the same stream as before, when we were living. But the man who understands himself radically, who has resolved all the problems in himself psychologically, he is not of that stream. He has stepped out of it.
 >
@@ -93,13 +93,13 @@ Ojai, California · 1 January 1997 · 12 episodes · 5 h 48 min ^us97ebm1-12
 >
 > America. Each programme focuses on a particular aspect of life and presents relevant excerpts from Krishnamurti's Talks and Discussions filmed at different times around the world. Produced and Directed by Evelyn Blau and Michael Mendizza (The Challenge of Change), this series offers a very good introduction to Krishnamurti's teachings, whilst also conveying their scope, depth and relevancy in today's world.
 
-- [ ] 🎬 **US97EBM11** [Love: The flame without smoke](https://youtu.be/zG6Uvy4q3sQ) · `CC YouTube en-GB`
+- [ ] **US97EBM11** [Love: The flame without smoke](https://youtu.be/zG6Uvy4q3sQ) · `video`
 > [!quote]- 1 January 1997
 > Love and truth are not to be found in any book, church, or temple. They come into being with self- knowledge. Self-knowing is an arduous but not difficult process; it becomes difficult only when we are trying to achieve a result. But to just be aware from moment to moment of the ways of one’s thoughts, feelings, and actions without condemnation or justification brings freedom, a liberation in which there can be this bliss of truth.
 >
 > Beyond Myth and Tradition is a twelve-part series made by the Krishnamurti Foundation of America. Each programme focuses on a particular aspect of life and presents relevant excerpts from Krishnamurti's Talks and Discussions filmed at different times around the world. Produced and Directed by Evelyn Blau and Michael Mendizza (The Challenge of Change), this series offers a very good introduction to Krishnamurti's teachings, whilst also conveying their scope, depth and relevancy in today's world.
 
-- [ ] 🎬 **US97EBM12** [What is the religious mind?](https://youtu.be/ic21Fo0syog) · `CC YouTube en-GB`
+- [ ] **US97EBM12** [What is the religious mind?](https://youtu.be/ic21Fo0syog) · `video`
 > [!quote]- 1 January 1997
 > Extraordinary things have been done in the name of religion. There have been wars for which religions are responsible; people have been tortured, burned, destroyed; for belief was more important than truth, dogma more vital than direct perception.
 >

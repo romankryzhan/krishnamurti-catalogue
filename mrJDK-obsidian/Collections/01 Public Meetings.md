@@ -2,7 +2,7 @@
 
 [[Home]] › **Public Meetings**
 
-> **867** recordings in **139** series · 🎬 315 video · 🎧 552 audio · **0** done · ▱▱▱▱▱▱▱▱▱▱ 0%
+> **867** recordings in **139** series · 315 video · 552 audio · **0** done · ▱▱▱▱▱▱▱▱▱▱ 0%
 
 | Section | Series | Recordings | Done |
 | --- | --: | --: | :-: |
@@ -17,7 +17,7 @@
 ### LO61T1-12 · The mind must be totally empty to see something new
 London · 2 – 28 May 1961 · 12 episodes · 14 h 30 min ^lo61t1-12
 
-- [ ] 🎧 **LO61T1** [What is the mind?](https://youtu.be/qABduBARkVM) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-london-2-may-1961/) · `CC YouTube`
+- [ ] **LO61T1** [What is the mind?](https://youtu.be/qABduBARkVM) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-london-2-may-1961/)
 > [!quote]- 2 May 1961
 > What is the mind? How do you observe? From what centre do you observe?
 >
@@ -29,7 +29,7 @@ London · 2 – 28 May 1961 · 12 episodes · 14 h 30 min ^lo61t1-12
 >
 > Do you see that a mind which is a slave to words is incapable of looking, observing, feeling, seeing?
 
-- [ ] 🎧 **LO61T2** [What is thinking?](https://youtu.be/r0eIRGJ1gXI) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-london-4-may-1961/) · `CC YouTube`
+- [ ] **LO61T2** [What is thinking?](https://youtu.be/r0eIRGJ1gXI) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-london-4-may-1961/)
 > [!quote]- 4 May 1961
 > Most of us live in a state of self-contradiction, not only collectively but individually. From this contradiction there is conflict.
 >
@@ -43,7 +43,7 @@ London · 2 – 28 May 1961 · 12 episodes · 14 h 30 min ^lo61t1-12
 >
 > Q: Can we become completely free beings?
 
-- [ ] 🎧 **LO61T3** [Can the mind experience without leaving a residue as memory?](https://youtu.be/X5y8NaqtRpk) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-london-7-may-1961/) · `CC YouTube`
+- [ ] **LO61T3** [Can the mind experience without leaving a residue as memory?](https://youtu.be/X5y8NaqtRpk) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-london-7-may-1961/)
 > [!quote]- 7 May 1961
 > Can the mind understand the nature of conflict and come out of it renewed, fresh, young and innocent?
 >
@@ -53,7 +53,7 @@ London · 2 – 28 May 1961 · 12 episodes · 14 h 30 min ^lo61t1-12
 >
 > Note: Due to a technical fault, the last 15 minutes of this talk was not recorded
 
-- [ ] 🎧 **LO61T4** [Why has the mind to be occupied?](https://youtu.be/64wiVBPBJ-U) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-london-9-may-1961/) · `CC YouTube`
+- [ ] **LO61T4** [Why has the mind to be occupied?](https://youtu.be/64wiVBPBJ-U) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-london-9-may-1961/)
 > [!quote]- 9 May 1961
 > Why is there the compulsive urge to commit oneself to an idea, a group, a certain way of thinking, to the course of a particular action?
 >
@@ -61,7 +61,7 @@ London · 2 – 28 May 1961 · 12 episodes · 14 h 30 min ^lo61t1-12
 >
 > Have we ever lived with something without resistance?
 
-- [ ] 🎧 **LO61T5** [Can the mind free itself from fear?](https://youtu.be/W-moDx3OmXU) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-london-11-may-1961/) · `CC YouTube`
+- [ ] **LO61T5** [Can the mind free itself from fear?](https://youtu.be/W-moDx3OmXU) · `audio` · [t](https://kfoundation.org/transcript/public-talk-5-london-11-may-1961/)
 > [!quote]- 11 May 1961
 > What does inquiry imply?
 >
@@ -69,7 +69,7 @@ London · 2 – 28 May 1961 · 12 episodes · 14 h 30 min ^lo61t1-12
 >
 > Note: Due to a technical fault, the last 30 minutes of this talk was not recorded
 
-- [ ] 🎧 **LO61T6** [Can the mind wipe away entirely the conditioning of centuries?](https://youtu.be/260PAc-z-uo) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-london-14-may-1961/) · `CC YouTube`
+- [ ] **LO61T6** [Can the mind wipe away entirely the conditioning of centuries?](https://youtu.be/260PAc-z-uo) · `audio` · [t](https://kfoundation.org/transcript/public-talk-6-london-14-may-1961/)
 > [!quote]- 14 May 1961
 > Can the mind understand the limitations of imitation and conforming to a pattern?
 >
@@ -83,7 +83,7 @@ London · 2 – 28 May 1961 · 12 episodes · 14 h 30 min ^lo61t1-12
 >
 > What is the state of the mind that sees the whole?
 
-- [ ] 🎧 **LO61T7** [What significance has desire?](https://youtu.be/T4x39NdF8Us) · [📄 transcript](https://kfoundation.org/transcript/public-talk-7-london-16-may-1961/) · `CC YouTube`
+- [ ] **LO61T7** [What significance has desire?](https://youtu.be/T4x39NdF8Us) · `audio` · [t](https://kfoundation.org/transcript/public-talk-7-london-16-may-1961/)
 > [!quote]- 16 May 1961
 > One can see very clearly that every form of discipline, control, suppression, perverts the beauty of desire and therefore makes the mind and the heart hard, incapable of being young, swift.
 >
@@ -91,7 +91,7 @@ London · 2 – 28 May 1961 · 12 episodes · 14 h 30 min ^lo61t1-12
 >
 > Q: Is it possible to get rid of the object and stay with the essence of desire?
 
-- [ ] 🎧 **LO61T8** [Can the mind be free from conflict?](https://youtu.be/x4Bt4_cB36Q) · [📄 transcript](https://kfoundation.org/transcript/public-talk-8-london-18-may-1961/) · `CC YouTube`
+- [ ] **LO61T8** [Can the mind be free from conflict?](https://youtu.be/x4Bt4_cB36Q) · `audio` · [t](https://kfoundation.org/transcript/public-talk-8-london-18-may-1961/)
 > [!quote]- 18 May 1961
 > The mind must be totally empty to see something new.
 >
@@ -99,7 +99,7 @@ London · 2 – 28 May 1961 · 12 episodes · 14 h 30 min ^lo61t1-12
 >
 > Through one escape, can the mind see the futility of all escapes, and therefore have no conflict?
 
-- [ ] 🎧 **LO61T9** [Time and death](https://youtu.be/dgWsTMRcEWg) · [📄 transcript](https://kfoundation.org/transcript/public-talk-9-london-21-may-1961/) · `CC YouTube`
+- [ ] **LO61T9** [Time and death](https://youtu.be/dgWsTMRcEWg) · `audio` · [t](https://kfoundation.org/transcript/public-talk-9-london-21-may-1961/)
 > [!quote]- 21 May 1961
 > Learning implies a state of mind which is never gathering or accumulating.
 >
@@ -109,7 +109,7 @@ London · 2 – 28 May 1961 · 12 episodes · 14 h 30 min ^lo61t1-12
 >
 > There is a dying and a living where time as space and distance are understood.
 
-- [ ] 🎧 **LO61T10** [What is the quality of the mind that is capable of meditation?](https://youtu.be/PWi633S29Lk) · [📄 transcript](https://kfoundation.org/transcript/public-talk-10-london-23-may-1961/) · `CC YouTube`
+- [ ] **LO61T10** [What is the quality of the mind that is capable of meditation?](https://youtu.be/PWi633S29Lk) · `audio` · [t](https://kfoundation.org/transcript/public-talk-10-london-23-may-1961/)
 > [!quote]- 23 May 1961
 > Sensitivity is essential. A mind that has frontiers, that is conditioned, is not sensitive. A nationalist or a believer obviously hasn’t a sensitive mind: his belief or nationalism limits his mind.
 >
@@ -117,7 +117,7 @@ London · 2 – 28 May 1961 · 12 episodes · 14 h 30 min ^lo61t1-12
 >
 > When there is this deep, inward look, inward pursuit, inward flow, the mind is not anything apart from that which is sublime. Therefore all searching, seeking, longing, comes to an end.
 
-- [ ] 🎧 **LO61T11** [The truly religious mind is not a slave to time](https://youtu.be/FsP51H2yExE) · [📄 transcript](https://kfoundation.org/transcript/public-talk-11-london-25-may-1961/) · `CC YouTube`
+- [ ] **LO61T11** [The truly religious mind is not a slave to time](https://youtu.be/FsP51H2yExE) · `audio` · [t](https://kfoundation.org/transcript/public-talk-11-london-25-may-1961/)
 > [!quote]- 25 May 1961
 > Progress in certain ways is very good, essential; but progress also destroys freedom.
 >
@@ -129,7 +129,7 @@ London · 2 – 28 May 1961 · 12 episodes · 14 h 30 min ^lo61t1-12
 >
 > Q: Does the same mind create disorder and order?
 
-- [ ] 🎧 **LO61T12** [How is one to understand the totality of suffering?](https://youtu.be/TNvLasKZIWo) · [📄 transcript](https://kfoundation.org/transcript/public-talk-12-london-28-may-1961/) · `CC YouTube`
+- [ ] **LO61T12** [How is one to understand the totality of suffering?](https://youtu.be/TNvLasKZIWo) · `audio` · [t](https://kfoundation.org/transcript/public-talk-12-london-28-may-1961/)
 > [!quote]- 28 May 1961
 > A religious mind brings about a total revolution, not only within but without. It is only a religious revolution that can solve the problems of human existence, no other revolution.
 >
@@ -150,7 +150,7 @@ London · 2 – 28 May 1961 · 12 episodes · 14 h 30 min ^lo61t1-12
 ### LO65D1-6 · To live in the present, time must come to an end
 London · 22 April – 9 May 1965 · 6 episodes · 8 h 43 min ^lo65d1-6
 
-- [ ] 🎧 **LO65D1** [Can we deal with life as a whole?](https://youtu.be/4JUOo0ImP5g) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-london-22-april-1965/) · `CC YouTube`
+- [ ] **LO65D1** [Can we deal with life as a whole?](https://youtu.be/4JUOo0ImP5g) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-1-london-22-april-1965/)
 > [!quote]- 22 April 1965
 > How is one to be aware and be free of one’s own mechanical ways of thinking, without creating another mechanism?
 >
@@ -162,7 +162,7 @@ London · 22 April – 9 May 1965 · 6 episodes · 8 h 43 min ^lo65d1-6
 >
 > I must be completely familiar with desire, not destroy it, resist it, or try to be without it.
 
-- [ ] 🎧 **LO65D2** [Effort involves dissipation of energy](https://youtu.be/vK9Rrz7V1rY) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-london-26-april-1965/) · `CC YouTube`
+- [ ] **LO65D2** [Effort involves dissipation of energy](https://youtu.be/vK9Rrz7V1rY) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-2-london-26-april-1965/)
 > [!quote]- 26 April 1965
 > Is it possible to live without effort and yet be intensely active?
 >
@@ -178,7 +178,7 @@ London · 22 April – 9 May 1965 · 6 episodes · 8 h 43 min ^lo65d1-6
 >
 > How can I live in the present when I am the result of the past?
 
-- [ ] 🎧 **LO65D3** [Time is disorder](https://youtu.be/jidij_TWngM) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-3-london-29-april-1965/) · `CC YouTube`
+- [ ] **LO65D3** [Time is disorder](https://youtu.be/jidij_TWngM) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-3-london-29-april-1965/)
 > [!quote]- 29 April 1965
 > Is it possible to be totally free of fear, not tomorrow but in the now?
 >
@@ -196,7 +196,7 @@ London · 22 April – 9 May 1965 · 6 episodes · 8 h 43 min ^lo65d1-6
 >
 > The mind is completely still when you reject time, the principle of pleasure and its continuity.
 
-- [ ] 🎧 **LO65D4** [Is it possible to live in this world without experiencing?](https://youtu.be/fVsc9Mrx_aY) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-4-london-3-may-1965/) · `CC YouTube`
+- [ ] **LO65D4** [Is it possible to live in this world without experiencing?](https://youtu.be/fVsc9Mrx_aY) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-4-london-3-may-1965/)
 > [!quote]- 3 May 1965
 > We only know space from a centre, which is the observer, and so our space always has a limit.
 >
@@ -216,7 +216,7 @@ London · 22 April – 9 May 1965 · 6 episodes · 8 h 43 min ^lo65d1-6
 >
 > Q: Is it not possible that it is physical time that pulls us into this whole mess?
 
-- [ ] 🎧 **LO65D5** [On change and meditation](https://youtu.be/XB5DKQFapIA) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-5-london-6-may-1965/) · `CC YouTube`
+- [ ] **LO65D5** [On change and meditation](https://youtu.be/XB5DKQFapIA) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-5-london-6-may-1965/)
 > [!quote]- 6 May 1965
 > When there is a motive to change, it is change within the field of the known.
 >
@@ -232,7 +232,7 @@ London · 22 April – 9 May 1965 · 6 episodes · 8 h 43 min ^lo65d1-6
 >
 > What is creation?
 
-- [ ] 🎧 **LO65D6** [Is it possible to look at fear out of silence?](https://youtu.be/y0EjOUkgcKY) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-6-london-9-may-1965/) · `CC YouTube`
+- [ ] **LO65D6** [Is it possible to look at fear out of silence?](https://youtu.be/y0EjOUkgcKY) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-6-london-9-may-1965/)
 > [!quote]- 9 May 1965
 > Is going within oneself a matter of time?
 >
@@ -255,7 +255,7 @@ London · 22 April – 9 May 1965 · 6 episodes · 8 h 43 min ^lo65d1-6
 ### LO69T1-4 · Without freedom from the known, the possible cannot be captured
 London · 12 – 23 March 1969 · 4 episodes · 5 h 52 min ^lo69t1-4
 
-- [ ] 🎧 **LO69T1** [Looking at violence without the word](https://youtu.be/lqsA8NALv8M) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-london-12-march-1969/) · `CC whisper`
+- [ ] **LO69T1** [Looking at violence without the word](https://youtu.be/lqsA8NALv8M) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-london-12-march-1969/)
 > [!quote]- 12 March 1969
 > Is it possible for the mind to be entirely free from conflict?
 >
@@ -275,7 +275,7 @@ London · 12 – 23 March 1969 · 4 episodes · 5 h 52 min ^lo69t1-4
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **LO69T2** [Can the mind be free of fear?](https://youtu.be/k7n_s_6LUhY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-london-16-march-1969/) · `CC whisper`
+- [ ] **LO69T2** [Can the mind be free of fear?](https://youtu.be/k7n_s_6LUhY) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-london-16-march-1969/)
 > [!quote]- 16 March 1969
 > Can there be complete psychological freedom?
 >
@@ -295,7 +295,7 @@ London · 12 – 23 March 1969 · 4 episodes · 5 h 52 min ^lo69t1-4
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **LO69T3** [A way of living in which there is no division](https://youtu.be/i8wfcfGHU_Q) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-london-20-march-1969/) · `CC whisper`
+- [ ] **LO69T3** [A way of living in which there is no division](https://youtu.be/i8wfcfGHU_Q) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-london-20-march-1969/)
 > [!quote]- 20 March 1969
 > To find a way of living with no fragmentation, one has to go deeply into what is love and death.
 >
@@ -319,7 +319,7 @@ London · 12 – 23 March 1969 · 4 episodes · 5 h 52 min ^lo69t1-4
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **LO69T4** [Meditation and the activity of silence](https://youtu.be/60IVE66_47U) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-london-23-march-1969/) · `CC whisper`
+- [ ] **LO69T4** [Meditation and the activity of silence](https://youtu.be/60IVE66_47U) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-london-23-march-1969/)
 > [!quote]- 23 March 1969
 > Is truth ever to be found by seeking?
 >
@@ -348,7 +348,7 @@ London · 12 – 23 March 1969 · 4 episodes · 5 h 52 min ^lo69t1-4
 ### BR69T1-4 · Understanding ourselves
 Brockwood Park · 6 – 14 September 1969 · 6 episodes · 7 h 26 min ^br69t1-4
 
-- [ ] 🎧 **BR69T1** [Living without resistance](https://youtu.be/ryaTvOJslOg) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-brockwood-park-6-september-1969/) · `CC YouTube`
+- [ ] **BR69T1** [Living without resistance](https://youtu.be/ryaTvOJslOg) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-brockwood-park-6-september-1969/)
 > [!quote]- 6 September 1969
 > Is it possible for human beings to find out if they can live in a state of non-duality?
 >
@@ -360,7 +360,7 @@ Brockwood Park · 6 – 14 September 1969 · 6 episodes · 7 h 26 min ^br69t1-4
 >
 > Q: Asking us to be silently aware of ‘what is’ seems to be asking too much. The pain of ‘what is’ seems to be much more than we can bear for any length of time without trying to escape from it.
 
-- [ ] 🎧 **BR69T2** [Why are we not completely aware of the psychological dangers in which we live?](https://youtu.be/6C47rSIv3nI) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-brockwood-park-7-september-1969/) · `CC YouTube`
+- [ ] **BR69T2** [Why are we not completely aware of the psychological dangers in which we live?](https://youtu.be/6C47rSIv3nI) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-brockwood-park-7-september-1969/)
 > [!quote]- 7 September 1969
 > The talk starts with a short introduction about the newly created school at Brockwood Park.
 >
@@ -378,7 +378,7 @@ Brockwood Park · 6 – 14 September 1969 · 6 episodes · 7 h 26 min ^br69t1-4
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **BR69D1** [How am I to become extraordinarily alert?](https://youtu.be/hL99qUl1SaM) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-brockwood-park-9-september-1969/) · `CC YouTube`
+- [ ] **BR69D1** [How am I to become extraordinarily alert?](https://youtu.be/hL99qUl1SaM) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-1-brockwood-park-9-september-1969/)
 > [!quote]- 9 September 1969
 > Can I, being somewhat neurotic, look at myself?
 >
@@ -396,7 +396,7 @@ Brockwood Park · 6 – 14 September 1969 · 6 episodes · 7 h 26 min ^br69t1-4
 >
 > Where there is attention there is an abundance of energy.
 
-- [ ] 🎧 **BR69D2** [Can I live completely without resistance?](https://youtu.be/ezDC67nJsNI) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-brockwood-park-11-september-1969/) · `CC YouTube`
+- [ ] **BR69D2** [Can I live completely without resistance?](https://youtu.be/ezDC67nJsNI) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-2-brockwood-park-11-september-1969/)
 > [!quote]- 11 September 1969
 > Is it a fact that resistance is a wastage of energy?
 >
@@ -414,7 +414,7 @@ Brockwood Park · 6 – 14 September 1969 · 6 episodes · 7 h 26 min ^br69t1-4
 >
 > Can I live without comparison?
 
-- [ ] 🎧 **BR69T3** [Knowing what love is](https://youtu.be/l2a9_bzjvIY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-brockwood-park-13-september-1969/) · `CC YouTube`
+- [ ] **BR69T3** [Knowing what love is](https://youtu.be/l2a9_bzjvIY) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-brockwood-park-13-september-1969/)
 > [!quote]- 13 September 1969
 > Most of us are seeking some kind of deep significance or meaning to life.
 >
@@ -432,7 +432,7 @@ Brockwood Park · 6 – 14 September 1969 · 6 episodes · 7 h 26 min ^br69t1-4
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **BR69T4** [Meditation is the beginning of understanding oneself](https://youtu.be/5hsxwWFXW1E) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-brockwood-park-14-september-1969/) · `CC YouTube`
+- [ ] **BR69T4** [Meditation is the beginning of understanding oneself](https://youtu.be/5hsxwWFXW1E) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-brockwood-park-14-september-1969/)
 > [!quote]- 14 September 1969
 > Meditation and systems.
 >
@@ -453,7 +453,7 @@ Brockwood Park · 6 – 14 September 1969 · 6 episodes · 7 h 26 min ^br69t1-4
 ### BR70T1-4 · Is there an observation without the ‘me’ as the observer?
 Brockwood Park · 5 – 13 September 1970 · 6 episodes · 7 h 52 min ^br70t1-4
 
-- [ ] 🎧 **BR70T1** [Observing without the ‘me’](https://youtu.be/D6PHOGhPc6M) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-brockwood-park-5-september-1970/) · `CC YouTube`
+- [ ] **BR70T1** [Observing without the ‘me’](https://youtu.be/D6PHOGhPc6M) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-brockwood-park-5-september-1970/)
 > [!quote]- 5 September 1970
 > Who is the observer who decides what to do, think and become? He is one fragment amongst many.
 >
@@ -469,7 +469,7 @@ Brockwood Park · 5 – 13 September 1970 · 6 episodes · 7 h 52 min ^br70t1-4
 >
 > Would conflict disappear if one became aware?
 
-- [ ] 🎧 **BR70T2** [Can one live without psychological effort?](https://youtu.be/mpj2mvZL_fQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-brockwood-park-6-september-1970/) · `CC YouTube`
+- [ ] **BR70T2** [Can one live without psychological effort?](https://youtu.be/mpj2mvZL_fQ) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-brockwood-park-6-september-1970/)
 > [!quote]- 6 September 1970
 > Is there a way of living of great delight, where action is complete, without the exhausting process of pleasure?
 >
@@ -487,7 +487,7 @@ Brockwood Park · 5 – 13 September 1970 · 6 episodes · 7 h 52 min ^br70t1-4
 >
 > Does sorrow end only through self-understanding? When we no longer desire there is an end to sorrow.
 
-- [ ] 🎧 **BR70D1** [If one is conforming there is no freedom](https://youtu.be/IQbd_OcnAC0) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-brockwood-park-8-september-1970/) · `CC YouTube`
+- [ ] **BR70D1** [If one is conforming there is no freedom](https://youtu.be/IQbd_OcnAC0) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-1-brockwood-park-8-september-1970/)
 > [!quote]- 8 September 1970
 > Q: What are the implications of conforming and is it possible not to conform at all?
 >
@@ -509,7 +509,7 @@ Brockwood Park · 5 – 13 September 1970 · 6 episodes · 7 h 52 min ^br70t1-4
 >
 > The observer becomes aware of himself not through the fragment of any action but within himself lights the fire that dissolves the observer.
 
-- [ ] 🎧 **BR70D2** [Maturity is freedom from conditioning](https://youtu.be/seCdHr_ACU8) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-brockwood-park-10-september-1970/) · `CC YouTube`
+- [ ] **BR70D2** [Maturity is freedom from conditioning](https://youtu.be/seCdHr_ACU8) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-2-brockwood-park-10-september-1970/)
 > [!quote]- 10 September 1970
 > Q: What shall I do when I realize that my whole life is based on thought?
 >
@@ -529,7 +529,7 @@ Brockwood Park · 5 – 13 September 1970 · 6 episodes · 7 h 52 min ^br70t1-4
 >
 > Is the thinker separate from thought?
 
-- [ ] 🎧 **BR70T3** [Does a free mind choose?](https://youtu.be/3XuNopimqT8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-brockwood-park-12-september-1970/) · `CC YouTube`
+- [ ] **BR70T3** [Does a free mind choose?](https://youtu.be/3XuNopimqT8) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-brockwood-park-12-september-1970/)
 > [!quote]- 12 September 1970
 > Is divisive and destructive conditioning creating havoc in the world?
 >
@@ -551,7 +551,7 @@ Brockwood Park · 5 – 13 September 1970 · 6 episodes · 7 h 52 min ^br70t1-4
 >
 > Q: Can a mind caught in becoming be creative?
 
-- [ ] 🎧 **BR70T4** [Acting without ideas](https://youtu.be/AKggy68VpZs) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-brockwood-park-13-september-1970/) · `CC YouTube`
+- [ ] **BR70T4** [Acting without ideas](https://youtu.be/AKggy68VpZs) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-brockwood-park-13-september-1970/)
 > [!quote]- 13 September 1970
 > How does one go beyond the petty, shoddy little self?
 >
@@ -574,7 +574,7 @@ Brockwood Park · 5 – 13 September 1970 · 6 episodes · 7 h 52 min ^br70t1-4
 ### BR71T1-4 · Meditation is the total release of energy
 Brockwood Park · 4 – 12 September 1971 · 6 episodes · 8 h 02 min ^br71t1-4
 
-- [ ] 🎧 **BR71T1** [Being free of the deepest conditioning](https://youtu.be/XDdM_e0w0d0) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-brockwood-park-4-september-1971/) · `CC YouTube`
+- [ ] **BR71T1** [Being free of the deepest conditioning](https://youtu.be/XDdM_e0w0d0) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-brockwood-park-4-september-1971/)
 > [!quote]- 4 September 1971
 > Can man ever be free, not only of the superficial conditioning of a particular culture, but also of the much deeper conditioning, of which most of us are unconscious?
 >
@@ -590,7 +590,7 @@ Brockwood Park · 4 – 12 September 1971 · 6 episodes · 8 h 02 min ^br71t1-4
 >
 > Can there be silence from which thought can operate?
 
-- [ ] 🎧 **BR71T2** [Action without the authority of the image](https://youtu.be/ECERDuyYbtc) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-brockwood-park-5-september-1971/) · `CC YouTube`
+- [ ] **BR71T2** [Action without the authority of the image](https://youtu.be/ECERDuyYbtc) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-brockwood-park-5-september-1971/)
 > [!quote]- 5 September 1971
 > Can we have a relationship, and therefore co-operation, without the authority of the image?
 >
@@ -600,7 +600,7 @@ Brockwood Park · 4 – 12 September 1971 · 6 episodes · 8 h 02 min ^br71t1-4
 >
 > When there is no observer in attention there is no image-forming at all.
 
-- [ ] 🎧 **BR71D1** [Can I live a harmonious life?](https://youtu.be/EZOce7crw8M) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-brockwood-park-7-september-1971/) · `CC YouTube`
+- [ ] **BR71D1** [Can I live a harmonious life?](https://youtu.be/EZOce7crw8M) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-1-brockwood-park-7-september-1971/)
 > [!quote]- 7 September 1971
 > Q: What is the difference between analysis and examination of one’s immediate reactions?
 >
@@ -618,7 +618,7 @@ Brockwood Park · 4 – 12 September 1971 · 6 episodes · 8 h 02 min ^br71t1-4
 >
 > Can I live without fear?
 
-- [ ] 🎧 **BR71D2** [Can habit end without decision or choice?](https://youtu.be/R63I1ReSJX8) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-brockwood-park-9-september-1971/) · `CC YouTube`
+- [ ] **BR71D2** [Can habit end without decision or choice?](https://youtu.be/R63I1ReSJX8) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-2-brockwood-park-9-september-1971/)
 > [!quote]- 9 September 1971
 > Q: Is there such a thing as decision?
 >
@@ -630,7 +630,7 @@ Brockwood Park · 4 – 12 September 1971 · 6 episodes · 8 h 02 min ^br71t1-4
 >
 > Resistance implies not only division but conflict.
 
-- [ ] 🎧 **BR71T3** [What is the relationship between the pursuit of pleasure and love?](https://youtu.be/jAAlBUPYJEA) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-brockwood-park-11-september-1971/) · `CC YouTube`
+- [ ] **BR71T3** [What is the relationship between the pursuit of pleasure and love?](https://youtu.be/jAAlBUPYJEA) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-brockwood-park-11-september-1971/)
 > [!quote]- 11 September 1971
 > Why does pleasure play such an important part in our lives?
 >
@@ -644,7 +644,7 @@ Brockwood Park · 4 – 12 September 1971 · 6 episodes · 8 h 02 min ^br71t1-4
 >
 > The content of consciousness is consciousness. Without the content is there consciousness?
 
-- [ ] 🎧 **BR71T4** [Meditation is the total release of energy](https://youtu.be/LK4TELr4LVA) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-brockwood-park-12-september-1971/) · `CC YouTube`
+- [ ] **BR71T4** [Meditation is the total release of energy](https://youtu.be/LK4TELr4LVA) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-brockwood-park-12-september-1971/)
 > [!quote]- 12 September 1971
 > How is one to have the quality of energy which is without friction?
 >
@@ -665,7 +665,7 @@ Brockwood Park · 4 – 12 September 1971 · 6 episodes · 8 h 02 min ^br71t1-4
 ### BR72T1-4 · Can there be complete freedom from thought?
 Brockwood Park · 9 – 17 September 1972 · 6 episodes · 8 h 13 min ^br72t1-4
 
-- [ ] 🎧 **BR72T1** [Complete freedom from thought](https://youtu.be/pxflkugI1jY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-brockwood-park-9-september-1972/) · `CC YouTube`
+- [ ] **BR72T1** [Complete freedom from thought](https://youtu.be/pxflkugI1jY) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-brockwood-park-9-september-1972/)
 > [!quote]- 9 September 1972
 > Learning is instant perception and action. What place has thought in learning?
 >
@@ -687,7 +687,7 @@ Brockwood Park · 9 – 17 September 1972 · 6 episodes · 8 h 13 min ^br72t1-4
 >
 > Needing love is love of self.
 
-- [ ] 🎧 **BR72T2** [If I don't change now what will the future be?](https://youtu.be/8beaV0DEaS4) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-brockwood-park-10-september-1972/) · `CC YouTube`
+- [ ] **BR72T2** [If I don't change now what will the future be?](https://youtu.be/8beaV0DEaS4) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-brockwood-park-10-september-1972/)
 > [!quote]- 10 September 1972
 > Is thought responsible for fragmentation?
 >
@@ -705,7 +705,7 @@ Brockwood Park · 9 – 17 September 1972 · 6 episodes · 8 h 13 min ^br72t1-4
 >
 > To get at the root of fear means learning about not being. Q: What about guilt?
 
-- [ ] 🎧 **BR72D1** [You can learn only if you do not know](https://youtu.be/8PZNEPXfMpg) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-brockwood-park-12-september-1972/) · `CC YouTube`
+- [ ] **BR72D1** [You can learn only if you do not know](https://youtu.be/8PZNEPXfMpg) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-1-brockwood-park-12-september-1972/)
 > [!quote]- 12 September 1972
 > Q: Does learning require thinking, or only awareness?
 >
@@ -725,7 +725,7 @@ Brockwood Park · 9 – 17 September 1972 · 6 episodes · 8 h 13 min ^br72t1-4
 >
 > Q: Do LSD and other drugs slow down the mind?
 
-- [ ] 🎧 **BR72D2** [The action of intelligence](https://youtu.be/dfOs044CX28) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-brockwood-park-14-september-1972/) · `CC YouTube`
+- [ ] **BR72D2** [The action of intelligence](https://youtu.be/dfOs044CX28) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-2-brockwood-park-14-september-1972/)
 > [!quote]- 14 September 1972
 > Q: Why don't we see the division between the observer and the observed?
 >
@@ -745,7 +745,7 @@ Brockwood Park · 9 – 17 September 1972 · 6 episodes · 8 h 13 min ^br72t1-4
 >
 > Is intelligence operating in you?
 
-- [ ] 🎧 **BR72T3** [If freedom is responsibility, how do I act?](https://youtu.be/jKBLVSK9ez4) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-brockwood-park-16-september-1972/) · `CC YouTube`
+- [ ] **BR72T3** [If freedom is responsibility, how do I act?](https://youtu.be/jKBLVSK9ez4) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-brockwood-park-16-september-1972/)
 > [!quote]- 16 September 1972
 > Q: What is the action that will be a total response to the world around us?
 >
@@ -771,7 +771,7 @@ Brockwood Park · 9 – 17 September 1972 · 6 episodes · 8 h 13 min ^br72t1-4
 >
 > Q: Can one help someone in distress?
 
-- [ ] 🎧 **BR72T4** [To come upon the new, thought must be quiet](https://youtu.be/5ULCTmwGJQc) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-brockwood-park-17-september-1972/) · `CC YouTube`
+- [ ] **BR72T4** [To come upon the new, thought must be quiet](https://youtu.be/5ULCTmwGJQc) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-brockwood-park-17-september-1972/)
 > [!quote]- 17 September 1972
 > If one is serious, one must learn for oneself if there is such a thing as the immeasurable.
 >
@@ -794,7 +794,7 @@ Brockwood Park · 9 – 17 September 1972 · 6 episodes · 8 h 13 min ^br72t1-4
 ### BR73T1-4 · What relationship has the human mind to the timeless?
 Brockwood Park · 1 – 9 September 1973 · 6 episodes · 8 h 24 min ^br73t1-4
 
-- [ ] 🎧 **BR73T1** [Can the fragmented mind be whole?](https://youtu.be/2za2IzvIEoI) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-brockwood-park-1-september-1973/) · `CC YouTube`
+- [ ] **BR73T1** [Can the fragmented mind be whole?](https://youtu.be/2za2IzvIEoI) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-brockwood-park-1-september-1973/)
 > [!quote]- 1 September 1973
 > What is one's relationship to the world?
 >
@@ -814,7 +814,7 @@ Brockwood Park · 1 – 9 September 1973 · 6 episodes · 8 h 24 min ^br73t1-4
 >
 > If there is choice in awareness, is awareness total?
 
-- [ ] 🎧 **BR73T2** [Why does the mind always cling to the known?](https://youtu.be/gMbnjW-klx0) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-brockwood-park-2-september-1973/) · `CC YouTube`
+- [ ] **BR73T2** [Why does the mind always cling to the known?](https://youtu.be/gMbnjW-klx0) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-brockwood-park-2-september-1973/)
 > [!quote]- 2 September 1973
 > Does one not penetrate deeply because thought is always from the outside?
 >
@@ -830,7 +830,7 @@ Brockwood Park · 1 – 9 September 1973 · 6 episodes · 8 h 24 min ^br73t1-4
 >
 > Q: What is practical action with regard to oneself and the world?
 
-- [ ] 🎧 **BR73D1** [The word is you](https://youtu.be/YxVUM8BqJdk) · [📄 transcript](https://kfoundation.org/transcript/public-questions-1-brockwood-park-4-september-1973/) · `CC YouTube`
+- [ ] **BR73D1** [The word is you](https://youtu.be/YxVUM8BqJdk) · `audio` · [t](https://kfoundation.org/transcript/public-questions-1-brockwood-park-4-september-1973/)
 > [!quote]- 4 September 1973
 > Q: What is the nature of thought?
 >
@@ -850,7 +850,7 @@ Brockwood Park · 1 – 9 September 1973 · 6 episodes · 8 h 24 min ^br73t1-4
 >
 > Q: What about absolute terror, a phobia?
 
-- [ ] 🎧 **BR73D2** [Can the movement of the self end?](https://youtu.be/uSK0DwI9fy4) · [📄 transcript](https://kfoundation.org/transcript/public-questions-2-brockwood-park-6-september-1973/) · `CC YouTube`
+- [ ] **BR73D2** [Can the movement of the self end?](https://youtu.be/uSK0DwI9fy4) · `audio` · [t](https://kfoundation.org/transcript/public-questions-2-brockwood-park-6-september-1973/)
 > [!quote]- 6 September 1973
 > Q: Is there a difference between the observer and the observed?
 >
@@ -864,7 +864,7 @@ Brockwood Park · 1 – 9 September 1973 · 6 episodes · 8 h 24 min ^br73t1-4
 >
 > The greatest meditation is to come upon this extraordinary thing, for the mind to discover that the observer is the observed.
 
-- [ ] 🎧 **BR73T3** [To live a life that is whole](https://youtu.be/OMHIFWIsTZw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-brockwood-park-8-september-1973/) · `CC YouTube`
+- [ ] **BR73T3** [To live a life that is whole](https://youtu.be/OMHIFWIsTZw) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-brockwood-park-8-september-1973/)
 > [!quote]- 8 September 1973
 > Is perception one fragment seeing other fragments?
 >
@@ -886,7 +886,7 @@ Brockwood Park · 1 – 9 September 1973 · 6 episodes · 8 h 24 min ^br73t1-4
 >
 > Is it possible to observe the content of consciousness without the movement of time?
 
-- [ ] 🎧 **BR73T4** [Is there anything truly holy, sacred?](https://youtu.be/N_2JihQj1II) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-brockwood-park-9-september-1973/) · `CC YouTube`
+- [ ] **BR73T4** [Is there anything truly holy, sacred?](https://youtu.be/N_2JihQj1II) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-brockwood-park-9-september-1973/)
 > [!quote]- 9 September 1973
 > Is order the structure which the mind has created?
 >
@@ -911,7 +911,7 @@ Brockwood Park · 1 – 9 September 1973 · 6 episodes · 8 h 24 min ^br73t1-4
 ### BR74T1-4 · Religion is the gathering of our total energy
 Brockwood Park · 31 August – 8 September 1974 · 6 episodes · 8 h 48 min ^br74t1-4
 
-- [ ] 🎧 **BR74T1** [Can the conditioned mind go beyond itself?](https://youtu.be/t6oH8SsyPvM) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-brockwood-park-31-august-1974/) · `CC YouTube`
+- [ ] **BR74T1** [Can the conditioned mind go beyond itself?](https://youtu.be/t6oH8SsyPvM) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-brockwood-park-31-august-1974/)
 > [!quote]- 31 August 1974
 > Can one totally eliminate in observation the activity of the ‘me’?
 >
@@ -927,7 +927,7 @@ Brockwood Park · 31 August – 8 September 1974 · 6 episodes · 8 h 48 min ^br
 >
 > If the ‘me’ is not, where is fear?
 
-- [ ] 🎧 **BR74T2** [Is thought a slave to time?](https://youtu.be/UUHHkCF7uow) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-brockwood-park-1-september-1974/) · `CC YouTube`
+- [ ] **BR74T2** [Is thought a slave to time?](https://youtu.be/UUHHkCF7uow) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-brockwood-park-1-september-1974/)
 > [!quote]- 1 September 1974
 > Is there psychological time at all?
 >
@@ -945,7 +945,7 @@ Brockwood Park · 31 August – 8 September 1974 · 6 episodes · 8 h 48 min ^br
 >
 > Can there be relationship if there are images?
 
-- [ ] 🎧 **BR74D1** [The place of pleasure](https://youtu.be/bTjWutwuNCU) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-brockwood-park-3-september-1974/) · `CC YouTube`
+- [ ] **BR74D1** [The place of pleasure](https://youtu.be/bTjWutwuNCU) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-1-brockwood-park-3-september-1974/)
 > [!quote]- 3 September 1974
 > Q: Why is the mind pursuing pleasure all the time?
 >
@@ -967,7 +967,7 @@ Brockwood Park · 31 August – 8 September 1974 · 6 episodes · 8 h 48 min ^br
 >
 > If you really don't know, you will have the answer.
 
-- [ ] 🎧 **BR74D2** [Is the mind capable of seeing thought?](https://youtu.be/sef9y0E3ScM) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-brockwood-park-5-september-1974/) · `CC YouTube`
+- [ ] **BR74D2** [Is the mind capable of seeing thought?](https://youtu.be/sef9y0E3ScM) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-2-brockwood-park-5-september-1974/)
 > [!quote]- 5 September 1974
 > Q: Aware that thought is divisive, what are we to do?
 >
@@ -983,7 +983,7 @@ Brockwood Park · 31 August – 8 September 1974 · 6 episodes · 8 h 48 min ^br
 >
 > To know how to live without conflict you have to understand what it means to be related.
 
-- [ ] 🎧 **BR74T3** [Death means a total renewal](https://youtu.be/MCn4cZTlleY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-brockwood-park-7-september-1974/) · `CC YouTube`
+- [ ] **BR74T3** [Death means a total renewal](https://youtu.be/MCn4cZTlleY) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-brockwood-park-7-september-1974/)
 > [!quote]- 7 September 1974
 > Can the mind be free of suffering that corrupts all action?
 >
@@ -1003,7 +1003,7 @@ Brockwood Park · 31 August – 8 September 1974 · 6 episodes · 8 h 48 min ^br
 >
 > Attachment is irresponsibility.
 
-- [ ] 🎧 **BR74T4** [The energy to meet problems](https://youtu.be/uk4yHqclyf8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-brockwood-park-8-september-1974/) · `CC YouTube`
+- [ ] **BR74T4** [The energy to meet problems](https://youtu.be/uk4yHqclyf8) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-brockwood-park-8-september-1974/)
 > [!quote]- 8 September 1974
 > Is there an area of the brain not contaminated by thought?
 >
@@ -1022,7 +1022,7 @@ Brockwood Park · 31 August – 8 September 1974 · 6 episodes · 8 h 48 min ^br
 ### BR75T1-4 · What is correct action in a disintegrating world?
 Brockwood Park · 6 – 14 September 1975 · 6 episodes · 8 h 10 min ^br75t1-4
 
-- [ ] 🎧 **BR75T1** [What is the function of thought?](https://youtu.be/TJa392nGchY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-brockwood-park-6-september-1975/) · `CC YouTube`
+- [ ] **BR75T1** [What is the function of thought?](https://youtu.be/TJa392nGchY) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-brockwood-park-6-september-1975/)
 > [!quote]- 6 September 1975
 > Is there an action that is whole and complete at the personal and social level?
 >
@@ -1042,7 +1042,7 @@ Brockwood Park · 6 – 14 September 1975 · 6 episodes · 8 h 10 min ^br75t1-4
 >
 > When you observe the limitations of thought, you are left empty, naked, void.
 
-- [ ] 🎧 **BR75T2** [Can suffering end totally?](https://youtu.be/_LPtEp6IhPg) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-brockwood-park-7-september-1975/) · `CC YouTube`
+- [ ] **BR75T2** [Can suffering end totally?](https://youtu.be/_LPtEp6IhPg) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-brockwood-park-7-september-1975/)
 > [!quote]- 7 September 1975
 > Isn't the only energy of thought we know that which comes in contradiction and duality?
 >
@@ -1062,7 +1062,7 @@ Brockwood Park · 6 – 14 September 1975 · 6 episodes · 8 h 10 min ^br75t1-4
 >
 > Is there a different kind of energy altogether?
 
-- [ ] 🎧 **BR75D1** [The action of total awareness](https://youtu.be/AwiPPFup9wU) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-brockwood-park-9-september-1975/) · `CC YouTube`
+- [ ] **BR75D1** [The action of total awareness](https://youtu.be/AwiPPFup9wU) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-1-brockwood-park-9-september-1975/)
 > [!quote]- 9 September 1975
 > Q: What does it mean to be aware?
 >
@@ -1082,7 +1082,7 @@ Brockwood Park · 6 – 14 September 1975 · 6 episodes · 8 h 10 min ^br75t1-4
 >
 > Only in being nothing is there security.
 
-- [ ] 🎧 **BR75D2** [Do you respond according to an image?](https://youtu.be/mFiOP_01Uq0) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-brockwood-park-11-september-1975/) · `CC YouTube`
+- [ ] **BR75D2** [Do you respond according to an image?](https://youtu.be/mFiOP_01Uq0) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-2-brockwood-park-11-september-1975/)
 > [!quote]- 11 September 1975
 > Q: How is one to be aware of the content of one's consciousness?
 >
@@ -1096,7 +1096,7 @@ Brockwood Park · 6 – 14 September 1975 · 6 episodes · 8 h 10 min ^br75t1-4
 >
 > If there is no image how does one respond? What then is relationship with another?
 
-- [ ] 🎧 **BR75T3** [Is there something with no beginning or end?](https://youtu.be/Kk973G84oIc) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-brockwood-park-13-september-1975/) · `CC YouTube`
+- [ ] **BR75T3** [Is there something with no beginning or end?](https://youtu.be/Kk973G84oIc) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-brockwood-park-13-september-1975/)
 > [!quote]- 13 September 1975
 > Can we end suffering at all levels inwardly?
 >
@@ -1112,7 +1112,7 @@ Brockwood Park · 6 – 14 September 1975 · 6 episodes · 8 h 10 min ^br75t1-4
 >
 > What is the relationship between one who is out of the stream of sorrow and one who is in it?
 
-- [ ] 🎧 **BR75T4** [Can we ever perceive truth?](https://youtu.be/mDnoUCsVV2Y) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-brockwood-park-14-september-1975/) · `CC YouTube`
+- [ ] **BR75T4** [Can we ever perceive truth?](https://youtu.be/mDnoUCsVV2Y) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-brockwood-park-14-september-1975/)
 > [!quote]- 14 September 1975
 > What is reality? What are the limitations of thought and can it ever perceive truth?
 >
@@ -1131,7 +1131,7 @@ Brockwood Park · 6 – 14 September 1975 · 6 episodes · 8 h 10 min ^br75t1-4
 ### BR76T1-4 · Can a human being undergo a deep, radical transformation?
 Brockwood Park · 28 August – 5 September 1976 · 6 episodes · 7 h 32 min ^br76t1-4
 
-- [ ] 🎬 **BR76T1** [A transformation which implies freedom](https://youtu.be/KRonyIv4nBI) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-brockwood-park-28-august-1976/) · `CC YouTube`
+- [ ] **BR76T1** [A transformation which implies freedom](https://youtu.be/KRonyIv4nBI) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-brockwood-park-28-august-1976/)
 > [!quote]- 28 August 1976
 > Can there be a radical transformation in the content of our consciousness?
 >
@@ -1151,7 +1151,7 @@ Brockwood Park · 28 August – 5 September 1976 · 6 episodes · 7 h 32 min ^br
 >
 > All this is meditation.
 
-- [ ] 🎬 **BR76T2** [Pleasure is a factor of conditioning](https://youtu.be/hMWF7vLWr7A) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-brockwood-park-29-august-1976/) · `CC YouTube`
+- [ ] **BR76T2** [Pleasure is a factor of conditioning](https://youtu.be/hMWF7vLWr7A) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-brockwood-park-29-august-1976/)
 > [!quote]- 29 August 1976
 > Sorrow implies grief, travail and neurotic behaviour. All that is in our consciousness. Can one bring about a profound revolution in it?
 >
@@ -1169,7 +1169,7 @@ Brockwood Park · 28 August – 5 September 1976 · 6 episodes · 7 h 32 min ^br
 >
 > Can the brain not register psychologically and so not give momentum to thought? Note: a total of 5 minutes and 46 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **BR76D1** [How do you observe your fears?](https://youtu.be/C4nW9g7z2D8) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-brockwood-park-31-august-1976/) · `CC YouTube`
+- [ ] **BR76D1** [How do you observe your fears?](https://youtu.be/C4nW9g7z2D8) · `video` · [t](https://kfoundation.org/transcript/public-discussion-1-brockwood-park-31-august-1976/)
 > [!quote]- 31 August 1976
 > Q: Is it possible to be completely secure?
 >
@@ -1185,7 +1185,7 @@ Brockwood Park · 28 August – 5 September 1976 · 6 episodes · 7 h 32 min ^br
 >
 > Attention is like a flame that burns out past and present hurt. Then you are free and you blossom in goodness.
 
-- [ ] 🎬 **BR76D2** [Can thought perceive the whole?](https://youtu.be/Ep7lXtozntA) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-brockwood-park-2-september-1976/) · `CC YouTube`
+- [ ] **BR76D2** [Can thought perceive the whole?](https://youtu.be/Ep7lXtozntA) · `video` · [t](https://kfoundation.org/transcript/public-discussion-2-brockwood-park-2-september-1976/)
 > [!quote]- 2 September 1976
 > Q: What takes place when there is freedom from thought?
 >
@@ -1201,7 +1201,7 @@ Brockwood Park · 28 August – 5 September 1976 · 6 episodes · 7 h 32 min ^br
 >
 > With freedom from attachment there is love.
 
-- [ ] 🎬 **BR76T3** [Is psychological time an invention of thought?](https://youtu.be/pcTo2_iEKbE) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-brockwood-park-4-september-1976/) · `CC YouTube`
+- [ ] **BR76T3** [Is psychological time an invention of thought?](https://youtu.be/pcTo2_iEKbE) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-brockwood-park-4-september-1976/)
 > [!quote]- 4 September 1976
 > Is there an ideal, the ‘what should be’ different from ‘what is’?
 >
@@ -1219,7 +1219,7 @@ Brockwood Park · 28 August – 5 September 1976 · 6 episodes · 7 h 32 min ^br
 >
 > Can there be an ending of thought while living?
 
-- [ ] 🎬 **BR76T4** [Freedom is the first and last step](https://youtu.be/Jgm2oBl2Y5A) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-brockwood-park-5-september-1976/) · `CC YouTube`
+- [ ] **BR76T4** [Freedom is the first and last step](https://youtu.be/Jgm2oBl2Y5A) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-brockwood-park-5-september-1976/)
 > [!quote]- 5 September 1976
 > Has pleasure, experience, knowledge, and the way we live and die any meaning?
 >
@@ -1238,7 +1238,7 @@ Brockwood Park · 28 August – 5 September 1976 · 6 episodes · 7 h 32 min ^br
 ### BR77T1-4 · There is an ending to sorrow when there is no ‘me’
 Brockwood Park · 27 August – 4 September 1977 · 6 episodes · 6 h 50 min ^br77t1-4
 
-- [ ] 🎬 **BR77T1** [Is it possible to see the limitation of thought?](https://youtu.be/S4JiOjz85i8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-brockwood-park-27-august-1977/) · `CC YouTube`
+- [ ] **BR77T1** [Is it possible to see the limitation of thought?](https://youtu.be/S4JiOjz85i8) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-brockwood-park-27-august-1977/)
 > [!quote]- 27 August 1977
 > Is there an action in daily life that is skilful yet not perpetuating the self?
 >
@@ -1256,7 +1256,7 @@ Brockwood Park · 27 August – 4 September 1977 · 6 episodes · 6 h 50 min ^br
 >
 > Can love be free of the taint of civilization, jealousy, possessiveness, remembrance and the pursuit of pleasure?
 
-- [ ] 🎬 **BR77T2** [What is the function of the brain?](https://youtu.be/dRG7qWXo5uw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-brockwood-park-28-august-1977/) · `CC YouTube`
+- [ ] **BR77T2** [What is the function of the brain?](https://youtu.be/dRG7qWXo5uw) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-brockwood-park-28-august-1977/)
 > [!quote]- 28 August 1977
 > Is there an observation that does not end in desire?
 >
@@ -1274,7 +1274,7 @@ Brockwood Park · 27 August – 4 September 1977 · 6 episodes · 6 h 50 min ^br
 >
 > What is relationship without registration?
 
-- [ ] 🎬 **BR77D1** [Is there such a thing as love?](https://youtu.be/jgGQ2eYM2Vg) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-brockwood-park-30-august-1977/) · `CC YouTube`
+- [ ] **BR77D1** [Is there such a thing as love?](https://youtu.be/jgGQ2eYM2Vg) · `video` · [t](https://kfoundation.org/transcript/public-discussion-1-brockwood-park-30-august-1977/)
 > [!quote]- 30 August 1977
 > Q: Is it possible to see the whole content of consciousness?
 >
@@ -1290,7 +1290,7 @@ Brockwood Park · 27 August – 4 September 1977 · 6 episodes · 6 h 50 min ^br
 >
 > Through negation of what is not love, the other is.
 
-- [ ] 🎬 **BR77D2** [Why is your mind chattering?](https://youtu.be/rRrRy_cxPCo) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-brockwood-park-1-september-1977/) · `CC YouTube`
+- [ ] **BR77D2** [Why is your mind chattering?](https://youtu.be/rRrRy_cxPCo) · `video` · [t](https://kfoundation.org/transcript/public-discussion-2-brockwood-park-1-september-1977/)
 > [!quote]- 1 September 1977
 > Q: What is it to be aware and what is attention?
 >
@@ -1308,7 +1308,7 @@ Brockwood Park · 27 August – 4 September 1977 · 6 episodes · 6 h 50 min ^br
 >
 > In attention there is no centre and no ‘me’.
 
-- [ ] 🎬 **BR77T3** [What is at the very root of sorrow?](https://youtu.be/ETco2E-PgNw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-brockwood-park-3-september-1977/) · `CC YouTube`
+- [ ] **BR77T3** [What is at the very root of sorrow?](https://youtu.be/ETco2E-PgNw) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-brockwood-park-3-september-1977/)
 > [!quote]- 3 September 1977
 > We must investigate not only personal sorrow but also the sorrow of mankind.
 >
@@ -1328,7 +1328,7 @@ Brockwood Park · 27 August – 4 September 1977 · 6 episodes · 6 h 50 min ^br
 >
 > Note: a total of 50 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **BR77T4** [Is the flowering of goodness a matter of time?](https://youtu.be/inmUua26ydI) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-brockwood-park-4-september-1977/) · `CC YouTube`
+- [ ] **BR77T4** [Is the flowering of goodness a matter of time?](https://youtu.be/inmUua26ydI) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-brockwood-park-4-september-1977/)
 > [!quote]- 4 September 1977
 > What is the meaning and significance of meditation? The very inquiry becomes meditation.
 >
@@ -1347,7 +1347,7 @@ Brockwood Park · 27 August – 4 September 1977 · 6 episodes · 6 h 50 min ^br
 ### BR78T1-4 · The movement of desire
 Brockwood Park · 26 August – 3 September 1978 · 6 episodes · 7 h 58 min ^br78t1-4
 
-- [ ] 🎬 **BR78T1** [Can I strip myself of the network of language?](https://youtu.be/_Io-vhYnC4w) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-brockwood-park-26-august-1978/) · `CC YouTube`
+- [ ] **BR78T1** [Can I strip myself of the network of language?](https://youtu.be/_Io-vhYnC4w) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-brockwood-park-26-august-1978/)
 > [!quote]- 26 August 1978
 > Action based on a past conclusion, however right, however worthy, is still from the past and therefore still limited in terms of time.
 >
@@ -1361,7 +1361,7 @@ Brockwood Park · 26 August – 3 September 1978 · 6 episodes · 7 h 58 min ^br
 >
 > Can you look at fear, the actual sensation, without the word?
 
-- [ ] 🎬 **BR78T2** [How is one to have complete order?](https://youtu.be/XgkDph72sAw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-brockwood-park-27-august-1978/) · `CC YouTube`
+- [ ] **BR78T2** [How is one to have complete order?](https://youtu.be/XgkDph72sAw) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-brockwood-park-27-august-1978/)
 > [!quote]- 27 August 1978
 > Knowing consciously that one is in disorder psychologically, what is one to do?
 >
@@ -1371,7 +1371,7 @@ Brockwood Park · 26 August – 3 September 1978 · 6 episodes · 7 h 58 min ^br
 >
 > Why should the brain register psychologically, inwardly?
 
-- [ ] 🎬 **BR78D1** [Are you aware of the structure of yourself?](https://youtu.be/aZb56-ZesRg) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-brockwood-park-29-august-1978/) · `CC YouTube`
+- [ ] **BR78D1** [Are you aware of the structure of yourself?](https://youtu.be/aZb56-ZesRg) · `video` · [t](https://kfoundation.org/transcript/public-discussion-1-brockwood-park-29-august-1978/)
 > [!quote]- 29 August 1978
 > What is the need of a human mind, brain, to register anything at all?
 >
@@ -1385,7 +1385,7 @@ Brockwood Park · 26 August – 3 September 1978 · 6 episodes · 7 h 58 min ^br
 >
 > Find out what actually takes place when the structure observed is the observer himself.
 
-- [ ] 🎬 **BR78D2** [Can one learn through relationship?](https://youtu.be/uK6x0Vd4mSU) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-brockwood-park-31-august-1978/) · `CC YouTube`
+- [ ] **BR78D2** [Can one learn through relationship?](https://youtu.be/uK6x0Vd4mSU) · `video` · [t](https://kfoundation.org/transcript/public-discussion-2-brockwood-park-31-august-1978/)
 > [!quote]- 31 August 1978
 > What do we mean by learning?
 >
@@ -1401,7 +1401,7 @@ Brockwood Park · 26 August – 3 September 1978 · 6 episodes · 7 h 58 min ^br
 >
 > When we are attentive the structure is non-existent.
 
-- [ ] 🎬 **BR78T3** [How is freedom to be understood and lived?](https://youtu.be/FObkaNrZrkU) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-brockwood-park-2-september-1978/) · `CC YouTube`
+- [ ] **BR78T3** [How is freedom to be understood and lived?](https://youtu.be/FObkaNrZrkU) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-brockwood-park-2-september-1978/)
 > [!quote]- 2 September 1978
 > Is freedom the opposite of prison, of bondage, of repression? Is freedom to do what you like?
 >
@@ -1415,7 +1415,7 @@ Brockwood Park · 26 August – 3 September 1978 · 6 episodes · 7 h 58 min ^br
 >
 > Why we are all so frightened of death?
 
-- [ ] 🎬 **BR78T4** [The beginning of meditation](https://youtu.be/6y_zN5sCx68) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-brockwood-park-3-september-1978/) · `CC YouTube`
+- [ ] **BR78T4** [The beginning of meditation](https://youtu.be/6y_zN5sCx68) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-brockwood-park-3-september-1978/)
 > [!quote]- 3 September 1978
 > Meditation is not something that you do.
 >
@@ -1434,7 +1434,7 @@ Brockwood Park · 26 August – 3 September 1978 · 6 episodes · 7 h 58 min ^br
 ### BR79T1-4 · On being conditioned
 Brockwood Park · 25 August – 2 September 1979 · 6 episodes · 7 h 09 min ^br79t1-4
 
-- [ ] 🎬 **BR79T1** [What will make us change?](https://youtu.be/YY_rVTjmglQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-brockwood-park-25-august-1979/) · `CC YouTube`
+- [ ] **BR79T1** [What will make us change?](https://youtu.be/YY_rVTjmglQ) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-brockwood-park-25-august-1979/)
 > [!quote]- 25 August 1979
 > To think together is only possible if we for the moment forget ourselves, our own problems, our own inclinations, our intellectual capacities.
 >
@@ -1446,7 +1446,7 @@ Brockwood Park · 25 August – 2 September 1979 · 6 episodes · 7 h 09 min ^br
 >
 > In pure observation there is no effort and therefore the thing which has been put together as image begins to dissolve.
 
-- [ ] 🎬 **BR79T2** [Is thought the instrument of right action?](https://youtu.be/4wn9ee_iX0Y) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-brockwood-park-26-august-1979/) · `CC YouTube`
+- [ ] **BR79T2** [Is thought the instrument of right action?](https://youtu.be/4wn9ee_iX0Y) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-brockwood-park-26-august-1979/)
 > [!quote]- 26 August 1979
 > Can human consciousness be transformed?
 >
@@ -1462,7 +1462,7 @@ Brockwood Park · 25 August – 2 September 1979 · 6 episodes · 7 h 09 min ^br
 >
 > Our consciousness is the consciousness of mankind, and in freeing consciousness of its content we have responsibility to the whole. That is essentially the nature of love and compassion.
 
-- [ ] 🎬 **BR79Q1** [1st Question & Answer Meeting](https://youtu.be/6MouoYIAx0c) · [📄 transcript](https://kfoundation.org/transcript/public-questions-1-brockwood-park-28-august-1979/) · `CC YouTube`
+- [ ] **BR79Q1** [1st Question & Answer Meeting](https://youtu.be/6MouoYIAx0c) · `video` · [t](https://kfoundation.org/transcript/public-questions-1-brockwood-park-28-august-1979/)
 > [!quote]- 28 August 1979
 > Q1: Is it possible ever to be free of self-centred activity? Is there a real self apart from the self created image?
 >
@@ -1474,7 +1474,7 @@ Brockwood Park · 25 August – 2 September 1979 · 6 episodes · 7 h 09 min ^br
 >
 > Q5: Why does the mind so readily accept trivial answers to such deeply-felt problems?
 
-- [ ] 🎬 **BR79Q2** [2nd Question & Answer Meeting](https://youtu.be/q30pZBpuY24) · [📄 transcript](https://kfoundation.org/transcript/public-questions-2-brockwood-park-30-august-1979/) · `CC YouTube`
+- [ ] **BR79Q2** [2nd Question & Answer Meeting](https://youtu.be/q30pZBpuY24) · `video` · [t](https://kfoundation.org/transcript/public-questions-2-brockwood-park-30-august-1979/)
 > [!quote]- 30 August 1979
 > Q1: The speaker has said that going to an office every day from nine to five is an intolerable imprisonment. But in any society all kinds of jobs have to be done. Is K’s teaching therefore only for the few?
 >
@@ -1488,7 +1488,7 @@ Brockwood Park · 25 August – 2 September 1979 · 6 episodes · 7 h 09 min ^br
 >
 > Q6: I have tried all kinds of meditation, fasting and a voluntary solitary life, but it has come to nothing. Is there one thing or one quality that will end my seeking and my confusion, and if there is what am I to do?
 
-- [ ] 🎬 **BR79T3** [Can one know oneself completely?](https://youtu.be/nErCKUfZU8w) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-brockwood-park-1-september-1979/) · `CC YouTube`
+- [ ] **BR79T3** [Can one know oneself completely?](https://youtu.be/nErCKUfZU8w) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-brockwood-park-1-september-1979/)
 > [!quote]- 1 September 1979
 > Can we know ourselves completely?
 >
@@ -1504,7 +1504,7 @@ Brockwood Park · 25 August – 2 September 1979 · 6 episodes · 7 h 09 min ^br
 >
 > What is sorrow? When you climb a mountain you have to leave all your furniture behind, all your problems, because you can’t carry the furniture that you have collected up the hill. Let go and you will discover that there is a quality of mind, being absolutely free, that is able to perceive that which is eternal.
 
-- [ ] 🎬 **BR79T4** [Meditation, the timeless and love](https://youtu.be/QYIjwaQaiRg) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-brockwood-park-2-september-1979/) · `CC YouTube`
+- [ ] **BR79T4** [Meditation, the timeless and love](https://youtu.be/QYIjwaQaiRg) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-brockwood-park-2-september-1979/)
 > [!quote]- 2 September 1979
 > Guns, submarines, going to the moon, etc., are all actual realities created by thought. Thought has not created nature.
 >
@@ -1525,7 +1525,7 @@ Brockwood Park · 25 August – 2 September 1979 · 6 episodes · 7 h 09 min ^br
 ### BR80T1-4 · Why does the mind live in time?
 Brockwood Park · 30 August – 7 September 1980 · 6 episodes · 7 h 40 min ^br80t1-4
 
-- [ ] 🎬 **BR80T1** [What is right action in this chaotic world?](https://youtu.be/xMVhYKutjgI) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-brockwood-park-30-august-1980/) · `CC YouTube`
+- [ ] **BR80T1** [What is right action in this chaotic world?](https://youtu.be/xMVhYKutjgI) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-brockwood-park-30-august-1980/)
 > [!quote]- 30 August 1980
 > Psychologically, we are the world. And the world is us, each one of us.
 >
@@ -1541,7 +1541,7 @@ Brockwood Park · 30 August – 7 September 1980 · 6 episodes · 7 h 40 min ^br
 >
 > Can this movement of thought end?
 
-- [ ] 🎬 **BR80T2** [Can the brain transform itself?](https://youtu.be/KzBPntK9tfA) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-brockwood-park-31-august-1980/) · `CC YouTube`
+- [ ] **BR80T2** [Can the brain transform itself?](https://youtu.be/KzBPntK9tfA) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-brockwood-park-31-august-1980/)
 > [!quote]- 31 August 1980
 > Can the brain change itself completely?
 >
@@ -1557,7 +1557,7 @@ Brockwood Park · 30 August – 7 September 1980 · 6 episodes · 7 h 40 min ^br
 >
 > Can the mind be free of all comparison?
 
-- [ ] 🎬 **BR80Q1** [1st Question & Answer Meeting](https://youtu.be/5sn2VT_UML8) · [📄 transcript](https://kfoundation.org/transcript/public-questions-1-brockwood-park-2-september-1980/) · `CC YouTube`
+- [ ] **BR80Q1** [1st Question & Answer Meeting](https://youtu.be/5sn2VT_UML8) · `video` · [t](https://kfoundation.org/transcript/public-questions-1-brockwood-park-2-september-1980/)
 > [!quote]- 2 September 1980
 > Q1: You have spoken so much against organisations, so why do you have schools and foundations? And why do you speak?
 >
@@ -1573,7 +1573,7 @@ Brockwood Park · 30 August – 7 September 1980 · 6 episodes · 7 h 40 min ^br
 >
 > Q7: I derive strength from concentrating on a symbol. I belong to a group that encourages this. Is this an illusion?
 
-- [ ] 🎬 **BR80Q2** [2nd Question & Answer Meeting](https://youtu.be/7p7lx-D1KOQ) · [📄 transcript](https://kfoundation.org/transcript/public-questions-2-brockwood-park-4-september-1980/) · `CC YouTube`
+- [ ] **BR80Q2** [2nd Question & Answer Meeting](https://youtu.be/7p7lx-D1KOQ) · `video` · [t](https://kfoundation.org/transcript/public-questions-2-brockwood-park-4-september-1980/)
 > [!quote]- 4 September 1980
 > Q1: What is the relationship between thought and consciousness? Why do we seem unable to go beyond thought?
 >
@@ -1591,7 +1591,7 @@ Brockwood Park · 30 August – 7 September 1980 · 6 episodes · 7 h 40 min ^br
 >
 > Q8: I have been a member of a Gurdjieff group. I find it has given me a background to better understand what you are saying. Should I continue with such a group to possibly help others, as I was helped? Or does such a group make for fragmentation? Q9: What is freedom?
 
-- [ ] 🎬 **BR80T3** [What is the relationship between the inner and outer confusion?](https://youtu.be/meZdaRLeTSk) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-brockwood-park-6-september-1980/) · `CC YouTube`
+- [ ] **BR80T3** [What is the relationship between the inner and outer confusion?](https://youtu.be/meZdaRLeTSk) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-brockwood-park-6-september-1980/)
 > [!quote]- 6 September 1980
 > Why is there this inward disorder which naturally must express itself in outward disorder?
 >
@@ -1611,7 +1611,7 @@ Brockwood Park · 30 August – 7 September 1980 · 6 episodes · 7 h 40 min ^br
 >
 > You must have a mind that is capable of receiving the whole universe, and that is possible only when the mind is clear of confusion and fear.
 
-- [ ] 🎬 **BR80T4** [Religion, death and meditation](https://youtu.be/u-aQeSu0ink) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-brockwood-park-7-september-1980/) · `CC YouTube`
+- [ ] **BR80T4** [Religion, death and meditation](https://youtu.be/u-aQeSu0ink) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-brockwood-park-7-september-1980/)
 > [!quote]- 7 September 1980
 > There is no Eastern thinking or Western thinking, there is only thinking.
 >
@@ -1636,7 +1636,7 @@ Brockwood Park · 30 August – 7 September 1980 · 6 episodes · 7 h 40 min ^br
 ### BR81T1-4 · Our consciousness is the common ground on which all humanity stands
 Brockwood Park · 29 August – 6 September 1981 · 6 episodes · 7 h 40 min ^br81t1-4
 
-- [ ] 🎬 **BR81T1** [Thought and the problems of our world](https://youtu.be/sXKDU6GXM-4) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-brockwood-park-29-august-1981/) · `CC YouTube`
+- [ ] **BR81T1** [Thought and the problems of our world](https://youtu.be/sXKDU6GXM-4) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-brockwood-park-29-august-1981/)
 > [!quote]- 29 August 1981
 > The politicians are thinking in terms of tribalism. They have not the global outlook or the concern for the whole of humanity.
 >
@@ -1652,7 +1652,7 @@ Brockwood Park · 29 August – 6 September 1981 · 6 episodes · 7 h 40 min ^br
 >
 > Is there a deeper cause which brings about the terrible division between human beings?
 
-- [ ] 🎬 **BR81T2** [Looking at the whole content of consciousness](https://youtu.be/YXC-AkZt2Ks) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-brockwood-park-30-august-1981/) · `CC YouTube`
+- [ ] **BR81T2** [Looking at the whole content of consciousness](https://youtu.be/YXC-AkZt2Ks) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-brockwood-park-30-august-1981/)
 > [!quote]- 30 August 1981
 > There is nothing sacred about thought, yet what thought has invented, thought assumes is sacred and then begins to worship it as being sacred. So thought is worshipping itself.
 >
@@ -1670,7 +1670,7 @@ Brockwood Park · 29 August – 6 September 1981 · 6 episodes · 7 h 40 min ^br
 >
 > Is love the awakening of the whole of the brain?
 
-- [ ] 🎬 **BR81Q1** [1st Question & Answer Meeting](https://youtu.be/ntDcVa740cU) · [📄 transcript](https://kfoundation.org/transcript/public-questions-1-brockwood-park-1-september-1981/) · `CC YouTube`
+- [ ] **BR81Q1** [1st Question & Answer Meeting](https://youtu.be/ntDcVa740cU) · `video` · [t](https://kfoundation.org/transcript/public-questions-1-brockwood-park-1-september-1981/)
 > [!quote]- 1 September 1981
 > Q1: You have often said that no one can show the way to truth, yet your schools are said to help their members to understand themselves. Is this not a contradiction? Does it not create an elite atmosphere?
 >
@@ -1678,7 +1678,7 @@ Brockwood Park · 29 August – 6 September 1981 · 6 episodes · 7 h 40 min ^br
 >
 > Q3: I am in pain. However I try to meet it I do not come to the totality of the fact. It invariably remains partial and becomes an abstraction, and the pain continues. How can I penetrate the problem without it becoming theoretical?
 
-- [ ] 🎬 **BR81Q2** [2nd Question & Answer Meeting](https://youtu.be/K-zyiuF1WPo) · [📄 transcript](https://kfoundation.org/transcript/public-questions-2-brockwood-park-3-september-1981/) · `CC YouTube`
+- [ ] **BR81Q2** [2nd Question & Answer Meeting](https://youtu.be/K-zyiuF1WPo) · `video` · [t](https://kfoundation.org/transcript/public-questions-2-brockwood-park-3-september-1981/)
 > [!quote]- 3 September 1981
 > Q1: We find ourselves living in fear of war, of losing a job, if we have one, in fear of terrorism, of the violence of our children, of being at the mercy of inept politicians. How do we meet life as it is today?
 >
@@ -1690,7 +1690,7 @@ Brockwood Park · 29 August – 6 September 1981 · 6 episodes · 7 h 40 min ^br
 >
 > Q5: You say liberation is not an individual matter but concerns humanity as a whole. Yet liberating insight has been the unique achievement of individuals like the Buddha and the Christ, and perhaps yourself. How can it be a matter of the whole of humanity?
 
-- [ ] 🎬 **BR81T3** [Knowledge, sorrow, death, and to be free of the content of consciousness](https://youtu.be/2awlnBwslbQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-brockwood-park-5-september-1981/) · `CC YouTube`
+- [ ] **BR81T3** [Knowledge, sorrow, death, and to be free of the content of consciousness](https://youtu.be/2awlnBwslbQ) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-brockwood-park-5-september-1981/)
 > [!quote]- 5 September 1981
 > Any action born of knowledge must be incomplete, and from that incompleteness all our problems arise.
 >
@@ -1706,7 +1706,7 @@ Brockwood Park · 29 August – 6 September 1981 · 6 episodes · 7 h 40 min ^br
 >
 > If you let the whole content be wiped away by insight you have contributed to consciousness an enormous amount. You have brought a totally new dimension into consciousness. And what you have brought is so colossally important because you have brought real freedom from sorrow to man.
 
-- [ ] 🎬 **BR81T4** [What is meditation?](https://youtu.be/aw96QLmEziw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-brockwood-park-6-september-1981/) · `CC YouTube`
+- [ ] **BR81T4** [What is meditation?](https://youtu.be/aw96QLmEziw) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-brockwood-park-6-september-1981/)
 > [!quote]- 6 September 1981
 > Religious life, beauty and meditation go together. They are not states to be compartmentalised and kept separate.
 >
@@ -1723,7 +1723,7 @@ Brockwood Park · 29 August – 6 September 1981 · 6 episodes · 7 h 40 min ^br
 ### LO82T1-2 · London Talks, 1982
 London · 5 – 6 June 1982 · 2 episodes · 2 h 27 min ^lo82t1-2
 
-- [ ] 🎧 **LO82T1** [Is it possible not to have conflict and not to have images?](https://youtu.be/jCdPGOxFt_0) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-london-5-june-1982/) · `CC YouTube`
+- [ ] **LO82T1** [Is it possible not to have conflict and not to have images?](https://youtu.be/jCdPGOxFt_0) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-london-5-june-1982/)
 > [!quote]- 5 June 1982
 > Can there be peace in isolation?
 >
@@ -1745,7 +1745,7 @@ London · 5 – 6 June 1982 · 2 episodes · 2 h 27 min ^lo82t1-2
 >
 > Is desire the action of thought?
 
-- [ ] 🎬 **LO82T2** [Order in consciousness](https://youtu.be/hta0Aae2ZLY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-london-6-june-1982/) · `CC YouTube`
+- [ ] **LO82T2** [Order in consciousness](https://youtu.be/hta0Aae2ZLY) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-london-6-june-1982/)
 > [!quote]- 6 June 1982
 > Is one aware of the root of fear, the conscious as well as the hidden?
 >
@@ -1768,7 +1768,7 @@ London · 5 – 6 June 1982 · 2 episodes · 2 h 27 min ^lo82t1-2
 ### BR82T1-4 · A different kind of intelligence
 Brockwood Park · 28 August – 5 September 1982 · 6 episodes · 7 h 33 min ^br82t1-4
 
-- [ ] 🎬 **BR82T1** [What can we do in this world?](https://youtu.be/luHW3KchCcw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-brockwood-park-28-august-1982/) · `CC YouTube`
+- [ ] **BR82T1** [What can we do in this world?](https://youtu.be/luHW3KchCcw) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-brockwood-park-28-august-1982/)
 > [!quote]- 28 August 1982
 > If we are not committed to any ideology, what is our natural response to the horror going on?
 >
@@ -1782,7 +1782,7 @@ Brockwood Park · 28 August – 5 September 1982 · 6 episodes · 7 h 33 min ^br
 >
 > Has love or relationship a cause? Can human beings live without cause?
 
-- [ ] 🎬 **BR82T2** [What has happened to mankind?](https://youtu.be/tTbcxER89HY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-brockwood-park-29-august-1982/) · `CC YouTube`
+- [ ] **BR82T2** [What has happened to mankind?](https://youtu.be/tTbcxER89HY) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-brockwood-park-29-august-1982/)
 > [!quote]- 29 August 1982
 > Does living according to ideals breed conflict? Are facts much more real than our conclusions about the facts?
 >
@@ -1798,7 +1798,7 @@ Brockwood Park · 28 August – 5 September 1982 · 6 episodes · 7 h 33 min ^br
 >
 > Can I observe without movement of thought or time?
 
-- [ ] 🎬 **BR82Q1** [1st Question & Answer Meeting](https://youtu.be/4JIslA35p9k) · [📄 transcript](https://kfoundation.org/transcript/public-questions-1-brockwood-park-31-august-1982/) · `CC YouTube`
+- [ ] **BR82Q1** [1st Question & Answer Meeting](https://youtu.be/4JIslA35p9k) · `video` · [t](https://kfoundation.org/transcript/public-questions-1-brockwood-park-31-august-1982/)
 > [!quote]- 31 August 1982
 > Do questions need answers?
 >
@@ -1810,7 +1810,7 @@ Brockwood Park · 28 August – 5 September 1982 · 6 episodes · 7 h 33 min ^br
 >
 > Q4: To exist I have to perform daily mechanical tasks without any meaning. This lack of meaning leads to a feeling of destructiveness, an inner rage. I see this clearly in myself and the same process growing in the rise of terrorism, crime and delinquency. There is the feeling that nothing can be done about this arising chaos, that society is destined to collapse. How does one approach this tremendous chaos both without and within oneself?
 
-- [ ] 🎬 **BR82Q2** [2nd Question & Answer Meeting](https://youtu.be/Wop6CJdyG6k) · [📄 transcript](https://kfoundation.org/transcript/public-questions-2-brockwood-park-2-september-1982/) · `CC YouTube`
+- [ ] **BR82Q2** [2nd Question & Answer Meeting](https://youtu.be/Wop6CJdyG6k) · `video` · [t](https://kfoundation.org/transcript/public-questions-2-brockwood-park-2-september-1982/)
 > [!quote]- 2 September 1982
 > Q1: Most of us are married or involved in a close relationship which began for all the wrong reasons you have so correctly described. Can such a marriage or relationship ever be made into a really positive force?
 >
@@ -1824,7 +1824,7 @@ Brockwood Park · 28 August – 5 September 1982 · 6 episodes · 7 h 33 min ^br
 >
 > Q6: At the talks you give many of us feel or sense something of immeasurable importance. This is not romantic fantasy, or illusion. It is more profoundly real than much of the rest of our lives. But after I leave I cannot stop the gradual dissipation of that great profoundness. Sir, this is a true tragedy. What can one do?
 
-- [ ] 🎬 **BR82T3** [The intelligence which brings order and peace](https://youtu.be/lVc3Nc6QqMg) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-brockwood-park-4-september-1982/) · `CC YouTube`
+- [ ] **BR82T3** [The intelligence which brings order and peace](https://youtu.be/lVc3Nc6QqMg) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-brockwood-park-4-september-1982/)
 > [!quote]- 4 September 1982
 > What is intelligence which alone can bring about complete order and peace? Is intelligence the perception of what is true?
 >
@@ -1836,7 +1836,7 @@ Brockwood Park · 28 August – 5 September 1982 · 6 episodes · 7 h 33 min ^br
 >
 > How can I love when I am caught in a vast structure of memories?
 
-- [ ] 🎬 **BR82T4** [The beauty of death as part of life](https://youtu.be/dredvOQE9Jg) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-brockwood-park-5-september-1982/) · `CC YouTube`
+- [ ] **BR82T4** [The beauty of death as part of life](https://youtu.be/dredvOQE9Jg) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-brockwood-park-5-september-1982/)
 > [!quote]- 5 September 1982
 > What is beauty? Where is beauty?
 >
@@ -1853,7 +1853,7 @@ Brockwood Park · 28 August – 5 September 1982 · 6 episodes · 7 h 33 min ^br
 ### BR83T1-4 · The world of peace
 Brockwood Park · 27 August – 4 September 1983 · 6 episodes · 8 h 01 min ^br83t1-4
 
-- [ ] 🎬 **BR83T1** [How can the brain transform itself?](https://youtu.be/kCn5hgxEmi0) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-brockwood-park-27-august-1983/) · `CC YouTube`
+- [ ] **BR83T1** [How can the brain transform itself?](https://youtu.be/kCn5hgxEmi0) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-brockwood-park-27-august-1983/)
 > [!quote]- 27 August 1983
 > Is it possible to bring about a mutation in the very brain cells themselves, conditioned for thousands of years? Either one says that it is not possible and closes the door or one says, ‘I really don't know.’
 >
@@ -1867,7 +1867,7 @@ Brockwood Park · 27 August – 4 September 1983 · 6 episodes · 8 h 01 min ^br
 >
 > Division between memory and the observer creates conflict.
 
-- [ ] 🎬 **BR83T2** [Only in peace can the human mind be free](https://youtu.be/01Jt1OTJr9M) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-brockwood-park-28-august-1983/) · `CC YouTube`
+- [ ] **BR83T2** [Only in peace can the human mind be free](https://youtu.be/01Jt1OTJr9M) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-brockwood-park-28-august-1983/)
 > [!quote]- 28 August 1983
 > Why can’t man, who has learned so much, live in peace?
 >
@@ -1879,7 +1879,7 @@ Brockwood Park · 27 August – 4 September 1983 · 6 episodes · 8 h 01 min ^br
 >
 > How do you observe your relationship with another? Can you look, observe, without any identity?
 
-- [ ] 🎬 **BR83Q1** [1st Question & Answer Meeting](https://youtu.be/Q463m1vgr0Q) · [📄 transcript](https://kfoundation.org/transcript/public-questions-1-brockwood-park-30-august-1983/) · `CC YouTube`
+- [ ] **BR83Q1** [1st Question & Answer Meeting](https://youtu.be/Q463m1vgr0Q) · `video` · [t](https://kfoundation.org/transcript/public-questions-1-brockwood-park-30-august-1983/)
 > [!quote]- 30 August 1983
 > From whom do you expect the answers?
 >
@@ -1891,7 +1891,7 @@ Brockwood Park · 27 August – 4 September 1983 · 6 episodes · 8 h 01 min ^br
 >
 > Q: How does one break free of habits?
 
-- [ ] 🎬 **BR83Q2** [2nd Question & Answer Meeting](https://youtu.be/BsbwEgFvdP4) · [📄 transcript](https://kfoundation.org/transcript/public-questions-2-brockwood-park-1-september-1983/) · `CC YouTube`
+- [ ] **BR83Q2** [2nd Question & Answer Meeting](https://youtu.be/BsbwEgFvdP4) · `video` · [t](https://kfoundation.org/transcript/public-questions-2-brockwood-park-1-september-1983/)
 > [!quote]- 1 September 1983
 > Is your brain free from problems?
 >
@@ -1905,7 +1905,7 @@ Brockwood Park · 27 August – 4 September 1983 · 6 episodes · 8 h 01 min ^br
 >
 > Q5: You treat cathedrals built by men as the outcome of thought and therefore of no value to understanding, but to me they seem to be inspired by some universal energy linking the two most important factors in man's life: matter and spirit. This unity is the core and movement of humanity. Is there no spiritual value in the inspired works of man?
 
-- [ ] 🎬 **BR83T3** [Freedom from the self](https://youtu.be/0wqmthX5zKQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-brockwood-park-3-september-1983/) · `CC YouTube`
+- [ ] **BR83T3** [Freedom from the self](https://youtu.be/0wqmthX5zKQ) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-brockwood-park-3-september-1983/)
 > [!quote]- 3 September 1983
 > Is the psychological process of time, the movement from ‘what is’ to ‘what should be’, one of the causes of fear?
 >
@@ -1919,7 +1919,7 @@ Brockwood Park · 27 August – 4 September 1983 · 6 episodes · 8 h 01 min ^br
 >
 > Can the self, the ‘me’, the ego, all the self-centred activity which is the movement of memory, end?
 
-- [ ] 🎬 **BR83T4** [What kind of brain is needed for meditation?](https://youtu.be/UN3MIrfBcC8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-brockwood-park-4-september-1983/) · `CC YouTube`
+- [ ] **BR83T4** [What kind of brain is needed for meditation?](https://youtu.be/UN3MIrfBcC8) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-brockwood-park-4-september-1983/)
 > [!quote]- 4 September 1983
 > What is creation? What is the origin of all existence? Was there a beginning and is there an end to all this?
 >
@@ -1936,7 +1936,7 @@ Brockwood Park · 27 August – 4 September 1983 · 6 episodes · 8 h 01 min ^br
 ### BR84T1-4 · The ending of sorrow
 Brockwood Park · 25 August – 2 September 1984 · 6 episodes · 7 h 52 min ^br84t1-4
 
-- [ ] 🎬 **BR84T1** [The cause of conflict in relationship](https://youtu.be/SaloO4_MvxE) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-brockwood-park-25-august-1984/) · `CC YouTube`
+- [ ] **BR84T1** [The cause of conflict in relationship](https://youtu.be/SaloO4_MvxE) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-brockwood-park-25-august-1984/)
 > [!quote]- 25 August 1984
 > Can the cause of conflict be analysed?
 >
@@ -1962,7 +1962,7 @@ Brockwood Park · 25 August – 2 September 1984 · 6 episodes · 7 h 52 min ^br
 >
 > Inwardly, is there security at all?
 
-- [ ] 🎬 **BR84T2** [Looking at fear, that extraordinary jewel](https://youtu.be/iuYZPwYB0f8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-brockwood-park-26-august-1984/) · `CC YouTube`
+- [ ] **BR84T2** [Looking at fear, that extraordinary jewel](https://youtu.be/iuYZPwYB0f8) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-brockwood-park-26-august-1984/)
 > [!quote]- 26 August 1984
 > If all time is contained in the now, what is our relationship to each other and what is action?
 >
@@ -1978,7 +1978,7 @@ Brockwood Park · 25 August – 2 September 1984 · 6 episodes · 7 h 52 min ^br
 >
 > In consciousness is the whole movement of time and thought. Consciousness is what you are. Consciousness is shared by all.
 
-- [ ] 🎬 **BR84Q1** [1st Question & Answer Meeting](https://youtu.be/0LPv6kXJGdk) · [📄 transcript](https://kfoundation.org/transcript/public-questions-1-brockwood-park-28-august-1984/) · `CC YouTube`
+- [ ] **BR84Q1** [1st Question & Answer Meeting](https://youtu.be/0LPv6kXJGdk) · `video` · [t](https://kfoundation.org/transcript/public-questions-1-brockwood-park-28-august-1984/)
 > [!quote]- 28 August 1984
 > Understanding problems, and the art of living.
 >
@@ -1990,7 +1990,7 @@ Brockwood Park · 25 August – 2 September 1984 · 6 episodes · 7 h 52 min ^br
 >
 > Q4: Is there such a thing as good or evil in the world, or are these human concepts, values, suppositions and projections?
 
-- [ ] 🎬 **BR84Q2** [2nd Question & Answer Meeting](https://youtu.be/QEwqCUH4Fvk) · [📄 transcript](https://kfoundation.org/transcript/public-questions-2-brockwood-park-30-august-1984/) · `CC YouTube`
+- [ ] **BR84Q2** [2nd Question & Answer Meeting](https://youtu.be/QEwqCUH4Fvk) · `video` · [t](https://kfoundation.org/transcript/public-questions-2-brockwood-park-30-august-1984/)
 > [!quote]- 30 August 1984
 > How does one find peace in the world, and in oneself?
 >
@@ -2004,7 +2004,7 @@ Brockwood Park · 25 August – 2 September 1984 · 6 episodes · 7 h 52 min ^br
 >
 > Q5: When you are no longer physically with us what are those of us who understand your message, even if only intellectually, to do? Do we continue working on ourselves and forget the rest of the world, or try to spread your teachings as we see it?
 
-- [ ] 🎬 **BR84T3** [Is it possible to end all sorrow?](https://youtu.be/xrHEe7vnmEo) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-brockwood-park-1-september-1984/) · `CC YouTube`
+- [ ] **BR84T3** [Is it possible to end all sorrow?](https://youtu.be/xrHEe7vnmEo) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-brockwood-park-1-september-1984/)
 > [!quote]- 1 September 1984
 > Is there a morality that is not relative or limited?
 >
@@ -2020,7 +2020,7 @@ Brockwood Park · 25 August – 2 September 1984 · 6 episodes · 7 h 52 min ^br
 >
 > Finding out requires the energy of intelligence.
 
-- [ ] 🎬 **BR84T4** [The nature, depth and beauty of death](https://youtu.be/V8V_WeCrNzc) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-brockwood-park-2-september-1984/) · `CC YouTube`
+- [ ] **BR84T4** [The nature, depth and beauty of death](https://youtu.be/V8V_WeCrNzc) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-brockwood-park-2-september-1984/)
 > [!quote]- 2 September 1984
 > Is there time in the very action of thought?
 >
@@ -2041,7 +2041,7 @@ Brockwood Park · 25 August – 2 September 1984 · 6 episodes · 7 h 52 min ^br
 ### BR85T1-4 · Facing a world in crisis
 Brockwood Park · 24 August – 1 September 1985 · 6 episodes · 7 h 31 min ^br85t1-4
 
-- [ ] 🎬 **BR85T1** [Why do we have so many problems?](https://youtu.be/Cp4uFzuTtRA) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-brockwood-park-24-august-1985/) · `CC YouTube en-GB`
+- [ ] **BR85T1** [Why do we have so many problems?](https://youtu.be/Cp4uFzuTtRA) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-brockwood-park-24-august-1985/)
 > [!quote]- 24 August 1985
 > How do you approach a problem or challenge?
 >
@@ -2059,7 +2059,7 @@ Brockwood Park · 24 August – 1 September 1985 · 6 episodes · 7 h 31 min ^br
 >
 > Can one remain quiet and watch? Are observation and love related?
 
-- [ ] 🎬 **BR85T2** [The relationship of time and thought to fear](https://youtu.be/CmHezO4chVc) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-brockwood-park-25-august-1985/) · `CC YouTube en-GB`
+- [ ] **BR85T2** [The relationship of time and thought to fear](https://youtu.be/CmHezO4chVc) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-brockwood-park-25-august-1985/)
 > [!quote]- 25 August 1985
 > What is the nature of beauty? What is its relationship to thought, time and love? Can memory apprehend that which is beautiful?
 >
@@ -2073,7 +2073,7 @@ Brockwood Park · 24 August – 1 September 1985 · 6 episodes · 7 h 31 min ^br
 >
 > Is fear related to time and thought? Is it possible to end fear now so completely that you are free?
 
-- [ ] 🎬 **BR85Q1** [1st Question & Answer Meeting](https://youtu.be/rpWKg66m9n4) · [📄 transcript](https://kfoundation.org/transcript/public-questions-1-brockwood-park-27-august-1985/) · `CC YouTube en-GB`
+- [ ] **BR85Q1** [1st Question & Answer Meeting](https://youtu.be/rpWKg66m9n4) · `video` · [t](https://kfoundation.org/transcript/public-questions-1-brockwood-park-27-august-1985/)
 > [!quote]- 27 August 1985
 > Why are you here?
 >
@@ -2087,7 +2087,7 @@ Brockwood Park · 24 August – 1 September 1985 · 6 episodes · 7 h 31 min ^br
 >
 > Q5: What is total vision? Is it an extension of our normal brain function or something totally different?
 
-- [ ] 🎬 **BR85Q2** [2nd Question & Answer Meeting](https://youtu.be/1aUEvVw_nCs) · [📄 transcript](https://kfoundation.org/transcript/public-questions-2-brockwood-park-29-august-1985/) · `CC YouTube en-GB`
+- [ ] **BR85Q2** [2nd Question & Answer Meeting](https://youtu.be/1aUEvVw_nCs) · `video` · [t](https://kfoundation.org/transcript/public-questions-2-brockwood-park-29-august-1985/)
 > [!quote]- 29 August 1985
 > Is it possible to be totally free of influence, to find the origin, the beginning of all things?
 >
@@ -2101,7 +2101,7 @@ Brockwood Park · 24 August – 1 September 1985 · 6 episodes · 7 h 31 min ^br
 >
 > Q5: There are many accounts of people following a particular discipline who come upon the immeasurable. Are they self-deluded, or have they come to this somehow despite their efforts?
 
-- [ ] 🎬 **BR85T3** [The relationship of freedom to self-interest](https://youtu.be/Cg4a9MnjG3k) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-brockwood-park-31-august-1985/) · `CC YouTube en-GB`
+- [ ] **BR85T3** [The relationship of freedom to self-interest](https://youtu.be/Cg4a9MnjG3k) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-brockwood-park-31-august-1985/)
 > [!quote]- 31 August 1985
 > Do we realize how very little freedom we have?
 >
@@ -2115,7 +2115,7 @@ Brockwood Park · 24 August – 1 September 1985 · 6 episodes · 7 h 31 min ^br
 >
 > Where there is love there is absolute freedom. Can we live our daily life with that perfume?
 
-- [ ] 🎬 **BR85T4** [The nature of the brain that lives religiously](https://youtu.be/D2InOZ2reLU) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-brockwood-park-1-september-1985/) · `CC YouTube en-GB`
+- [ ] **BR85T4** [The nature of the brain that lives religiously](https://youtu.be/D2InOZ2reLU) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-brockwood-park-1-september-1985/)
 > [!quote]- 1 September 1985
 > Do we realize that we are the world and the world is us?
 >
@@ -2132,7 +2132,7 @@ Brockwood Park · 24 August – 1 September 1985 · 6 episodes · 7 h 31 min ^br
 ### MA61T7-8 · Death and the religious mind
 Madras (Chennai) · 13 – 17 December 1961 · 2 episodes · 1 h 57 min ^ma61t7-8
 
-- [ ] 🎧 **MA61T7** [Death is not separate from life](https://youtu.be/ef5HxUsp2QE) · [📄 transcript](https://kfoundation.org/transcript/public-talk-7-madras-13-december-1961/) · `CC YouTube`
+- [ ] **MA61T7** [Death is not separate from life](https://youtu.be/ef5HxUsp2QE) · `audio` · [t](https://kfoundation.org/transcript/public-talk-7-madras-13-december-1961/)
 > [!quote]- 13 December 1961
 > Is it possible to live in this world without struggle and effort?
 >
@@ -2146,7 +2146,7 @@ Madras (Chennai) · 13 – 17 December 1961 · 2 episodes · 1 h 57 min ^ma61t7-
 >
 > Can we psychologically die to everything we have known?
 
-- [ ] 🎧 **MA61T8** [The religious mind frees itself from the known](https://youtu.be/HpYmZ8KyG8Q) · [📄 transcript](https://kfoundation.org/transcript/public-talk-8-madras-17-december-1961/) · `CC YouTube`
+- [ ] **MA61T8** [The religious mind frees itself from the known](https://youtu.be/HpYmZ8KyG8Q) · `audio` · [t](https://kfoundation.org/transcript/public-talk-8-madras-17-december-1961/)
 > [!quote]- 17 December 1961
 > Only the religious mind can solve our problems, not the scientific mind.
 >
@@ -2167,7 +2167,7 @@ Madras (Chennai) · 13 – 17 December 1961 · 2 episodes · 1 h 57 min ^ma61t7-
 ### ND62T1-8 · A complete revolution of the mind
 New Delhi · 21 January – 14 February 1962 · 9 episodes · 8 h 36 min ^nd62t1-8
 
-- [ ] 🎧 **ND62T1** [By questioning everything an extraordinary revolution takes place](https://youtu.be/RIdy5Y0hSaE) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-new-delhi-21-january-1962/) · `CC whisper`
+- [ ] **ND62T1** [By questioning everything an extraordinary revolution takes place](https://youtu.be/RIdy5Y0hSaE) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-new-delhi-21-january-1962/)
 > [!quote]- 21 January 1962
 > We are not individuals; we are the result of the collective.
 >
@@ -2183,7 +2183,7 @@ New Delhi · 21 January – 14 February 1962 · 9 episodes · 8 h 36 min ^nd62t1
 >
 > (Note that the original recording was paused twice for technical reasons.)
 
-- [ ] 🎧 **ND62T2** [A new mind free from the past and authority](https://youtu.be/xrF64RM4urk) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-new-delhi-24-january-1962/) · `CC whisper`
+- [ ] **ND62T2** [A new mind free from the past and authority](https://youtu.be/xrF64RM4urk) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-new-delhi-24-january-1962/)
 > [!quote]- 24 January 1962
 > Is it possible for an individual to bring about a new mind?
 >
@@ -2201,7 +2201,7 @@ New Delhi · 21 January – 14 February 1962 · 9 episodes · 8 h 36 min ^nd62t1
 >
 > When the mind gives complete attention to seeing, it has broken down the past.
 
-- [ ] 🎧 **ND62T3** [The energy that brings about a mutation of the mind](https://youtu.be/pOsbURi8QIM) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-new-delhi-28-january-1962/) · `CC whisper`
+- [ ] **ND62T3** [The energy that brings about a mutation of the mind](https://youtu.be/pOsbURi8QIM) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-new-delhi-28-january-1962/)
 > [!quote]- 28 January 1962
 > How is a mutation of the mind to take place?
 >
@@ -2223,7 +2223,7 @@ New Delhi · 21 January – 14 February 1962 · 9 episodes · 8 h 36 min ^nd62t1
 >
 > We need tremendous energy.
 
-- [ ] 🎧 **ND62D1** [Seeing one conditioning totally breaks down all conditioning](https://youtu.be/0EaXM-cUbjc) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-new-delhi-2-february-1962/) · `CC whisper`
+- [ ] **ND62D1** [Seeing one conditioning totally breaks down all conditioning](https://youtu.be/0EaXM-cUbjc) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-1-new-delhi-2-february-1962/)
 > [!quote]- 2 February 1962
 > Q: Who is responsible for this chaos and suffering?
 >
@@ -2243,7 +2243,7 @@ New Delhi · 21 January – 14 February 1962 · 9 episodes · 8 h 36 min ^nd62t1
 >
 > Q: Is there anything sacred?
 
-- [ ] 🎧 **ND62T5** [A religious mind has no belief](https://youtu.be/i21-6LaIZ0c) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-new-delhi-4-february-1962/) · `CC whisper`
+- [ ] **ND62T5** [A religious mind has no belief](https://youtu.be/i21-6LaIZ0c) · `audio` · [t](https://kfoundation.org/transcript/public-talk-5-new-delhi-4-february-1962/)
 > [!quote]- 4 February 1962
 > The act of denial.
 >
@@ -2263,7 +2263,7 @@ New Delhi · 21 January – 14 February 1962 · 9 episodes · 8 h 36 min ^nd62t1
 >
 > (Note that the original recording was paused once for technical reasons.)
 
-- [ ] 🎧 **ND62T6** [Laying the right foundation for meditation](https://youtu.be/avS26TbmnXo) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-new-delhi-7-february-1962/) · `CC whisper`
+- [ ] **ND62T6** [Laying the right foundation for meditation](https://youtu.be/avS26TbmnXo) · `audio` · [t](https://kfoundation.org/transcript/public-talk-6-new-delhi-7-february-1962/)
 > [!quote]- 7 February 1962
 > The nature of mediocrity.
 >
@@ -2283,7 +2283,7 @@ New Delhi · 21 January – 14 February 1962 · 9 episodes · 8 h 36 min ^nd62t1
 >
 > The still mind is not seeking experience of any kind.
 
-- [ ] 🎧 **ND62D2** [Dreams and consciousness](https://youtu.be/onDoES1jV7w) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-new-delhi-9-february-1962/) · `CC whisper`
+- [ ] **ND62D2** [Dreams and consciousness](https://youtu.be/onDoES1jV7w) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-2-new-delhi-9-february-1962/)
 > [!quote]- 9 February 1962
 > With what integrity and seriousness do you ask questions?
 >
@@ -2299,7 +2299,7 @@ New Delhi · 21 January – 14 February 1962 · 9 episodes · 8 h 36 min ^nd62t1
 >
 > To pay total attention there must be freedom from the known.
 
-- [ ] 🎧 **ND62T7** [Investigating fear and death](https://youtu.be/jNy0SJ576rs) · [📄 transcript](https://kfoundation.org/transcript/public-talk-7-new-delhi-11-february-1962/) · `CC whisper`
+- [ ] **ND62T7** [Investigating fear and death](https://youtu.be/jNy0SJ576rs) · `audio` · [t](https://kfoundation.org/transcript/public-talk-7-new-delhi-11-february-1962/)
 > [!quote]- 11 February 1962
 > Investigation is impeded or denied when there is a motive.
 >
@@ -2317,7 +2317,7 @@ New Delhi · 21 January – 14 February 1962 · 9 episodes · 8 h 36 min ^nd62t1
 >
 > Is it possible to die to everything you have known?
 
-- [ ] 🎧 **ND62T8** [The freedom and energy necessary for a new way of living](https://youtu.be/9EBrzCjqG4A) · [📄 transcript](https://kfoundation.org/transcript/public-talk-8-new-delhi-14-february-1962/) · `CC whisper`
+- [ ] **ND62T8** [The freedom and energy necessary for a new way of living](https://youtu.be/9EBrzCjqG4A) · `audio` · [t](https://kfoundation.org/transcript/public-talk-8-new-delhi-14-february-1962/)
 > [!quote]- 14 February 1962
 > If one is to find out what freedom is, one must question everything.
 >
@@ -2340,7 +2340,7 @@ New Delhi · 21 January – 14 February 1962 · 9 episodes · 8 h 36 min ^nd62t1
 ### ND66T1-4 · A total revolution of the mind
 New Delhi · 15 – 25 December 1966 · 4 episodes · 4 h 57 min ^nd66t1-4
 
-- [ ] 🎧 **ND66T1** [How is a mind so heavily conditioned to be made new?](https://youtu.be/HdjjPZJIDmA) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-new-delhi-15-december-1966/) · `CC whisper`
+- [ ] **ND66T1** [How is a mind so heavily conditioned to be made new?](https://youtu.be/HdjjPZJIDmA) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-new-delhi-15-december-1966/)
 > [!quote]- 15 December 1966
 > You cannot look at a problem if you are depending on your personal inclination or guided by temperament.
 >
@@ -2356,7 +2356,7 @@ New Delhi · 15 – 25 December 1966 · 4 episodes · 4 h 57 min ^nd66t1-4
 >
 > Clarity and care are denied when you condemn or justify what you see.
 
-- [ ] 🎧 **ND66T2** [Time and will have not changed man](https://youtu.be/5CWfrcWjrGY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-new-delhi-18-december-1966/) · `CC whisper`
+- [ ] **ND66T2** [Time and will have not changed man](https://youtu.be/5CWfrcWjrGY) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-new-delhi-18-december-1966/)
 > [!quote]- 18 December 1966
 > If you divide time as the immediate and the future, you create an environment of conflict and contradiction between what is and what should be.
 >
@@ -2370,7 +2370,7 @@ New Delhi · 15 – 25 December 1966 · 4 episodes · 4 h 57 min ^nd66t1-4
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **ND66T3** [Die totally to the past so that the mind is renewed](https://youtu.be/pD4oWIpvU3Q) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-new-delhi-22-december-1966/) · `CC whisper`
+- [ ] **ND66T3** [Die totally to the past so that the mind is renewed](https://youtu.be/pD4oWIpvU3Q) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-new-delhi-22-december-1966/)
 > [!quote]- 22 December 1966
 > Is it possible to bring about a radical revolution in this life?
 >
@@ -2390,7 +2390,7 @@ New Delhi · 15 – 25 December 1966 · 4 episodes · 4 h 57 min ^nd66t1-4
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **ND66T4** [To bring about a radical transformation demands great energy](https://youtu.be/3EeUbSrF028) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-new-delhi-25-december-1966/) · `CC whisper`
+- [ ] **ND66T4** [To bring about a radical transformation demands great energy](https://youtu.be/3EeUbSrF028) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-new-delhi-25-december-1966/)
 > [!quote]- 25 December 1966
 > Total action is intelligence but we live in fragments.
 >
@@ -2413,7 +2413,7 @@ New Delhi · 15 – 25 December 1966 · 4 episodes · 4 h 57 min ^nd66t1-4
 ### ND67T1-5 · To find out what love is one must die to the past
 New Delhi · 19 November – 3 December 1967 · 5 episodes · 6 h 16 min ^nd67t1-5
 
-- [ ] 🎧 **ND67T1** [Freedom and love](https://youtu.be/D_r6PVjT3_U) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-new-delhi-19-november-1967/) · `CC YouTube`
+- [ ] **ND67T1** [Freedom and love](https://youtu.be/D_r6PVjT3_U) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-new-delhi-19-november-1967/)
 > [!quote]- 19 November 1967
 > Attention implies care, to look with care at one’s own life, one’s way of thinking and activity. You cannot care if there is no affection.
 >
@@ -2425,7 +2425,7 @@ New Delhi · 19 November – 3 December 1967 · 5 episodes · 6 h 16 min ^nd67t1
 >
 > Q: Is choiceless awareness possible in the activities of daily life: in the office, at home, when you are by yourself or when you are talking?
 
-- [ ] 🎧 **ND67T2** [Being alone means being innocent](https://youtu.be/NZIkjD6afPU) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-new-delhi-23-november-1967/) · `CC whisper`
+- [ ] **ND67T2** [Being alone means being innocent](https://youtu.be/NZIkjD6afPU) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-new-delhi-23-november-1967/)
 > [!quote]- 23 November 1967
 > Awareness is the quality of mind which observes without any justification or condemnation, approval or disapproval, like or dislike – merely observes.
 >
@@ -2443,7 +2443,7 @@ New Delhi · 19 November – 3 December 1967 · 5 episodes · 6 h 16 min ^nd67t1
 >
 > Q: Do you approve of group formations around what you have talked about, and do you think it is worthwhile?
 
-- [ ] 🎧 **ND67T3** [Love is not mechanical](https://youtu.be/6hescBbZf-M) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-new-delhi-26-november-1967/) · `CC YouTube`
+- [ ] **ND67T3** [Love is not mechanical](https://youtu.be/6hescBbZf-M) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-new-delhi-26-november-1967/)
 > [!quote]- 26 November 1967
 > We need energy to learn, to look and listen, but that energy is limited when I look or listen from particular knowledge or an accumulated burden.
 >
@@ -2461,7 +2461,7 @@ New Delhi · 19 November – 3 December 1967 · 5 episodes · 6 h 16 min ^nd67t1
 >
 > Q: When you die, what will happen?
 
-- [ ] 🎧 **ND67T4** [Intelligence creates its own austerity](https://youtu.be/4jcQw_GXFcw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-new-delhi-30-november-1967/) · `CC YouTube`
+- [ ] **ND67T4** [Intelligence creates its own austerity](https://youtu.be/4jcQw_GXFcw) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-new-delhi-30-november-1967/)
 > [!quote]- 30 November 1967
 > How can a small mind, a mediocre mind, which seems to be so powerful in the world, become something totally different?
 >
@@ -2481,7 +2481,7 @@ New Delhi · 19 November – 3 December 1967 · 5 episodes · 6 h 16 min ^nd67t1
 >
 > Q: What is remembering, what is learning, what is knowledge and what is understanding?
 
-- [ ] 🎧 **ND67T5** [What causes disorder inwardly?](https://youtu.be/XqMKL99YDMs) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-new-delhi-3-december-1967/) · `CC YouTube`
+- [ ] **ND67T5** [What causes disorder inwardly?](https://youtu.be/XqMKL99YDMs) · `audio` · [t](https://kfoundation.org/transcript/public-talk-5-new-delhi-3-december-1967/)
 > [!quote]- 3 December 1967
 > Where is one to begin to bring about order?
 >
@@ -2502,7 +2502,7 @@ New Delhi · 19 November – 3 December 1967 · 5 episodes · 6 h 16 min ^nd67t1
 ### ND69T1-3 · Facing the crisis with a new mind and heart
 New Delhi · 12 – 19 November 1969 · 3 episodes · 3 h 52 min ^nd69t1-3
 
-- [ ] 🎧 **ND69T1** [How is the mind to act without the past?](https://youtu.be/dAeK0Ws8u6c) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-new-delhi-12-november-1969/) · `CC whisper`
+- [ ] **ND69T1** [How is the mind to act without the past?](https://youtu.be/dAeK0Ws8u6c) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-new-delhi-12-november-1969/)
 > [!quote]- 12 November 1969
 > Is it possible to throw away immediately all conditioning?
 >
@@ -2516,7 +2516,7 @@ New Delhi · 12 – 19 November 1969 · 3 episodes · 3 h 52 min ^nd69t1-3
 >
 > What is the new quality of the mind and heart that responds immediately, not in terms of the past or future?
 
-- [ ] 🎧 **ND69T2** [Observing with great energy](https://youtu.be/CNKdKWAxEUc) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-new-delhi-16-november-1969/) · `CC whisper`
+- [ ] **ND69T2** [Observing with great energy](https://youtu.be/CNKdKWAxEUc) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-new-delhi-16-november-1969/)
 > [!quote]- 16 November 1969
 > We need energy to do anything, and most of our life is a wastage of energy.
 >
@@ -2534,7 +2534,7 @@ New Delhi · 12 – 19 November 1969 · 3 episodes · 3 h 52 min ^nd69t1-3
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **ND69T3** [A fundamental mutation of the mind](https://youtu.be/GYGItUYI688) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-new-delhi-19-november-1969/) · `CC whisper`
+- [ ] **ND69T3** [A fundamental mutation of the mind](https://youtu.be/GYGItUYI688) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-new-delhi-19-november-1969/)
 > [!quote]- 19 November 1969
 > Can the mind undergo radical surgery, a fundamental mutation of the brain cells and of the quality of the heart and mind?
 >
@@ -2551,7 +2551,7 @@ New Delhi · 12 – 19 November 1969 · 3 episodes · 3 h 52 min ^nd69t1-3
 ### BE69T · Why does man perpetuate violence?
 Benares (Varanasi) · 27 November 1969 · 1 episode · 1 h 28 min ^be69t
 
-- [ ] 🎧 **BE69T** [Why does man perpetuate violence?](https://youtu.be/b73Ccck_SxM) · [📄 transcript](https://kfoundation.org/transcript/public-talk-benares-27-november-1969/) · `CC whisper`
+- [ ] **BE69T** [Why does man perpetuate violence?](https://youtu.be/b73Ccck_SxM) · `audio` · [t](https://kfoundation.org/transcript/public-talk-benares-27-november-1969/)
 > [!quote]- 27 November 1969
 > Why does man live in violence?
 >
@@ -2572,7 +2572,7 @@ Benares (Varanasi) · 27 November 1969 · 1 episode · 1 h 28 min ^be69t
 ### BO69T1-4 · A different dimension of mind
 Bombay (Mumbai) · 7 – 17 December 1969 · 4 episodes · 5 h 29 min ^bo69t1-4
 
-- [ ] 🎧 **BO69T1** [A new quality of mind](https://youtu.be/ITT5inkYAGk) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-bombay-7-december-1969/) · `CC whisper`
+- [ ] **BO69T1** [A new quality of mind](https://youtu.be/ITT5inkYAGk) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-bombay-7-december-1969/)
 > [!quote]- 7 December 1969
 > Human beings are broken up in themselves, fragmented, not whole.
 >
@@ -2588,7 +2588,7 @@ Bombay (Mumbai) · 7 – 17 December 1969 · 4 episodes · 5 h 29 min ^bo69t1-4
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **BO69T2** [Learning is the only movement in life](https://youtu.be/sNWObc4dH1A) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-bombay-10-december-1969/) · `CC whisper`
+- [ ] **BO69T2** [Learning is the only movement in life](https://youtu.be/sNWObc4dH1A) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-bombay-10-december-1969/)
 > [!quote]- 10 December 1969
 > To learn requires curiosity and a great deal of energy, demanding that you give attention.
 >
@@ -2610,7 +2610,7 @@ Bombay (Mumbai) · 7 – 17 December 1969 · 4 episodes · 5 h 29 min ^bo69t1-4
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **BO69T3** [Love means living in the movement of the present](https://youtu.be/R4sdzxWPzes) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-bombay-14-december-1969/) · `CC whisper`
+- [ ] **BO69T3** [Love means living in the movement of the present](https://youtu.be/R4sdzxWPzes) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-bombay-14-december-1969/)
 > [!quote]- 14 December 1969
 > Why are we violent?
 >
@@ -2628,7 +2628,7 @@ Bombay (Mumbai) · 7 – 17 December 1969 · 4 episodes · 5 h 29 min ^bo69t1-4
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **BO69T4** [Learning, energy and the immobile mind](https://youtu.be/HtT5HLDDSto) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-bombay-17-december-1969/) · `CC whisper`
+- [ ] **BO69T4** [Learning, energy and the immobile mind](https://youtu.be/HtT5HLDDSto) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-bombay-17-december-1969/)
 > [!quote]- 17 December 1969
 > It is only a mind that has a great sense of humility that can learn.
 >
@@ -2649,7 +2649,7 @@ Bombay (Mumbai) · 7 – 17 December 1969 · 4 episodes · 5 h 29 min ^bo69t1-4
 ### MA69T1-4 · Conditioning exists only when the mind is asleep
 Madras (Chennai) · 28 December 1969 – 30 December 1970 · 7 episodes · 8 h 57 min ^ma69t1-4
 
-- [ ] 🎧 **MA6970T1** [Why is there fragmentation and division?](https://youtu.be/F2MrKnB2J3U) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-madras-28-december-1969/) · `CC whisper`
+- [ ] **MA6970T1** [Why is there fragmentation and division?](https://youtu.be/F2MrKnB2J3U) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-madras-28-december-1969/)
 > [!quote]- 28 December 1969
 > Where there is division, there is contradiction and conflict.
 >
@@ -2667,7 +2667,7 @@ Madras (Chennai) · 28 December 1969 – 30 December 1970 · 7 episodes · 8 h 5
 >
 > To find out what order is, and its beauty and freedom, one must understand disorder.
 
-- [ ] 🎧 **MA6970T2** [Order is the total response to a challenge](https://youtu.be/frrC8QD2GK8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-madras-31-december-1969/) · `CC whisper`
+- [ ] **MA6970T2** [Order is the total response to a challenge](https://youtu.be/frrC8QD2GK8) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-madras-31-december-1969/)
 > [!quote]- 31 December 1969
 > Order is only possible when we understand disorder.
 >
@@ -2685,7 +2685,7 @@ Madras (Chennai) · 28 December 1969 – 30 December 1970 · 7 episodes · 8 h 5
 >
 > A life of order means a life of virtue.
 
-- [ ] 🎧 **MA6970D2** [Meeting a challenge anew](https://youtu.be/3UMgeGdi_7I) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-madras-2-january-1970/) · `CC whisper`
+- [ ] **MA6970D2** [Meeting a challenge anew](https://youtu.be/3UMgeGdi_7I) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-2-madras-2-january-1970/)
 > [!quote]- 2 January 1970
 > Why do we have problems?
 >
@@ -2705,7 +2705,7 @@ Madras (Chennai) · 28 December 1969 – 30 December 1970 · 7 episodes · 8 h 5
 >
 > Have you looked inwardly?
 
-- [ ] 🎧 **MA6970T3** [Living, dying and love](https://youtu.be/d9fBhsnr8WI) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-madras-4-january-1970/) · `CC whisper`
+- [ ] **MA6970T3** [Living, dying and love](https://youtu.be/d9fBhsnr8WI) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-madras-4-january-1970/)
 > [!quote]- 4 January 1970
 > The possibility of the impossible is more important than what is possible.
 >
@@ -2723,7 +2723,7 @@ Madras (Chennai) · 28 December 1969 – 30 December 1970 · 7 episodes · 8 h 5
 >
 > We poison this peculiar thing called love.
 
-- [ ] 🎧 **MA6970D3** [To live in fear is to be asleep](https://youtu.be/xpYT0-H3El8) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-3-madras-6-january-1970/) · `CC whisper`
+- [ ] **MA6970D3** [To live in fear is to be asleep](https://youtu.be/xpYT0-H3El8) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-3-madras-6-january-1970/)
 > [!quote]- 6 January 1970
 > Why is one hurt?
 >
@@ -2739,7 +2739,7 @@ Madras (Chennai) · 28 December 1969 – 30 December 1970 · 7 episodes · 8 h 5
 >
 > What have you done with your life?
 
-- [ ] 🎧 **MA6970T4** [Meditation concerns the whole of life](https://youtu.be/KI9MNlyEdBA) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-madras-7-january-1970/) · `CC whisper`
+- [ ] **MA6970T4** [Meditation concerns the whole of life](https://youtu.be/KI9MNlyEdBA) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-madras-7-january-1970/)
 > [!quote]- 7 January 1970
 > Meditation is quite arduous and a great deal of fun.
 >
@@ -2759,7 +2759,7 @@ Madras (Chennai) · 28 December 1969 – 30 December 1970 · 7 episodes · 8 h 5
 >
 > Love can only come when there is no observer.
 
-- [ ] 🎧 **MA6970D1** [Can the conditioned mind throw off its conditioning?](https://youtu.be/B19UeXgyEqo) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-madras-30-december-1969/) · `CC whisper`
+- [ ] **MA6970D1** [Can the conditioned mind throw off its conditioning?](https://youtu.be/B19UeXgyEqo) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-1-madras-30-december-1969/)
 > [!quote]- 30 December 1970
 > Can a fragmentary mind understand the complex structure of the whole field of life?
 >
@@ -2776,7 +2776,7 @@ Madras (Chennai) · 28 December 1969 – 30 December 1970 · 7 episodes · 8 h 5
 ### ND70T1-5 · Can a conditioned mind totally change?
 New Delhi · 10 – 24 December 1970 · 5 episodes · 6 h 43 min ^nd70t1-5
 
-- [ ] 🎧 **ND70T1** [A psychological revolution](https://youtu.be/kBh8u2ibPp8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-new-delhi-10-december-1970/) · `CC whisper`
+- [ ] **ND70T1** [A psychological revolution](https://youtu.be/kBh8u2ibPp8) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-new-delhi-10-december-1970/)
 > [!quote]- 10 December 1970
 > Can the mind radically change itself, not depending on the environment?
 >
@@ -2792,7 +2792,7 @@ New Delhi · 10 – 24 December 1970 · 5 episodes · 6 h 43 min ^nd70t1-5
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **ND70T2** [Responding totally to the demands of life](https://youtu.be/j5P7o6O1b2E) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-new-delhi-13-december-1970/) · `CC whisper`
+- [ ] **ND70T2** [Responding totally to the demands of life](https://youtu.be/j5P7o6O1b2E) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-new-delhi-13-december-1970/)
 > [!quote]- 13 December 1970
 > What is an action that can respond totally to every demand and remain non-contradictory and whole?
 >
@@ -2806,7 +2806,7 @@ New Delhi · 10 – 24 December 1970 · 5 episodes · 6 h 43 min ^nd70t1-5
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **ND70T3** [To understand death one must understand time and love](https://youtu.be/irhTXr9OdrA) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-new-delhi-17-december-1970/) · `CC whisper`
+- [ ] **ND70T3** [To understand death one must understand time and love](https://youtu.be/irhTXr9OdrA) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-new-delhi-17-december-1970/)
 > [!quote]- 17 December 1970
 > The traditional approach to change involves time.
 >
@@ -2828,7 +2828,7 @@ New Delhi · 10 – 24 December 1970 · 5 episodes · 6 h 43 min ^nd70t1-5
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **ND70T4** [A religious mind finds what beauty is](https://youtu.be/CeG8kEmVwVM) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-new-delhi-20-december-1970/) · `CC whisper`
+- [ ] **ND70T4** [A religious mind finds what beauty is](https://youtu.be/CeG8kEmVwVM) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-new-delhi-20-december-1970/)
 > [!quote]- 20 December 1970
 > A seeking mind will never find the truth.
 >
@@ -2846,7 +2846,7 @@ New Delhi · 10 – 24 December 1970 · 5 episodes · 6 h 43 min ^nd70t1-5
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **ND70T5** [Freeing the mind of the past](https://youtu.be/AZyz_pnfwpc) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-new-delhi-24-december-1970/) · `CC whisper`
+- [ ] **ND70T5** [Freeing the mind of the past](https://youtu.be/AZyz_pnfwpc) · `audio` · [t](https://kfoundation.org/transcript/public-talk-5-new-delhi-24-december-1970/)
 > [!quote]- 24 December 1970
 > To understand what meditation is, find out what it is not.
 >
@@ -2869,7 +2869,7 @@ New Delhi · 10 – 24 December 1970 · 5 episodes · 6 h 43 min ^nd70t1-5
 ### MA71T1-3 · In complete attention there is no time
 Madras (Chennai) · 6 – 15 January 1971 · 5 episodes · 6 h 10 min ^ma71t1-3
 
-- [ ] 🎧 **MA71T1** [Conditioning disappears at the moment of attention](https://youtu.be/2RQNsKs-7ow) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-madras-6-january-1971/) · `CC whisper`
+- [ ] **MA71T1** [Conditioning disappears at the moment of attention](https://youtu.be/2RQNsKs-7ow) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-madras-6-january-1971/)
 > [!quote]- 6 January 1971
 > Can one listen without conclusion, comparison and judgment?
 >
@@ -2887,7 +2887,7 @@ Madras (Chennai) · 6 – 15 January 1971 · 5 episodes · 6 h 10 min ^ma71t1-3
 >
 > Time is inattention. When you are completely attentive, there is no time.
 
-- [ ] 🎧 **MA71T2** [Why are we fragmented?](https://youtu.be/vzPoy5u4IXQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-madras-10-january-1971/) · `CC whisper`
+- [ ] **MA71T2** [Why are we fragmented?](https://youtu.be/vzPoy5u4IXQ) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-madras-10-january-1971/)
 > [!quote]- 10 January 1971
 > One needs intense unfragmented energy to understand and end the structure of conflict.
 >
@@ -2903,7 +2903,7 @@ Madras (Chennai) · 6 – 15 January 1971 · 5 episodes · 6 h 10 min ^ma71t1-3
 >
 > Don’t accept what another says about death but find out what it means.
 
-- [ ] 🎧 **MA71D1** [What is the place of memory in daily life?](https://youtu.be/HEK0dsvhaAE) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-madras-12-january-1971/) · `CC whisper`
+- [ ] **MA71D1** [What is the place of memory in daily life?](https://youtu.be/HEK0dsvhaAE) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-1-madras-12-january-1971/)
 > [!quote]- 12 January 1971
 > Is it possible to live without the burden of the past and so live every day anew?
 >
@@ -2919,7 +2919,7 @@ Madras (Chennai) · 6 – 15 January 1971 · 5 episodes · 6 h 10 min ^ma71t1-3
 >
 > Each time you are completely attentive, there is no recording.
 
-- [ ] 🎧 **MA71T3** [Attention, meditation and understanding oneself](https://youtu.be/b9UU1cBEiY4) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-madras-13-january-1971/) · `CC whisper`
+- [ ] **MA71T3** [Attention, meditation and understanding oneself](https://youtu.be/b9UU1cBEiY4) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-madras-13-january-1971/)
 > [!quote]- 13 January 1971
 > Meditation perhaps covers the whole field of life.
 >
@@ -2941,7 +2941,7 @@ Madras (Chennai) · 6 – 15 January 1971 · 5 episodes · 6 h 10 min ^ma71t1-3
 >
 > Silence is without cause and therefore it has no beginning and no end.
 
-- [ ] 🎧 **MA71D2** [Burdened with habits we are not capable of awareness](https://youtu.be/sFqGhB0Jd5M) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-madras-15-january-1971/) · `CC whisper`
+- [ ] **MA71D2** [Burdened with habits we are not capable of awareness](https://youtu.be/sFqGhB0Jd5M) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-2-madras-15-january-1971/)
 > [!quote]- 15 January 1971
 > What do we mean by awareness?
 >
@@ -2960,7 +2960,7 @@ Madras (Chennai) · 6 – 15 January 1971 · 5 episodes · 6 h 10 min ^ma71t1-3
 ### BA71T1-2 · Bangalore Talks
 Bangalore · 30 – 31 January 1971 · 2 episodes · 3 h 14 min ^ba71t1-2
 
-- [ ] 🎧 **BA71T1** [What is fear and what is pleasure?](https://youtu.be/xjjAQy3PyHo) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-bangalore-30-january-1971/) · `CC YouTube`
+- [ ] **BA71T1** [What is fear and what is pleasure?](https://youtu.be/xjjAQy3PyHo) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-bangalore-30-january-1971/)
 > [!quote]- 30 January 1971
 > No book can teach you about yourself, no psychologist, none of the professors or philosophers. What they can teach you is what they think you are or what they think you should be.
 >
@@ -2974,7 +2974,7 @@ Bangalore · 30 – 31 January 1971 · 2 episodes · 3 h 14 min ^ba71t1-2
 >
 > To observe without the observer.
 
-- [ ] 🎧 **BA71T2** [How does the observer come into being?](https://youtu.be/ZJNw7fd22DA) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-bangalore-31-january-1971/) · `CC YouTube`
+- [ ] **BA71T2** [How does the observer come into being?](https://youtu.be/ZJNw7fd22DA) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-bangalore-31-january-1971/)
 > [!quote]- 31 January 1971
 > How do you look at your life?
 >
@@ -2993,7 +2993,7 @@ Bangalore · 30 – 31 January 1971 · 2 episodes · 3 h 14 min ^ba71t1-2
 ### BO71T1-4 · To learn about oneself one has to learn anew each minute
 Bombay (Mumbai) · 7 – 17 February 1971 · 4 episodes · 5 h 42 min ^bo71t1-4
 
-- [ ] 🎧 **BO71T1** [To perceive ‘what is’ is the basis of truth](https://youtu.be/VteKT-b2YgA) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-bombay-7-february-1971/) · `CC YouTube`
+- [ ] **BO71T1** [To perceive ‘what is’ is the basis of truth](https://youtu.be/VteKT-b2YgA) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-bombay-7-february-1971/)
 > [!quote]- 7 February 1971
 > Where there is division there must be conflict. A mind in conflict must inevitably be distorted and therefore it cannot possibly see clearly what is truth.
 >
@@ -3005,7 +3005,7 @@ Bombay (Mumbai) · 7 – 17 February 1971 · 4 episodes · 5 h 42 min ^bo71t1-4
 >
 > Knowledge is absolutely necessary. Is it possible that knowledge, which the brain has accumulated through centuries, does not interfere with relationship?
 
-- [ ] 🎧 **BO71T2** [Direct perception is freedom](https://youtu.be/olvtauhVRQQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-bombay-10-february-1971/) · `CC YouTube`
+- [ ] **BO71T2** [Direct perception is freedom](https://youtu.be/olvtauhVRQQ) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-bombay-10-february-1971/)
 > [!quote]- 10 February 1971
 > Can the mind living in this world ever be free, not only superficially but profoundly, at the very root of its existence?
 >
@@ -3019,7 +3019,7 @@ Bombay (Mumbai) · 7 – 17 February 1971 · 4 episodes · 5 h 42 min ^bo71t1-4
 >
 > Q: Can we seek God through observation?
 
-- [ ] 🎧 **BO71T3** [Love is that quality of mind in which there is no division](https://youtu.be/9vackzgT8uI) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-bombay-14-february-1971/) · `CC YouTube`
+- [ ] **BO71T3** [Love is that quality of mind in which there is no division](https://youtu.be/9vackzgT8uI) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-bombay-14-february-1971/)
 > [!quote]- 14 February 1971
 > To live in this world with intelligence, in spite of all the complications.
 >
@@ -3037,7 +3037,7 @@ Bombay (Mumbai) · 7 – 17 February 1971 · 4 episodes · 5 h 42 min ^bo71t1-4
 >
 > What does it mean to die?
 
-- [ ] 🎧 **BO71T4** [A mind in meditation is concerned only with meditation, not with the meditator](https://youtu.be/eXLemf4RDoY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-bombay-17-february-1971/) · `CC YouTube`
+- [ ] **BO71T4** [A mind in meditation is concerned only with meditation, not with the meditator](https://youtu.be/eXLemf4RDoY) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-bombay-17-february-1971/)
 > [!quote]- 17 February 1971
 > If you can put aside your favourite systems, if you can understand that concentration is merely a resistance and therefore constant conflict and wastage of energy, then we can find out for ourselves what is necessary for a mind that is in a state of meditation.
 >
@@ -3056,7 +3056,7 @@ Bombay (Mumbai) · 7 – 17 February 1971 · 4 episodes · 5 h 42 min ^bo71t1-4
 ### ND72T1-4 · There is no freedom without knowing yourself totally
 New Delhi · 11 – 19 November 1972 · 4 episodes · 5 h 46 min ^nd72t1-4
 
-- [ ] 🎧 **ND72T1** [Thought is the origin of fragmentation](https://youtu.be/Vkn1nZ-qtMY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-new-delhi-11-november-1972/) · `CC whisper`
+- [ ] **ND72T1** [Thought is the origin of fragmentation](https://youtu.be/Vkn1nZ-qtMY) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-new-delhi-11-november-1972/)
 > [!quote]- 11 November 1972
 > Find out how you observe the world.
 >
@@ -3078,7 +3078,7 @@ New Delhi · 11 – 19 November 1972 · 4 episodes · 5 h 46 min ^nd72t1-4
 >
 > Please note that the original audio recording ended abruptly
 
-- [ ] 🎧 **ND72T2** [Seeing is the action of intelligence](https://youtu.be/-pdv9-fBKyQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-new-delhi-12-november-1972/) · `CC whisper`
+- [ ] **ND72T2** [Seeing is the action of intelligence](https://youtu.be/-pdv9-fBKyQ) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-new-delhi-12-november-1972/)
 > [!quote]- 12 November 1972
 > Can the mind and the heart ever be free from confusion, sorrow and conflict?
 >
@@ -3094,7 +3094,7 @@ New Delhi · 11 – 19 November 1972 · 4 episodes · 5 h 46 min ^nd72t1-4
 >
 > Intelligence is absolute security.
 
-- [ ] 🎧 **ND72T3** [Freedom is the immobility of attention](https://youtu.be/_m7_AU0sm1A) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-new-delhi-18-november-1972/) · `CC whisper`
+- [ ] **ND72T3** [Freedom is the immobility of attention](https://youtu.be/_m7_AU0sm1A) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-new-delhi-18-november-1972/)
 > [!quote]- 18 November 1972
 > Is there a total and absolute freedom?
 >
@@ -3110,7 +3110,7 @@ New Delhi · 11 – 19 November 1972 · 4 episodes · 5 h 46 min ^nd72t1-4
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **ND72T4** [Meditation is action without choice or will](https://youtu.be/1-eCv-uMtew) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-new-delhi-19-november-1972/) · `CC whisper`
+- [ ] **ND72T4** [Meditation is action without choice or will](https://youtu.be/1-eCv-uMtew) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-new-delhi-19-november-1972/)
 > [!quote]- 19 November 1972
 > In choice there is always conflict.
 >
@@ -3133,7 +3133,7 @@ New Delhi · 11 – 19 November 1972 · 4 episodes · 5 h 46 min ^nd72t1-4
 ### RA72T1-2 · Beliefs dissipate energy
 Rajghat · 25 – 26 November 1972 · 2 episodes · 2 h 47 min ^ra72t1-2
 
-- [ ] 🎧 **RA72T1** [An energy that has never known corruption](https://youtu.be/yjUGAfwAHXQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-rajghat-25-november-1972/) · `CC whisper`
+- [ ] **RA72T1** [An energy that has never known corruption](https://youtu.be/yjUGAfwAHXQ) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-rajghat-25-november-1972/)
 > [!quote]- 25 November 1972
 > How am I to deal with ‘what is’ actually, which is myself?
 >
@@ -3153,7 +3153,7 @@ Rajghat · 25 – 26 November 1972 · 2 episodes · 2 h 47 min ^ra72t1-2
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **RA72T2** [Can the mind observe without time?](https://youtu.be/f0fUIoWLt2I) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-rajghat-26-november-1972/) · `CC whisper`
+- [ ] **RA72T2** [Can the mind observe without time?](https://youtu.be/f0fUIoWLt2I) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-rajghat-26-november-1972/)
 > [!quote]- 26 November 1972
 > What is it we are seeking and why do we seek?
 >
@@ -3172,7 +3172,7 @@ Rajghat · 25 – 26 November 1972 · 2 episodes · 2 h 47 min ^ra72t1-2
 ### MA72T1-4 · Can the mind be free of its content?
 Madras (Chennai) · 9 – 17 December 1972 · 6 episodes · 8 h 04 min ^ma72t1-4
 
-- [ ] 🎧 **MA72T1** [Can the mind bring about a radical change in itself?](https://youtu.be/VyhzAOQhlvE) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-madras-9-december-1972/) · `CC YouTube`
+- [ ] **MA72T1** [Can the mind bring about a radical change in itself?](https://youtu.be/VyhzAOQhlvE) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-madras-9-december-1972/)
 > [!quote]- 9 December 1972
 > Is it possible for the mind to transform itself totally?
 >
@@ -3188,7 +3188,7 @@ Madras (Chennai) · 9 – 17 December 1972 · 6 episodes · 8 h 04 min ^ma72t1-4
 >
 > There is a way of looking in which thought as time, knowledge and experience doesn’t enter, looking as though for the first time. Therefore the mind has completely changed.
 
-- [ ] 🎧 **MA72T2** [Observing fear without any movement of thought](https://youtu.be/ylMpL2S1cdU) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-madras-10-december-1972/) · `CC whisper`
+- [ ] **MA72T2** [Observing fear without any movement of thought](https://youtu.be/ylMpL2S1cdU) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-madras-10-december-1972/)
 > [!quote]- 10 December 1972
 > When the mind tries to control or suppress the fact, the ‘what is’, that is a wastage of energy.
 >
@@ -3208,7 +3208,7 @@ Madras (Chennai) · 9 – 17 December 1972 · 6 episodes · 8 h 04 min ^ma72t1-4
 >
 > Can you observe fear completely, without any movement of thought, which is past, which is time?
 
-- [ ] 🎧 **MA72D1** [Why does the mind get hurt?](https://youtu.be/07nkKU6hvb0) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-madras-12-december-1972/) · `CC YouTube`
+- [ ] **MA72D1** [Why does the mind get hurt?](https://youtu.be/07nkKU6hvb0) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-1-madras-12-december-1972/)
 > [!quote]- 12 December 1972
 > How do we have an insight to a problem?
 >
@@ -3228,7 +3228,7 @@ Madras (Chennai) · 9 – 17 December 1972 · 6 episodes · 8 h 04 min ^ma72t1-4
 >
 > There is no habit in attention.
 
-- [ ] 🎧 **MA72D2** [Meditation, freedom from the known, and suffering](https://youtu.be/0nFQhsJF5Xw) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-madras-14-december-1972/) · `CC YouTube`
+- [ ] **MA72D2** [Meditation, freedom from the known, and suffering](https://youtu.be/0nFQhsJF5Xw) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-2-madras-14-december-1972/)
 > [!quote]- 14 December 1972
 > Why should one meditate at all?
 >
@@ -3244,7 +3244,7 @@ Madras (Chennai) · 9 – 17 December 1972 · 6 episodes · 8 h 04 min ^ma72t1-4
 >
 > Can the mind, the heart and the body function in complete unity, complete harmony, as a whole?
 
-- [ ] 🎧 **MA72T3** [Freedom, order, love and death](https://youtu.be/DWfPNwx7VEY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-madras-16-december-1972/) · `CC YouTube`
+- [ ] **MA72T3** [Freedom, order, love and death](https://youtu.be/DWfPNwx7VEY) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-madras-16-december-1972/)
 > [!quote]- 16 December 1972
 > Can the mind be free or must it always live within the prison of the known?
 >
@@ -3264,7 +3264,7 @@ Madras (Chennai) · 9 – 17 December 1972 · 6 episodes · 8 h 04 min ^ma72t1-4
 >
 > The mind can be free only when there is complete observation of facts as they are, and going beyond them.
 
-- [ ] 🎧 **MA72T4** [What is religion, what is truth?](https://youtu.be/LxmWnptX14I) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-madras-17-december-1972/) · `CC YouTube`
+- [ ] **MA72T4** [What is religion, what is truth?](https://youtu.be/LxmWnptX14I) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-madras-17-december-1972/)
 > [!quote]- 17 December 1972
 > If one is deeply seeking reality, the idea of a path leading to truth is an abomination.
 >
@@ -3287,7 +3287,7 @@ Madras (Chennai) · 9 – 17 December 1972 · 6 episodes · 8 h 04 min ^ma72t1-4
 ### BA73T1-3 · Truth is a living thing with no place, abode or time
 Bangalore · 10 – 14 January 1973 · 3 episodes · 4 h 07 min ^ba73t1-3
 
-- [ ] 🎧 **BA73T1** [In the state of attention there is no observer](https://youtu.be/FmcMh_cft6E) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-bangalore-10-january-1973/) · `CC YouTube`
+- [ ] **BA73T1** [In the state of attention there is no observer](https://youtu.be/FmcMh_cft6E) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-bangalore-10-january-1973/)
 > [!quote]- 10 January 1973
 > Where there is division, whether religious, national, economic or social, there must be conflict.
 >
@@ -3301,7 +3301,7 @@ Bangalore · 10 – 14 January 1973 · 3 episodes · 4 h 07 min ^ba73t1-3
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **BA73T2** [Fear, love and death](https://youtu.be/vrG7fhBA1_Y) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-bangalore-13-january-1973/) · `CC YouTube`
+- [ ] **BA73T2** [Fear, love and death](https://youtu.be/vrG7fhBA1_Y) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-bangalore-13-january-1973/)
 > [!quote]- 13 January 1973
 > Where there is dependency there is fear and the pain of that which you depend upon being taken away.
 >
@@ -3319,7 +3319,7 @@ Bangalore · 10 – 14 January 1973 · 3 episodes · 4 h 07 min ^ba73t1-3
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **BA73T3** [A meditative mind is free of all control](https://youtu.be/ns-xSeWWKT8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-bangalore-14-january-1973/) · `CC YouTube`
+- [ ] **BA73T3** [A meditative mind is free of all control](https://youtu.be/ns-xSeWWKT8) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-bangalore-14-january-1973/)
 > [!quote]- 14 January 1973
 > Unless the mind has understood its entirety, the religious mind will not come into being.
 >
@@ -3336,7 +3336,7 @@ Bangalore · 10 – 14 January 1973 · 3 episodes · 4 h 07 min ^ba73t1-3
 ### ND73T1-4 · The quality of energy that will transform man
 New Delhi · 24 November – 2 December 1973 · 4 episodes · 5 h 28 min ^nd73t1-4
 
-- [ ] 🎧 **ND73T1** [What place has thought in the transformation of man and society?](https://youtu.be/cybXluTmM3w) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-new-delhi-24-november-1973/) · `CC whisper`
+- [ ] **ND73T1** [What place has thought in the transformation of man and society?](https://youtu.be/cybXluTmM3w) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-new-delhi-24-november-1973/)
 > [!quote]- 24 November 1973
 > Religion implies perception, seeing the truth, not worshipping that which you have conceived.
 >
@@ -3352,7 +3352,7 @@ New Delhi · 24 November – 2 December 1973 · 4 episodes · 5 h 28 min ^nd73t1
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **ND73T2** [An energy that will solve all our problems](https://youtu.be/Wt7VuubgruY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-new-delhi-25-november-1973/) · `CC whisper`
+- [ ] **ND73T2** [An energy that will solve all our problems](https://youtu.be/Wt7VuubgruY) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-new-delhi-25-november-1973/)
 > [!quote]- 25 November 1973
 > Can we live a non-fragmentary life that is whole and sane?
 >
@@ -3370,7 +3370,7 @@ New Delhi · 24 November – 2 December 1973 · 4 episodes · 5 h 28 min ^nd73t1
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **ND73T3** [What does this life mean?](https://youtu.be/Ayj_4IhDJ14) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-new-delhi-1-december-1973/) · `CC whisper`
+- [ ] **ND73T3** [What does this life mean?](https://youtu.be/Ayj_4IhDJ14) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-new-delhi-1-december-1973/)
 > [!quote]- 1 December 1973
 > Freedom lies away from the entanglement of tradition.
 >
@@ -3388,7 +3388,7 @@ New Delhi · 24 November – 2 December 1973 · 4 episodes · 5 h 28 min ^nd73t1
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **ND73T4** [Meditation is the beginning of order](https://youtu.be/W0DA0mPSSqc) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-new-delhi-2-december-1973/) · `CC whisper`
+- [ ] **ND73T4** [Meditation is the beginning of order](https://youtu.be/W0DA0mPSSqc) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-new-delhi-2-december-1973/)
 > [!quote]- 2 December 1973
 > There is disorder because there is self-contradiction.
 >
@@ -3407,7 +3407,7 @@ New Delhi · 24 November – 2 December 1973 · 4 episodes · 5 h 28 min ^nd73t1
 ### MA73T1-4 · An energy that will transform the human mind
 Madras (Chennai) · 15 – 26 December 1973 · 7 episodes · 9 h 34 min ^ma73t1-4
 
-- [ ] 🎧 **MA73D1** [Can the mind free itself from the habit of comparison?](https://youtu.be/SHH7zYr1YF4) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-madras-15-december-1973/) · `CC YouTube`
+- [ ] **MA73D1** [Can the mind free itself from the habit of comparison?](https://youtu.be/SHH7zYr1YF4) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-1-madras-15-december-1973/)
 > [!quote]- 15 December 1973
 > What are greed and envy?
 >
@@ -3427,7 +3427,7 @@ Madras (Chennai) · 15 – 26 December 1973 · 7 episodes · 9 h 34 min ^ma73t1-
 >
 > The habit of conformity is a deadly thing.
 
-- [ ] 🎧 **MA73D2** [We are the world and the world is us](https://youtu.be/edVvc6Jedp0) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-madras-16-december-1973/) · `CC YouTube`
+- [ ] **MA73D2** [We are the world and the world is us](https://youtu.be/edVvc6Jedp0) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-2-madras-16-december-1973/)
 > [!quote]- 16 December 1973
 > How do you look at the world?
 >
@@ -3451,7 +3451,7 @@ Madras (Chennai) · 15 – 26 December 1973 · 7 episodes · 9 h 34 min ^ma73t1-
 >
 > Non-learning is the accumulative factor.
 
-- [ ] 🎧 **MA73T1** [A different quality of mind not bound by thought](https://youtu.be/xjEKnqjz8Q8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-madras-18-december-1973/) · `CC YouTube`
+- [ ] **MA73T1** [A different quality of mind not bound by thought](https://youtu.be/xjEKnqjz8Q8) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-madras-18-december-1973/)
 > [!quote]- 18 December 1973
 > To survive sanely, rationally, healthily, survive as a whole entity, we need a different energy.
 >
@@ -3475,7 +3475,7 @@ Madras (Chennai) · 15 – 26 December 1973 · 7 episodes · 9 h 34 min ^ma73t1-
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **MA73D3** [Can the brain look at the present without time?](https://youtu.be/Ygc03xsAGP8) · [📄 transcript](https://kfoundation.org/transcript/public-questions-3-madras-20-december-1973/) · `CC YouTube`
+- [ ] **MA73D3** [Can the brain look at the present without time?](https://youtu.be/Ygc03xsAGP8) · `audio` · [t](https://kfoundation.org/transcript/public-questions-3-madras-20-december-1973/)
 > [!quote]- 20 December 1973
 > When you hear the word ‘God’, what is your response?
 >
@@ -3495,7 +3495,7 @@ Madras (Chennai) · 15 – 26 December 1973 · 7 episodes · 9 h 34 min ^ma73t1-
 >
 > If there is hurt, how can you love?
 
-- [ ] 🎧 **MA73T2** [Living in the past prevents action in the present](https://youtu.be/Cd1vEWdUWwI) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-madras-22-december-1973/) · `CC YouTube`
+- [ ] **MA73T2** [Living in the past prevents action in the present](https://youtu.be/Cd1vEWdUWwI) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-madras-22-december-1973/)
 > [!quote]- 22 December 1973
 > We need a new kind of energy to transform society.
 >
@@ -3521,7 +3521,7 @@ Madras (Chennai) · 15 – 26 December 1973 · 7 episodes · 9 h 34 min ^ma73t1-
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **MA73T3** [Order is essential for survival](https://youtu.be/0mdTcUiqukU) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-madras-23-december-1973/) · `CC YouTube`
+- [ ] **MA73T3** [Order is essential for survival](https://youtu.be/0mdTcUiqukU) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-madras-23-december-1973/)
 > [!quote]- 23 December 1973
 > Order is essential for the brain to survive and to function rationally, healthily, objectively and effectively.
 >
@@ -3545,7 +3545,7 @@ Madras (Chennai) · 15 – 26 December 1973 · 7 episodes · 9 h 34 min ^ma73t1-
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **MA73T4** [In meditation there is no direction](https://youtu.be/-ja4kbq9xiY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-madras-26-december-1973/) · `CC YouTube`
+- [ ] **MA73T4** [In meditation there is no direction](https://youtu.be/-ja4kbq9xiY) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-madras-26-december-1973/)
 > [!quote]- 26 December 1973
 > Only the totally humble mind can understand very deeply what is involved in meditation.
 >
@@ -3570,7 +3570,7 @@ Madras (Chennai) · 15 – 26 December 1973 · 7 episodes · 9 h 34 min ^ma73t1-
 ### BA74T1-4 · Living, love and death are one movement
 Bangalore · 5 – 13 January 1974 · 4 episodes · 5 h 25 min ^ba74t1-4
 
-- [ ] 🎧 **BA74T1** [What is your mind?](https://youtu.be/POxNUf5ltPM) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-bangalore-5-january-1974/) · `CC whisper`
+- [ ] **BA74T1** [What is your mind?](https://youtu.be/POxNUf5ltPM) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-bangalore-5-january-1974/)
 > [!quote]- 5 January 1974
 > Is your mind in the prison of tradition?
 >
@@ -3586,7 +3586,7 @@ Bangalore · 5 – 13 January 1974 · 4 episodes · 5 h 25 min ^ba74t1-4
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **BA74T2** [Is there a non-mechanistic behaviour?](https://youtu.be/1khG_EdomGU) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-bangalore-6-january-1974/) · `CC whisper`
+- [ ] **BA74T2** [Is there a non-mechanistic behaviour?](https://youtu.be/1khG_EdomGU) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-bangalore-6-january-1974/)
 > [!quote]- 6 January 1974
 > We have made the mind a mechanical instrument.
 >
@@ -3600,7 +3600,7 @@ Bangalore · 5 – 13 January 1974 · 4 episodes · 5 h 25 min ^ba74t1-4
 >
 > To understand or to look at pleasure, you must understand the nature and structure of thought.
 
-- [ ] 🎧 **BA74T3** [Sorrow, love and death](https://youtu.be/8W8vJgJjaYY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-bangalore-12-january-1974/) · `CC whisper`
+- [ ] **BA74T3** [Sorrow, love and death](https://youtu.be/8W8vJgJjaYY) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-bangalore-12-january-1974/)
 > [!quote]- 12 January 1974
 > Why do you feel at a loss, lonely, when stripped of your attachments?
 >
@@ -3618,7 +3618,7 @@ Bangalore · 5 – 13 January 1974 · 4 episodes · 5 h 25 min ^ba74t1-4
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **BA74T4** [Meditation is concerned with the whole of life](https://youtu.be/A14pzhh16WA) · [📄 transcript](https://kfoundation.org/transcript/talk-13-january-1974/) · `CC whisper`
+- [ ] **BA74T4** [Meditation is concerned with the whole of life](https://youtu.be/A14pzhh16WA) · `audio` · [t](https://kfoundation.org/transcript/talk-13-january-1974/)
 > [!quote]- 13 January 1974
 > Meditation has immense significance and reveals an astonishing depth which time, thought and measure cannot enter.
 >
@@ -3643,7 +3643,7 @@ Bangalore · 5 – 13 January 1974 · 4 episodes · 5 h 25 min ^ba74t1-4
 ### BO74T1-4 · Can the mind regenerate itself?
 Bombay (Mumbai) · 19 – 27 January 1974 · 4 episodes · 5 h 04 min ^bo74t1-4
 
-- [ ] 🎧 **BO74T1** [Can the human mind radically regenerate?](https://youtu.be/boRV_3sNcoI) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-bombay-19-january-1974/) · `CC whisper`
+- [ ] **BO74T1** [Can the human mind radically regenerate?](https://youtu.be/boRV_3sNcoI) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-bombay-19-january-1974/)
 > [!quote]- 19 January 1974
 > There is no attention if I move away from the statement that I am the world.
 >
@@ -3657,7 +3657,7 @@ Bombay (Mumbai) · 19 – 27 January 1974 · 4 episodes · 5 h 04 min ^bo74t1-4
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **BO74T2** [Can the mind remain with hurt?](https://youtu.be/3TNOLquKtYE) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-bombay-20-january-1974/) · `CC whisper`
+- [ ] **BO74T2** [Can the mind remain with hurt?](https://youtu.be/3TNOLquKtYE) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-bombay-20-january-1974/)
 > [!quote]- 20 January 1974
 > The content of our minds can be understood, explored and observed when the word is not the thing, the description is not the described.
 >
@@ -3673,7 +3673,7 @@ Bombay (Mumbai) · 19 – 27 January 1974 · 4 episodes · 5 h 04 min ^bo74t1-4
 >
 > Religion is the transformation and regeneration of man.
 
-- [ ] 🎧 **BO74T3** [Living, love and the meaning of death](https://youtu.be/dIvt4uIjwTQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-bombay-26-january-1974/) · `CC whisper`
+- [ ] **BO74T3** [Living, love and the meaning of death](https://youtu.be/dIvt4uIjwTQ) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-bombay-26-january-1974/)
 > [!quote]- 26 January 1974
 > Our existence, as it is, is very confused: we are in great turmoil outwardly and inwardly.
 >
@@ -3689,7 +3689,7 @@ Bombay (Mumbai) · 19 – 27 January 1974 · 4 episodes · 5 h 04 min ^bo74t1-4
 >
 > What happens to a mind that has always lived in the known?
 
-- [ ] 🎧 **BO74T4** [Meditation, order and space](https://youtu.be/IyYhMYx4GEo) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-bombay-27-january-1974/) · `CC whisper`
+- [ ] **BO74T4** [Meditation, order and space](https://youtu.be/IyYhMYx4GEo) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-bombay-27-january-1974/)
 > [!quote]- 27 January 1974
 > Order is necessary for austerity.
 >
@@ -3708,7 +3708,7 @@ Bombay (Mumbai) · 19 – 27 January 1974 · 4 episodes · 5 h 04 min ^bo74t1-4
 ### RA74T1-2 · A different energy that comes with meditation
 Rajghat · 23 – 24 November 1974 · 2 episodes · 2 h 53 min ^ra74t1-2
 
-- [ ] 🎧 **RA74T1** [Suffering and the stream of consciousness](https://youtu.be/nmLW7WcZRnk) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-rajghat-23-november-1974/) · `CC whisper`
+- [ ] **RA74T1** [Suffering and the stream of consciousness](https://youtu.be/nmLW7WcZRnk) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-rajghat-23-november-1974/)
 > [!quote]- 23 November 1974
 > What relationship has thought with suffering?
 >
@@ -3724,7 +3724,7 @@ Rajghat · 23 – 24 November 1974 · 2 episodes · 2 h 53 min ^ra74t1-2
 >
 > Questions from the audience followed the talks
 
-- [ ] 🎧 **RA74T2** [Truth has no abiding place](https://youtu.be/u0HNShx8vzc) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-rajghat-24-november-1974/) · `CC whisper`
+- [ ] **RA74T2** [Truth has no abiding place](https://youtu.be/u0HNShx8vzc) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-rajghat-24-november-1974/)
 > [!quote]- 24 November 1974
 > We live a disordered, contradictory life.
 >
@@ -3745,7 +3745,7 @@ Rajghat · 23 – 24 November 1974 · 2 episodes · 2 h 53 min ^ra74t1-2
 ### MA74T1-4 · Relationship is challenge and response
 Madras (Chennai) · 7 – 15 December 1974 · 6 episodes · 8 h 24 min ^ma74t1-4
 
-- [ ] 🎧 **MA74T1** [Knowledge and envy](https://youtu.be/L72u6D-QoJg) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-madras-7-december-1974/) · `CC whisper`
+- [ ] **MA74T1** [Knowledge and envy](https://youtu.be/L72u6D-QoJg) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-madras-7-december-1974/)
 > [!quote]- 7 December 1974
 > Have you observed that you are thinking and acting according to knowledge?
 >
@@ -3759,7 +3759,7 @@ Madras (Chennai) · 7 – 15 December 1974 · 6 episodes · 8 h 24 min ^ma74t1-4
 >
 > Is conflict part of affection and love?
 
-- [ ] 🎧 **MA74T2** [Looking at the content of consciousness](https://youtu.be/QpkXkcuTm3M) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-madras-8-december-1974/) · `CC whisper`
+- [ ] **MA74T2** [Looking at the content of consciousness](https://youtu.be/QpkXkcuTm3M) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-madras-8-december-1974/)
 > [!quote]- 8 December 1974
 > To observe actually ‘what is’ within oneself, there must be no resistance but watching without any movement of thought.
 >
@@ -3771,7 +3771,7 @@ Madras (Chennai) · 7 – 15 December 1974 · 6 episodes · 8 h 24 min ^ma74t1-4
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **MA74D1** [Relationship and sleep](https://youtu.be/TvhzPLNK6Z8) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-madras-10-december-1974/) · `CC whisper`
+- [ ] **MA74D1** [Relationship and sleep](https://youtu.be/TvhzPLNK6Z8) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-1-madras-10-december-1974/)
 > [!quote]- 10 December 1974
 > Are your relationships based on affection?
 >
@@ -3789,7 +3789,7 @@ Madras (Chennai) · 7 – 15 December 1974 · 6 episodes · 8 h 24 min ^ma74t1-4
 >
 > Can you bring order during the day?
 
-- [ ] 🎧 **MA74D2** [Your consciousness is the collective consciousness](https://youtu.be/HlNvW2NBhFI) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-madras-12-december-1974/) · `CC whisper`
+- [ ] **MA74D2** [Your consciousness is the collective consciousness](https://youtu.be/HlNvW2NBhFI) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-2-madras-12-december-1974/)
 > [!quote]- 12 December 1974
 > Can you understand yourself?
 >
@@ -3809,7 +3809,7 @@ Madras (Chennai) · 7 – 15 December 1974 · 6 episodes · 8 h 24 min ^ma74t1-4
 >
 > Do you care for your body and how your mind works?
 
-- [ ] 🎧 **MA74T3** [Sorrow, passion and death](https://youtu.be/-hLVmkRJUTU) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-madras-14-december-1974/) · `CC whisper`
+- [ ] **MA74T3** [Sorrow, passion and death](https://youtu.be/-hLVmkRJUTU) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-madras-14-december-1974/)
 > [!quote]- 14 December 1974
 > Sorrow, like fear, is a tremendous burden that distorts our thinking and makes us bitter, anxious and frightened.
 >
@@ -3827,7 +3827,7 @@ Madras (Chennai) · 7 – 15 December 1974 · 6 episodes · 8 h 24 min ^ma74t1-4
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **MA74T4** [Meditation is inquiry into the sacred](https://youtu.be/1WLDaPB7pfQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-madras-15-december-1974/) · `CC whisper`
+- [ ] **MA74T4** [Meditation is inquiry into the sacred](https://youtu.be/1WLDaPB7pfQ) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-madras-15-december-1974/)
 > [!quote]- 15 December 1974
 > Religions, whether in the West or East, are based on thought.
 >
@@ -3846,7 +3846,7 @@ Madras (Chennai) · 7 – 15 December 1974 · 6 episodes · 8 h 24 min ^ma74t1-4
 ### RA76T1-2 · Can you live without images?
 Rajghat · 3 – 7 November 1976 · 4 episodes · 5 h 40 min ^ra76t1-2
 
-- [ ] 🎧 **RA76T1** [Can the image-making machinery stop?](https://youtu.be/rnyHs_wPmyM) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-rajghat-3-november-1976/) · `CC whisper`
+- [ ] **RA76T1** [Can the image-making machinery stop?](https://youtu.be/rnyHs_wPmyM) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-rajghat-3-november-1976/)
 > [!quote]- 3 November 1976
 > What is your relationship with another?
 >
@@ -3862,7 +3862,7 @@ Rajghat · 3 – 7 November 1976 · 4 episodes · 5 h 40 min ^ra76t1-2
 >
 > Thought has its place only in the technological world.
 
-- [ ] 🎧 **RA76D1** [The trap](https://youtu.be/gjq_dc01K5w) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-rajghat-4-november-1976/) · `CC whisper`
+- [ ] **RA76D1** [The trap](https://youtu.be/gjq_dc01K5w) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-1-rajghat-4-november-1976/)
 > [!quote]- 4 November 1976
 > I can only observe my fears in relationship.
 >
@@ -3876,7 +3876,7 @@ Rajghat · 3 – 7 November 1976 · 4 episodes · 5 h 40 min ^ra76t1-2
 >
 > If you observe the trap without motive or choice, the trap will tell you its history.
 
-- [ ] 🎧 **RA76D2** [Is it possible not to be hurt?](https://youtu.be/zXbrHU0zGgo) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-rajghat-6-november-1976/) · `CC whisper`
+- [ ] **RA76D2** [Is it possible not to be hurt?](https://youtu.be/zXbrHU0zGgo) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-2-rajghat-6-november-1976/)
 > [!quote]- 6 November 1976
 > How am I to observe myself?
 >
@@ -3896,7 +3896,7 @@ Rajghat · 3 – 7 November 1976 · 4 episodes · 5 h 40 min ^ra76t1-2
 >
 > Are you free of motive when you inquire into the possibility of being free from hurt?
 
-- [ ] 🎧 **RA76T2** [Desire, suffering, death and meditation](https://youtu.be/Sk3eGMIN7wo) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-rajghat-7-november-1976/) · `CC whisper`
+- [ ] **RA76T2** [Desire, suffering, death and meditation](https://youtu.be/Sk3eGMIN7wo) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-rajghat-7-november-1976/)
 > [!quote]- 7 November 1976
 > Psychological desires affect physiological desires and vice versa. They are interrelated, interacting together.
 >
@@ -3917,7 +3917,7 @@ Rajghat · 3 – 7 November 1976 · 4 episodes · 5 h 40 min ^ra76t1-2
 ### MA76T1-6 · Truth comes when there is total order
 Madras (Chennai) · 11 – 26 December 1976 · 8 episodes · 10 h 00 min ^ma76t1-6
 
-- [ ] 🎧 **MA76T1** [Relationship without the movement of thought](https://youtu.be/pjrqKFFUhMw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-madras-11-december-1976/) · `CC whisper`
+- [ ] **MA76T1** [Relationship without the movement of thought](https://youtu.be/pjrqKFFUhMw) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-madras-11-december-1976/)
 > [!quote]- 11 December 1976
 > Communication implies sharing together.
 >
@@ -3933,7 +3933,7 @@ Madras (Chennai) · 11 – 26 December 1976 · 8 episodes · 10 h 00 min ^ma76t1
 >
 > Thought has its right place.
 
-- [ ] 🎧 **MA76T2** [Looking into the content of consciousness](https://youtu.be/frDFJO3CMik) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-madras-12-december-1976/) · `CC whisper`
+- [ ] **MA76T2** [Looking into the content of consciousness](https://youtu.be/frDFJO3CMik) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-madras-12-december-1976/)
 > [!quote]- 12 December 1976
 > If there is a motive, observation becomes distorted.
 >
@@ -3955,7 +3955,7 @@ Madras (Chennai) · 11 – 26 December 1976 · 8 episodes · 10 h 00 min ^ma76t1
 >
 > Can thought come to an end by itself?
 
-- [ ] 🎧 **MA76D1** [The observer is the past](https://youtu.be/c5GHfFOIyAI) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-madras-14-december-1976/) · `CC whisper`
+- [ ] **MA76D1** [The observer is the past](https://youtu.be/c5GHfFOIyAI) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-1-madras-14-december-1976/)
 > [!quote]- 14 December 1976
 > How do you observe your anger?
 >
@@ -3975,7 +3975,7 @@ Madras (Chennai) · 11 – 26 December 1976 · 8 episodes · 10 h 00 min ^ma76t1
 >
 > To find out what is beyond love, begin where you are.
 
-- [ ] 🎧 **MA76D2** [Giving all your energy to understand fear](https://youtu.be/57nSkj55srg) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-madras-16-december-1976/) · `CC whisper`
+- [ ] **MA76D2** [Giving all your energy to understand fear](https://youtu.be/57nSkj55srg) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-2-madras-16-december-1976/)
 > [!quote]- 16 December 1976
 > When one has fear, one cannot love, be kind or generous; one is psychologically shrunken.
 >
@@ -3991,7 +3991,7 @@ Madras (Chennai) · 11 – 26 December 1976 · 8 episodes · 10 h 00 min ^ma76t1
 >
 > As long as you have psychological time, there is going to be fear.
 
-- [ ] 🎧 **MA76T3** [Pleasure and desire](https://youtu.be/mKgp8wiAEao) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-madras-18-december-1976/) · `CC whisper`
+- [ ] **MA76T3** [Pleasure and desire](https://youtu.be/mKgp8wiAEao) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-madras-18-december-1976/)
 > [!quote]- 18 December 1976
 > What is the right thing to do in life?
 >
@@ -4007,7 +4007,7 @@ Madras (Chennai) · 11 – 26 December 1976 · 8 episodes · 10 h 00 min ^ma76t1
 >
 > Is pleasure love?
 
-- [ ] 🎧 **MA76T4** [Love, compassion and sorrow](https://youtu.be/_UZntQt-qDI) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-madras-19-december-1976/) · `CC whisper`
+- [ ] **MA76T4** [Love, compassion and sorrow](https://youtu.be/_UZntQt-qDI) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-madras-19-december-1976/)
 > [!quote]- 19 December 1976
 > Devotion is not love.
 >
@@ -4031,7 +4031,7 @@ Madras (Chennai) · 11 – 26 December 1976 · 8 episodes · 10 h 00 min ^ma76t1
 >
 > There can be love, compassion and beauty only when you are not.
 
-- [ ] 🎧 **MA76T5** [Listening, learning and dying](https://youtu.be/16a2SaESNIw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-madras-25-december-1976/) · `CC whisper`
+- [ ] **MA76T5** [Listening, learning and dying](https://youtu.be/16a2SaESNIw) · `audio` · [t](https://kfoundation.org/transcript/public-talk-5-madras-25-december-1976/)
 > [!quote]- 25 December 1976
 > Can you listen without comparing?
 >
@@ -4047,7 +4047,7 @@ Madras (Chennai) · 11 – 26 December 1976 · 8 episodes · 10 h 00 min ^ma76t1
 >
 > If you don’t die every day to everything that you have acquired psychologically, what happens?
 
-- [ ] 🎧 **MA76T6** [Religion, meditation and truth](https://youtu.be/PukouyhHGr4) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-madras-26-december-1976/) · `CC whisper`
+- [ ] **MA76T6** [Religion, meditation and truth](https://youtu.be/PukouyhHGr4) · `audio` · [t](https://kfoundation.org/transcript/public-talk-6-madras-26-december-1976/)
 > [!quote]- 26 December 1976
 > What is religion and what is meditation?
 >
@@ -4068,7 +4068,7 @@ Madras (Chennai) · 11 – 26 December 1976 · 8 episodes · 10 h 00 min ^ma76t1
 ### BO77T1-4 · Is it possible to bring about order in consciousness?
 Bombay (Mumbai) · 8 – 16 January 1977 · 4 episodes · 4 h 33 min ^bo77t1-4
 
-- [ ] 🎧 **BO77T1** [Consciousness and the factors of disorder](https://youtu.be/IjlH68TMjuI) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-bombay-8-january-1977/) · `CC whisper`
+- [ ] **BO77T1** [Consciousness and the factors of disorder](https://youtu.be/IjlH68TMjuI) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-bombay-8-january-1977/)
 > [!quote]- 8 January 1977
 > You are the world and the world is you.
 >
@@ -4088,7 +4088,7 @@ Bombay (Mumbai) · 8 – 16 January 1977 · 4 episodes · 4 h 33 min ^bo77t1-4
 >
 > What are the root causes of disorder?
 
-- [ ] 🎧 **BO77T2** [Thought, the thinker, fear and pleasure](https://youtu.be/aJYPNGmHQ1c) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-bombay-9-january-1977/) · `CC whisper`
+- [ ] **BO77T2** [Thought, the thinker, fear and pleasure](https://youtu.be/aJYPNGmHQ1c) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-bombay-9-january-1977/)
 > [!quote]- 9 January 1977
 > Our whole existence is based on thought.
 >
@@ -4104,7 +4104,7 @@ Bombay (Mumbai) · 8 – 16 January 1977 · 4 episodes · 4 h 33 min ^bo77t1-4
 >
 > To understand pleasure, you must understand the movement of desire.
 
-- [ ] 🎧 **BO77T3** [Suffering, love, compassion and death](https://youtu.be/pXrwW9GYdg4) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-bombay-15-january-1977/) · `CC whisper`
+- [ ] **BO77T3** [Suffering, love, compassion and death](https://youtu.be/pXrwW9GYdg4) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-bombay-15-january-1977/)
 > [!quote]- 15 January 1977
 > The art of learning.
 >
@@ -4120,7 +4120,7 @@ Bombay (Mumbai) · 8 – 16 January 1977 · 4 episodes · 4 h 33 min ^bo77t1-4
 >
 > What happens to someone who doesn’t end this continuity?
 
-- [ ] 🎧 **BO77T4** [Meditation is the essence of order and the understanding of space](https://youtu.be/QLuAn9f1n5c) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-bombay-16-january-1977/) · `CC whisper`
+- [ ] **BO77T4** [Meditation is the essence of order and the understanding of space](https://youtu.be/QLuAn9f1n5c) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-bombay-16-january-1977/)
 > [!quote]- 16 January 1977
 > Sleep.
 >
@@ -4147,7 +4147,7 @@ Bombay (Mumbai) · 8 – 16 January 1977 · 4 episodes · 4 h 33 min ^bo77t1-4
 ### RV77T1-3 · Can consciousness become aware of itself?
 Rishi Valley · 3 – 7 December 1977 · 3 episodes · 3 h 57 min ^rv77t1-3
 
-- [ ] 🎧 **RV77T1** [Is it possible to bring about a mutation in consciousness?](https://youtu.be/hEfredoMOE4) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-rishi-valley-3-december-1977/) · `CC whisper`
+- [ ] **RV77T1** [Is it possible to bring about a mutation in consciousness?](https://youtu.be/hEfredoMOE4) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-rishi-valley-3-december-1977/)
 > [!quote]- 3 December 1977
 > Why is it that, in spite of the terrible things that are happening, we don’t seem to change fundamentally?
 >
@@ -4167,7 +4167,7 @@ Rishi Valley · 3 – 7 December 1977 · 3 episodes · 3 h 57 min ^rv77t1-3
 >
 > Thought arises where there is registration.
 
-- [ ] 🎧 **RV77T2** [Listening without resistance](https://youtu.be/dp_HqAB23UE) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-rishi-valley-5-december-1977/) · `CC whisper`
+- [ ] **RV77T2** [Listening without resistance](https://youtu.be/dp_HqAB23UE) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-rishi-valley-5-december-1977/)
 > [!quote]- 5 December 1977
 > What does it mean to be serious?
 >
@@ -4185,7 +4185,7 @@ Rishi Valley · 3 – 7 December 1977 · 3 episodes · 3 h 57 min ^rv77t1-3
 >
 > Have you learnt the art of listening?
 
-- [ ] 🎧 **RV77T3** [Looking freely](https://youtu.be/etFFsWFvuHM) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-rishi-valley-7-december-1977/) · `CC whisper`
+- [ ] **RV77T3** [Looking freely](https://youtu.be/etFFsWFvuHM) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-rishi-valley-7-december-1977/)
 > [!quote]- 7 December 1977
 > If I am caught in tradition I cannot possibly see what is actually happening.
 >
@@ -4204,7 +4204,7 @@ Rishi Valley · 3 – 7 December 1977 · 3 episodes · 3 h 57 min ^rv77t1-3
 ### MA7778T1-6 · Can the brain be free of all pressure?
 Madras (Chennai) · 24 December 1977 – 8 January 1978 · 9 episodes · 11 h 17 min ^ma7778t1-6
 
-- [ ] 🎧 **MA7778T1** [Why should the brain register hurt?](https://youtu.be/LZDxSIFCP74) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-madras-24-december-1977/) · `CC whisper`
+- [ ] **MA7778T1** [Why should the brain register hurt?](https://youtu.be/LZDxSIFCP74) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-madras-24-december-1977/)
 > [!quote]- 24 December 1977
 > To investigate, observe and listen, one must be free.
 >
@@ -4220,7 +4220,7 @@ Madras (Chennai) · 24 December 1977 – 8 January 1978 · 9 episodes · 11 h 17
 >
 > One has to learn the art of observing.
 
-- [ ] 🎧 **MA7778T2** [Observing the content of consciousness](https://youtu.be/FzQHuZGtuUk) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-madras-25-december-1977/) · `CC whisper`
+- [ ] **MA7778T2** [Observing the content of consciousness](https://youtu.be/FzQHuZGtuUk) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-madras-25-december-1977/)
 > [!quote]- 25 December 1977
 > When you examine yourself, what are you?
 >
@@ -4238,7 +4238,7 @@ Madras (Chennai) · 24 December 1977 – 8 January 1978 · 9 episodes · 11 h 17
 >
 > Is there a thinker if there is no thought?
 
-- [ ] 🎧 **MA7778D1** [Desire in itself is not contradictory](https://youtu.be/4sBGguTVh80) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-madras-27-december-1977/) · `CC whisper`
+- [ ] **MA7778D1** [Desire in itself is not contradictory](https://youtu.be/4sBGguTVh80) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-1-madras-27-december-1977/)
 > [!quote]- 27 December 1977
 > About what are you really concerned?
 >
@@ -4256,7 +4256,7 @@ Madras (Chennai) · 24 December 1977 – 8 January 1978 · 9 episodes · 11 h 17
 >
 > Do you observe the fact you are conditioned with the motive that you must be free of conditioning?
 
-- [ ] 🎧 **MA7778D2** [What are you afraid of?](https://youtu.be/6G8KcJYPtXE) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-madras-29-december-1977/) · `CC whisper`
+- [ ] **MA7778D2** [What are you afraid of?](https://youtu.be/6G8KcJYPtXE) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-2-madras-29-december-1977/)
 > [!quote]- 29 December 1977
 > What is your particular fear?
 >
@@ -4270,7 +4270,7 @@ Madras (Chennai) · 24 December 1977 – 8 January 1978 · 9 episodes · 11 h 17
 >
 > Have you ever ended an attachment?
 
-- [ ] 🎧 **MA7778T3** [What place has knowledge in correct action?](https://youtu.be/mxg9-SdfNIM) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-madras-31-december-1977/) · `CC whisper`
+- [ ] **MA7778T3** [What place has knowledge in correct action?](https://youtu.be/mxg9-SdfNIM) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-madras-31-december-1977/)
 > [!quote]- 31 December 1977
 > It is very important to learn for oneself the art of listening.
 >
@@ -4286,7 +4286,7 @@ Madras (Chennai) · 24 December 1977 – 8 January 1978 · 9 episodes · 11 h 17
 >
 > Giving thought its right place brings freedom from fear.
 
-- [ ] 🎧 **MA7778T4** [Fear and pleasure are movements of time](https://youtu.be/J76ge4mKGIg) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-madras-1-january-1978/) · `CC whisper`
+- [ ] **MA7778T4** [Fear and pleasure are movements of time](https://youtu.be/J76ge4mKGIg) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-madras-1-january-1978/)
 > [!quote]- 1 January 1978
 > There is a way of learning which is having insight.
 >
@@ -4300,7 +4300,7 @@ Madras (Chennai) · 24 December 1977 – 8 January 1978 · 9 episodes · 11 h 17
 >
 > Where time exists, there is no love.
 
-- [ ] 🎧 **MA7778D3** [Discontent with yourself and the world](https://youtu.be/16CBQAlIx2U) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-3-madras-3-january-1978/) · `CC whisper`
+- [ ] **MA7778D3** [Discontent with yourself and the world](https://youtu.be/16CBQAlIx2U) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-3-madras-3-january-1978/)
 > [!quote]- 3 January 1978
 > What do we mean when we say we understand intellectually or verbally?
 >
@@ -4318,7 +4318,7 @@ Madras (Chennai) · 24 December 1977 – 8 January 1978 · 9 episodes · 11 h 17
 >
 > Does choice come when you are not clear?
 
-- [ ] 🎧 **MA7778T5** [The innermost nature of the self is not-a-thing](https://youtu.be/oUWzvo-Ol6E) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-madras-7-january-1978/) · `CC whisper`
+- [ ] **MA7778T5** [The innermost nature of the self is not-a-thing](https://youtu.be/oUWzvo-Ol6E) · `audio` · [t](https://kfoundation.org/transcript/public-talk-5-madras-7-january-1978/)
 > [!quote]- 7 January 1978
 > Your activity is based on the self. What is that centre from which you are acting?
 >
@@ -4338,7 +4338,7 @@ Madras (Chennai) · 24 December 1977 – 8 January 1978 · 9 episodes · 11 h 17
 >
 > Death means ending.
 
-- [ ] 🎧 **MA7778T6** [Can the brain renew itself?](https://youtu.be/_mt7X8q-oG8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-madras-8-january-1978/) · `CC whisper`
+- [ ] **MA7778T6** [Can the brain renew itself?](https://youtu.be/_mt7X8q-oG8) · `audio` · [t](https://kfoundation.org/transcript/public-talk-6-madras-8-january-1978/)
 > [!quote]- 8 January 1978
 > By understanding the arts of listening, seeing and learning, pressure on the brain is understood.
 >
@@ -4355,7 +4355,7 @@ Madras (Chennai) · 24 December 1977 – 8 January 1978 · 9 episodes · 11 h 17
 ### BO78T1-4 · A total regeneration of the mind
 Bombay (Mumbai) · 21 – 29 January 1978 · 4 episodes · 4 h 47 min ^bo78t1-4
 
-- [ ] 🎧 **BO78T1** [When you change radically it affects all mankind.](https://youtu.be/dbv_T5eLue8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-bombay-21-january-1978/) · `CC YouTube`
+- [ ] **BO78T1** [When you change radically it affects all mankind.](https://youtu.be/dbv_T5eLue8) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-bombay-21-january-1978/)
 > [!quote]- 21 January 1978
 > Can you, representing the common factor of humanity, bring about a regeneration of your mind?
 >
@@ -4375,7 +4375,7 @@ Bombay (Mumbai) · 21 – 29 January 1978 · 4 episodes · 4 h 47 min ^bo78t1-4
 >
 > Can the brain record only that which is essential?
 
-- [ ] 🎧 **BO78T2** [Can there be a regeneration of the mind?](https://youtu.be/W5ZU8HfTCLI) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-bombay-22-january-1978/) · `CC YouTube`
+- [ ] **BO78T2** [Can there be a regeneration of the mind?](https://youtu.be/W5ZU8HfTCLI) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-bombay-22-january-1978/)
 > [!quote]- 22 January 1978
 > There is a great deal of psychological interference when we observe. Can one observe without the past interfering?
 >
@@ -4393,7 +4393,7 @@ Bombay (Mumbai) · 21 – 29 January 1978 · 4 episodes · 4 h 47 min ^bo78t1-4
 >
 > Total clarity of the mind is innocence.
 
-- [ ] 🎧 **BO78T3** [What makes our lives so disorderly and confused?](https://youtu.be/NpfcefsBl-E) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-bombay-28-january-1978/) · `CC YouTube`
+- [ ] **BO78T3** [What makes our lives so disorderly and confused?](https://youtu.be/NpfcefsBl-E) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-bombay-28-january-1978/)
 > [!quote]- 28 January 1978
 > Is breaking away from disorder more frightening than to live in it?
 >
@@ -4415,7 +4415,7 @@ Bombay (Mumbai) · 21 – 29 January 1978 · 4 episodes · 4 h 47 min ^bo78t1-4
 >
 > Death is part of our life. Can I live with death always as my shadow?
 
-- [ ] 🎧 **BO78T4** [Meditation is a flowering that has no motive.](https://youtu.be/UsCy65k0kNw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-bombay-29-january-1978/) · `CC YouTube`
+- [ ] **BO78T4** [Meditation is a flowering that has no motive.](https://youtu.be/UsCy65k0kNw) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-bombay-29-january-1978/)
 > [!quote]- 29 January 1978
 > Are we heavily conditioned?
 >
@@ -4440,7 +4440,7 @@ Bombay (Mumbai) · 21 – 29 January 1978 · 4 episodes · 4 h 47 min ^bo78t1-4
 ### RA78T1-2 · What is the beginning of disorder?
 Rajghat · 11 – 12 November 1978 · 2 episodes · 2 h 39 min ^ra78t1-2
 
-- [ ] 🎧 **RA78T1** [What is the cause of our destructive way of living?](https://youtu.be/494vZU0shBw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-rajghat-11-november-1978/) · `CC whisper`
+- [ ] **RA78T1** [What is the cause of our destructive way of living?](https://youtu.be/494vZU0shBw) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-rajghat-11-november-1978/)
 > [!quote]- 11 November 1978
 > What is the basic cause of corruption and degeneration?
 >
@@ -4458,7 +4458,7 @@ Rajghat · 11 – 12 November 1978 · 2 episodes · 2 h 39 min ^ra78t1-2
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **RA78T2** [Do you know your life is in disorder?](https://youtu.be/_RUGxh3YKj8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-rajghat-12-november-1978/) · `CC whisper`
+- [ ] **RA78T2** [Do you know your life is in disorder?](https://youtu.be/_RUGxh3YKj8) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-rajghat-12-november-1978/)
 > [!quote]- 12 November 1978
 > Our consciousness is in a state of constant confusion.
 >
@@ -4481,7 +4481,7 @@ Rajghat · 11 – 12 November 1978 · 2 episodes · 2 h 39 min ^ra78t1-2
 ### MA7879T1-6 · Life is a movement in learning
 Madras (Chennai) · 30 December 1978 – 14 January 1979 · 9 episodes · 12 h 20 min ^ma7879t1-6
 
-- [ ] 🎧 **MA7879D1** [Learning is never ending](https://youtu.be/8WwfOPlVWWI) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-madras-30-december-1978/) · `CC whisper`
+- [ ] **MA7879D1** [Learning is never ending](https://youtu.be/8WwfOPlVWWI) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-1-madras-30-december-1978/)
 > [!quote]- 30 December 1978
 > Q: Why do we identify ourselves with something?
 >
@@ -4497,7 +4497,7 @@ Madras (Chennai) · 30 December 1978 – 14 January 1979 · 9 episodes · 12 h 2
 >
 > Learn to live without comparison and see what happens. Learn and therefore act from that learning.
 
-- [ ] 🎬 **MA7879T1** [Organisations have not saved man](https://youtu.be/GyKls3Nj5WE) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-madras-31-december-1978/) · `CC YouTube`
+- [ ] **MA7879T1** [Organisations have not saved man](https://youtu.be/GyKls3Nj5WE) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-madras-31-december-1978/)
 > [!quote]- 31 December 1978
 > There is outer and inner fragmentation. Who is going to change man? Have organisations of any kind helped?
 >
@@ -4513,7 +4513,7 @@ Madras (Chennai) · 30 December 1978 – 14 January 1979 · 9 episodes · 12 h 2
 >
 > In relationship, has knowledge any place at all? Can the brain only register what is necessary?
 
-- [ ] 🎬 **MA7879T2** [An action that is not the outcome of thought](https://youtu.be/F5aeP0zVosY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-madras-1-january-1979/) · `CC YouTube`
+- [ ] **MA7879T2** [An action that is not the outcome of thought](https://youtu.be/F5aeP0zVosY) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-madras-1-january-1979/)
 > [!quote]- 1 January 1979
 > Is there an action which is not fragmentary, which has no regrets and no sense of incompleteness?
 >
@@ -4527,7 +4527,7 @@ Madras (Chennai) · 30 December 1978 – 14 January 1979 · 9 episodes · 12 h 2
 >
 > When you have an insight into the nature of thought it finds its right place.
 
-- [ ] 🎬 **MA7879T3** [Is freedom a matter of time?](https://youtu.be/ji8yzz53GIM) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-madras-6-january-1979/) · `CC YouTube`
+- [ ] **MA7879T3** [Is freedom a matter of time?](https://youtu.be/ji8yzz53GIM) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-madras-6-january-1979/)
 > [!quote]- 6 January 1979
 > Is there psychological time at all?
 >
@@ -4545,7 +4545,7 @@ Madras (Chennai) · 30 December 1978 – 14 January 1979 · 9 episodes · 12 h 2
 >
 > Can you resolve a problem as it arises? Are problems produced from a centre?
 
-- [ ] 🎬 **MA7879T4** [What brings about disorder in relationship?](https://youtu.be/iqm5SL4tcDU) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-madras-7-january-1979/) · `CC YouTube`
+- [ ] **MA7879T4** [What brings about disorder in relationship?](https://youtu.be/iqm5SL4tcDU) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-madras-7-january-1979/)
 > [!quote]- 7 January 1979
 > What is our relationship with each other? In that relationship, is there order? How will you bring order there?
 >
@@ -4563,7 +4563,7 @@ Madras (Chennai) · 30 December 1978 – 14 January 1979 · 9 episodes · 12 h 2
 >
 > Culture means to grow, develop the totality of one's life.
 
-- [ ] 🎬 **MA7879D2** [Are we aware of division?](https://youtu.be/5Pgp4bI93G0) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-madras-9-january-1979/) · `CC YouTube`
+- [ ] **MA7879D2** [Are we aware of division?](https://youtu.be/5Pgp4bI93G0) · `video` · [t](https://kfoundation.org/transcript/public-discussion-2-madras-9-january-1979/)
 > [!quote]- 9 January 1979
 > Q: Can we discuss the control of government and our day-to-day life?
 >
@@ -4575,7 +4575,7 @@ Madras (Chennai) · 30 December 1978 – 14 January 1979 · 9 episodes · 12 h 2
 >
 > Can you observe your wife or husband without the memory of the past intruding? When you do look in that way, is there no observer, only observation? Is this possible, not in theory but actually in daily life?
 
-- [ ] 🎬 **MA7879D3** [Can you understand what a religious life is?](https://youtu.be/eWBDLyBODvw) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-3-madras-11-january-1979/) · `CC YouTube`
+- [ ] **MA7879D3** [Can you understand what a religious life is?](https://youtu.be/eWBDLyBODvw) · `video` · [t](https://kfoundation.org/transcript/public-discussion-3-madras-11-january-1979/)
 > [!quote]- 11 January 1979
 > Q: Has tradition and culture any part in a religious life?
 >
@@ -4589,7 +4589,7 @@ Madras (Chennai) · 30 December 1978 – 14 January 1979 · 9 episodes · 12 h 2
 >
 > Will you throw away your illusions, your habits, because you see the reason, the logical consequence of forming habits?
 
-- [ ] 🎬 **MA7879T5** [What is a religious mind?](https://youtu.be/njmHFUQkv9Q) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-madras-13-january-1979/) · `CC YouTube`
+- [ ] **MA7879T5** [What is a religious mind?](https://youtu.be/njmHFUQkv9Q) · `video` · [t](https://kfoundation.org/transcript/public-talk-5-madras-13-january-1979/)
 > [!quote]- 13 January 1979
 > Have the gods been created from our sorrow and fear?
 >
@@ -4607,7 +4607,7 @@ Madras (Chennai) · 30 December 1978 – 14 January 1979 · 9 episodes · 12 h 2
 >
 > Sorrow has to end to understand the religious mind.
 
-- [ ] 🎬 **MA7879T6** [The movement of meditation](https://youtu.be/KUFQZOY9BC0) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-madras-14-january-1979/) · `CC YouTube`
+- [ ] **MA7879T6** [The movement of meditation](https://youtu.be/KUFQZOY9BC0) · `video` · [t](https://kfoundation.org/transcript/public-talk-6-madras-14-january-1979/)
 > [!quote]- 14 January 1979
 > Putting death in opposition to life, are we afraid to live and afraid to die?
 >
@@ -4628,7 +4628,7 @@ Madras (Chennai) · 30 December 1978 – 14 January 1979 · 9 episodes · 12 h 2
 ### BO79T1-4 · Knowing oneself is the beginning of freedom
 Bombay (Mumbai) · 24 – 31 January 1979 · 4 episodes · 4 h 59 min ^bo79t1-4
 
-- [ ] 🎧 **BO79T1** [Action not based on knowledge](https://youtu.be/ZC2DD17ZfzY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-bombay-24-january-1979/) · `CC whisper`
+- [ ] **BO79T1** [Action not based on knowledge](https://youtu.be/ZC2DD17ZfzY) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-bombay-24-january-1979/)
 > [!quote]- 24 January 1979
 > One can observe what is going on in the world, but it is difficult to observe the state of one’s mind and heart.
 >
@@ -4642,7 +4642,7 @@ Bombay (Mumbai) · 24 – 31 January 1979 · 4 episodes · 4 h 59 min ^bo79t1-4
 >
 > Is there a possibility of action without constant battle and desire for something more?
 
-- [ ] 🎧 **BO79T2** [Security not based on thought](https://youtu.be/a_Yd6Xxecgk) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-bombay-27-january-1979/) · `CC whisper`
+- [ ] **BO79T2** [Security not based on thought](https://youtu.be/a_Yd6Xxecgk) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-bombay-27-january-1979/)
 > [!quote]- 27 January 1979
 > The art of learning, which is not memorising, comes about by listening and seeing what is false and true.
 >
@@ -4656,7 +4656,7 @@ Bombay (Mumbai) · 24 – 31 January 1979 · 4 episodes · 4 h 59 min ^bo79t1-4
 >
 > Have you realised thought is never still?
 
-- [ ] 🎧 **BO79T3** [Desire, will, pleasure and sorrow](https://youtu.be/fp-OLL5GbrE) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-bombay-28-january-1979/) · `CC whisper`
+- [ ] **BO79T3** [Desire, will, pleasure and sorrow](https://youtu.be/fp-OLL5GbrE) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-bombay-28-january-1979/)
 > [!quote]- 28 January 1979
 > Why have religions said you must control desire?
 >
@@ -4670,7 +4670,7 @@ Bombay (Mumbai) · 24 – 31 January 1979 · 4 episodes · 4 h 59 min ^bo79t1-4
 >
 > If you have not ended sorrow, you cannot have compassion, and compassion is love.
 
-- [ ] 🎧 **BO79T4** [Time, death, space and meditation](https://youtu.be/BBelZYupJfk) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-bombay-31-january-1979/) · `CC whisper`
+- [ ] **BO79T4** [Time, death, space and meditation](https://youtu.be/BBelZYupJfk) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-bombay-31-january-1979/)
 > [!quote]- 31 January 1979
 > Time is a factor in our life as a movement of avoiding, running away, suppressing or transcending.
 >
@@ -4687,7 +4687,7 @@ Bombay (Mumbai) · 24 – 31 January 1979 · 4 episodes · 4 h 59 min ^bo79t1-4
 ### MA7980T1-6 · D The seed of a million years
 Madras (Chennai) · 22 December 1979 – 6 January 1980 · 7 episodes · 7 h 51 min ^ma7980t1-6
 
-- [ ] 🎧 **MA7980T1** [The flowering of the seed of a million years](https://youtu.be/bCT_VPxomjY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-madras-22-december-1979/) · `CC whisper`
+- [ ] **MA7980T1** [The flowering of the seed of a million years](https://youtu.be/bCT_VPxomjY) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-madras-22-december-1979/)
 > [!quote]- 22 December 1979
 > If we are not capable of listening we are not capable of learning.
 >
@@ -4707,7 +4707,7 @@ Madras (Chennai) · 22 December 1979 – 6 January 1980 · 7 episodes · 7 h 51 
 >
 > The brain needs absolute security for that seed to flower.
 
-- [ ] 🎧 **MA7980T2** [Thought has put together the whole structure of the ‘me’](https://youtu.be/cKaxx60Tv8Y) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-madras-23-december-1979/) · `CC whisper`
+- [ ] **MA7980T2** [Thought has put together the whole structure of the ‘me’](https://youtu.be/cKaxx60Tv8Y) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-madras-23-december-1979/)
 > [!quote]- 23 December 1979
 > Our minds are the result of a thousand experiences and man has been searching for an eternity.
 >
@@ -4731,7 +4731,7 @@ Madras (Chennai) · 22 December 1979 – 6 January 1980 · 7 episodes · 7 h 51 
 >
 > Intelligence and love go together. Without love we cannot have intelligence.
 
-- [ ] 🎧 **MA7980T3** [Where is security found for the brain?](https://youtu.be/4wdrmK2iChE) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-madras-29-december-1979/) · `CC whisper`
+- [ ] **MA7980T3** [Where is security found for the brain?](https://youtu.be/4wdrmK2iChE) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-madras-29-december-1979/)
 > [!quote]- 29 December 1979
 > Why do human beings with their extraordinary brain and mind live in narrow grooves, with narrow activities, self-centred impulses and urges?
 >
@@ -4757,7 +4757,7 @@ Madras (Chennai) · 22 December 1979 – 6 January 1980 · 7 episodes · 7 h 51 
 >
 > What will make you change?
 
-- [ ] 🎧 **MA7980T4** [A mind living in control, conflict and desire is never free](https://youtu.be/v4V6yYjYhjc) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-madras-30-december-1979/) · `CC whisper`
+- [ ] **MA7980T4** [A mind living in control, conflict and desire is never free](https://youtu.be/v4V6yYjYhjc) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-madras-30-december-1979/)
 > [!quote]- 30 December 1979
 > Our minds are chattering, thought moving from one association or desire to another, a contradiction of opposing energies.
 >
@@ -4781,7 +4781,7 @@ Madras (Chennai) · 22 December 1979 – 6 January 1980 · 7 episodes · 7 h 51 
 >
 > Is it possible to observe instantly and act instantly, which needs no control?
 
-- [ ] 🎧 **MA7980D** [Bringing together all one’s energy to look at a problem](https://youtu.be/yRtOGLrcE2k) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-madras-3-january-1980/) · `CC whisper`
+- [ ] **MA7980D** [Bringing together all one’s energy to look at a problem](https://youtu.be/yRtOGLrcE2k) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-1-madras-3-january-1980/)
 > [!quote]- 3 January 1980
 > Is our psychological pain as acute as toothache, or are we aware of it after it has taken place?
 >
@@ -4803,7 +4803,7 @@ Madras (Chennai) · 22 December 1979 – 6 January 1980 · 7 episodes · 7 h 51 
 >
 > Time is one of the most destructive factors; time is death.
 
-- [ ] 🎧 **MA7980T5** [Why does the mind live in concepts?](https://youtu.be/zAx6SV-6fOw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-madras-5-january-1980/) · `CC whisper`
+- [ ] **MA7980T5** [Why does the mind live in concepts?](https://youtu.be/zAx6SV-6fOw) · `audio` · [t](https://kfoundation.org/transcript/public-talk-5-madras-5-january-1980/)
 > [!quote]- 5 January 1980
 > Can the human mind be free of concepts?
 >
@@ -4831,7 +4831,7 @@ Madras (Chennai) · 22 December 1979 – 6 January 1980 · 7 episodes · 7 h 51 
 >
 > How will you have this flower, the great beauty of love?
 
-- [ ] 🎧 **MA7980T6** [Sorrow, death and meditation](https://youtu.be/rEwaeGpIXn8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-madras-6-january-1980/) · `CC whisper`
+- [ ] **MA7980T6** [Sorrow, death and meditation](https://youtu.be/rEwaeGpIXn8) · `audio` · [t](https://kfoundation.org/transcript/public-talk-6-madras-6-january-1980/)
 > [!quote]- 6 January 1980
 > How do you approach any problem, physical or psychological?
 >
@@ -4860,7 +4860,7 @@ Madras (Chennai) · 22 December 1979 – 6 January 1980 · 7 episodes · 7 h 51 
 ### BO80T1-5 · The brain can function excellently only in order
 Bombay (Mumbai) · 16 – 30 January 1980 · 5 episodes · 5 h 36 min ^bo80t1-5
 
-- [ ] 🎧 **BO80T1** [A crowded brain is incapable of being free](https://youtu.be/NtEQ553mXNw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-bombay-16-january-1980/) · `CC whisper`
+- [ ] **BO80T1** [A crowded brain is incapable of being free](https://youtu.be/NtEQ553mXNw) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-bombay-16-january-1980/)
 > [!quote]- 16 January 1980
 > Freedom is being denied to humanity.
 >
@@ -4872,7 +4872,7 @@ Bombay (Mumbai) · 16 – 30 January 1980 · 5 episodes · 5 h 36 min ^bo80t1-5
 >
 > Our minds are so conditioned by education, tradition and books that we cannot break through the limitation of thought. Conflict is the very essence of degeneration.
 
-- [ ] 🎧 **BO80T2** [The tremendous energy of the brain](https://youtu.be/mCV5Awjh680) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-bombay-19-january-1980/) · `CC whisper`
+- [ ] **BO80T2** [The tremendous energy of the brain](https://youtu.be/mCV5Awjh680) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-bombay-19-january-1980/)
 > [!quote]- 19 January 1980
 > Your brain is the result of thousands of years of experience, evolution and accumulation of knowledge.
 >
@@ -4888,7 +4888,7 @@ Bombay (Mumbai) · 16 – 30 January 1980 · 5 episodes · 5 h 36 min ^bo80t1-5
 >
 > The brain has unlimited capacity and tremendous energy, which is now limited and so brings about disorder.
 
-- [ ] 🎧 **BO80T3** [Learning and desire](https://youtu.be/q4pZO3B5Nvo) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-bombay-20-january-1980/) · `CC whisper`
+- [ ] **BO80T3** [Learning and desire](https://youtu.be/q4pZO3B5Nvo) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-bombay-20-january-1980/)
 > [!quote]- 20 January 1980
 > Is there a different kind of learning which is the employment of the total mind?
 >
@@ -4902,7 +4902,7 @@ Bombay (Mumbai) · 16 – 30 January 1980 · 5 episodes · 5 h 36 min ^bo80t1-5
 >
 > Will is the essence of desire.
 
-- [ ] 🎧 **BO80T4** [Time perpetuates the agony of humanity](https://youtu.be/YcjDe1_v-gQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-bombay-27-january-1980/) · `CC whisper`
+- [ ] **BO80T4** [Time perpetuates the agony of humanity](https://youtu.be/YcjDe1_v-gQ) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-bombay-27-january-1980/)
 > [!quote]- 27 January 1980
 > Can there be freedom from the remembrance of grief, violence and human problems?
 >
@@ -4916,7 +4916,7 @@ Bombay (Mumbai) · 16 – 30 January 1980 · 5 episodes · 5 h 36 min ^bo80t1-5
 >
 > A problem only exists if you allow it to have duration.
 
-- [ ] 🎧 **BO80T5** [Self-centred occupation creates sorrow](https://youtu.be/95blDojMYOI) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-bombay-30-january-1980/) · `CC whisper`
+- [ ] **BO80T5** [Self-centred occupation creates sorrow](https://youtu.be/95blDojMYOI) · `audio` · [t](https://kfoundation.org/transcript/public-talk-5-bombay-30-january-1980/)
 > [!quote]- 30 January 1980
 > Loneliness comes about through our daily self-centred action.
 >
@@ -4935,7 +4935,7 @@ Bombay (Mumbai) · 16 – 30 January 1980 · 5 episodes · 5 h 36 min ^bo80t1-5
 ### CO80T1-4 · D Magnitude of the mind
 Colombo · 8 – 16 November 1980 · 5 episodes · 6 h 24 min ^co80t1-4
 
-- [ ] 🎧 **CO80T1** [Life is relationship and action](https://youtu.be/ZXGMYNNs-yo) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-colombo-8-november-1980/) · `CC YouTube`
+- [ ] **CO80T1** [Life is relationship and action](https://youtu.be/ZXGMYNNs-yo) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-colombo-8-november-1980/)
 > [!quote]- 8 November 1980
 > What is the condition of man?
 >
@@ -4957,7 +4957,7 @@ Colombo · 8 – 16 November 1980 · 5 episodes · 6 h 24 min ^co80t1-4
 >
 > In watching, listening to yourself carefully without any direction or motive, you begin to read the story of mankind, which is yourself.
 
-- [ ] 🎧 **CO80T2** [The book of life](https://youtu.be/GedkWqg7tMo) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-colombo-9-november-1980/) · `CC YouTube`
+- [ ] **CO80T2** [The book of life](https://youtu.be/GedkWqg7tMo) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-colombo-9-november-1980/)
 > [!quote]- 9 November 1980
 > The art of listening to what the book of life is saying.
 >
@@ -4977,7 +4977,7 @@ Colombo · 8 – 16 November 1980 · 5 episodes · 6 h 24 min ^co80t1-4
 >
 > To inquire into the nature of the ending of time requires a silent mind, a mind that is free to observe, that is not frightened.
 
-- [ ] 🎧 **CO80D** [The root of all fear](https://youtu.be/ip7tWBzkpHQ) · [📄 transcript](https://kfoundation.org/transcript/public-questions-1-colombo-12-november-1980/) · `CC YouTube`
+- [ ] **CO80D** [The root of all fear](https://youtu.be/ip7tWBzkpHQ) · `audio` · [t](https://kfoundation.org/transcript/public-questions-1-colombo-12-november-1980/)
 > [!quote]- 12 November 1980
 > When we talk about world government, world organisation, world religion, world economy, where would we begin?
 >
@@ -4999,7 +4999,7 @@ Colombo · 8 – 16 November 1980 · 5 episodes · 6 h 24 min ^co80t1-4
 >
 > Why does the mind register fear?
 
-- [ ] 🎧 **CO80T3** [What is death?](https://youtu.be/jmSDq6vw0As) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-colombo-15-november-1980/) · `CC YouTube`
+- [ ] **CO80T3** [What is death?](https://youtu.be/jmSDq6vw0As) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-colombo-15-november-1980/)
 > [!quote]- 15 November 1980
 > In the very looking into desire you begin to have an insight into its nature.
 >
@@ -5021,7 +5021,7 @@ Colombo · 8 – 16 November 1980 · 5 episodes · 6 h 24 min ^co80t1-4
 >
 > While living can you end attachment? Find out for yourself if there is anything permanent in your life.
 
-- [ ] 🎧 **CO80T4** [What is the magnitude of the mind?](https://youtu.be/pKItMJpPXFY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-colombo-16-november-1980/) · `CC YouTube`
+- [ ] **CO80T4** [What is the magnitude of the mind?](https://youtu.be/pKItMJpPXFY) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-colombo-16-november-1980/)
 > [!quote]- 16 November 1980
 > We have not been able to fathom the enormous energy that lies in the mind.
 >
@@ -5044,7 +5044,7 @@ Colombo · 8 – 16 November 1980 · 5 episodes · 6 h 24 min ^co80t1-4
 ### MA8081T1-6 · Can the brain ever be free from knowledge?
 Madras (Chennai) · 27 December 1980 – 17 January 1981 · 8 episodes · 10 h 04 min ^ma8081t1-6
 
-- [ ] 🎬 **MA8081T1** [What is the cause of the present crisis?](https://youtu.be/-eX4ZZrBcBw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-madras-27-december-1980/) · `CC YouTube`
+- [ ] **MA8081T1** [What is the cause of the present crisis?](https://youtu.be/-eX4ZZrBcBw) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-madras-27-december-1980/)
 > [!quote]- 27 December 1980
 > If one is merely concerned with one’s own particular salvation then that salvation is the furtherance of selfishness.
 >
@@ -5058,7 +5058,7 @@ Madras (Chennai) · 27 December 1980 – 17 January 1981 · 8 episodes · 10 h 0
 >
 > The responsibility is yours, to be absolutely incorruptible.
 
-- [ ] 🎬 **MA8081T2** [What is our relationship to another?](https://youtu.be/4yz7eibY-Tw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-madras-28-december-1980/) · `CC YouTube`
+- [ ] **MA8081T2** [What is our relationship to another?](https://youtu.be/4yz7eibY-Tw) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-madras-28-december-1980/)
 > [!quote]- 28 December 1980
 > What is our relationship to another, actually not theoretically? If that relationship is corrupt, dishonest, exploiting, corruption comes into being in the world.
 >
@@ -5074,7 +5074,7 @@ Madras (Chennai) · 27 December 1980 – 17 January 1981 · 8 episodes · 10 h 0
 >
 > There is a difference between optical observation and the observation of thought. Which is it that you do?
 
-- [ ] 🎬 **MA8081T3** [Salvaging the brain](https://youtu.be/Gqiv_MPflG8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-madras-3-january-1981/) · `CC YouTube`
+- [ ] **MA8081T3** [Salvaging the brain](https://youtu.be/Gqiv_MPflG8) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-madras-3-january-1981/)
 > [!quote]- 3 January 1981
 > Co-operation can come only when there is love.
 >
@@ -5092,7 +5092,7 @@ Madras (Chennai) · 27 December 1980 – 17 January 1981 · 8 episodes · 10 h 0
 >
 > When there is no contradiction between the observer and the observed, what takes place in the brain?
 
-- [ ] 🎬 **MA8081T4** [Is there order which thought has never touched?](https://youtu.be/Tz3ChAPqQZs) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-madras-4-january-1981/) · `CC YouTube`
+- [ ] **MA8081T4** [Is there order which thought has never touched?](https://youtu.be/Tz3ChAPqQZs) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-madras-4-january-1981/)
 > [!quote]- 4 January 1981
 > Why hasn’t the brain been able to function in an orderly way?
 >
@@ -5108,7 +5108,7 @@ Madras (Chennai) · 27 December 1980 – 17 January 1981 · 8 episodes · 10 h 0
 >
 > When we are inquiring into order and disorder, your whole brain is active, there is no sluggish part in it. That means your whole brain is alert, not caught in a particular groove.
 
-- [ ] 🎬 **MA8081Q1** [1st Question & Answer Meeting](https://youtu.be/8KWj68x322g) · [📄 transcript](https://kfoundation.org/transcript/public-questions-1-madras-6-january-1981/) · `CC YouTube`
+- [ ] **MA8081Q1** [1st Question & Answer Meeting](https://youtu.be/8KWj68x322g) · `video` · [t](https://kfoundation.org/transcript/public-questions-1-madras-6-january-1981/)
 > [!quote]- 6 January 1981
 > Q1: Your appeal to stand up against the corrupt and immoral society like a rock protruding from the mid-stream of a river confuses me deeply.
 >
@@ -5126,7 +5126,7 @@ Madras (Chennai) · 27 December 1980 – 17 January 1981 · 8 episodes · 10 h 0
 >
 > Q8: How does one go to the very source of thought so that there is a possibility of silencing the thinking process itself?
 
-- [ ] 🎬 **MA8081T5** [Is thought the cause of the decay of man?](https://youtu.be/jD1bQ6_OMAg) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-madras-10-january-1981/) · `CC YouTube`
+- [ ] **MA8081T5** [Is thought the cause of the decay of man?](https://youtu.be/jD1bQ6_OMAg) · `video` · [t](https://kfoundation.org/transcript/public-talk-5-madras-10-january-1981/)
 > [!quote]- 10 January 1981
 > Why has man after so many millions of years come down to the lowest point in his existence?
 >
@@ -5142,7 +5142,7 @@ Madras (Chennai) · 27 December 1980 – 17 January 1981 · 8 episodes · 10 h 0
 >
 > It is not your own psyche, because wherever you go in the world human beings are suffering.
 
-- [ ] 🎬 **MA8081T6** [Can the brain ever be free from the known?](https://youtu.be/awmN2FTw7cY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-madras-11-january-1981/) · `CC YouTube`
+- [ ] **MA8081T6** [Can the brain ever be free from the known?](https://youtu.be/awmN2FTw7cY) · `video` · [t](https://kfoundation.org/transcript/public-talk-6-madras-11-january-1981/)
 > [!quote]- 11 January 1981
 > Is there a freedom that is independent, complete, total, not associated with any cause or motive?
 >
@@ -5160,7 +5160,7 @@ Madras (Chennai) · 27 December 1980 – 17 January 1981 · 8 episodes · 10 h 0
 >
 > The mind is entirely different from the brain. The mind cannot be understood, known or perceived unless the brain with all its sensory responses is understood.
 
-- [ ] 🎬 **MA8081Q2** [2nd Question & Answer Meeting](https://youtu.be/l11TS7OnaWM) · [📄 transcript](https://kfoundation.org/transcript/public-questions-2-madras-17-january-1981/) · `CC YouTube`
+- [ ] **MA8081Q2** [2nd Question & Answer Meeting](https://youtu.be/l11TS7OnaWM) · `video` · [t](https://kfoundation.org/transcript/public-questions-2-madras-17-january-1981/)
 > [!quote]- 17 January 1981
 > Q1: Why is it, as medical students, we never notice things in the way you do? We are not serious enough to change ourselves.
 >
@@ -5177,7 +5177,7 @@ Madras (Chennai) · 27 December 1980 – 17 January 1981 · 8 episodes · 10 h 0
 ### ND81T1-4 · The way of meditation
 New Delhi · 31 October – 8 November 1981 · 4 episodes · 5 h 08 min ^nd81t1-4
 
-- [ ] 🎧 **ND81T1** [What is the process of thinking?](https://youtu.be/qqqlDn4xJzg) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-new-delhi-31-october-1981/) · `CC whisper`
+- [ ] **ND81T1** [What is the process of thinking?](https://youtu.be/qqqlDn4xJzg) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-new-delhi-31-october-1981/)
 > [!quote]- 31 October 1981
 > What is the role of a human being living in this world?
 >
@@ -5193,7 +5193,7 @@ New Delhi · 31 October – 8 November 1981 · 4 episodes · 5 h 08 min ^nd81t1-
 >
 > The art of observation.
 
-- [ ] 🎧 **ND81T2** [Can we be free of fear?](https://youtu.be/pEw_2CDXztc) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-new-delhi-1-november-1981/) · `CC whisper`
+- [ ] **ND81T2** [Can we be free of fear?](https://youtu.be/pEw_2CDXztc) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-new-delhi-1-november-1981/)
 > [!quote]- 1 November 1981
 > What is the quality of a mind that listens?
 >
@@ -5211,7 +5211,7 @@ New Delhi · 31 October – 8 November 1981 · 4 episodes · 5 h 08 min ^nd81t1-
 >
 > Pleasure is remembrance.
 
-- [ ] 🎧 **ND81T3** [Disorder, sorrow, death and love](https://youtu.be/LIyW4N96gYA) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-new-delhi-7-november-1981/) · `CC whisper`
+- [ ] **ND81T3** [Disorder, sorrow, death and love](https://youtu.be/LIyW4N96gYA) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-new-delhi-7-november-1981/)
 > [!quote]- 7 November 1981
 > Society is your particular relationship with another.
 >
@@ -5231,7 +5231,7 @@ New Delhi · 31 October – 8 November 1981 · 4 episodes · 5 h 08 min ^nd81t1-
 >
 > Intelligence is connected with the holistic way of living, integrally, wholly; not a life that is broken up.
 
-- [ ] 🎧 **ND81T4** [Meditation is the release of creative energy](https://youtu.be/ivXUlRuXjW8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-new-delhi-8-november-1981/) · `CC whisper`
+- [ ] **ND81T4** [Meditation is the release of creative energy](https://youtu.be/ivXUlRuXjW8) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-new-delhi-8-november-1981/)
 > [!quote]- 8 November 1981
 > Your discipline implies conflict, conforming to a pattern, an ideal or to the sacred books.
 >
@@ -5248,7 +5248,7 @@ New Delhi · 31 October – 8 November 1981 · 4 episodes · 5 h 08 min ^nd81t1-
 ### RA81T1-3 · Q Thought, fear, death and meditation
 Rajghat · 25 – 29 November 1981 · 4 episodes · 5 h 16 min ^ra81t1-3
 
-- [ ] 🎧 **RA81T1** [Thought in relationships brings disorder](https://youtu.be/L6V9SGkEiuw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-rajghat-25-november-1981/) · `CC whisper`
+- [ ] **RA81T1** [Thought in relationships brings disorder](https://youtu.be/L6V9SGkEiuw) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-rajghat-25-november-1981/)
 > [!quote]- 25 November 1981
 > The word ‘religion’ means to bind oneself to something greater.
 >
@@ -5264,7 +5264,7 @@ Rajghat · 25 – 29 November 1981 · 4 episodes · 5 h 16 min ^ra81t1-3
 >
 > If love has a cause, it is not love.
 
-- [ ] 🎧 **RA81T2** [Perceiving the whole movement of fear](https://youtu.be/u2eOI5iIoFc) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-rajghat-26-november-1981/) · `CC whisper`
+- [ ] **RA81T2** [Perceiving the whole movement of fear](https://youtu.be/u2eOI5iIoFc) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-rajghat-26-november-1981/)
 > [!quote]- 26 November 1981
 > How you approach a problem is more important than the problem itself.
 >
@@ -5282,7 +5282,7 @@ Rajghat · 25 – 29 November 1981 · 4 episodes · 5 h 16 min ^ra81t1-3
 >
 > Compassion has its own intelligence.
 
-- [ ] 🎧 **RA81Q** [Question & answer meeting](https://youtu.be/7WFKGCtUr2A) · [📄 transcript](https://kfoundation.org/transcript/public-questions-1-rajghat-28-november-1981/) · `CC whisper`
+- [ ] **RA81Q** [Question & answer meeting](https://youtu.be/7WFKGCtUr2A) · `audio` · [t](https://kfoundation.org/transcript/public-questions-1-rajghat-28-november-1981/)
 > [!quote]- 28 November 1981
 > 1st Question: What does it mean to inquire? Is inquiry itself a process of thought?
 >
@@ -5302,7 +5302,7 @@ Rajghat · 25 – 29 November 1981 · 4 episodes · 5 h 16 min ^ra81t1-3
 >
 > 9th Question: What is the basis for your getting pessimistic about the growth of computers?
 
-- [ ] 🎧 **RA81T3** [Understanding the nature of meditation](https://youtu.be/lHkjlofGrsg) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-rajghat-29-november-1981/) · `CC whisper`
+- [ ] **RA81T3** [Understanding the nature of meditation](https://youtu.be/lHkjlofGrsg) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-rajghat-29-november-1981/)
 > [!quote]- 29 November 1981
 > Who is it that dies, apart from the organism?
 >
@@ -5323,7 +5323,7 @@ Rajghat · 25 – 29 November 1981 · 4 episodes · 5 h 16 min ^ra81t1-3
 ### MA8182 · When you observe ‘what is’, there is no conflict
 Madras (Chennai) · 26 December 1981 – 10 January 1982 · 8 episodes · 9 h 14 min ^ma8182
 
-- [ ] 🎬 **MA8182T1** [How do we psychologically respond to the present condition of the world?](https://youtu.be/zGkhrTVsAaY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-madras-26-december-1981/) · `CC YouTube`
+- [ ] **MA8182T1** [How do we psychologically respond to the present condition of the world?](https://youtu.be/zGkhrTVsAaY) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-madras-26-december-1981/)
 > [!quote]- 26 December 1981
 > If we do not observe the world carefully, we have no criteria by which to judge when we turn inwardly.
 >
@@ -5345,7 +5345,7 @@ Madras (Chennai) · 26 December 1981 – 10 January 1982 · 8 episodes · 9 h 14
 >
 > Is it possible to live without a single conflict?
 
-- [ ] 🎬 **MA8182T2** [Why have we become habituated to conflict?](https://youtu.be/ihARc9IPSZk) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-madras-27-december-1981/) · `CC YouTube`
+- [ ] **MA8182T2** [Why have we become habituated to conflict?](https://youtu.be/ihARc9IPSZk) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-madras-27-december-1981/)
 > [!quote]- 27 December 1981
 > Why have human beings not solved the problem of conflict with each other and in themselves?
 >
@@ -5361,7 +5361,7 @@ Madras (Chennai) · 26 December 1981 – 10 January 1982 · 8 episodes · 9 h 14
 >
 > Goodness means to be holistic, to be whole, not fragmented.
 
-- [ ] 🎬 **MA8182Q1** [1st Question & Answer Meeting](https://youtu.be/5AMXT9qkoCo) · [📄 transcript](https://kfoundation.org/transcript/public-questions-1-madras-29-december-1981/) · `CC YouTube`
+- [ ] **MA8182Q1** [1st Question & Answer Meeting](https://youtu.be/5AMXT9qkoCo) · `video` · [t](https://kfoundation.org/transcript/public-questions-1-madras-29-december-1981/)
 > [!quote]- 29 December 1981
 > Q1: Without conflict or struggle in the sense of desire to improve, how can there be any progress, material or social, in the world? The desire to change supplies the motive force for work towards achievement and progress. If you accept ‘what is’ then how can there be any kind of progress?
 >
@@ -5371,7 +5371,7 @@ Madras (Chennai) · 26 December 1981 – 10 January 1982 · 8 episodes · 9 h 14
 >
 > Q4: What is the nature of freedom? Why does it happen?
 
-- [ ] 🎬 **MA8182Q2** [2nd Question & Answer Meeting](https://youtu.be/M0weRBEFkoY) · [📄 transcript](https://kfoundation.org/transcript/public-questions-2-madras-31-december-1981/) · `CC YouTube`
+- [ ] **MA8182Q2** [2nd Question & Answer Meeting](https://youtu.be/M0weRBEFkoY) · `video` · [t](https://kfoundation.org/transcript/public-questions-2-madras-31-december-1981/)
 > [!quote]- 31 December 1981
 > Q1: We live in a corrupt and unjust society. Is there no place in your teaching to fight on behalf of the victims of injustice?
 >
@@ -5387,7 +5387,7 @@ Madras (Chennai) · 26 December 1981 – 10 January 1982 · 8 episodes · 9 h 14
 >
 > Note: a total of 49 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **MA8182T3** [Discovering the causes of disorder](https://youtu.be/xXkHQ9M6Q8Q) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-madras-2-january-1982/) · `CC YouTube`
+- [ ] **MA8182T3** [Discovering the causes of disorder](https://youtu.be/xXkHQ9M6Q8Q) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-madras-2-january-1982/)
 > [!quote]- 2 January 1982
 > Disorder exists where there is contradiction in one’s life, when life is fragmented, broken up.
 >
@@ -5409,7 +5409,7 @@ Madras (Chennai) · 26 December 1981 – 10 January 1982 · 8 episodes · 9 h 14
 >
 > To learn about fear is the ending of fear.
 
-- [ ] 🎬 **MA8182T4** [Fear, pleasure and suffering are one unitary movement](https://youtu.be/A_1iIfjA778) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-madras-3-january-1982/) · `CC YouTube`
+- [ ] **MA8182T4** [Fear, pleasure and suffering are one unitary movement](https://youtu.be/A_1iIfjA778) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-madras-3-january-1982/)
 > [!quote]- 3 January 1982
 > Because we do not understand beauty we have no love in our heart.
 >
@@ -5425,7 +5425,7 @@ Madras (Chennai) · 26 December 1981 – 10 January 1982 · 8 episodes · 9 h 14
 >
 > It is only a mind that is free from sorrow, totally, that can know what love is.
 
-- [ ] 🎬 **MA8182T5** [Can one live a totally integrated life?](https://youtu.be/UUahYBYwP3Q) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-madras-9-january-1982/) · `CC YouTube`
+- [ ] **MA8182T5** [Can one live a totally integrated life?](https://youtu.be/UUahYBYwP3Q) · `video` · [t](https://kfoundation.org/transcript/public-talk-5-madras-9-january-1982/)
 > [!quote]- 9 January 1982
 > Integrity means innocence, a mind that has not been touched by corruption.
 >
@@ -5443,7 +5443,7 @@ Madras (Chennai) · 26 December 1981 – 10 January 1982 · 8 episodes · 9 h 14
 >
 > Note: a total of 1 minutes and 15 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **MA8182T6** [In meditation there is no becoming nor being](https://youtu.be/6eThcRlV2-o) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-madras-10-january-1982/) · `CC YouTube`
+- [ ] **MA8182T6** [In meditation there is no becoming nor being](https://youtu.be/6eThcRlV2-o) · `video` · [t](https://kfoundation.org/transcript/public-talk-6-madras-10-january-1982/)
 > [!quote]- 10 January 1982
 > Is it possible to bring complete order without any compulsion, without any pressure, without reward and punishment acting?
 >
@@ -5466,7 +5466,7 @@ Madras (Chennai) · 26 December 1981 – 10 January 1982 · 8 episodes · 9 h 14
 ### BO82T1-6 · Can the human condition change radically?
 Bombay (Mumbai) · 23 January – 7 February 1982 · 6 episodes · 6 h 49 min ^bo82t1-6
 
-- [ ] 🎧 **BO82T1** [Thought limits our lives](https://youtu.be/mOfRg5ySe4w) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-bombay-23-january-1982/) · `CC whisper`
+- [ ] **BO82T1** [Thought limits our lives](https://youtu.be/mOfRg5ySe4w) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-bombay-23-january-1982/)
 > [!quote]- 23 January 1982
 > What is happening to humanity throughout the world?
 >
@@ -5480,7 +5480,7 @@ Bombay (Mumbai) · 23 January – 7 February 1982 · 6 episodes · 6 h 49 min ^b
 >
 > Hurt begins when you have an image about yourself.
 
-- [ ] 🎧 **BO82T2** [Why have we lost relationship with nature and each other?](https://youtu.be/LTDE7BaGR6w) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-bombay-24-january-1982/) · `CC whisper`
+- [ ] **BO82T2** [Why have we lost relationship with nature and each other?](https://youtu.be/LTDE7BaGR6w) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-bombay-24-january-1982/)
 > [!quote]- 24 January 1982
 > What is relationship?
 >
@@ -5494,7 +5494,7 @@ Bombay (Mumbai) · 23 January – 7 February 1982 · 6 episodes · 6 h 49 min ^b
 >
 > To change this corrupt society, you must change yourself radically.
 
-- [ ] 🎧 **BO82T3** [The movement of fear](https://youtu.be/-BQT0qcoc0U) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-bombay-30-january-1982/) · `CC whisper`
+- [ ] **BO82T3** [The movement of fear](https://youtu.be/-BQT0qcoc0U) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-bombay-30-january-1982/)
 > [!quote]- 30 January 1982
 > Why have we not been able to solve the problem of fear?
 >
@@ -5510,7 +5510,7 @@ Bombay (Mumbai) · 23 January – 7 February 1982 · 6 episodes · 6 h 49 min ^b
 >
 > Remaining with ‘what is’ and its resolution has no time.
 
-- [ ] 🎧 **BO82T4** [Remaining with suffering without thought](https://youtu.be/6q5i1C_VU_U) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-bombay-31-january-1982/) · `CC whisper`
+- [ ] **BO82T4** [Remaining with suffering without thought](https://youtu.be/6q5i1C_VU_U) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-bombay-31-january-1982/)
 > [!quote]- 31 January 1982
 > The consciousness of each is the common consciousness of all humanity.
 >
@@ -5524,7 +5524,7 @@ Bombay (Mumbai) · 23 January – 7 February 1982 · 6 episodes · 6 h 49 min ^b
 >
 > Love is to negate everything that is not love.
 
-- [ ] 🎧 **BO82T5** [Fragmentation, time and death](https://youtu.be/YBqCHN-FGLk) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-bombay-6-february-1982/) · `CC whisper`
+- [ ] **BO82T5** [Fragmentation, time and death](https://youtu.be/YBqCHN-FGLk) · `audio` · [t](https://kfoundation.org/transcript/public-talk-5-bombay-6-february-1982/)
 > [!quote]- 6 February 1982
 > Is there any justice in the world?
 >
@@ -5542,7 +5542,7 @@ Bombay (Mumbai) · 23 January – 7 February 1982 · 6 episodes · 6 h 49 min ^b
 >
 > Death is an ending and has extraordinary importance in life: the ending of your attachment, pride and antagonism.
 
-- [ ] 🎧 **BO82T6** [Without meditation there is no religious mind](https://youtu.be/3k2F_VCd95k) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-bombay-7-february-1982/) · `CC whisper`
+- [ ] **BO82T6** [Without meditation there is no religious mind](https://youtu.be/3k2F_VCd95k) · `audio` · [t](https://kfoundation.org/transcript/public-talk-6-bombay-7-february-1982/)
 > [!quote]- 7 February 1982
 > Without putting order externally and in ourselves, meditation has no meaning.
 >
@@ -5561,7 +5561,7 @@ Bombay (Mumbai) · 23 January – 7 February 1982 · 6 episodes · 6 h 49 min ^b
 ### ND82T1-4 · Living without measurement is part of meditation
 New Delhi · 30 October – 7 November 1982 · 4 episodes · 4 h 48 min ^nd82t1-4
 
-- [ ] 🎧 **ND82T1** [The root cause of confusion](https://youtu.be/5IKSFzIT2jU) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-new-delhi-30-october-1982/) · `CC whisper`
+- [ ] **ND82T1** [The root cause of confusion](https://youtu.be/5IKSFzIT2jU) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-new-delhi-30-october-1982/)
 > [!quote]- 30 October 1982
 > What is the root cause of confusion?
 >
@@ -5579,7 +5579,7 @@ New Delhi · 30 October – 7 November 1982 · 4 episodes · 4 h 48 min ^nd82t1-
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **ND82T2** [Conflict, duality and observation](https://youtu.be/1X5p2QvlYoY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-new-delhi-31-october-1982/) · `CC whisper`
+- [ ] **ND82T2** [Conflict, duality and observation](https://youtu.be/1X5p2QvlYoY) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-new-delhi-31-october-1982/)
 > [!quote]- 31 October 1982
 > One has to learn the art of listening.
 >
@@ -5599,7 +5599,7 @@ New Delhi · 30 October – 7 November 1982 · 4 episodes · 4 h 48 min ^nd82t1-
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **ND82T3** [Factors of disorder](https://youtu.be/SvS45eVCzMc) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-new-delhi-6-november-1982/) · `CC whisper`
+- [ ] **ND82T3** [Factors of disorder](https://youtu.be/SvS45eVCzMc) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-new-delhi-6-november-1982/)
 > [!quote]- 6 November 1982
 > Beauty is complete order, but most of us have not that sense of beauty in our life.
 >
@@ -5617,7 +5617,7 @@ New Delhi · 30 October – 7 November 1982 · 4 episodes · 4 h 48 min ^nd82t1-
 >
 > Is there thought without knowledge? Questions from the audience followed the talk.
 
-- [ ] 🎧 **ND82T4** [In ending is a new beginning](https://youtu.be/bYLqn7vvP1M) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-new-delhi-7-november-1982/) · `CC whisper`
+- [ ] **ND82T4** [In ending is a new beginning](https://youtu.be/bYLqn7vvP1M) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-new-delhi-7-november-1982/)
 > [!quote]- 7 November 1982
 > We are inquiring into the sorrow of mankind, not your particular sorrow.
 >
@@ -5638,7 +5638,7 @@ New Delhi · 30 October – 7 November 1982 · 4 episodes · 4 h 48 min ^nd82t1-
 ### CC82T1-4 · If you fundamentally change you affect the whole consciousness of man
 Calcutta (Kolkata) · 20 – 28 November 1982 · 4 episodes · 5 h 04 min ^cc82t1-4
 
-- [ ] 🎬 **CC82T1** [Your consciousness is the consciousness of all humanity](https://youtu.be/lzSAOmc3zdU) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-calcutta-20-november-1982/) · `CC YouTube`
+- [ ] **CC82T1** [Your consciousness is the consciousness of all humanity](https://youtu.be/lzSAOmc3zdU) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-calcutta-20-november-1982/)
 > [!quote]- 20 November 1982
 > Where there is division, as the Arab and the Jew, the Hindu and the Muslim, there must be conflict.
 >
@@ -5654,7 +5654,7 @@ Calcutta (Kolkata) · 20 – 28 November 1982 · 4 episodes · 5 h 04 min ^cc82t
 >
 > Where there is an image about another, there must be conflict.
 
-- [ ] 🎬 **CC82T2** [Is there a new instrument totally different from thought?](https://youtu.be/l74Url_29i4) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-calcutta-21-november-1982/) · `CC YouTube`
+- [ ] **CC82T2** [Is there a new instrument totally different from thought?](https://youtu.be/l74Url_29i4) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-calcutta-21-november-1982/)
 > [!quote]- 21 November 1982
 > What place has knowledge in human relationship?
 >
@@ -5676,7 +5676,7 @@ Calcutta (Kolkata) · 20 – 28 November 1982 · 4 episodes · 5 h 04 min ^cc82t
 >
 > Where there is a becoming, you must have psychological time. That becoming is illusory.
 
-- [ ] 🎬 **CC82T3** [What is the nature and the structure of disorder?](https://youtu.be/mvzte8rEFzw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-calcutta-27-november-1982/) · `CC YouTube`
+- [ ] **CC82T3** [What is the nature and the structure of disorder?](https://youtu.be/mvzte8rEFzw) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-calcutta-27-november-1982/)
 > [!quote]- 27 November 1982
 > What is disorder?
 >
@@ -5694,7 +5694,7 @@ Calcutta (Kolkata) · 20 – 28 November 1982 · 4 episodes · 5 h 04 min ^cc82t
 >
 > Intelligence is the activity of the wholeness of life.
 
-- [ ] 🎬 **CC82T4** [Time, death and meditation](https://youtu.be/SuRrKU0t4oQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-calcutta-28-november-1982/) · `CC YouTube`
+- [ ] **CC82T4** [Time, death and meditation](https://youtu.be/SuRrKU0t4oQ) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-calcutta-28-november-1982/)
 > [!quote]- 28 November 1982
 > Psychological time is invented by thought.
 >
@@ -5719,7 +5719,7 @@ Calcutta (Kolkata) · 20 – 28 November 1982 · 4 episodes · 5 h 04 min ^cc82t
 ### MA8283T1-4 · Why has man become what he is?
 Madras (Chennai) · 25 December 1982 – 2 January 1983 · 6 episodes · 7 h 34 min ^ma8283t1-4
 
-- [ ] 🎬 **MA8283T1** [What instrument will solve human problems?](https://youtu.be/ppsNEFSdh0E) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-madras-25-december-1982/) · `CC YouTube`
+- [ ] **MA8283T1** [What instrument will solve human problems?](https://youtu.be/ppsNEFSdh0E) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-madras-25-december-1982/)
 > [!quote]- 25 December 1982
 > How can you investigate into yourself, your consciousness?
 >
@@ -5739,7 +5739,7 @@ Madras (Chennai) · 25 December 1982 – 2 January 1983 · 6 episodes · 7 h 34 
 >
 > Can the brain have extraordinary capacity outwardly and inwardly?
 
-- [ ] 🎬 **MA8283T2** [The mirror of relationship](https://youtu.be/QFNp9guZbO0) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-madras-26-december-1982/) · `CC YouTube`
+- [ ] **MA8283T2** [The mirror of relationship](https://youtu.be/QFNp9guZbO0) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-madras-26-december-1982/)
 > [!quote]- 26 December 1982
 > What actually is relationship in daily life?
 >
@@ -5761,7 +5761,7 @@ Madras (Chennai) · 25 December 1982 – 2 January 1983 · 6 episodes · 7 h 34 
 >
 > Note: a total of 10 minutes and 54 seconds of missing video is replaced by audio only.
 
-- [ ] 🎧 **MA8283Q1** [1st Question & Answer Meeting](https://youtu.be/axYo71Ak53Y) · [📄 transcript](https://kfoundation.org/transcript/public-questions-1-madras-28-december-1982/) · `CC YouTube`
+- [ ] **MA8283Q1** [1st Question & Answer Meeting](https://youtu.be/axYo71Ak53Y) · `audio` · [t](https://kfoundation.org/transcript/public-questions-1-madras-28-december-1982/)
 > [!quote]- 28 December 1982
 > Q1: Is there any other instrument than thought to resolve our conflicts?
 >
@@ -5777,7 +5777,7 @@ Madras (Chennai) · 25 December 1982 – 2 January 1983 · 6 episodes · 7 h 34 
 >
 > To end division you must have love.
 
-- [ ] 🎬 **MA8283Q2** [2nd Question & Answer Meeting](https://youtu.be/WIonCjRDywg) · [📄 transcript](https://kfoundation.org/transcript/public-questions-2-madras-30-december-1982/) · `CC YouTube`
+- [ ] **MA8283Q2** [2nd Question & Answer Meeting](https://youtu.be/WIonCjRDywg) · `video` · [t](https://kfoundation.org/transcript/public-questions-2-madras-30-december-1982/)
 > [!quote]- 30 December 1982
 > Q1: The Indian mind for centuries has probed into the nature of the self and cosmos, but is now materialistic. What has happened to the ancient wisdom of the mind?
 >
@@ -5785,7 +5785,7 @@ Madras (Chennai) · 25 December 1982 – 2 January 1983 · 6 episodes · 7 h 34 
 >
 > Q3: Can thought be separated from sensory perceptions?
 
-- [ ] 🎬 **MA8283T3** [Psychological time is the cause of conflict](https://youtu.be/XHtFNFv49Es) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-madras-1-january-1983/) · `CC YouTube`
+- [ ] **MA8283T3** [Psychological time is the cause of conflict](https://youtu.be/XHtFNFv49Es) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-madras-1-january-1983/)
 > [!quote]- 1 January 1983
 > Is there a stop to time?
 >
@@ -5805,7 +5805,7 @@ Madras (Chennai) · 25 December 1982 – 2 January 1983 · 6 episodes · 7 h 34 
 >
 > Can the sorrow of man ever end?
 
-- [ ] 🎬 **MA8283T4** [Remaining with the challenge of sorrow](https://youtu.be/QRIJNPYeVT4) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-madras-2-january-1983/) · `CC YouTube`
+- [ ] **MA8283T4** [Remaining with the challenge of sorrow](https://youtu.be/QRIJNPYeVT4) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-madras-2-january-1983/)
 > [!quote]- 2 January 1983
 > Can sorrow be approached holistically?
 >
@@ -5832,7 +5832,7 @@ Madras (Chennai) · 25 December 1982 – 2 January 1983 · 6 episodes · 7 h 34 
 ### BO83T1-4 · Is it possible to live a life without a single problem?
 Bombay (Mumbai) · 22 – 30 January 1983 · 4 episodes · 5 h 08 min ^bo83t1-4
 
-- [ ] 🎧 **BO83T1** [Why do we have problems at all?](https://youtu.be/wJFangOLts4) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-bombay-22-january-1983/) · `CC YouTube`
+- [ ] **BO83T1** [Why do we have problems at all?](https://youtu.be/wJFangOLts4) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-bombay-22-january-1983/)
 > [!quote]- 22 January 1983
 > What is a problem? Is it possible to live without a single problem?
 >
@@ -5850,7 +5850,7 @@ Bombay (Mumbai) · 22 – 30 January 1983 · 4 episodes · 5 h 08 min ^bo83t1-4
 >
 > What place has knowledge in life?
 
-- [ ] 🎧 **BO83T2** [Is it possible to live without a single problem?](https://youtu.be/nrCu1KXqqbc) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-bombay-23-january-1983/) · `CC YouTube`
+- [ ] **BO83T2** [Is it possible to live without a single problem?](https://youtu.be/nrCu1KXqqbc) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-bombay-23-january-1983/)
 > [!quote]- 23 January 1983
 > What is the nature of conflict?
 >
@@ -5870,7 +5870,7 @@ Bombay (Mumbai) · 22 – 30 January 1983 · 4 episodes · 5 h 08 min ^bo83t1-4
 >
 > What does love mean? With love the mind is in the heart.
 
-- [ ] 🎧 **BO83T3** [Is there time psychologically?](https://youtu.be/ucUcJmD8734) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-bombay-29-january-1983/) · `CC YouTube`
+- [ ] **BO83T3** [Is there time psychologically?](https://youtu.be/ucUcJmD8734) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-bombay-29-january-1983/)
 > [!quote]- 29 January 1983
 > What has beauty to do with our daily life? Beauty and creation are outside time.
 >
@@ -5890,7 +5890,7 @@ Bombay (Mumbai) · 22 – 30 January 1983 · 4 episodes · 5 h 08 min ^bo83t1-4
 >
 > Where there is love there is no observer.
 
-- [ ] 🎧 **BO83T4** [A religious mind](https://youtu.be/5c-Kzvr-iT4) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-bombay-30-january-1983/) · `CC YouTube`
+- [ ] **BO83T4** [A religious mind](https://youtu.be/5c-Kzvr-iT4) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-bombay-30-january-1983/)
 > [!quote]- 30 January 1983
 > What is going to happen to us when the computer can do almost everything that we can do?
 >
@@ -5913,7 +5913,7 @@ Bombay (Mumbai) · 22 – 30 January 1983 · 4 episodes · 5 h 08 min ^bo83t1-4
 ### ND83T1-4 · The shared consciousness of humanity
 New Delhi · 6 – 13 November 1983 · 4 episodes · 5 h 07 min ^nd83t1-4
 
-- [ ] 🎧 **ND83T1** [Bringing about peace requires great intelligence](https://youtu.be/YzTEeIz1LFM) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-new-delhi-6-november-1983/) · `CC whisper`
+- [ ] **ND83T1** [Bringing about peace requires great intelligence](https://youtu.be/YzTEeIz1LFM) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-new-delhi-6-november-1983/)
 > [!quote]- 6 November 1983
 > Governments talk about peace, but there has never been peace in the world.
 >
@@ -5933,7 +5933,7 @@ New Delhi · 6 – 13 November 1983 · 4 episodes · 5 h 07 min ^nd83t1-4
 >
 > Is there another instrument than thought?
 
-- [ ] 🎧 **ND83T2** [Your consciousness is not separate from humanity’s](https://youtu.be/HDyWjAh7T9I) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-new-delhi-7-november-1983/) · `CC whisper`
+- [ ] **ND83T2** [Your consciousness is not separate from humanity’s](https://youtu.be/HDyWjAh7T9I) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-new-delhi-7-november-1983/)
 > [!quote]- 7 November 1983
 > Why do you have ideals?
 >
@@ -5953,7 +5953,7 @@ New Delhi · 6 – 13 November 1983 · 4 episodes · 5 h 07 min ^nd83t1-4
 >
 > Can you live without a single image? Otherwise, you will be hurt and never have the beauty of humility.
 
-- [ ] 🎧 **ND83T3** [Fear, thought and love](https://youtu.be/oMpkxPehT7M) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-new-delhi-12-november-1983/) · `CC whisper`
+- [ ] **ND83T3** [Fear, thought and love](https://youtu.be/oMpkxPehT7M) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-new-delhi-12-november-1983/)
 > [!quote]- 12 November 1983
 > Thought can only imagine the illimitable, the timeless, the immeasurable.
 >
@@ -5975,7 +5975,7 @@ New Delhi · 6 – 13 November 1983 · 4 episodes · 5 h 07 min ^nd83t1-4
 >
 > Love has intelligence.
 
-- [ ] 🎧 **ND83T4** [Being with death while living](https://youtu.be/9dbTQMRuolA) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-new-delhi-13-november-1983/) · `CC whisper`
+- [ ] **ND83T4** [Being with death while living](https://youtu.be/9dbTQMRuolA) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-new-delhi-13-november-1983/)
 > [!quote]- 13 November 1983
 > Can you look at sorrow, hold it as you would a precious jewel?
 >
@@ -5996,7 +5996,7 @@ New Delhi · 6 – 13 November 1983 · 4 episodes · 5 h 07 min ^nd83t1-4
 ### MA8384T1-4 · Is it possible to bring about a deep psychological revolution in ourselves?
 Madras (Chennai) · 31 December 1983 – 8 January 1984 · 6 episodes · 7 h 27 min ^ma8384t1-4
 
-- [ ] 🎬 **MA8384T1** [Can we radically bring about a change in ourselves?](https://youtu.be/1JvwyI_OmUQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-madras-31-december-1983/) · `CC YouTube`
+- [ ] **MA8384T1** [Can we radically bring about a change in ourselves?](https://youtu.be/1JvwyI_OmUQ) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-madras-31-december-1983/)
 > [!quote]- 31 December 1983
 > Where there is division and fragmentation there must be conflict.
 >
@@ -6014,7 +6014,7 @@ Madras (Chennai) · 31 December 1983 – 8 January 1984 · 6 episodes · 7 h 27 
 >
 > Note: a total of 12 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **MA8384T2** [What relationship has time to fear?](https://youtu.be/9Y9c0n6Q_FM) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-madras-1-january-1984/) · `CC YouTube`
+- [ ] **MA8384T2** [What relationship has time to fear?](https://youtu.be/9Y9c0n6Q_FM) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-madras-1-january-1984/)
 > [!quote]- 1 January 1984
 > Technologically we may be marvellous but psychologically we are barbarous, violent, cruel, and lacking any sense of beauty and moral rectitude.
 >
@@ -6030,7 +6030,7 @@ Madras (Chennai) · 31 December 1983 – 8 January 1984 · 6 episodes · 7 h 27 
 >
 > Note: a total of 10 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **MA8384Q1** [1st Question & Answer Meeting](https://youtu.be/zBx7D1YmXXM) · [📄 transcript](https://kfoundation.org/transcript/public-questions-1-madras-3-january-1984/) · `CC YouTube`
+- [ ] **MA8384Q1** [1st Question & Answer Meeting](https://youtu.be/zBx7D1YmXXM) · `video` · [t](https://kfoundation.org/transcript/public-questions-1-madras-3-january-1984/)
 > [!quote]- 3 January 1984
 > Q1: How can mere individuals change and affect the whole?
 >
@@ -6040,7 +6040,7 @@ Madras (Chennai) · 31 December 1983 – 8 January 1984 · 6 episodes · 7 h 27 
 >
 > Q: You claim to have love and compassion. What have you done about poverty?
 
-- [ ] 🎬 **MA8384Q2** [2nd Question & Answer Meeting](https://youtu.be/Ss4aFCOYZq8) · [📄 transcript](https://kfoundation.org/transcript/public-questions-2-madras-5-january-1984/) · `CC YouTube`
+- [ ] **MA8384Q2** [2nd Question & Answer Meeting](https://youtu.be/Ss4aFCOYZq8) · `video` · [t](https://kfoundation.org/transcript/public-questions-2-madras-5-january-1984/)
 > [!quote]- 5 January 1984
 > Q1: Whatever work I have attempted has ended in failure. What is the cause of this state of affairs and what is the remedy?
 >
@@ -6048,7 +6048,7 @@ Madras (Chennai) · 31 December 1983 – 8 January 1984 · 6 episodes · 7 h 27 
 >
 > Q2: How can we gather our entire energy to see ‘what is’?
 
-- [ ] 🎬 **MA8384T3** [To live means also to end](https://youtu.be/uglJ9Bskvh4) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-madras-7-january-1984/) · `CC YouTube`
+- [ ] **MA8384T3** [To live means also to end](https://youtu.be/uglJ9Bskvh4) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-madras-7-january-1984/)
 > [!quote]- 7 January 1984
 > Art is to put everything in its right place.
 >
@@ -6066,7 +6066,7 @@ Madras (Chennai) · 31 December 1983 – 8 January 1984 · 6 episodes · 7 h 27 
 >
 > Love is not of time nor put together by thought. Love is something outside of the brain.
 
-- [ ] 🎬 **MA8384T4** [What has religion to do with your daily life?](https://youtu.be/p_4n0U0Gx2U) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-madras-8-january-1984/) · `CC YouTube`
+- [ ] **MA8384T4** [What has religion to do with your daily life?](https://youtu.be/p_4n0U0Gx2U) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-madras-8-january-1984/)
 > [!quote]- 8 January 1984
 > What is religion?
 >
@@ -6083,7 +6083,7 @@ Madras (Chennai) · 31 December 1983 – 8 January 1984 · 6 episodes · 7 h 27 
 ### BO84T1-4 · Q Time is the enemy of man
 Bombay (Mumbai) · 4 – 12 February 1984 · 5 episodes · 6 h 25 min ^bo84t1-4
 
-- [ ] 🎬 **BO84T1** [A different quality of life](https://youtu.be/j_xylrYXJTg) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-bombay-4-february-1984/) · `CC YouTube`
+- [ ] **BO84T1** [A different quality of life](https://youtu.be/j_xylrYXJTg) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-bombay-4-february-1984/)
 > [!quote]- 4 February 1984
 > To learn is like a river moving, renewing itself all the time.
 >
@@ -6099,7 +6099,7 @@ Bombay (Mumbai) · 4 – 12 February 1984 · 5 episodes · 6 h 25 min ^bo84t1-4
 >
 > Do you love anybody?
 
-- [ ] 🎬 **BO84T2** [The endless cycle of action and reaction](https://youtu.be/kZzSnuy4LVw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-bombay-5-february-1984/) · `CC YouTube`
+- [ ] **BO84T2** [The endless cycle of action and reaction](https://youtu.be/kZzSnuy4LVw) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-bombay-5-february-1984/)
 > [!quote]- 5 February 1984
 > Why is there conflict in our life?
 >
@@ -6113,7 +6113,7 @@ Bombay (Mumbai) · 4 – 12 February 1984 · 5 episodes · 6 h 25 min ^bo84t1-4
 >
 > Violence is me, greed is me, anger is me. Later on I say, ‘I have been angry,’ but the fact is anger is me. So the observer is the observed.
 
-- [ ] 🎬 **BO84Q** [Question & Answer Meeting](https://youtu.be/0F5RxYhBh_4) · [📄 transcript](https://kfoundation.org/transcript/public-questions-bombay-9-february-1984/) · `CC YouTube`
+- [ ] **BO84Q** [Question & Answer Meeting](https://youtu.be/0F5RxYhBh_4) · `video` · [t](https://kfoundation.org/transcript/public-questions-bombay-9-february-1984/)
 > [!quote]- 9 February 1984
 > Q1: What is beauty? Why do we like things that are beautiful?
 >
@@ -6131,7 +6131,7 @@ Bombay (Mumbai) · 4 – 12 February 1984 · 5 episodes · 6 h 25 min ^bo84t1-4
 >
 > Q8: If the great religions of the world are not religions, what is then religion?
 
-- [ ] 🎬 **BO84T3** [The art of living and dying](https://youtu.be/N_8GDPFNytQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-bombay-11-february-1984/) · `CC YouTube`
+- [ ] **BO84T3** [The art of living and dying](https://youtu.be/N_8GDPFNytQ) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-bombay-11-february-1984/)
 > [!quote]- 11 February 1984
 > Is it possible in this crazy world to live a life in which every kind of problem and conflict doesn’t exist?
 >
@@ -6147,7 +6147,7 @@ Bombay (Mumbai) · 4 – 12 February 1984 · 5 episodes · 6 h 25 min ^bo84t1-4
 >
 > Is there an end to sorrow, or must man forever carry this burden?
 
-- [ ] 🎬 **BO84T4** [Love, freedom, goodness, beauty are one](https://youtu.be/1siNZF6cdEQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-bombay-12-february-1984/) · `CC YouTube`
+- [ ] **BO84T4** [Love, freedom, goodness, beauty are one](https://youtu.be/1siNZF6cdEQ) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-bombay-12-february-1984/)
 > [!quote]- 12 February 1984
 > What is freedom? The inward, authentic, deep sense of unshakeable freedom – not from something – what is that freedom?
 >
@@ -6164,7 +6164,7 @@ Bombay (Mumbai) · 4 – 12 February 1984 · 5 episodes · 6 h 25 min ^bo84t1-4
 ### MA84TR · Why is there violence in the human heart?
 Madras (Chennai) · 6 November 1984 · 1 episode · 10 min ^ma84tr
 
-- [ ] 🎧 **MA84TR** [Why is there violence in the human heart?](https://youtu.be/cMsZKPmI4Lc) · [📄 transcript](https://kfoundation.org/transcript/public-talk-madras-6-november-1984/) · `CC whisper`
+- [ ] **MA84TR** [Why is there violence in the human heart?](https://youtu.be/cMsZKPmI4Lc) · `audio` · [t](https://kfoundation.org/transcript/public-talk-madras-6-november-1984/)
 > [!quote]- 6 November 1984
 > Why are human beings all over the world so violent?
 >
@@ -6177,7 +6177,7 @@ Madras (Chennai) · 6 November 1984 · 1 episode · 10 min ^ma84tr
 ### RA84T1-4 · There is beauty only when the self is not
 Rajghat · 11 – 25 November 1984 · 4 episodes · 5 h 21 min ^ra84t1-4
 
-- [ ] 🎬 **RA84T1** [What is the significance of our daily life?](https://youtu.be/9_2vIO6K2Ts) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-rajghat-11-november-1984/) · `CC YouTube`
+- [ ] **RA84T1** [What is the significance of our daily life?](https://youtu.be/9_2vIO6K2Ts) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-rajghat-11-november-1984/)
 > [!quote]- 11 November 1984
 > After a million years, why have we not found security inwardly or outwardly?
 >
@@ -6199,7 +6199,7 @@ Rajghat · 11 – 25 November 1984 · 4 episodes · 5 h 21 min ^ra84t1-4
 >
 > Note: About 2 minutes of missing video is replaced by audio only.
 
-- [ ] 🎬 **RA84T2** [A religious mind has great sense of beauty](https://youtu.be/ARKgnyXlwYY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-rajghat-12-november-1984/) · `CC YouTube`
+- [ ] **RA84T2** [A religious mind has great sense of beauty](https://youtu.be/ARKgnyXlwYY) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-rajghat-12-november-1984/)
 > [!quote]- 12 November 1984
 > What is a religious mind? What does the word ‘religious’ mean?
 >
@@ -6221,7 +6221,7 @@ Rajghat · 11 – 25 November 1984 · 4 episodes · 5 h 21 min ^ra84t1-4
 >
 > Meditation is not the activity of will or determination.
 
-- [ ] 🎧 **RA84T3** [Unless you radically change now the future is what you are now](https://youtu.be/h-XEMtGFqWk) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-rajghat-24-november-1984/) · `CC whisper`
+- [ ] **RA84T3** [Unless you radically change now the future is what you are now](https://youtu.be/h-XEMtGFqWk) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-rajghat-24-november-1984/)
 > [!quote]- 24 November 1984
 > Is it possible for human beings to change radically, not according to a pattern, system or a philosophical concept, and so no longer be primitive, barbarous, petty, full of self-interest?
 >
@@ -6241,7 +6241,7 @@ Rajghat · 11 – 25 November 1984 · 4 episodes · 5 h 21 min ^ra84t1-4
 >
 > Various questions were asked at the end of the talk
 
-- [ ] 🎧 **RA84T4** [What place has thought in the movement of desire?](https://youtu.be/dBGosvmL3hE) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-rajghat-25-november-1984/) · `CC whisper`
+- [ ] **RA84T4** [What place has thought in the movement of desire?](https://youtu.be/dBGosvmL3hE) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-rajghat-25-november-1984/)
 > [!quote]- 25 November 1984
 > Why is one a slave to desire?
 >
@@ -6264,7 +6264,7 @@ Rajghat · 11 – 25 November 1984 · 4 episodes · 5 h 21 min ^ra84t1-4
 ### MA8485T1-4 · Where there is total attention there is no self
 Madras (Chennai) · 29 December 1984 – 6 January 1985 · 6 episodes · 8 h 08 min ^ma8485t1-4
 
-- [ ] 🎧 **MA8485T1** [Without change won't we destroy ourselves?](https://youtu.be/mslLEnbrp7E) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-madras-29-december-1984/) · `CC whisper`
+- [ ] **MA8485T1** [Without change won't we destroy ourselves?](https://youtu.be/mslLEnbrp7E) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-madras-29-december-1984/)
 > [!quote]- 29 December 1984
 > Can we look at the world holistically?
 >
@@ -6284,7 +6284,7 @@ Madras (Chennai) · 29 December 1984 – 6 January 1985 · 6 episodes · 8 h 08 
 >
 > Where does corruption begin?
 
-- [ ] 🎬 **MA8485Q1** [1st Question & Answer Meeting](https://youtu.be/tbhy1hNEQ_U) · [📄 transcript](https://kfoundation.org/transcript/public-questions-1-madras-1-january-1985/) · `CC YouTube en-GB`
+- [ ] **MA8485Q1** [1st Question & Answer Meeting](https://youtu.be/tbhy1hNEQ_U) · `video` · [t](https://kfoundation.org/transcript/public-questions-1-madras-1-january-1985/)
 > [!quote]- 1 January 1985
 > What is a problem?
 >
@@ -6296,7 +6296,7 @@ Madras (Chennai) · 29 December 1984 – 6 January 1985 · 6 episodes · 8 h 08 
 >
 > Note: a total of 1 minute and 29 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **MA8485Q2** [2nd Question & Answer Meeting](https://youtu.be/OuzgNiSCY9Y) · [📄 transcript](https://kfoundation.org/transcript/public-questions-2-madras-3-january-1985/) · `CC YouTube en-GB`
+- [ ] **MA8485Q2** [2nd Question & Answer Meeting](https://youtu.be/OuzgNiSCY9Y) · `video` · [t](https://kfoundation.org/transcript/public-questions-2-madras-3-january-1985/)
 > [!quote]- 3 January 1985
 > Q1: You have shown that thought is limited, but what other instrument of inquiry is available?
 >
@@ -6304,7 +6304,7 @@ Madras (Chennai) · 29 December 1984 – 6 January 1985 · 6 episodes · 8 h 08 
 >
 > Q3: Can humanity survive without a universal code of morality which is true for all times and in all climates?
 
-- [ ] 🎬 **MA8485T2** [Can thought give human beings security?](https://youtu.be/ayVJlXjcauo) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-madras-4-january-1985/) · `CC YouTube en-GB`
+- [ ] **MA8485T2** [Can thought give human beings security?](https://youtu.be/ayVJlXjcauo) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-madras-4-january-1985/)
 > [!quote]- 4 January 1985
 > Is the rest of humanity separate from us?
 >
@@ -6326,7 +6326,7 @@ Madras (Chennai) · 29 December 1984 – 6 January 1985 · 6 episodes · 8 h 08 
 >
 > Note: a total of 14 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **MA8485T3** [The shallowness of a life without passion](https://youtu.be/anyJlx8feP0) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-madras-5-january-1985/) · `CC YouTube en-GB`
+- [ ] **MA8485T3** [The shallowness of a life without passion](https://youtu.be/anyJlx8feP0) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-madras-5-january-1985/)
 > [!quote]- 5 January 1985
 > Can the brain be free of conflict? Can the brain be healthy, rational and sane?
 >
@@ -6348,7 +6348,7 @@ Madras (Chennai) · 29 December 1984 – 6 January 1985 · 6 episodes · 8 h 08 
 >
 > Note: a total of 8 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **MA8485T4** [Death is not at the far end of life](https://youtu.be/wA5bpeRPq_o) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-madras-6-january-1985/) · `CC YouTube en-GB`
+- [ ] **MA8485T4** [Death is not at the far end of life](https://youtu.be/wA5bpeRPq_o) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-madras-6-january-1985/)
 > [!quote]- 6 January 1985
 > What do death, love, religion and meditation mean?
 >
@@ -6369,7 +6369,7 @@ Madras (Chennai) · 29 December 1984 – 6 January 1985 · 6 episodes · 8 h 08 
 ### BO85T1-4 · That benediction is where you are
 Bombay (Mumbai) · 2 – 10 February 1985 · 6 episodes · 7 h 57 min ^bo85t1-4
 
-- [ ] 🎬 **BO85T1** [What is our brain?](https://youtu.be/auk57Y-z8lI) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-bombay-2-february-1985/) · `CC YouTube`
+- [ ] **BO85T1** [What is our brain?](https://youtu.be/auk57Y-z8lI) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-bombay-2-february-1985/)
 > [!quote]- 2 February 1985
 > Corruption begins where there is self-interest.
 >
@@ -6393,7 +6393,7 @@ Bombay (Mumbai) · 2 – 10 February 1985 · 6 episodes · 7 h 57 min ^bo85t1-4
 >
 > Note: a total of 5 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **BO85T2** [Thought and time are always together](https://youtu.be/9pVkMrTLJ-4) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-bombay-3-february-1985/) · `CC YouTube`
+- [ ] **BO85T2** [Thought and time are always together](https://youtu.be/9pVkMrTLJ-4) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-bombay-3-february-1985/)
 > [!quote]- 3 February 1985
 > In the search of security we never inquire into what insecurity is.
 >
@@ -6411,7 +6411,7 @@ Bombay (Mumbai) · 2 – 10 February 1985 · 6 episodes · 7 h 57 min ^bo85t1-4
 >
 > What is the cause of fear?
 
-- [ ] 🎬 **BO85Q1** [1st Question & Answer Meeting](https://youtu.be/qmTnwQ5Ieys) · [📄 transcript](https://kfoundation.org/transcript/public-questions-1-bombay-5-february-1985/) · `CC YouTube`
+- [ ] **BO85Q1** [1st Question & Answer Meeting](https://youtu.be/qmTnwQ5Ieys) · `video` · [t](https://kfoundation.org/transcript/public-questions-1-bombay-5-february-1985/)
 > [!quote]- 5 February 1985
 > Q1: In spite of all my love, care and attention, I don’t know where I lack in bringing up my daughter. Can you throw some light on the best way of educating a child?
 >
@@ -6427,7 +6427,7 @@ Bombay (Mumbai) · 2 – 10 February 1985 · 6 episodes · 7 h 57 min ^bo85t1-4
 >
 > Note: a total of 1 minute and 21 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **BO85Q2** [2nd Question & Answer Meeting](https://youtu.be/37oNbCe0mek) · [📄 transcript](https://kfoundation.org/transcript/public-questions-2-bombay-7-february-1985/) · `CC YouTube`
+- [ ] **BO85Q2** [2nd Question & Answer Meeting](https://youtu.be/37oNbCe0mek) · `video` · [t](https://kfoundation.org/transcript/public-questions-2-bombay-7-february-1985/)
 > [!quote]- 7 February 1985
 > Q1: You often tell us to exercise our brain. Also you suggest to merely listen without acting upon what we have listened to. These two statements appear contradictory. Kindly explain.
 >
@@ -6441,7 +6441,7 @@ Bombay (Mumbai) · 2 – 10 February 1985 · 6 episodes · 7 h 57 min ^bo85t1-4
 >
 > Note: a total of 8 minutes and 13 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **BO85T3** [Sorrow is part of our self-centred activity](https://youtu.be/5IZ3vIDBtSo) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-bombay-9-february-1985/) · `CC YouTube`
+- [ ] **BO85T3** [Sorrow is part of our self-centred activity](https://youtu.be/5IZ3vIDBtSo) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-bombay-9-february-1985/)
 > [!quote]- 9 February 1985
 > Is it possible to find out when our brain is confused, disorderly?
 >
@@ -6461,7 +6461,7 @@ Bombay (Mumbai) · 2 – 10 February 1985 · 6 episodes · 7 h 57 min ^bo85t1-4
 >
 > Note: a total of 50 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **BO85T4** [Is there a meditation that is not brought about by thought?](https://youtu.be/V26gWLti_0E) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-bombay-10-february-1985/) · `CC YouTube`
+- [ ] **BO85T4** [Is there a meditation that is not brought about by thought?](https://youtu.be/V26gWLti_0E) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-bombay-10-february-1985/)
 > [!quote]- 10 February 1985
 > Are we wasting our life?
 >
@@ -6488,7 +6488,7 @@ Bombay (Mumbai) · 2 – 10 February 1985 · 6 episodes · 7 h 57 min ^bo85t1-4
 ### RA85T1-3 · D As long as there is a meditator, there is no meditation
 Rajghat · 18 – 22 November 1985 · 4 episodes · 5 h 28 min ^ra85t1-3
 
-- [ ] 🎬 **RA85T1** [Whatever you think, you are](https://youtu.be/-4T2l9ekS-M) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-rajghat-18-november-1985/) · `CC YouTube`
+- [ ] **RA85T1** [Whatever you think, you are](https://youtu.be/-4T2l9ekS-M) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-rajghat-18-november-1985/)
 > [!quote]- 18 November 1985
 > What is our relationship to nature and what is our relationship with each other?
 >
@@ -6504,7 +6504,7 @@ Rajghat · 18 – 22 November 1985 · 4 episodes · 5 h 28 min ^ra85t1-3
 >
 > Life may not have security. Life is meant to be lived, not to create problems and then try to solve them, not to have sorrow, pain. It is meant to be lived, and it will die.
 
-- [ ] 🎬 **RA85T2** [All time is contained now](https://youtu.be/LMi3F-Zv5XQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-rajghat-19-november-1985/) · `CC YouTube`
+- [ ] **RA85T2** [All time is contained now](https://youtu.be/LMi3F-Zv5XQ) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-rajghat-19-november-1985/)
 > [!quote]- 19 November 1985
 > What is beauty ?
 >
@@ -6524,7 +6524,7 @@ Rajghat · 18 – 22 November 1985 · 4 episodes · 5 h 28 min ^ra85t1-3
 >
 > Do you see the importance that if there is no mutation now, today, you’ll be exactly the same tomorrow?
 
-- [ ] 🎬 **RA85D** [Why do we divide the spiritual and the mundane?](https://youtu.be/rk-ucoZOgiw) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-rajghat-21-november-1985/) · `CC YouTube`
+- [ ] **RA85D** [Why do we divide the spiritual and the mundane?](https://youtu.be/rk-ucoZOgiw) · `video` · [t](https://kfoundation.org/transcript/public-discussion-rajghat-21-november-1985/)
 > [!quote]- 21 November 1985
 > Why do you separate life, daily living, from your ideas of the spiritual?
 >
@@ -6540,7 +6540,7 @@ Rajghat · 18 – 22 November 1985 · 4 episodes · 5 h 28 min ^ra85t1-3
 >
 > Q: The various centres of Krishnamurti Foundation India constantly and continuously say that they are the centre of K’s teaching. So now when we have Buddhist teaching, Christ's teaching and Krishnamurti teaching, are these so-called teachings of K going to meet the same fate those of Buddha and Christ?
 
-- [ ] 🎬 **RA85T3** [As long as there is a meditator, there is no meditation](https://youtu.be/Lc-Vv7V-Ye4) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-rajghat-22-november-1985/) · `CC YouTube`
+- [ ] **RA85T3** [As long as there is a meditator, there is no meditation](https://youtu.be/Lc-Vv7V-Ye4) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-rajghat-22-november-1985/)
 > [!quote]- 22 November 1985
 > Is there another kind of learning which is not merely memorising?
 >
@@ -6563,7 +6563,7 @@ Rajghat · 18 – 22 November 1985 · 4 episodes · 5 h 28 min ^ra85t1-3
 ### MA8586T1-3 · What is life?
 Madras (Chennai) · 28 December 1985 – 4 January 1986 · 3 episodes · 3 h 18 min ^ma8586t1-3
 
-- [ ] 🎬 **MA8586T1** [An action with no past or future](https://youtu.be/AlzPCj90hfc) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-madras-28-december-1985/) · `CC YouTube`
+- [ ] **MA8586T1** [An action with no past or future](https://youtu.be/AlzPCj90hfc) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-madras-28-december-1985/)
 > [!quote]- 28 December 1985
 > Having lived on earth for millennia why are we as we are?
 >
@@ -6581,7 +6581,7 @@ Madras (Chennai) · 28 December 1985 – 4 January 1986 · 3 episodes · 3 h 18 
 >
 > Is there an action without motive, self-interest, or seeking gain that is not dependent on the past or a pattern of the future?
 
-- [ ] 🎬 **MA8586T2** [Fear destroys love](https://youtu.be/FBCHw0rrJZY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-madras-1-january-1986/) · `CC YouTube`
+- [ ] **MA8586T2** [Fear destroys love](https://youtu.be/FBCHw0rrJZY) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-madras-1-january-1986/)
 > [!quote]- 1 January 1986
 > To inquire into love we must ask: what is energy? What is this energy, its origin, its source? How has it begun; who created it?
 >
@@ -6603,7 +6603,7 @@ Madras (Chennai) · 28 December 1985 – 4 January 1986 · 3 episodes · 3 h 18 
 >
 > Is death the ending of all attachment? Can you experiment with it every day?
 
-- [ ] 🎬 **MA8586T3** [What is creation, the origin, the beginning?](https://youtu.be/iqvDsVlAHx8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-madras-4-january-1986/) · `CC YouTube`
+- [ ] **MA8586T3** [What is creation, the origin, the beginning?](https://youtu.be/iqvDsVlAHx8) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-madras-4-january-1986/)
 > [!quote]- 4 January 1986
 > What is life, the origin of all this, the rivers, the valleys, the glory of the land?
 >
@@ -6626,7 +6626,7 @@ Madras (Chennai) · 28 December 1985 – 4 January 1986 · 3 episodes · 3 h 18 
 ### OJ49T1-14 · Self-knowledge is the beginning of wisdom
 Ojai, California · 16 July – 28 August 1949 · 14 episodes · 12 h 49 min ^oj49t1-14
 
-- [ ] 🎧 **OJ49T1** [Does self-knowledge come through searching?](https://youtu.be/thqaDF0gwxY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-ojai-california-16-july-1949/) · `CC YouTube en-GB`
+- [ ] **OJ49T1** [Does self-knowledge come through searching?](https://youtu.be/thqaDF0gwxY) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-ojai-california-16-july-1949/)
 > [!quote]- 16 July 1949
 > What is it that most of us are seeking?
 >
@@ -6642,7 +6642,7 @@ Ojai, California · 16 July – 28 August 1949 · 14 episodes · 12 h 49 min ^oj
 >
 > Q: The movement of life is experienced in relationship to people and to ideas.
 
-- [ ] 🎧 **OJ49T2** [Relationship has significance only when it is a process of self- revelation](https://youtu.be/0V0sZKnprtA) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-ojai-california-17-july-1949/) · `CC YouTube`
+- [ ] **OJ49T2** [Relationship has significance only when it is a process of self- revelation](https://youtu.be/0V0sZKnprtA) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-ojai-california-17-july-1949/)
 > [!quote]- 17 July 1949
 > Where there is authority there can be no discovery of something new.
 >
@@ -6656,7 +6656,7 @@ Ojai, California · 16 July – 28 August 1949 · 14 episodes · 12 h 49 min ^oj
 >
 > Q: What is that thinking that must come to an end? What do you mean by thinking and thought?
 
-- [ ] 🎧 **OJ49T3** [If we had no belief what would happen to us?](https://youtu.be/C_8VXZLkovY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-ojai-california-23-july-1949/) · `CC YouTube`
+- [ ] **OJ49T3** [If we had no belief what would happen to us?](https://youtu.be/C_8VXZLkovY) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-ojai-california-23-july-1949/)
 > [!quote]- 23 July 1949
 > Without self-knowledge we cannot go beyond the self-projected illusions of the mind.
 >
@@ -6670,7 +6670,7 @@ Ojai, California · 16 July – 28 August 1949 · 14 episodes · 12 h 49 min ^oj
 >
 > Q: Our mind knows only the known. What is it in us that drives us to find the unknown, reality, or God?
 
-- [ ] 🎧 **OJ49T4** [Simplicity cannot be found unless one is free inwardly](https://youtu.be/LUz-7Qb1UxI) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-ojai-california-24-july-1949/) · `CC YouTube en-GB`
+- [ ] **OJ49T4** [Simplicity cannot be found unless one is free inwardly](https://youtu.be/LUz-7Qb1UxI) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-ojai-california-24-july-1949/)
 > [!quote]- 24 July 1949
 > Only when the mind and heart are really simple is one able to solve the many problems that confront us.
 >
@@ -6680,7 +6680,7 @@ Ojai, California · 16 July – 28 August 1949 · 14 episodes · 12 h 49 min ^oj
 >
 > Q: What have you to say to a person who, in quiet moments, sees the truth of what you say, who has a longing to keep awake but who finds himself repeatedly lost in a sea of impulse and small desires?
 
-- [ ] 🎧 **OJ49T5** [How is one to be aware?](https://youtu.be/JrRQNj-ADMM) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-ojai-california-30-july-1949/) · `CC YouTube`
+- [ ] **OJ49T5** [How is one to be aware?](https://youtu.be/JrRQNj-ADMM) · `audio` · [t](https://kfoundation.org/transcript/public-talk-5-ojai-california-30-july-1949/)
 > [!quote]- 30 July 1949
 > Does the understanding of ourselves demand a specialization?
 >
@@ -6694,7 +6694,7 @@ Ojai, California · 16 July – 28 August 1949 · 14 episodes · 12 h 49 min ^oj
 >
 > Q: All religions have insisted on some kind of self-discipline to moderate the instincts of the brute in man. You seem to imply that such disciplines are a hindrance to the realization of God. Who is right in this matter?
 
-- [ ] 🎧 **OJ49T6** [What is true religion?](https://youtu.be/GO_t46f9V5s) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-ojai-california-31-july-1949/) · `CC YouTube`
+- [ ] **OJ49T6** [What is true religion?](https://youtu.be/GO_t46f9V5s) · `audio` · [t](https://kfoundation.org/transcript/public-talk-6-ojai-california-31-july-1949/)
 > [!quote]- 31 July 1949
 > Is religion a matter of sensation?
 >
@@ -6706,7 +6706,7 @@ Ojai, California · 16 July – 28 August 1949 · 14 episodes · 12 h 49 min ^oj
 >
 > Q: Will you please carefully explain what is true meditation?
 
-- [ ] 🎧 **OJ49T7** [To understand ‘what is’ there must be no prejudice](https://youtu.be/4LbYeEUv9Y0) · [📄 transcript](https://kfoundation.org/transcript/public-talk-7-ojai-california-6-august-1949/) · `CC YouTube`
+- [ ] **OJ49T7** [To understand ‘what is’ there must be no prejudice](https://youtu.be/4LbYeEUv9Y0) · `audio` · [t](https://kfoundation.org/transcript/public-talk-7-ojai-california-6-august-1949/)
 > [!quote]- 6 August 1949
 > To understand reality, or for that immensity to come into being, one must understand the process of one’s own thinking.
 >
@@ -6718,7 +6718,7 @@ Ojai, California · 16 July – 28 August 1949 · 14 episodes · 12 h 49 min ^oj
 >
 > Q: I understand intellectually that I am the resentment and hatred I feel, but I cannot cope with it. Can you show me a way?
 
-- [ ] 🎧 **OJ49T8** [Experiencing the state of immortality without ideation](https://youtu.be/KjmCh_CZkEw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-8-ojai-california-7-august-1949/) · `CC YouTube`
+- [ ] **OJ49T8** [Experiencing the state of immortality without ideation](https://youtu.be/KjmCh_CZkEw) · `audio` · [t](https://kfoundation.org/transcript/public-talk-8-ojai-california-7-august-1949/)
 > [!quote]- 7 August 1949
 > There is no mind without idea, thought and verbalization.
 >
@@ -6738,13 +6738,13 @@ Ojai, California · 16 July – 28 August 1949 · 14 episodes · 12 h 49 min ^oj
 >
 > Q: Is the artist or musician engaged in a futile thing?
 
-- [ ] 🎧 **OJ49T9** [Ideals and ambition](https://youtu.be/fHEZXF6uR1U) · [📄 transcript](https://kfoundation.org/transcript/public-talk-9-ojai-california-13-august-1949/) · `CC YouTube en-GB`
+- [ ] **OJ49T9** [Ideals and ambition](https://youtu.be/fHEZXF6uR1U) · `audio` · [t](https://kfoundation.org/transcript/public-talk-9-ojai-california-13-august-1949/)
 > [!quote]- 13 August 1949
 > Q: In listening to you, I feel that the distinction or space between ideal and practice is illusory. Is this so?
 >
 > Q: I am free from ambition. Is there something wrong with me?
 
-- [ ] 🎧 **OJ49T10** [Without self-knowledge there cannot be complete action](https://youtu.be/6lPPayCkPP0) · [📄 transcript](https://kfoundation.org/transcript/public-talk-10-ojai-california-14-august-1949/) · `CC YouTube`
+- [ ] **OJ49T10** [Without self-knowledge there cannot be complete action](https://youtu.be/6lPPayCkPP0) · `audio` · [t](https://kfoundation.org/transcript/public-talk-10-ojai-california-14-august-1949/)
 > [!quote]- 14 August 1949
 > Can we act without ideation?
 >
@@ -6760,7 +6760,7 @@ Ojai, California · 16 July – 28 August 1949 · 14 episodes · 12 h 49 min ^oj
 >
 > Q: You often speak of living, experiencing, and yet being as nothing. What is this state of being as nothing consciously?
 
-- [ ] 🎧 **OJ49T11** [Why do we want to dominate or be subservient to another?](https://youtu.be/_wf-UqbQ33g) · [📄 transcript](https://kfoundation.org/transcript/public-talk-11-ojai-california-20-august-1949/) · `CC YouTube`
+- [ ] **OJ49T11** [Why do we want to dominate or be subservient to another?](https://youtu.be/_wf-UqbQ33g) · `audio` · [t](https://kfoundation.org/transcript/public-talk-11-ojai-california-20-august-1949/)
 > [!quote]- 20 August 1949
 > Why is it that we dominate, consciously or unconsciously?
 >
@@ -6776,7 +6776,7 @@ Ojai, California · 16 July – 28 August 1949 · 14 episodes · 12 h 49 min ^oj
 >
 > Q: Why is it certain individuals identify themselves with you or with your state of being and thereby gain authority for themselves?
 
-- [ ] 🎧 **OJ49T12** [Why do we seek a method or technique?](https://youtu.be/yTmCBw7gtFE) · [📄 transcript](https://kfoundation.org/transcript/public-talk-12-ojai-california-21-august-1949/) · `CC YouTube en-GB`
+- [ ] **OJ49T12** [Why do we seek a method or technique?](https://youtu.be/yTmCBw7gtFE) · `audio` · [t](https://kfoundation.org/transcript/public-talk-12-ojai-california-21-august-1949/)
 > [!quote]- 21 August 1949
 > The problems of life do not demand a method, because they are so vital and alive that if we approach with a method we totally misunderstand and don’t adequately meet that problem.
 >
@@ -6792,7 +6792,7 @@ Ojai, California · 16 July – 28 August 1949 · 14 episodes · 12 h 49 min ^oj
 >
 > Q: What is the significance of pain and suffering?
 
-- [ ] 🎧 **OJ49T13** [Simplicity comes into being when there is freedom from the desire to achieve](https://youtu.be/kig9NrcMySQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-13-ojai-california-27-august-1949/) · `CC YouTube`
+- [ ] **OJ49T13** [Simplicity comes into being when there is freedom from the desire to achieve](https://youtu.be/kig9NrcMySQ) · `audio` · [t](https://kfoundation.org/transcript/public-talk-13-ojai-california-27-august-1949/)
 > [!quote]- 27 August 1949
 > One who is sincere can never be simple because he who is trying to be sincere always has the desire to pattern or approximate himself to an idea.
 >
@@ -6810,7 +6810,7 @@ Ojai, California · 16 July – 28 August 1949 · 14 episodes · 12 h 49 min ^oj
 >
 > Q: What is aloneness? Is it a mystical state?
 
-- [ ] 🎧 **OJ49T14** [Why do we seek?](https://youtu.be/26WYssS9d6k) · [📄 transcript](https://kfoundation.org/transcript/public-talk-14-ojai-california-28-august-1949/) · `CC YouTube`
+- [ ] **OJ49T14** [Why do we seek?](https://youtu.be/26WYssS9d6k) · `audio` · [t](https://kfoundation.org/transcript/public-talk-14-ojai-california-28-august-1949/)
 > [!quote]- 28 August 1949
 > Q: Ideas do separate, but ideas also bring people together. Is this not the expression of love?
 >
@@ -6825,7 +6825,7 @@ Ojai, California · 16 July – 28 August 1949 · 14 episodes · 12 h 49 min ^oj
 ### OJ66T1-6 · Effort to be intelligent is not intelligent
 Ojai, California · 29 October – 14 November 1966 · 9 episodes · 10 h 11 min ^oj66t1-6
 
-- [ ] 🎧 **OJ66T1** [Freedom to inquire](https://youtu.be/9ngDpZWqnEM) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-ojai-california-29-october-1966/) · `CC YouTube`
+- [ ] **OJ66T1** [Freedom to inquire](https://youtu.be/9ngDpZWqnEM) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-ojai-california-29-october-1966/)
 > [!quote]- 29 October 1966
 > If we merely consider the individual, we shall not inquire very deeply.
 >
@@ -6841,7 +6841,7 @@ Ojai, California · 29 October – 14 November 1966 · 9 episodes · 10 h 11 min
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **OJ66T2** [Learning is in the active present](https://youtu.be/eIcEF8WP1tg) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-ojai-california-30-october-1966/) · `CC YouTube`
+- [ ] **OJ66T2** [Learning is in the active present](https://youtu.be/eIcEF8WP1tg) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-ojai-california-30-october-1966/)
 > [!quote]- 30 October 1966
 > Where are human beings heading?
 >
@@ -6859,7 +6859,7 @@ Ojai, California · 29 October – 14 November 1966 · 9 episodes · 10 h 11 min
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **OJ66D1** [Is it possible to end violence without effort?](https://youtu.be/XJtOb0SJO_0) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-ojai-california-4-november-1966/) · `CC YouTube`
+- [ ] **OJ66D1** [Is it possible to end violence without effort?](https://youtu.be/XJtOb0SJO_0) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-1-ojai-california-4-november-1966/)
 > [!quote]- 4 November 1966
 > Is it possible, living in this world, to be non-aggressive and not to have war?
 >
@@ -6877,7 +6877,7 @@ Ojai, California · 29 October – 14 November 1966 · 9 episodes · 10 h 11 min
 >
 > Effort exists as long as there is the idea of gradualness.
 
-- [ ] 🎧 **OJ66T3** [Giving complete attention to pleasure](https://youtu.be/pF7TFPAnga8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-ojai-california-5-november-1966/) · `CC YouTube`
+- [ ] **OJ66T3** [Giving complete attention to pleasure](https://youtu.be/pF7TFPAnga8) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-ojai-california-5-november-1966/)
 > [!quote]- 5 November 1966
 > Passion with a motive is bound to come to an end.
 >
@@ -6893,7 +6893,7 @@ Ojai, California · 29 October – 14 November 1966 · 9 episodes · 10 h 11 min
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **OJ66T4** [Dying to everything known](https://youtu.be/s7LcTo_LZk8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-ojai-california-6-november-1966/) · `CC YouTube`
+- [ ] **OJ66T4** [Dying to everything known](https://youtu.be/s7LcTo_LZk8) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-ojai-california-6-november-1966/)
 > [!quote]- 6 November 1966
 > Understanding the nature of conflict and effort.
 >
@@ -6909,7 +6909,7 @@ Ojai, California · 29 October – 14 November 1966 · 9 episodes · 10 h 11 min
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **OJ66D2** [Love and suffering](https://youtu.be/O-sUZdfuhhQ) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-ojai-california-11-november-1966/) · `CC YouTube`
+- [ ] **OJ66D2** [Love and suffering](https://youtu.be/O-sUZdfuhhQ) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-2-ojai-california-11-november-1966/)
 > [!quote]- 11 November 1966
 > Is love pleasure, is love desire?
 >
@@ -6925,7 +6925,7 @@ Ojai, California · 29 October – 14 November 1966 · 9 episodes · 10 h 11 min
 >
 > Why do we suffer? What is the nature of suffering?
 
-- [ ] 🎧 **OJ66T5** [Meditation is freeing the mind of the known](https://youtu.be/JRUGOUp6hfU) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-ojai-california-12-november-1966/) · `CC YouTube`
+- [ ] **OJ66T5** [Meditation is freeing the mind of the known](https://youtu.be/JRUGOUp6hfU) · `audio` · [t](https://kfoundation.org/transcript/public-talk-5-ojai-california-12-november-1966/)
 > [!quote]- 12 November 1966
 > Is it possible to end the decaying process of the brain and mind?
 >
@@ -6941,7 +6941,7 @@ Ojai, California · 29 October – 14 November 1966 · 9 episodes · 10 h 11 min
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **OJ66T6** [Is it possible to radically change ‘what is’?](https://youtu.be/2uVeuUz-Nl4) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-ojai-california-13-november-1966/) · `CC YouTube`
+- [ ] **OJ66T6** [Is it possible to radically change ‘what is’?](https://youtu.be/2uVeuUz-Nl4) · `audio` · [t](https://kfoundation.org/transcript/public-talk-6-ojai-california-13-november-1966/)
 > [!quote]- 13 November 1966
 > Is there a state of mind awakened to beauty without the object?
 >
@@ -6959,7 +6959,7 @@ Ojai, California · 29 October – 14 November 1966 · 9 episodes · 10 h 11 min
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **OJ66D3** [How can a shallow mind become deep?](https://youtu.be/3QSGKnlzNJc) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-3-ojai-california-14-november-1966/) · `CC YouTube`
+- [ ] **OJ66D3** [How can a shallow mind become deep?](https://youtu.be/3QSGKnlzNJc) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-3-ojai-california-14-november-1966/)
 > [!quote]- 14 November 1966
 > How can a mind that is dull, superficial, petty, self-concentred, become deep?
 >
@@ -6974,7 +6974,7 @@ Ojai, California · 29 October – 14 November 1966 · 9 episodes · 10 h 11 min
 ### BK69T1-4 · Can thought be silent?
 Berkeley, California · 3 – 6 February 1969 · 4 episodes · 5 h 02 min ^bk69t1-4
 
-- [ ] 🎧 **BK69T1** [Can the mind be free?](https://youtu.be/uxfjtX75Y7c) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-berkeley-california-3-february-1969/) · `CC whisper`
+- [ ] **BK69T1** [Can the mind be free?](https://youtu.be/uxfjtX75Y7c) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-berkeley-california-3-february-1969/)
 > [!quote]- 3 February 1969
 > The society in which we live is the result of our psychological state.
 >
@@ -6988,7 +6988,7 @@ Berkeley, California · 3 – 6 February 1969 · 4 episodes · 5 h 02 min ^bk69t
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **BK69T2** [Thought sustains fear and pleasure](https://youtu.be/vdhMCF_E-eE) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-berkeley-california-4-february-1969/) · `CC whisper`
+- [ ] **BK69T2** [Thought sustains fear and pleasure](https://youtu.be/vdhMCF_E-eE) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-berkeley-california-4-february-1969/)
 > [!quote]- 4 February 1969
 > To understand relationship and to end the conflict in it is our entire problem.
 >
@@ -7008,7 +7008,7 @@ Berkeley, California · 3 – 6 February 1969 · 4 episodes · 5 h 02 min ^bk69t
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **BK69T3** [Life, death and love](https://youtu.be/z1tOBUDPhLo) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-berkeley-california-5-february-1969/) · `CC whisper`
+- [ ] **BK69T3** [Life, death and love](https://youtu.be/z1tOBUDPhLo) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-berkeley-california-5-february-1969/)
 > [!quote]- 5 February 1969
 > What is it that we call living?
 >
@@ -7024,7 +7024,7 @@ Berkeley, California · 3 – 6 February 1969 · 4 episodes · 5 h 02 min ^bk69t
 >
 > It is only the mind that has shed all its burdens every day, ended every problem, that is an innocent mind. Then life has a different meaning altogether. Then one can find out what love is.
 
-- [ ] 🎧 **BK69T4** [True revolution](https://youtu.be/UD4RbtJhKhw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-berkeley-california-6-february-1969/) · `CC whisper`
+- [ ] **BK69T4** [True revolution](https://youtu.be/UD4RbtJhKhw) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-berkeley-california-6-february-1969/)
 > [!quote]- 6 February 1969
 > What is a religious mind?
 >
@@ -7041,9 +7041,9 @@ Berkeley, California · 3 – 6 February 1969 · 4 episodes · 5 h 02 min ^bk69t
 ### SM70T1-4 · To learn about myself means observing without the past
 Santa Monica, California · 1 – 8 March 1970 · 4 episodes · 5 h 38 min ^sm70t1-4
 
-Filmed in 16 mm, though published only as audio: the Krishnamurti Foundation of America's film scans (1920×1440, digitised by California Revealed) can be watched, not downloaded, on the Internet Archive (🎞 below).
+Filmed in 16 mm, though published only as audio: the Krishnamurti Foundation of America's film scans (1920×1440, digitised by California Revealed) are the only video, here as ▶ film scan file and online as 🎞 film scan. The best copy of each talk: Best quality.
 
-- [ ] 🎧 **SM70T1** [To look at violence without the past](https://youtu.be/aMKhs7JTfUc) · [🎞 film scan](https://archive.org/details/caojkfa_000005) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-santa-monica-california-1-march-1970/) · `CC whisper`
+- [ ] **SM70T1** [To look at violence without the past](https://youtu.be/aMKhs7JTfUc) · [🎞 film scan](https://archive.org/details/caojkfa_000005) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-santa-monica-california-1-march-1970/)
 > [!quote]- 1 March 1970
 > What is one to do in this chaotic world?
 >
@@ -7063,7 +7063,7 @@ Filmed in 16 mm, though published only as audio: the Krishnamurti Foundation of 
 >
 > Q: Why do you separate the conscious from the unconscious if you do not believe in separation?
 
-- [ ] 🎧 **SM70T2** [You cannot be free of fear without understanding pleasure](https://youtu.be/xcKA0QcZzA4) · [🎞 film scan](https://archive.org/details/caojkfa_000006) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-santa-monica-california-4-march-1970/) · `CC whisper`
+- [ ] **SM70T2** [You cannot be free of fear without understanding pleasure](https://youtu.be/xcKA0QcZzA4) · [🎞 film scan](https://archive.org/details/caojkfa_000006) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-santa-monica-california-4-march-1970/)
 > [!quote]- 4 March 1970
 > There is no such thing as gradually getting rid of fear.
 >
@@ -7083,7 +7083,7 @@ Filmed in 16 mm, though published only as audio: the Krishnamurti Foundation of 
 >
 > Q: What is the system to quieten the mind?
 
-- [ ] 🎧 **SM70T3** [Life, love and death](https://youtu.be/zLK_HIqOHT0) · [🎞 film scan](https://archive.org/details/caojkfa_000007) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-santa-monica-california-7-march-1970/) · `CC whisper`
+- [ ] **SM70T3** [Life, love and death](https://youtu.be/zLK_HIqOHT0) · [🎞 film scan](https://archive.org/details/caojkfa_000007) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-santa-monica-california-7-march-1970/)
 > [!quote]- 7 March 1970
 > What is it that we call living?
 >
@@ -7105,7 +7105,7 @@ Filmed in 16 mm, though published only as audio: the Krishnamurti Foundation of 
 >
 > Q: Can I love one person exclusively?
 
-- [ ] 🎧 **SM70T4** [Inquiring into religion and meditation](https://youtu.be/DFfIx66LTXc) · [🎞 film scan](https://archive.org/details/caojkfa_000008) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-santa-monica-california-8-march-1970/) · `CC whisper`
+- [ ] **SM70T4** [Inquiring into religion and meditation](https://youtu.be/DFfIx66LTXc) · [🎞 film scan](https://archive.org/details/caojkfa_000008) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-santa-monica-california-8-march-1970/)
 > [!quote]- 8 March 1970
 > Religion has become a matter of propaganda.
 >
@@ -7140,11 +7140,11 @@ Filmed in 16 mm, though published only as audio: the Krishnamurti Foundation of 
 ### SD70T1-4 · Ending all fear
 San Diego, California · 5 – 9 April 1970 · 4 episodes · 3 h 48 min ^sd70t1-4
 
-The Krishnamurti Foundation of America's scans of the 16 mm film (1920×1440, sharper than the 640×480 upload) can be watched, not downloaded, on the Internet Archive (🎞 below).
+The Krishnamurti Foundation of America's scans of the 16 mm film (1920×1440, far sharper than the 640×480 upload) are here as ▶ film scan file and online as 🎞 film scan. The best copy of each talk: Best quality.
 
 The rest of this series, SD70DYP, is catalogued separately: [[02 Meetings with Young People#^sd70dyp|SD70DYP]] (Meetings with Young People).
 
-- [ ] 🎬 **SD70T1** [How does one learn about oneself?](https://youtu.be/ojjZut2-fu0) · [🎞 film scan](https://archive.org/details/caojkfa_000001) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-san-diego-california-5-april-1970/) · `CC YouTube`
+- [ ] **SD70T1** [How does one learn about oneself?](https://youtu.be/ojjZut2-fu0) · [🎞 film scan](https://archive.org/details/caojkfa_000001) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-san-diego-california-5-april-1970/)
 > [!quote]- 5 April 1970
 > If we are not to be dependent on some saviour or authority then where do we look for light?
 >
@@ -7158,7 +7158,7 @@ The rest of this series, SD70DYP, is catalogued separately: [[02 Meetings with Y
 >
 > Is there dullness if I don't compare at all? Do you understand anything through comparison?
 
-- [ ] 🎬 **SD70T2** [Can the human mind be completely free of fear?](https://youtu.be/1Z32Mh0EiBE) · [🎞 film scan](https://archive.org/details/caojkfa_000002) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-san-diego-california-6-april-1970/) · `CC YouTube`
+- [ ] **SD70T2** [Can the human mind be completely free of fear?](https://youtu.be/1Z32Mh0EiBE) · [🎞 film scan](https://archive.org/details/caojkfa_000002) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-san-diego-california-6-april-1970/)
 > [!quote]- 6 April 1970
 > How does one deal with the hidden as well as the conscious fears?
 >
@@ -7174,7 +7174,7 @@ The rest of this series, SD70DYP, is catalogued separately: [[02 Meetings with Y
 >
 > Is there a centre from which you observe?
 
-- [ ] 🎬 **SD70T3** [Understanding meditation requires order](https://youtu.be/bciKNE90kzU) · [🎞 film scan](https://archive.org/details/caojkfa_000003) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-san-diego-california-7-april-1970/) · `CC YouTube`
+- [ ] **SD70T3** [Understanding meditation requires order](https://youtu.be/bciKNE90kzU) · [🎞 film scan](https://archive.org/details/caojkfa_000003) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-san-diego-california-7-april-1970/)
 > [!quote]- 7 April 1970
 > Isn't our actual daily life disorder?
 >
@@ -7190,7 +7190,7 @@ The rest of this series, SD70DYP, is catalogued separately: [[02 Meetings with Y
 >
 > Without understanding living, love, and death isn't your meditation merely an escape, a form of self-hypnosis?
 
-- [ ] 🎬 **SD70T4** [What is meditation?](https://youtu.be/2-dFPWqLIqM) · [🎞 film scan](https://archive.org/details/caojkfa_000004) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-san-diego-california-9-april-1970/) · `CC YouTube`
+- [ ] **SD70T4** [What is meditation?](https://youtu.be/2-dFPWqLIqM) · [🎞 film scan](https://archive.org/details/caojkfa_000004) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-san-diego-california-9-april-1970/)
 > [!quote]- 9 April 1970
 > In meditation what is the place of search?
 >
@@ -7207,7 +7207,7 @@ The rest of this series, SD70DYP, is catalogued separately: [[02 Meetings with Y
 ### NY71T1-4 · Meditation is the emptying of the mind of will
 New York · 17 – 25 April 1971 · 4 episodes · 6 h 17 min ^ny71t1-4
 
-- [ ] 🎬 **NY71T1** [To be aware of our past](https://youtu.be/-HCC_z9t85w) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-new-york-city-17-april-1971/) · `CC YouTube`
+- [ ] **NY71T1** [To be aware of our past](https://youtu.be/-HCC_z9t85w) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-new-york-city-17-april-1971/)
 > [!quote]- 17 April 1971
 > To examine there must be no distortion. Distortion will inevitably come into being when there is fragmentation, when one part of you condones or condemns what you observe.
 >
@@ -7225,7 +7225,7 @@ New York · 17 – 25 April 1971 · 4 episodes · 6 h 17 min ^ny71t1-4
 >
 > Note: a total of 8 minutes and 50 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **NY71T2** [What you think, you are](https://youtu.be/cl93xw5F3cI) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-new-york-city-18-april-1971/) · `CC YouTube`
+- [ ] **NY71T2** [What you think, you are](https://youtu.be/cl93xw5F3cI) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-new-york-city-18-april-1971/)
 > [!quote]- 18 April 1971
 > What is hidden in the deeper layers of the mind, the unconscious?
 >
@@ -7243,7 +7243,7 @@ New York · 17 – 25 April 1971 · 4 episodes · 6 h 17 min ^ny71t1-4
 >
 > Note: a total of 3 minutes and 25 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **NY71T3** [Relationship](https://youtu.be/c1Gr2JRneto) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-new-york-city-24-april-1971/) · `CC YouTube`
+- [ ] **NY71T3** [Relationship](https://youtu.be/c1Gr2JRneto) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-new-york-city-24-april-1971/)
 > [!quote]- 24 April 1971
 > Life is a movement in relationship.
 >
@@ -7263,7 +7263,7 @@ New York · 17 – 25 April 1971 · 4 episodes · 6 h 17 min ^ny71t1-4
 >
 > Note: a total of 3 minutes and 36 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **NY71T4** [Can the mind become quiet?](https://youtu.be/jqkGxIqO1Mo) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-new-york-city-25-april-1971/) · `CC YouTube`
+- [ ] **NY71T4** [Can the mind become quiet?](https://youtu.be/jqkGxIqO1Mo) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-new-york-city-25-april-1971/)
 > [!quote]- 25 April 1971
 > A mind that is inquiring into the question of religion must be free entirely of any form of belief or fear.
 >
@@ -7284,7 +7284,7 @@ New York · 17 – 25 April 1971 · 4 episodes · 6 h 17 min ^ny71t1-4
 ### SM72T1-4 · What is total action?
 Santa Monica, California · 18 – 26 March 1972 · 4 episodes · 6 h 08 min ^sm72t1-4
 
-- [ ] 🎬 **SM72T1** [To act instantly is to see actually ‘what is’](https://youtu.be/j7a4XSYwXGI) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-santa-monica-california-18-march-1972/) · `CC YouTube`
+- [ ] **SM72T1** [To act instantly is to see actually ‘what is’](https://youtu.be/j7a4XSYwXGI) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-santa-monica-california-18-march-1972/)
 > [!quote]- 18 March 1972
 > Action is always in the present, not tomorrow or in some distant future – action means now.
 >
@@ -7306,7 +7306,7 @@ Santa Monica, California · 18 – 26 March 1972 · 4 episodes · 6 h 08 min ^sm
 >
 > Note: a total of 3 minutes of missing video is replaced by audio only.
 
-- [ ] 🎬 **SM72T2** [Is there a total action which will be sane in an insane world?](https://youtu.be/ILrMvQA9BLQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-santa-monica-california-19-march-1972/) · `CC YouTube`
+- [ ] **SM72T2** [Is there a total action which will be sane in an insane world?](https://youtu.be/ILrMvQA9BLQ) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-santa-monica-california-19-march-1972/)
 > [!quote]- 19 March 1972
 > What is the motive, the drive, the energy behind our action?
 >
@@ -7326,7 +7326,7 @@ Santa Monica, California · 18 – 26 March 1972 · 4 episodes · 6 h 08 min ^sm
 >
 > Note: a total of 15 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **SM72T3** [In freedom there is order](https://youtu.be/YkDaf2SV3qQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-santa-monica-california-25-march-1972/) · `CC YouTube`
+- [ ] **SM72T3** [In freedom there is order](https://youtu.be/YkDaf2SV3qQ) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-santa-monica-california-25-march-1972/)
 > [!quote]- 25 March 1972
 > How does order come about in our life?
 >
@@ -7348,7 +7348,7 @@ Santa Monica, California · 18 – 26 March 1972 · 4 episodes · 6 h 08 min ^sm
 >
 > Note: a total of 13 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **SM72T4** [A different kind of energy](https://youtu.be/5wZLMFOHweY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-santa-monica-california-26-march-1972/) · `CC YouTube`
+- [ ] **SM72T4** [A different kind of energy](https://youtu.be/5wZLMFOHweY) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-santa-monica-california-26-march-1972/)
 > [!quote]- 26 March 1972
 > Our consciousness is always limited.
 >
@@ -7369,7 +7369,7 @@ Santa Monica, California · 18 – 26 March 1972 · 4 episodes · 6 h 08 min ^sm
 ### OJ72T1-2 · How is one to live a life that is completely orderly?
 Ojai, California · 8 – 9 April 1972 · 2 episodes · 2 h 59 min ^oj72t1-2
 
-- [ ] 🎬 **OJ72T1** [What will bring humanity together?](https://youtu.be/62TkHEle1B8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-ojai-california-8-april-1972/) · `CC YouTube`
+- [ ] **OJ72T1** [What will bring humanity together?](https://youtu.be/62TkHEle1B8) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-ojai-california-8-april-1972/)
 > [!quote]- 8 April 1972
 > Human beings are divided religiously, nationally, politically, economically. One wonders what will bring man together, bring about right relationship so that we live peacefully.
 >
@@ -7389,7 +7389,7 @@ Ojai, California · 8 – 9 April 1972 · 2 episodes · 2 h 59 min ^oj72t1-2
 >
 > Note: a total of 35 minutes of missing video is replaced by audio only.
 
-- [ ] 🎬 **OJ72T2** [Order has its own law](https://youtu.be/5aFiRS2FR-w) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-ojai-california-9-april-1972/) · `CC YouTube`
+- [ ] **OJ72T2** [Order has its own law](https://youtu.be/5aFiRS2FR-w) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-ojai-california-9-april-1972/)
 > [!quote]- 9 April 1972
 > Sanity is order. This order comes about naturally, without any effort, if we understand disorder.
 >
@@ -7414,7 +7414,7 @@ Ojai, California · 8 – 9 April 1972 · 2 episodes · 2 h 59 min ^oj72t1-2
 ### SF73T1-4 · Meditation is the total negation of the self
 San Francisco, California · 10 – 18 March 1973 · 4 episodes · 5 h 39 min ^sf73t1-4
 
-- [ ] 🎧 **SF73T1** [Knowledge in relationship creates division](https://youtu.be/in4ZJLPn57Y) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-san-francisco-california-10-march-1973/) · `CC whisper`
+- [ ] **SF73T1** [Knowledge in relationship creates division](https://youtu.be/in4ZJLPn57Y) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-san-francisco-california-10-march-1973/)
 > [!quote]- 10 March 1973
 > Relationship is of the highest importance because relationship creates society.
 >
@@ -7432,7 +7432,7 @@ San Francisco, California · 10 – 18 March 1973 · 4 episodes · 5 h 39 min ^s
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **SF73T2** [What is the place of thought?](https://youtu.be/O7WTXJ0sqnQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-san-francisco-california-11-march-1973/) · `CC whisper`
+- [ ] **SF73T2** [What is the place of thought?](https://youtu.be/O7WTXJ0sqnQ) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-san-francisco-california-11-march-1973/)
 > [!quote]- 11 March 1973
 > What is the function of thought?
 >
@@ -7450,7 +7450,7 @@ San Francisco, California · 10 – 18 March 1973 · 4 episodes · 5 h 39 min ^s
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **SF73T3** [Suffering, love and freedom from death](https://youtu.be/XPjPLIg4Sn4) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-san-francisco-california-17-march-1973/) · `CC whisper`
+- [ ] **SF73T3** [Suffering, love and freedom from death](https://youtu.be/XPjPLIg4Sn4) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-san-francisco-california-17-march-1973/)
 > [!quote]- 17 March 1973
 > Action is not different from perception; if you see something dangerous, you act instantly.
 >
@@ -7466,7 +7466,7 @@ San Francisco, California · 10 – 18 March 1973 · 4 episodes · 5 h 39 min ^s
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **SF73T4** [Total negation of the self](https://youtu.be/BHW-Z47Rj3Y) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-san-francisco-california-18-march-1973/) · `CC whisper`
+- [ ] **SF73T4** [Total negation of the self](https://youtu.be/BHW-Z47Rj3Y) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-san-francisco-california-18-march-1973/)
 > [!quote]- 18 March 1973
 > What is religion?
 >
@@ -7487,7 +7487,7 @@ San Francisco, California · 10 – 18 March 1973 · 4 episodes · 5 h 39 min ^s
 ### OJ73T1-4 · In meditation, life is a total movement
 Ojai, California · 7 – 15 April 1973 · 4 episodes · 5 h 44 min ^oj73t1-4
 
-- [ ] 🎧 **OJ73T1** [Relationship without image is love](https://youtu.be/nFvl194Hmew) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-ojai-california-7-april-1973/) · `CC whisper`
+- [ ] **OJ73T1** [Relationship without image is love](https://youtu.be/nFvl194Hmew) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-ojai-california-7-april-1973/)
 > [!quote]- 7 April 1973
 > Relationship means action and movement.
 >
@@ -7505,7 +7505,7 @@ Ojai, California · 7 – 15 April 1973 · 4 episodes · 5 h 44 min ^oj73t1-4
 >
 > How is a mind not to be hurt at all?
 
-- [ ] 🎧 **OJ73T2** [The meaning of life, pleasure and fear](https://youtu.be/DbDzoxBIPUE) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-ojai-california-8-april-1973/) · `CC whisper`
+- [ ] **OJ73T2** [The meaning of life, pleasure and fear](https://youtu.be/DbDzoxBIPUE) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-ojai-california-8-april-1973/)
 > [!quote]- 8 April 1973
 > Is life a mere struggle within and without; laborious, painful, anxious, and then death?
 >
@@ -7525,7 +7525,7 @@ Ojai, California · 7 – 15 April 1973 · 4 episodes · 5 h 44 min ^oj73t1-4
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **OJ73T3** [Order, love and death](https://youtu.be/ewDjgP4vHiA) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-ojai-california-14-april-1973/) · `CC whisper`
+- [ ] **OJ73T3** [Order, love and death](https://youtu.be/ewDjgP4vHiA) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-ojai-california-14-april-1973/)
 > [!quote]- 14 April 1973
 > In our life there is very little order.
 >
@@ -7549,7 +7549,7 @@ Ojai, California · 7 – 15 April 1973 · 4 episodes · 5 h 44 min ^oj73t1-4
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **OJ73T4** [Religion and meditation](https://youtu.be/MivdLU2gXK8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-ojai-california-15-april-1973/) · `CC whisper`
+- [ ] **OJ73T4** [Religion and meditation](https://youtu.be/MivdLU2gXK8) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-ojai-california-15-april-1973/)
 > [!quote]- 15 April 1973
 > What part does religion play in one’s life?
 >
@@ -7576,7 +7576,7 @@ Ojai, California · 7 – 15 April 1973 · 4 episodes · 5 h 44 min ^oj73t1-4
 ### OJ74D1-2 · Thought is never new
 Ojai, California · 31 March – 7 April 1974 · 2 episodes · 2 h 51 min ^oj74d1-2
 
-- [ ] 🎧 **OJ74D1** [Thinking, relationship and fear](https://youtu.be/lfZGvINQVfc) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-ojai-california-31-march-1974/) · `CC YouTube`
+- [ ] **OJ74D1** [Thinking, relationship and fear](https://youtu.be/lfZGvINQVfc) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-1-ojai-california-31-march-1974/)
 > [!quote]- 31 March 1974
 > If we are weak, why should we create its opposite?
 >
@@ -7600,7 +7600,7 @@ Ojai, California · 31 March – 7 April 1974 · 2 episodes · 2 h 51 min ^oj74d
 >
 > Can you observe the whole map of fear? Who is the observer looking at the map?
 
-- [ ] 🎧 **OJ74D2** [Meditation, energy and regeneration in consciousness](https://youtu.be/DvTyOSgkw3Q) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-ojai-california-7-april-1974/) · `CC YouTube`
+- [ ] **OJ74D2** [Meditation, energy and regeneration in consciousness](https://youtu.be/DvTyOSgkw3Q) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-2-ojai-california-7-april-1974/)
 > [!quote]- 7 April 1974
 > What is the relationship of thought, intelligence, mind and consciousness?
 >
@@ -7629,7 +7629,7 @@ Ojai, California · 31 March – 7 April 1974 · 2 episodes · 2 h 51 min ^oj74d
 ### SF75T1-4 · Meditation is the transformation of the mind
 San Francisco, California · 20 – 25 March 1975 · 4 episodes · 5 h 23 min ^sf75t1-4
 
-- [ ] 🎧 **SF75T1** [Freedom is necessary to investigate into oneself](https://youtu.be/_vDxIpJ3e_s) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-san-francisco-california-20-march-1975/) · `CC whisper`
+- [ ] **SF75T1** [Freedom is necessary to investigate into oneself](https://youtu.be/_vDxIpJ3e_s) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-san-francisco-california-20-march-1975/)
 > [!quote]- 20 March 1975
 > Freedom implies that one can inquire within oneself, to examine the whole structure of the human mind.
 >
@@ -7643,7 +7643,7 @@ San Francisco, California · 20 – 25 March 1975 · 4 episodes · 5 h 23 min ^s
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **SF75T2** [What is the relationship of knowledge to transformation?](https://youtu.be/uNaWYwCO3es) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-san-francisco-california-22-march-1975/) · `CC whisper`
+- [ ] **SF75T2** [What is the relationship of knowledge to transformation?](https://youtu.be/uNaWYwCO3es) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-san-francisco-california-22-march-1975/)
 > [!quote]- 22 March 1975
 > What place has thought in bringing about a totally different quality of mind and heart?
 >
@@ -7663,7 +7663,7 @@ San Francisco, California · 20 – 25 March 1975 · 4 episodes · 5 h 23 min ^s
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **SF75T3** [Why have we not been able to resolve suffering?](https://youtu.be/CE0BWKsSB4E) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-san-francisco-california-23-march-1975/) · `CC whisper`
+- [ ] **SF75T3** [Why have we not been able to resolve suffering?](https://youtu.be/CE0BWKsSB4E) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-san-francisco-california-23-march-1975/)
 > [!quote]- 23 March 1975
 > In uncovering the structure and the nature of suffering, one must have a free, inquiring mind, not prejudiced or seeking an end.
 >
@@ -7679,7 +7679,7 @@ San Francisco, California · 20 – 25 March 1975 · 4 episodes · 5 h 23 min ^s
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **SF75T4** [The art of meditation](https://youtu.be/R65oG4ay4Cs) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-san-francisco-california-25-march-1975/) · `CC whisper`
+- [ ] **SF75T4** [The art of meditation](https://youtu.be/R65oG4ay4Cs) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-san-francisco-california-25-march-1975/)
 > [!quote]- 25 March 1975
 > In meditation, one must understand the significance of thought, its value and its total irrelevancy in going beyond measurement.
 >
@@ -7698,7 +7698,7 @@ San Francisco, California · 20 – 25 March 1975 · 4 episodes · 5 h 23 min ^s
 ### OJ75T1-4 · Freedom from authority is necessary to find truth
 Ojai, California · 12 – 20 April 1975 · 5 episodes · 6 h 03 min ^oj75t1-4
 
-- [ ] 🎧 **OJ75T1** [A direct perception not related to knowledge](https://youtu.be/ayDtudsM7SM) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-ojai-california-12-april-1975/) · `CC whisper`
+- [ ] **OJ75T1** [A direct perception not related to knowledge](https://youtu.be/ayDtudsM7SM) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-ojai-california-12-april-1975/)
 > [!quote]- 12 April 1975
 > How do you observe the things you see around you?
 >
@@ -7714,7 +7714,7 @@ Ojai, California · 12 – 20 April 1975 · 5 episodes · 6 h 03 min ^oj75t1-4
 >
 > Is there a way of looking that instantly reveals the total content of consciousness?
 
-- [ ] 🎧 **OJ75T2** [Conflict, ideologies, fear and pleasure](https://youtu.be/lt_ey3IrvKY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-ojai-california-13-april-1975/) · `CC whisper`
+- [ ] **OJ75T2** [Conflict, ideologies, fear and pleasure](https://youtu.be/lt_ey3IrvKY) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-ojai-california-13-april-1975/)
 > [!quote]- 13 April 1975
 > Is it possible to transform ‘what is’ without ideals?
 >
@@ -7734,7 +7734,7 @@ Ojai, California · 12 – 20 April 1975 · 5 episodes · 6 h 03 min ^oj75t1-4
 >
 > What are attention and inattention?
 
-- [ ] 🎧 **OJ75D** [Can we educate the totality of man?](https://youtu.be/Uwm3Ws3K0OE) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-ojai-california-16-april-1975/) · `CC whisper`
+- [ ] **OJ75D** [Can we educate the totality of man?](https://youtu.be/Uwm3Ws3K0OE) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-ojai-california-16-april-1975/)
 > [!quote]- 16 April 1975
 > Is it possible to educate ourselves completely, totally, inwardly as well as outwardly?
 >
@@ -7750,7 +7750,7 @@ Ojai, California · 12 – 20 April 1975 · 5 episodes · 6 h 03 min ^oj75t1-4
 >
 > Total education implies the art of learning, to put everything, including knowledge, in its right place.
 
-- [ ] 🎧 **OJ75T3** [Time, suffering and death](https://youtu.be/HOTQsXy0yec) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-ojai-california-19-april-1975/) · `CC whisper`
+- [ ] **OJ75T3** [Time, suffering and death](https://youtu.be/HOTQsXy0yec) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-ojai-california-19-april-1975/)
 > [!quote]- 19 April 1975
 > Can time ever end, or is it something that is a continuous movement?
 >
@@ -7772,7 +7772,7 @@ Ojai, California · 12 – 20 April 1975 · 5 episodes · 6 h 03 min ^oj75t1-4
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **OJ75T4** [Religion, authority and meditation](https://youtu.be/8dGguRiy4_U) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-ojai-california-20-april-1975/) · `CC whisper`
+- [ ] **OJ75T4** [Religion, authority and meditation](https://youtu.be/8dGguRiy4_U) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-ojai-california-20-april-1975/)
 > [!quote]- 20 April 1975
 > Is there something that is sacred, not put together by thought?
 >
@@ -7793,7 +7793,7 @@ Ojai, California · 12 – 20 April 1975 · 5 episodes · 6 h 03 min ^oj75t1-4
 ### OJ76T1-6 · Thought can never change man
 Ojai, California · 3 – 18 April 1976 · 9 episodes · 11 h 06 min ^oj76t1-6
 
-- [ ] 🎧 **OJ76T1** [Relationships, images and hurt](https://youtu.be/CtnaW4n-gc4) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-ojai-california-3-april-1976/) · `CC whisper`
+- [ ] **OJ76T1** [Relationships, images and hurt](https://youtu.be/CtnaW4n-gc4) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-ojai-california-3-april-1976/)
 > [!quote]- 3 April 1976
 > Where there is no relationship, there is disintegration.
 >
@@ -7807,7 +7807,7 @@ Ojai, California · 3 – 18 April 1976 · 9 episodes · 11 h 06 min ^oj76t1-6
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **OJ76T2** [Why is thought fragmentary?](https://youtu.be/IdGfwwwluP0) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-ojai-california-4-april-1976/) · `CC whisper`
+- [ ] **OJ76T2** [Why is thought fragmentary?](https://youtu.be/IdGfwwwluP0) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-ojai-california-4-april-1976/)
 > [!quote]- 4 April 1976
 > What is the nature of thought?
 >
@@ -7827,7 +7827,7 @@ Ojai, California · 3 – 18 April 1976 · 9 episodes · 11 h 06 min ^oj76t1-6
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **OJ76D1** [What is the function of learning?](https://youtu.be/-GfJf8YzucU) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-ojai-california-6-april-1976/) · `CC whisper`
+- [ ] **OJ76D1** [What is the function of learning?](https://youtu.be/-GfJf8YzucU) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-1-ojai-california-6-april-1976/)
 > [!quote]- 6 April 1976
 > Why are we being educated?
 >
@@ -7847,7 +7847,7 @@ Ojai, California · 3 – 18 April 1976 · 9 episodes · 11 h 06 min ^oj76t1-6
 >
 > As long as there is a division between the observer and the observed, there must be conflict.
 
-- [ ] 🎧 **OJ76T3** [Fear and the structure of the ‘me’](https://youtu.be/Fby3xp8PidY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-ojai-california-10-april-1976/) · `CC whisper`
+- [ ] **OJ76T3** [Fear and the structure of the ‘me’](https://youtu.be/Fby3xp8PidY) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-ojai-california-10-april-1976/)
 > [!quote]- 10 April 1976
 > What is the root cause of fear?
 >
@@ -7863,7 +7863,7 @@ Ojai, California · 3 – 18 April 1976 · 9 episodes · 11 h 06 min ^oj76t1-6
 >
 > If you don’t waste energy, and that is only when the observer is the observed, you have immense energy to transform ‘what is’.
 
-- [ ] 🎧 **OJ76T4** [Reality, pleasure and sorrow](https://youtu.be/j_Ko7Q78ykw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-ojai-california-11-april-1976/) · `CC whisper`
+- [ ] **OJ76T4** [Reality, pleasure and sorrow](https://youtu.be/j_Ko7Q78ykw) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-ojai-california-11-april-1976/)
 > [!quote]- 11 April 1976
 > Is there a way of living, a non-mechanistic action not based on the movement of thought as time?
 >
@@ -7877,7 +7877,7 @@ Ojai, California · 3 – 18 April 1976 · 9 episodes · 11 h 06 min ^oj76t1-6
 >
 > What takes place when you suffer?
 
-- [ ] 🎧 **OJ76D2** [What is the correct action in life?](https://youtu.be/xR1dlQCaxkM) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-ojai-california-13-april-1976/) · `CC whisper`
+- [ ] **OJ76D2** [What is the correct action in life?](https://youtu.be/xR1dlQCaxkM) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-2-ojai-california-13-april-1976/)
 > [!quote]- 13 April 1976
 > What do we mean by action?
 >
@@ -7895,7 +7895,7 @@ Ojai, California · 3 – 18 April 1976 · 9 episodes · 11 h 06 min ^oj76t1-6
 >
 > Thought leads to sorrow.
 
-- [ ] 🎧 **OJ76D3** [Correct action in a disintegrating society](https://youtu.be/1mWglJ_Kecw) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-3-ojai-california-15-april-1976/) · `CC whisper`
+- [ ] **OJ76D3** [Correct action in a disintegrating society](https://youtu.be/1mWglJ_Kecw) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-3-ojai-california-15-april-1976/)
 > [!quote]- 15 April 1976
 > What do we mean by action?
 >
@@ -7913,7 +7913,7 @@ Ojai, California · 3 – 18 April 1976 · 9 episodes · 11 h 06 min ^oj76t1-6
 >
 > Is there freedom which is not a reaction?
 
-- [ ] 🎧 **OJ76T5** [Desire, love and death](https://youtu.be/7TCnPGHOiiw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-ojai-california-17-april-1976/) · `CC whisper`
+- [ ] **OJ76T5** [Desire, love and death](https://youtu.be/7TCnPGHOiiw) · `audio` · [t](https://kfoundation.org/transcript/public-talk-5-ojai-california-17-april-1976/)
 > [!quote]- 17 April 1976
 > Is love desire, pleasure, attachment?
 >
@@ -7927,7 +7927,7 @@ Ojai, California · 3 – 18 April 1976 · 9 episodes · 11 h 06 min ^oj76t1-6
 >
 > When death takes place, we are afraid of losing the structure which thought has built as ‘me’.
 
-- [ ] 🎧 **OJ76T6** [Meditation implies a life of great order](https://youtu.be/nVJrn_m32yQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-ojai-california-18-april-1976/) · `CC whisper`
+- [ ] **OJ76T6** [Meditation implies a life of great order](https://youtu.be/nVJrn_m32yQ) · `audio` · [t](https://kfoundation.org/transcript/public-talk-6-ojai-california-18-april-1976/)
 > [!quote]- 18 April 1976
 > If religion is divorced from our daily life, it can only create further chaos, confusion and conflict.
 >
@@ -7944,7 +7944,7 @@ Ojai, California · 3 – 18 April 1976 · 9 episodes · 11 h 06 min ^oj76t1-6
 ### OJ77T1-6 · Intelligence is the capacity to see the truth that thought is limited
 Ojai, California · 2 – 17 April 1977 · 10 episodes · 12 h 28 min ^oj77t1-6
 
-- [ ] 🎬 **OJ77T1** [An intelligence in which there is complete security](https://youtu.be/PipA1EONhis) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-ojai-california-2-april-1977/) · `CC YouTube`
+- [ ] **OJ77T1** [An intelligence in which there is complete security](https://youtu.be/PipA1EONhis) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-ojai-california-2-april-1977/)
 > [!quote]- 2 April 1977
 > Is there any security, psychologically, at all?
 >
@@ -7954,7 +7954,7 @@ Ojai, California · 2 – 17 April 1977 · 10 episodes · 12 h 28 min ^oj77t1-6
 >
 > Note: a total of 37 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **OJ77T2** [The source of conflict](https://youtu.be/ZWOVfIJuClA) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-ojai-california-3-april-1977/) · `CC YouTube`
+- [ ] **OJ77T2** [The source of conflict](https://youtu.be/ZWOVfIJuClA) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-ojai-california-3-april-1977/)
 > [!quote]- 3 April 1977
 > It is only in the unoccupied mind that a new seed of learning can take place.
 >
@@ -7968,7 +7968,7 @@ Ojai, California · 2 – 17 April 1977 · 10 episodes · 12 h 28 min ^oj77t1-6
 >
 > Note: a total of 45 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **OJ77D1** [How does one transform oneself?](https://youtu.be/sGJys2noR-Y) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-ojai-california-5-april-1977/) · `CC YouTube`
+- [ ] **OJ77D1** [How does one transform oneself?](https://youtu.be/sGJys2noR-Y) · `video` · [t](https://kfoundation.org/transcript/public-discussion-1-ojai-california-5-april-1977/)
 > [!quote]- 5 April 1977
 > How does one start to bring about a deep, radical psychological revolution?
 >
@@ -7980,7 +7980,7 @@ Ojai, California · 2 – 17 April 1977 · 10 episodes · 12 h 28 min ^oj77t1-6
 >
 > Note: a total of 5 minutes and 3 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **OJ77D2** [The relationship of experience and thought](https://youtu.be/auX75naBTdA) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-ojai-california-7-april-1977/) · `CC YouTube`
+- [ ] **OJ77D2** [The relationship of experience and thought](https://youtu.be/auX75naBTdA) · `video` · [t](https://kfoundation.org/transcript/public-discussion-2-ojai-california-7-april-1977/)
 > [!quote]- 7 April 1977
 > Q: Will thought and experiencing always remain, or appear to be as opposites, or is there an understanding which can bridge this gap?
 >
@@ -7994,7 +7994,7 @@ Ojai, California · 2 – 17 April 1977 · 10 episodes · 12 h 28 min ^oj77t1-6
 >
 > Note: a total of 33 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **OJ77T3** [Can man radically transform himself psychologically?](https://youtu.be/59V_T-m7MjI) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-ojai-california-9-april-1977/) · `CC YouTube`
+- [ ] **OJ77T3** [Can man radically transform himself psychologically?](https://youtu.be/59V_T-m7MjI) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-ojai-california-9-april-1977/)
 > [!quote]- 9 April 1977
 > Observation implies no choice.
 >
@@ -8008,7 +8008,7 @@ Ojai, California · 2 – 17 April 1977 · 10 episodes · 12 h 28 min ^oj77t1-6
 >
 > Time ceases when there is only ‘what is’.
 
-- [ ] 🎬 **OJ77T4** [The art of listening, seeing, learning and living](https://youtu.be/ZHgQ5seYPZA) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-ojai-california-10-april-1977/) · `CC YouTube`
+- [ ] **OJ77T4** [The art of listening, seeing, learning and living](https://youtu.be/ZHgQ5seYPZA) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-ojai-california-10-april-1977/)
 > [!quote]- 10 April 1977
 > We are so full of our own conclusions, experiences, problems, judgements that we have no space in which to listen.
 >
@@ -8026,7 +8026,7 @@ Ojai, California · 2 – 17 April 1977 · 10 episodes · 12 h 28 min ^oj77t1-6
 >
 > Note: a total of 37 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **OJ77D3** [Education and conditioning](https://youtu.be/So24kYi_Lfo) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-3-ojai-california-12-april-1977/) · `CC YouTube`
+- [ ] **OJ77D3** [Education and conditioning](https://youtu.be/So24kYi_Lfo) · `video` · [t](https://kfoundation.org/transcript/public-discussion-3-ojai-california-12-april-1977/)
 > [!quote]- 12 April 1977
 > What is the intention, the meaning of education?
 >
@@ -8044,7 +8044,7 @@ Ojai, California · 2 – 17 April 1977 · 10 episodes · 12 h 28 min ^oj77t1-6
 >
 > Note: a total of 48 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **OJ77D4** [Intellect and intelligence](https://youtu.be/YclwnYbS-dg) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-4-ojai-california-14-april-1977/) · `CC YouTube`
+- [ ] **OJ77D4** [Intellect and intelligence](https://youtu.be/YclwnYbS-dg) · `video` · [t](https://kfoundation.org/transcript/public-discussion-4-ojai-california-14-april-1977/)
 > [!quote]- 14 April 1977
 > What is the intellect?
 >
@@ -8060,7 +8060,7 @@ Ojai, California · 2 – 17 April 1977 · 10 episodes · 12 h 28 min ^oj77t1-6
 >
 > Note: a total of 36 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **OJ77T5** [Love and death](https://youtu.be/-wn1ijrFVME) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-ojai-california-16-april-1977/) · `CC YouTube`
+- [ ] **OJ77T5** [Love and death](https://youtu.be/-wn1ijrFVME) · `video` · [t](https://kfoundation.org/transcript/public-talk-5-ojai-california-16-april-1977/)
 > [!quote]- 16 April 1977
 > When there is fear, is there love?
 >
@@ -8078,7 +8078,7 @@ Ojai, California · 2 – 17 April 1977 · 10 episodes · 12 h 28 min ^oj77t1-6
 >
 > Note: a total of 37 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **OJ77T6** [What is the significance of meditation?](https://youtu.be/Uj7ZfnacV1M) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-ojai-california-17-april-1977/) · `CC YouTube`
+- [ ] **OJ77T6** [What is the significance of meditation?](https://youtu.be/Uj7ZfnacV1M) · `video` · [t](https://kfoundation.org/transcript/public-talk-6-ojai-california-17-april-1977/)
 > [!quote]- 17 April 1977
 > When there is no observer and jealousy occurs, it blossoms and then ends, like a flower that blooms, withers and dies away. As long as you’re fighting, resisting or rationalising, you’re giving life to it.
 >
@@ -8093,7 +8093,7 @@ Ojai, California · 2 – 17 April 1977 · 10 episodes · 12 h 28 min ^oj77t1-6
 ### OJ78T1-6 · Is there a way of living completely free from pressure?
 Ojai, California · 1 – 16 April 1978 · 10 episodes · 13 h 17 min ^oj78t1-6
 
-- [ ] 🎧 **OJ78T1** [When there is no pressure there is freedom](https://youtu.be/-VTzLdnuo2M) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-ojai-california-1-april-1978/) · `CC YouTube`
+- [ ] **OJ78T1** [When there is no pressure there is freedom](https://youtu.be/-VTzLdnuo2M) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-ojai-california-1-april-1978/)
 > [!quote]- 1 April 1978
 > Language acts as a great pressure and distorts communication and clarity of thinking.
 >
@@ -8109,7 +8109,7 @@ Ojai, California · 1 – 16 April 1978 · 10 episodes · 13 h 17 min ^oj78t1-6
 >
 > To look at ‘what is’ without any distortion means without any pressure. Then you begin to have an insight into something which is not the action of remembrance, but an insight which is totally divorced from thought, from memory, from experience.
 
-- [ ] 🎧 **OJ78T2** [Is it possible to bring about order without the operation of thought?](https://youtu.be/KfUo9g7Dm4E) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-ojai-california-2-april-1978/) · `CC YouTube`
+- [ ] **OJ78T2** [Is it possible to bring about order without the operation of thought?](https://youtu.be/KfUo9g7Dm4E) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-ojai-california-2-april-1978/)
 > [!quote]- 2 April 1978
 > What is the actual fact of learning?
 >
@@ -8129,7 +8129,7 @@ Ojai, California · 1 – 16 April 1978 · 10 episodes · 13 h 17 min ^oj78t1-6
 >
 > The very act of listening to the fact that thought cannot bring about order is an insight into the fact.
 
-- [ ] 🎧 **OJ78D1** [Can the observer come to an end so that there is clarity of perception?](https://youtu.be/VGuKXe1-H-w) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-ojai-california-4-april-1978/) · `CC YouTube`
+- [ ] **OJ78D1** [Can the observer come to an end so that there is clarity of perception?](https://youtu.be/VGuKXe1-H-w) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-1-ojai-california-4-april-1978/)
 > [!quote]- 4 April 1978
 > Is there a way of observing without the interference of words?
 >
@@ -8149,7 +8149,7 @@ Ojai, California · 1 – 16 April 1978 · 10 episodes · 13 h 17 min ^oj78t1-6
 >
 > I am greed. Then what am I examining and who is it that is examining?
 
-- [ ] 🎧 **OJ78D2** [Why do we live under pressure?](https://youtu.be/P2G93UC0BuA) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-ojai-california-6-april-1978/) · `CC YouTube`
+- [ ] **OJ78D2** [Why do we live under pressure?](https://youtu.be/P2G93UC0BuA) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-2-ojai-california-6-april-1978/)
 > [!quote]- 6 April 1978
 > What do we mean by the word ‘pressure’?
 >
@@ -8173,7 +8173,7 @@ Ojai, California · 1 – 16 April 1978 · 10 episodes · 13 h 17 min ^oj78t1-6
 >
 > Facts have no pressure.
 
-- [ ] 🎧 **OJ78T3** [Why does the mechanism of image-making come into being?](https://youtu.be/GiDukqxmg3k) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-ojai-california-8-april-1978/) · `CC YouTube`
+- [ ] **OJ78T3** [Why does the mechanism of image-making come into being?](https://youtu.be/GiDukqxmg3k) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-ojai-california-8-april-1978/)
 > [!quote]- 8 April 1978
 > The arts of listening, seeing and learning.
 >
@@ -8197,7 +8197,7 @@ Ojai, California · 1 – 16 April 1978 · 10 episodes · 13 h 17 min ^oj78t1-6
 >
 > Can consciousness watch itself in action, in movement?
 
-- [ ] 🎧 **OJ78T4** [What is the relationship of thought to desire?](https://youtu.be/HSZqziJ4n64) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-ojai-california-9-april-1978/) · `CC YouTube`
+- [ ] **OJ78T4** [What is the relationship of thought to desire?](https://youtu.be/HSZqziJ4n64) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-ojai-california-9-april-1978/)
 > [!quote]- 9 April 1978
 > The very process of understanding the whole movement of thought might bring about a different quality of brain and mind.
 >
@@ -8217,7 +8217,7 @@ Ojai, California · 1 – 16 April 1978 · 10 episodes · 13 h 17 min ^oj78t1-6
 >
 > Why has man made love so pleasurable?
 
-- [ ] 🎧 **OJ78D3** [What will make you see the danger of conditioning?](https://youtu.be/f_uMtOADePk) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-3-ojai-california-11-april-1978/) · `CC YouTube`
+- [ ] **OJ78D3** [What will make you see the danger of conditioning?](https://youtu.be/f_uMtOADePk) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-3-ojai-california-11-april-1978/)
 > [!quote]- 11 April 1978
 > Is it possible to live a life without choice, without conflict, without division?
 >
@@ -8235,7 +8235,7 @@ Ojai, California · 1 – 16 April 1978 · 10 episodes · 13 h 17 min ^oj78t1-6
 >
 > See what happens when you are not comparing. You have thrown off an enormous burden that is making you dull, heavy.
 
-- [ ] 🎧 **OJ78D4** [What is correct action?](https://youtu.be/wAmgS5uhUYI) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-4-ojai-california-13-april-1978/) · `CC YouTube`
+- [ ] **OJ78D4** [What is correct action?](https://youtu.be/wAmgS5uhUYI) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-4-ojai-california-13-april-1978/)
 > [!quote]- 13 April 1978
 > Living in modern society, what is correct action?
 >
@@ -8255,7 +8255,7 @@ Ojai, California · 1 – 16 April 1978 · 10 episodes · 13 h 17 min ^oj78t1-6
 >
 > Is there such action which is never contradictory, that is complete all the time?
 
-- [ ] 🎧 **OJ78T5** [Is it possible to live, act, without a centre?](https://youtu.be/J2X3ugZvhpU) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-ojai-california-15-april-1978/) · `CC YouTube`
+- [ ] **OJ78T5** [Is it possible to live, act, without a centre?](https://youtu.be/J2X3ugZvhpU) · `audio` · [t](https://kfoundation.org/transcript/public-talk-5-ojai-california-15-april-1978/)
 > [!quote]- 15 April 1978
 > What is the wholeness of life?
 >
@@ -8281,7 +8281,7 @@ Ojai, California · 1 – 16 April 1978 · 10 episodes · 13 h 17 min ^oj78t1-6
 >
 > When there is a total ending, there is a beginning.
 
-- [ ] 🎧 **OJ78T6** [In meditation there is no observer or the observed](https://youtu.be/sp6vlRhymmw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-ojai-california-16-april-1978/) · `CC YouTube`
+- [ ] **OJ78T6** [In meditation there is no observer or the observed](https://youtu.be/sp6vlRhymmw) · `audio` · [t](https://kfoundation.org/transcript/public-talk-6-ojai-california-16-april-1978/)
 > [!quote]- 16 April 1978
 > What is it to know oneself entirely?
 >
@@ -8304,7 +8304,7 @@ Ojai, California · 1 – 16 April 1978 · 10 episodes · 13 h 17 min ^oj78t1-6
 ### OJ79T1-6 · The essence of goodness is a mind that is not in conflict
 Ojai, California · 7 – 22 April 1979 · 10 episodes · 13 h 24 min ^oj79t1-6
 
-- [ ] 🎬 **OJ79T1** [Living in goodness](https://youtu.be/WTltKyVfgzk) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-ojai-california-7-april-1979/) · `CC YouTube`
+- [ ] **OJ79T1** [Living in goodness](https://youtu.be/WTltKyVfgzk) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-ojai-california-7-april-1979/)
 > [!quote]- 7 April 1979
 > What it is to think together?
 >
@@ -8318,7 +8318,7 @@ Ojai, California · 7 – 22 April 1979 · 10 episodes · 13 h 24 min ^oj79t1-6
 >
 > Note: a total of 21 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **OJ79T2** [What is the relationship between desire, thought and action?](https://youtu.be/KNc_FghQE2k) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-ojai-california-8-april-1979/) · `CC YouTube`
+- [ ] **OJ79T2** [What is the relationship between desire, thought and action?](https://youtu.be/KNc_FghQE2k) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-ojai-california-8-april-1979/)
 > [!quote]- 8 April 1979
 > How do we, each one of us, create or bring about a good society?
 >
@@ -8334,7 +8334,7 @@ Ojai, California · 7 – 22 April 1979 · 10 episodes · 13 h 24 min ^oj79t1-6
 >
 > Note: a total of 1 minute of missing video is replaced by audio only.
 
-- [ ] 🎬 **OJ79D1** [Can a conditioned mind free itself?](https://youtu.be/QeunDeLcD1o) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-ojai-california-10-april-1979/) · `CC YouTube`
+- [ ] **OJ79D1** [Can a conditioned mind free itself?](https://youtu.be/QeunDeLcD1o) · `video` · [t](https://kfoundation.org/transcript/public-discussion-1-ojai-california-10-april-1979/)
 > [!quote]- 10 April 1979
 > Can a mind that is not clear transform itself?
 >
@@ -8350,7 +8350,7 @@ Ojai, California · 7 – 22 April 1979 · 10 episodes · 13 h 24 min ^oj79t1-6
 >
 > Note: a total of 50 minutes of missing video is replaced by audio only.
 
-- [ ] 🎬 **OJ79D2** [Is there a way of living in which self-centred activity ends?](https://youtu.be/58_cZMNwXdc) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-ojai-california-12-april-1979/) · `CC YouTube`
+- [ ] **OJ79D2** [Is there a way of living in which self-centred activity ends?](https://youtu.be/58_cZMNwXdc) · `video` · [t](https://kfoundation.org/transcript/public-discussion-2-ojai-california-12-april-1979/)
 > [!quote]- 12 April 1979
 > What is it that we are wanting, seeking? Why do you come and listen to the speaker?
 >
@@ -8366,7 +8366,7 @@ Ojai, California · 7 – 22 April 1979 · 10 episodes · 13 h 24 min ^oj79t1-6
 >
 > Note: a total of 52 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **OJ79T3** [What is the root of fear?](https://youtu.be/M9e5WEIXkbA) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-ojai-california-14-april-1979/) · `CC YouTube`
+- [ ] **OJ79T3** [What is the root of fear?](https://youtu.be/M9e5WEIXkbA) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-ojai-california-14-april-1979/)
 > [!quote]- 14 April 1979
 > What will change human beings, their quality, behaviour and deep-rooted selfishness - what will change each one?
 >
@@ -8384,7 +8384,7 @@ Ojai, California · 7 – 22 April 1979 · 10 episodes · 13 h 24 min ^oj79t1-6
 >
 > Note: a total of 25 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **OJ79T4** [The art of observing the book of mankind](https://youtu.be/54hPTNsaIFM) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-ojai-california-15-april-1979/) · `CC YouTube`
+- [ ] **OJ79T4** [The art of observing the book of mankind](https://youtu.be/54hPTNsaIFM) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-ojai-california-15-april-1979/)
 > [!quote]- 15 April 1979
 > Is it possible for us to read the book of mankind, which has been handed down generation after generation for millennia?
 >
@@ -8400,7 +8400,7 @@ Ojai, California · 7 – 22 April 1979 · 10 episodes · 13 h 24 min ^oj79t1-6
 >
 > Note: a total of 1 minute and 8 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **OJ79D3** [Freedom, love and responsibility](https://youtu.be/j0pM_qNMZNg) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-3-ojai-california-17-april-1979/) · `CC YouTube`
+- [ ] **OJ79D3** [Freedom, love and responsibility](https://youtu.be/j0pM_qNMZNg) · `video` · [t](https://kfoundation.org/transcript/public-discussion-3-ojai-california-17-april-1979/)
 > [!quote]- 17 April 1979
 > What do we mean by these three words: love, freedom and responsibility?
 >
@@ -8416,7 +8416,7 @@ Ojai, California · 7 – 22 April 1979 · 10 episodes · 13 h 24 min ^oj79t1-6
 >
 > Note: a total of 4 minutes and 44 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **OJ79D4** [What is blocking us from change?](https://youtu.be/PJSiPrAsF-U) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-4-ojai-california-19-april-1979/) · `CC YouTube`
+- [ ] **OJ79D4** [What is blocking us from change?](https://youtu.be/PJSiPrAsF-U) · `video` · [t](https://kfoundation.org/transcript/public-discussion-4-ojai-california-19-april-1979/)
 > [!quote]- 19 April 1979
 > What impedes the human mind from bringing about a mutation in itself?
 >
@@ -8430,7 +8430,7 @@ Ojai, California · 7 – 22 April 1979 · 10 episodes · 13 h 24 min ^oj79t1-6
 >
 > Note: a total of 1 minute and 11 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **OJ79T5** [What is disorder in one’s life and what is death?](https://youtu.be/OBmW-dQsE58) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-ojai-california-21-april-1979/) · `CC YouTube`
+- [ ] **OJ79T5** [What is disorder in one’s life and what is death?](https://youtu.be/OBmW-dQsE58) · `video` · [t](https://kfoundation.org/transcript/public-talk-5-ojai-california-21-april-1979/)
 > [!quote]- 21 April 1979
 > If one understands the relationship between sensation and the activity of thought, one can have a sensation but not let thought create desire.
 >
@@ -8450,7 +8450,7 @@ Ojai, California · 7 – 22 April 1979 · 10 episodes · 13 h 24 min ^oj79t1-6
 >
 > Note: a total of 28 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **OJ79T6** [Meditation is the ending of all the content of one’s consciousness](https://youtu.be/vW7keoqpsxc) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-ojai-california-22-april-1979/) · `CC YouTube`
+- [ ] **OJ79T6** [Meditation is the ending of all the content of one’s consciousness](https://youtu.be/vW7keoqpsxc) · `video` · [t](https://kfoundation.org/transcript/public-talk-6-ojai-california-22-april-1979/)
 > [!quote]- 22 April 1979
 > Is there psychological time at all?
 >
@@ -8473,7 +8473,7 @@ Ojai, California · 7 – 22 April 1979 · 10 episodes · 13 h 24 min ^oj79t1-6
 ### OJ80T1-6 · To observe without distortion
 Ojai, California · 3 – 18 May 1980 · 10 episodes · 12 h 06 min ^oj80t1-6
 
-- [ ] 🎬 **OJ80T1** [Can we think together about the crisis we are facing?](https://youtu.be/oe5bac9LrEQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-ojai-california-3-may-1980/) · `CC YouTube`
+- [ ] **OJ80T1** [Can we think together about the crisis we are facing?](https://youtu.be/oe5bac9LrEQ) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-ojai-california-3-may-1980/)
 > [!quote]- 3 May 1980
 > We have conflict, outwardly and inwardly. Unless we resolve this conflict, humanity is going to destroy itself.
 >
@@ -8487,7 +8487,7 @@ Ojai, California · 3 – 18 May 1980 · 10 episodes · 12 h 06 min ^oj80t1-6
 >
 > The approach to the fact matters. Is your approach rational or irrational? Is your approach based on hope or desire? If it is, you are not free to observe the fact.
 
-- [ ] 🎬 **OJ80T2** [Observation is the total denial of analysis](https://youtu.be/LhM3v1m-thQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-ojai-california-4-may-1980/) · `CC YouTube`
+- [ ] **OJ80T2** [Observation is the total denial of analysis](https://youtu.be/LhM3v1m-thQ) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-ojai-california-4-may-1980/)
 > [!quote]- 4 May 1980
 > Observation is entirely different from analysis. Observation is immediate: you see the tree. If you begin to analyse you don’t see the tree.
 >
@@ -8501,7 +8501,7 @@ Ojai, California · 3 – 18 May 1980 · 10 episodes · 12 h 06 min ^oj80t1-6
 >
 > Thought has built the world, technologically, psychologically, and the world of mischief, turmoil, anxiety, fear and destruction. What is the nature of thinking?
 
-- [ ] 🎬 **OJ80Q1** [1st Question & Answer Meeting](https://youtu.be/Ocu9wpD4t7k) · [📄 transcript](https://kfoundation.org/transcript/public-questions-1-ojai-california-6-may-1980/) · `CC YouTube`
+- [ ] **OJ80Q1** [1st Question & Answer Meeting](https://youtu.be/Ocu9wpD4t7k) · `video` · [t](https://kfoundation.org/transcript/public-questions-1-ojai-california-6-may-1980/)
 > [!quote]- 6 May 1980
 > Q1: What is the significance of history in the education of the young?
 >
@@ -8509,7 +8509,7 @@ Ojai, California · 3 – 18 May 1980 · 10 episodes · 12 h 06 min ^oj80t1-6
 >
 > Q3: Doesn’t thought originate as a defence against pain? How does one go beyond the defences developed in childhood?
 
-- [ ] 🎬 **OJ80Q2** [2nd Question & Answer Meeting](https://youtu.be/kj1DREGEcik) · [📄 transcript](https://kfoundation.org/transcript/public-questions-2-ojai-california-8-may-1980/) · `CC YouTube`
+- [ ] **OJ80Q2** [2nd Question & Answer Meeting](https://youtu.be/kj1DREGEcik) · `video` · [t](https://kfoundation.org/transcript/public-questions-2-ojai-california-8-may-1980/)
 > [!quote]- 8 May 1980
 > Q1: There is a prevalent assumption that everything is relative and a matter of personal opinion. What is an intelligent response to this belief?
 >
@@ -8523,7 +8523,7 @@ Ojai, California · 3 – 18 May 1980 · 10 episodes · 12 h 06 min ^oj80t1-6
 >
 > Q6: Is there a state that has no opposite, and may we know how to commune, and communicate with it?
 
-- [ ] 🎬 **OJ80T3** [Is time necessary to end something psychologically?](https://youtu.be/MgZTmdWlXPQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-ojai-california-10-may-1980/) · `CC YouTube`
+- [ ] **OJ80T3** [Is time necessary to end something psychologically?](https://youtu.be/MgZTmdWlXPQ) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-ojai-california-10-may-1980/)
 > [!quote]- 10 May 1980
 > It is not your brain or a particular individual’s brain, it’s the brain of mankind. That brain has functioned in various patterns: fear, pleasure and reward or punishment. Is it possible to go beyond these patterns?
 >
@@ -8537,7 +8537,7 @@ Ojai, California · 3 – 18 May 1980 · 10 episodes · 12 h 06 min ^oj80t1-6
 >
 > Is it possible to end your hatred and jealousy immediately, so that the brain has broken the pattern and can think, act and observe totally differently?
 
-- [ ] 🎬 **OJ80T4** [Desire, attachment and fear](https://youtu.be/tX9MVDZs1Uw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-ojai-california-11-may-1980/) · `CC YouTube`
+- [ ] **OJ80T4** [Desire, attachment and fear](https://youtu.be/tX9MVDZs1Uw) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-ojai-california-11-may-1980/)
 > [!quote]- 11 May 1980
 > How does desire come into being and why does it play such an extraordinary part in one’s life?
 >
@@ -8553,7 +8553,7 @@ Ojai, California · 3 – 18 May 1980 · 10 episodes · 12 h 06 min ^oj80t1-6
 >
 > Note: a total of 5 minutes of missing video is replaced by audio only.
 
-- [ ] 🎬 **OJ80Q3** [3rd Question & Answer Meeting](https://youtu.be/bn0drC6dkDA) · [📄 transcript](https://kfoundation.org/transcript/public-questions-3-ojai-california-13-may-1980/) · `CC YouTube`
+- [ ] **OJ80Q3** [3rd Question & Answer Meeting](https://youtu.be/bn0drC6dkDA) · `video` · [t](https://kfoundation.org/transcript/public-questions-3-ojai-california-13-may-1980/)
 > [!quote]- 13 May 1980
 > Q1: What is true creativity? How is it different from that which is celebrated in popular culture?
 >
@@ -8565,7 +8565,7 @@ Ojai, California · 3 – 18 May 1980 · 10 episodes · 12 h 06 min ^oj80t1-6
 >
 > Q5: If ‘you are the world’ - in quotes - and one feels it, sees it, what does it mean to step out of the stream? Who steps out of it?
 
-- [ ] 🎬 **OJ80Q4** [4th Question & Answer Meeting](https://youtu.be/-qAw30W4DoY) · [📄 transcript](https://kfoundation.org/transcript/public-questions-4-ojai-california-15-may-1980/) · `CC YouTube`
+- [ ] **OJ80Q4** [4th Question & Answer Meeting](https://youtu.be/-qAw30W4DoY) · `video` · [t](https://kfoundation.org/transcript/public-questions-4-ojai-california-15-may-1980/)
 > [!quote]- 15 May 1980
 > Q1: What is the actual substance of fear? What am I to look at when I look at fear itself?
 >
@@ -8579,7 +8579,7 @@ Ojai, California · 3 – 18 May 1980 · 10 episodes · 12 h 06 min ^oj80t1-6
 >
 > Why is your mind chattering?
 
-- [ ] 🎬 **OJ80T5** [Psychologically we are one unitary movement](https://youtu.be/FxT0uXuArq4) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-ojai-california-17-may-1980/) · `CC YouTube`
+- [ ] **OJ80T5** [Psychologically we are one unitary movement](https://youtu.be/FxT0uXuArq4) · `video` · [t](https://kfoundation.org/transcript/public-talk-5-ojai-california-17-may-1980/)
 > [!quote]- 17 May 1980
 > We seem not to realise the central fact that each one of us is responsible for what is going on in the world.
 >
@@ -8597,7 +8597,7 @@ Ojai, California · 3 – 18 May 1980 · 10 episodes · 12 h 06 min ^oj80t1-6
 >
 > Psychologically, when there is the loss of someone, never escape from it; look at it. That is, to observe without distortion.
 
-- [ ] 🎬 **OJ80T6** [Action, observation and dying while living](https://youtu.be/1E5h6PLLEMM) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-ojai-california-18-may-1980/) · `CC YouTube`
+- [ ] **OJ80T6** [Action, observation and dying while living](https://youtu.be/1E5h6PLLEMM) · `video` · [t](https://kfoundation.org/transcript/public-talk-6-ojai-california-18-may-1980/)
 > [!quote]- 18 May 1980
 > There can never be complete knowledge; knowledge always goes with ignorance. So our action, when based on knowledge, must be incomplete.
 >
@@ -8616,7 +8616,7 @@ Ojai, California · 3 – 18 May 1980 · 10 episodes · 12 h 06 min ^oj80t1-6
 ### OJ81T1-6 · The crisis is in the very nature of thought
 Ojai, California · 2 – 17 May 1981 · 10 episodes · 11 h 27 min ^oj81t1-6
 
-- [ ] 🎬 **OJ81T1** [What is the root of the crisis in mankind?](https://youtu.be/7RhDrNLGJFQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-ojai-california-2-may-1981/) · `CC YouTube`
+- [ ] **OJ81T1** [What is the root of the crisis in mankind?](https://youtu.be/7RhDrNLGJFQ) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-ojai-california-2-may-1981/)
 > [!quote]- 2 May 1981
 > The crisis is not political, economic or religious, the crisis is in consciousness.
 >
@@ -8626,7 +8626,7 @@ Ojai, California · 2 – 17 May 1981 · 10 episodes · 11 h 27 min ^oj81t1-6
 >
 > Why has thought become so extraordinarily important in life? Is there another instrument apart from thought?
 
-- [ ] 🎬 **OJ81T2** [Life is a movement of relationship](https://youtu.be/nu12YUzWtB4) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-ojai-california-3-may-1981/) · `CC YouTube`
+- [ ] **OJ81T2** [Life is a movement of relationship](https://youtu.be/nu12YUzWtB4) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-ojai-california-3-may-1981/)
 > [!quote]- 3 May 1981
 > Thought is a material process. There is nothing sacred whatsoever in the movement of thought.
 >
@@ -8642,7 +8642,7 @@ Ojai, California · 2 – 17 May 1981 · 10 episodes · 11 h 27 min ^oj81t1-6
 >
 > Relationship is life; one cannot exist without relationship.
 
-- [ ] 🎬 **OJ81Q1** [1st Question & Answer Meeting](https://youtu.be/YHrc2v6LzKU) · [📄 transcript](https://kfoundation.org/transcript/public-questions-1-ojai-california-5-may-1981/) · `CC YouTube`
+- [ ] **OJ81Q1** [1st Question & Answer Meeting](https://youtu.be/YHrc2v6LzKU) · `video` · [t](https://kfoundation.org/transcript/public-questions-1-ojai-california-5-may-1981/)
 > [!quote]- 5 May 1981
 > Q1: You talk about the ill-effects of conditioning. Yet many psychologists and philosophers say that only through proper conditioning can man think and act clearly. What’s your answer?
 >
@@ -8652,7 +8652,7 @@ Ojai, California · 2 – 17 May 1981 · 10 episodes · 11 h 27 min ^oj81t1-6
 >
 > Note: a total of 6 minutes and 12 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **OJ81Q2** [2nd Question & Answer Meeting](https://youtu.be/HzZ4jbZHego) · [📄 transcript](https://kfoundation.org/transcript/public-questions-2-ojai-california-7-may-1981/) · `CC YouTube`
+- [ ] **OJ81Q2** [2nd Question & Answer Meeting](https://youtu.be/HzZ4jbZHego) · `video` · [t](https://kfoundation.org/transcript/public-questions-2-ojai-california-7-may-1981/)
 > [!quote]- 7 May 1981
 > Q1: I realise I act neurotically and I have had psychotherapy, but the neurosis is still basically there. What can I do?
 >
@@ -8666,7 +8666,7 @@ Ojai, California · 2 – 17 May 1981 · 10 episodes · 11 h 27 min ^oj81t1-6
 >
 > Note: a total of 3 minutes and 39 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **OJ81T3** [Can thought bring about right action?](https://youtu.be/oEszHQaNOfM) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-ojai-california-9-may-1981/) · `CC YouTube`
+- [ ] **OJ81T3** [Can thought bring about right action?](https://youtu.be/oEszHQaNOfM) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-ojai-california-9-may-1981/)
 > [!quote]- 9 May 1981
 > Knowledge is always incomplete, always within the shadow of ignorance.
 >
@@ -8674,7 +8674,7 @@ Ojai, California · 2 – 17 May 1981 · 10 episodes · 11 h 27 min ^oj81t1-6
 >
 > Insight is not the remembrance of things past, but seeing something directly, purely, without any direction. That seeing, perception, is total action.
 
-- [ ] 🎬 **OJ81T4** [Do we have the patience to listen to ourselves?](https://youtu.be/xHeKCxKhgro) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-ojai-california-10-may-1981/) · `CC YouTube`
+- [ ] **OJ81T4** [Do we have the patience to listen to ourselves?](https://youtu.be/xHeKCxKhgro) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-ojai-california-10-may-1981/)
 > [!quote]- 10 May 1981
 > Patience is timeless, impatience is full of time. One must have patience to listen to oneself.
 >
@@ -8686,7 +8686,7 @@ Ojai, California · 2 – 17 May 1981 · 10 episodes · 11 h 27 min ^oj81t1-6
 >
 > Desire and time are the factors of disorder.
 
-- [ ] 🎬 **OJ81Q3** [3rd Question & Answer Meeting](https://youtu.be/NQQtxpd-XI0) · [📄 transcript](https://kfoundation.org/transcript/public-questions-3-ojai-california-12-may-1981/) · `CC YouTube`
+- [ ] **OJ81Q3** [3rd Question & Answer Meeting](https://youtu.be/NQQtxpd-XI0) · `video` · [t](https://kfoundation.org/transcript/public-questions-3-ojai-california-12-may-1981/)
 > [!quote]- 12 May 1981
 > Q1: What is the relationship between intelligence and responsibility?
 >
@@ -8698,7 +8698,7 @@ Ojai, California · 2 – 17 May 1981 · 10 episodes · 11 h 27 min ^oj81t1-6
 >
 > Q5: What is the difference between insight and enlightenment?
 
-- [ ] 🎬 **OJ81Q4** [4th Question & Answer Meeting](https://youtu.be/_NbfmivYnMw) · [📄 transcript](https://kfoundation.org/transcript/public-questions-4-ojai-california-14-may-1981/) · `CC YouTube`
+- [ ] **OJ81Q4** [4th Question & Answer Meeting](https://youtu.be/_NbfmivYnMw) · `video` · [t](https://kfoundation.org/transcript/public-questions-4-ojai-california-14-may-1981/)
 > [!quote]- 14 May 1981
 > Q1: Is it possible to achieve a constant attention so that one can always see the fine line between the necessary use of thought and where images lead to illusion and conflict?
 >
@@ -8714,7 +8714,7 @@ Ojai, California · 2 – 17 May 1981 · 10 episodes · 11 h 27 min ^oj81t1-6
 >
 > Q7: There is a deep root of violence in me. I know it is there behind my other feelings. How do I deal with it?
 
-- [ ] 🎬 **OJ81T5** [Remaining with sorrow](https://youtu.be/3Wph-te0Y2A) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-ojai-california-16-may-1981/) · `CC YouTube`
+- [ ] **OJ81T5** [Remaining with sorrow](https://youtu.be/3Wph-te0Y2A) · `video` · [t](https://kfoundation.org/transcript/public-talk-5-ojai-california-16-may-1981/)
 > [!quote]- 16 May 1981
 > How does fear arise and how is it met?
 >
@@ -8724,7 +8724,7 @@ Ojai, California · 2 – 17 May 1981 · 10 episodes · 11 h 27 min ^oj81t1-6
 >
 > What is suffering?
 
-- [ ] 🎬 **OJ81T6** [In ending, which is death, is great beauty](https://youtu.be/K9r-VND22FE) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-ojai-california-17-may-1981/) · `CC YouTube`
+- [ ] **OJ81T6** [In ending, which is death, is great beauty](https://youtu.be/K9r-VND22FE) · `video` · [t](https://kfoundation.org/transcript/public-talk-6-ojai-california-17-may-1981/)
 > [!quote]- 17 May 1981
 > How can there be love when there is fear?
 >
@@ -8741,7 +8741,7 @@ Ojai, California · 2 – 17 May 1981 · 10 episodes · 11 h 27 min ^oj81t1-6
 ### OJ82T1-6 · Truth demands a mind that is totally free
 Ojai, California · 1 – 16 May 1982 · 10 episodes · 12 h 26 min ^oj82t1-6
 
-- [ ] 🎬 **OJ82T1** [Are we concerned with total human existence?](https://youtu.be/GD1QB4U1mmw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-ojai-california-1-may-1982/) · `CC YouTube`
+- [ ] **OJ82T1** [Are we concerned with total human existence?](https://youtu.be/GD1QB4U1mmw) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-ojai-california-1-may-1982/)
 > [!quote]- 1 May 1982
 > How do we look at the state of the world?
 >
@@ -8757,7 +8757,7 @@ Ojai, California · 1 – 16 May 1982 · 10 episodes · 12 h 26 min ^oj82t1-6
 >
 > Is it possible not to be hurt at all?
 
-- [ ] 🎬 **OJ82T2** [What is the place of knowledge in our lives?](https://youtu.be/pFBQJhbrVLc) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-ojai-california-2-may-1982/) · `CC YouTube`
+- [ ] **OJ82T2** [What is the place of knowledge in our lives?](https://youtu.be/pFBQJhbrVLc) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-ojai-california-2-may-1982/)
 > [!quote]- 2 May 1982
 > We are together observing closely, hesitantly, attentively, the movement, the tide that goes out and comes in, which is what we are. We create the world and then by the world we are trapped.
 >
@@ -8771,7 +8771,7 @@ Ojai, California · 1 – 16 May 1982 · 10 episodes · 12 h 26 min ^oj82t1-6
 >
 > What place has knowledge in life?
 
-- [ ] 🎬 **OJ82Q1** [1st Question & Answer Meeting](https://youtu.be/jA_mlW6PYHE) · [📄 transcript](https://kfoundation.org/transcript/public-questions-1-ojai-california-4-may-1982/) · `CC YouTube`
+- [ ] **OJ82Q1** [1st Question & Answer Meeting](https://youtu.be/jA_mlW6PYHE) · `video` · [t](https://kfoundation.org/transcript/public-questions-1-ojai-california-4-may-1982/)
 > [!quote]- 4 May 1982
 > Q1: Our children are aware through television and other means of the threatening world they live in: the violence of crime, wars and nuclear danger. How do we help them to face this?
 >
@@ -8779,7 +8779,7 @@ Ojai, California · 1 – 16 May 1982 · 10 episodes · 12 h 26 min ^oj82t1-6
 >
 > Q3: My behaviour indicates that I am afraid, yet the actual perception of fear is elusive. How do I reach and deal with this deep-rooted, unconscious emotion?
 
-- [ ] 🎬 **OJ82Q2** [2nd Question & Answer Meeting](https://youtu.be/cuIJslzNjl0) · [📄 transcript](https://kfoundation.org/transcript/public-questions-2-ojai-california-6-may-1982/) · `CC YouTube`
+- [ ] **OJ82Q2** [2nd Question & Answer Meeting](https://youtu.be/cuIJslzNjl0) · `video` · [t](https://kfoundation.org/transcript/public-questions-2-ojai-california-6-may-1982/)
 > [!quote]- 6 May 1982
 > Q1: The act of attention for most of us is difficult to maintain. Only a small part of one is willing, interested seriously. What can one do to nourish this attention?
 >
@@ -8791,7 +8791,7 @@ Ojai, California · 1 – 16 May 1982 · 10 episodes · 12 h 26 min ^oj82t1-6
 >
 > Q5: Can you speak more deeply about the meaning of holiness, and especially its place in the modern world?
 
-- [ ] 🎬 **OJ82T3** [Can our minds being in disorder create order?](https://youtu.be/Bq1ZdK0AaFc) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-ojai-california-8-may-1982/) · `CC YouTube`
+- [ ] **OJ82T3** [Can our minds being in disorder create order?](https://youtu.be/Bq1ZdK0AaFc) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-ojai-california-8-may-1982/)
 > [!quote]- 8 May 1982
 > What is order?
 >
@@ -8811,7 +8811,7 @@ Ojai, California · 1 – 16 May 1982 · 10 episodes · 12 h 26 min ^oj82t1-6
 >
 > Can there be no psychological recording?
 
-- [ ] 🎬 **OJ82T4** [What are the causes of human conflict?](https://youtu.be/dAvqWG-f7Bk) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-ojai-california-9-may-1982/) · `CC YouTube`
+- [ ] **OJ82T4** [What are the causes of human conflict?](https://youtu.be/dAvqWG-f7Bk) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-ojai-california-9-may-1982/)
 > [!quote]- 9 May 1982
 > Human beings are so astonishingly intelligent in the technological direction. Why don’t we apply this quality of intelligence to our own lives and see whether it is possible to live without conflict?
 >
@@ -8829,7 +8829,7 @@ Ojai, California · 1 – 16 May 1982 · 10 episodes · 12 h 26 min ^oj82t1-6
 >
 > What is the quality of a mind that has beauty?
 
-- [ ] 🎬 **OJ82Q3** [3rd Question & Answer Meeting](https://youtu.be/Wy-0cOjSEaU) · [📄 transcript](https://kfoundation.org/transcript/public-questions-3-ojai-california-11-may-1982/) · `CC YouTube`
+- [ ] **OJ82Q3** [3rd Question & Answer Meeting](https://youtu.be/Wy-0cOjSEaU) · `video` · [t](https://kfoundation.org/transcript/public-questions-3-ojai-california-11-may-1982/)
 > [!quote]- 11 May 1982
 > Q1: How do you feel about one million dollars going to educate a small, somewhat select group of children who do not appear to be suffering or destitute?
 >
@@ -8843,7 +8843,7 @@ Ojai, California · 1 – 16 May 1982 · 10 episodes · 12 h 26 min ^oj82t1-6
 >
 > Q6: What is it in humanity that has always moved towards something called religion or God? Is it only a projection as a result of fear and suffering, a seeking of help, or is it something deeply real, necessary, intelligent?
 
-- [ ] 🎬 **OJ82Q4** [4th Question & Answer Meeting](https://youtu.be/LrS6flK8o7I) · [📄 transcript](https://kfoundation.org/transcript/public-questions-4-ojai-california-13-may-1982/) · `CC YouTube`
+- [ ] **OJ82Q4** [4th Question & Answer Meeting](https://youtu.be/LrS6flK8o7I) · `video` · [t](https://kfoundation.org/transcript/public-questions-4-ojai-california-13-may-1982/)
 > [!quote]- 13 May 1982
 > Q1: One sees that chaos in the world is rapidly increasing. Billions are being spent on arms, social justice is being eroded, governments both totalitarian and democratic are increasingly aggressive and violent. Could the speaker comment on the issue of active political involvement?
 >
@@ -8853,7 +8853,7 @@ Ojai, California · 1 – 16 May 1982 · 10 episodes · 12 h 26 min ^oj82t1-6
 >
 > Q4: What are humility and modesty?
 
-- [ ] 🎬 **OJ82T5** [Where there is sorrow there is no love](https://youtu.be/dzNaJNlDoDo) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-ojai-california-15-may-1982/) · `CC YouTube`
+- [ ] **OJ82T5** [Where there is sorrow there is no love](https://youtu.be/dzNaJNlDoDo) · `video` · [t](https://kfoundation.org/transcript/public-talk-5-ojai-california-15-may-1982/)
 > [!quote]- 15 May 1982
 > Why is there no end to this terrible individualistic, competitive drive, which is destroying the world?
 >
@@ -8871,7 +8871,7 @@ Ojai, California · 1 – 16 May 1982 · 10 episodes · 12 h 26 min ^oj82t1-6
 >
 > Is it possible to live with death all the time?
 
-- [ ] 🎬 **OJ82T6** [Is there anything sacred in life?](https://youtu.be/B5-Z3KUvdFA) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-ojai-california-16-may-1982/) · `CC YouTube`
+- [ ] **OJ82T6** [Is there anything sacred in life?](https://youtu.be/B5-Z3KUvdFA) · `video` · [t](https://kfoundation.org/transcript/public-talk-6-ojai-california-16-may-1982/)
 > [!quote]- 16 May 1982
 > What is culture?
 >
@@ -8892,7 +8892,7 @@ Ojai, California · 1 – 16 May 1982 · 10 episodes · 12 h 26 min ^oj82t1-6
 ### NY83T1-2 · Fundamental change in consciousness
 New York · 9 – 10 April 1983 · 2 episodes · 2 h 29 min ^ny83t1-2
 
-- [ ] 🎧 **NY83T1** [Why are human beings what they are now?](https://youtu.be/B44TN1u4sjQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-new-york-city-9-april-1983/) · `CC whisper`
+- [ ] **NY83T1** [Why are human beings what they are now?](https://youtu.be/B44TN1u4sjQ) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-new-york-city-9-april-1983/)
 > [!quote]- 9 April 1983
 > Who has brought about this misery, confusion and sorrow?
 >
@@ -8914,7 +8914,7 @@ New York · 9 – 10 April 1983 · 2 episodes · 2 h 29 min ^ny83t1-2
 >
 > What is the future of humanity?
 
-- [ ] 🎧 **NY83T2** [An urgent change](https://youtu.be/hVkwTY6uWAQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-new-york-city-10-april-1983/) · `CC whisper`
+- [ ] **NY83T2** [An urgent change](https://youtu.be/hVkwTY6uWAQ) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-new-york-city-10-april-1983/)
 > [!quote]- 10 April 1983
 > Is it possible to radically, fundamentally bring about a change? That change must be urgent.
 >
@@ -8941,7 +8941,7 @@ New York · 9 – 10 April 1983 · 2 episodes · 2 h 29 min ^ny83t1-2
 ### SF83T1-2 · Two public talks in San Francisco, 1983
 San Francisco, California · 30 April – 1 May 1983 · 2 episodes · 2 h 57 min ^sf83t1-2
 
-- [ ] 🎧 **SF83T1** [Can disorder in our lives end?](https://youtu.be/hSLBPvBAxrQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-san-francisco-california-30-april-1983/) · `CC YouTube`
+- [ ] **SF83T1** [Can disorder in our lives end?](https://youtu.be/hSLBPvBAxrQ) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-san-francisco-california-30-april-1983/)
 > [!quote]- 30 April 1983
 > Can the brain, which is the conditioned centre of thought, change radically?
 >
@@ -8955,7 +8955,7 @@ San Francisco, California · 30 April – 1 May 1983 · 2 episodes · 2 h 57 min
 >
 > From the outer, can you move inwardly to look at the whole structure of violence, without any reaction, without naming it as violence?
 
-- [ ] 🎧 **SF83T2** [When the brain is totally unconditioned, the mind is religious](https://youtu.be/DapMCKtjWn0) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-san-francisco-california-1-may-1983/) · `CC YouTube`
+- [ ] **SF83T2** [When the brain is totally unconditioned, the mind is religious](https://youtu.be/DapMCKtjWn0) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-san-francisco-california-1-may-1983/)
 > [!quote]- 1 May 1983
 > What is the root of fear?
 >
@@ -8974,7 +8974,7 @@ San Francisco, California · 30 April – 1 May 1983 · 2 episodes · 2 h 57 min
 ### OJ83T1-4 · Can we live together without conflict?
 Ojai, California · 14 – 22 May 1983 · 6 episodes · 8 h 36 min ^oj83t1-4
 
-- [ ] 🎬 **OJ83T1** [Thought and knowledge are limited](https://youtu.be/dyhgeZzGH34) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-ojai-california-14-may-1983/) · `CC YouTube`
+- [ ] **OJ83T1** [Thought and knowledge are limited](https://youtu.be/dyhgeZzGH34) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-ojai-california-14-may-1983/)
 > [!quote]- 14 May 1983
 > Do you realise that nobody on earth or in heaven is going to help you?
 >
@@ -8990,7 +8990,7 @@ Ojai, California · 14 – 22 May 1983 · 6 episodes · 8 h 36 min ^oj83t1-4
 >
 > If you lose relationship with nature, you lose relationship with man.
 
-- [ ] 🎬 **OJ83T2** [War is a symptom](https://youtu.be/lNAKkcGBhos) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-ojai-california-15-may-1983/) · `CC YouTube`
+- [ ] **OJ83T2** [War is a symptom](https://youtu.be/lNAKkcGBhos) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-ojai-california-15-may-1983/)
 > [!quote]- 15 May 1983
 > Is man forever condemned to live in conflict and wars, or is there a way out of this?
 >
@@ -9004,7 +9004,7 @@ Ojai, California · 14 – 22 May 1983 · 6 episodes · 8 h 36 min ^oj83t1-4
 >
 > Is there an ending to fear?
 
-- [ ] 🎬 **OJ83Q1** [1st Question & Answer Meeting](https://youtu.be/qReIox5jObY) · [📄 transcript](https://kfoundation.org/transcript/public-questions-1-ojai-california-17-may-1983/) · `CC YouTube`
+- [ ] **OJ83Q1** [1st Question & Answer Meeting](https://youtu.be/qReIox5jObY) · `video` · [t](https://kfoundation.org/transcript/public-questions-1-ojai-california-17-may-1983/)
 > [!quote]- 17 May 1983
 > Q1: What is the role of the artist and what is the significance of music, poetry and art in relationship to each other and the world?
 >
@@ -9016,7 +9016,7 @@ Ojai, California · 14 – 22 May 1983 · 6 episodes · 8 h 36 min ^oj83t1-4
 >
 > Q5: Is there such a thing as a true guru? Is there ever a right use of mantra?
 
-- [ ] 🎬 **OJ83Q2** [2nd Question & Answer Meeting](https://youtu.be/xjjLkbZeBS8) · [📄 transcript](https://kfoundation.org/transcript/public-questions-2-ojai-california-19-may-1983/) · `CC YouTube`
+- [ ] **OJ83Q2** [2nd Question & Answer Meeting](https://youtu.be/xjjLkbZeBS8) · `video` · [t](https://kfoundation.org/transcript/public-questions-2-ojai-california-19-may-1983/)
 > [!quote]- 19 May 1983
 > Q1: Why don’t you be more practical and not so abstract in what you are saying?
 >
@@ -9032,7 +9032,7 @@ Ojai, California · 14 – 22 May 1983 · 6 episodes · 8 h 36 min ^oj83t1-4
 >
 > Note: a total of 2 minutes and 28 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **OJ83T3** [Ending without any motive](https://youtu.be/MuUu5h5Nqws) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-ojai-california-21-may-1983/) · `CC YouTube`
+- [ ] **OJ83T3** [Ending without any motive](https://youtu.be/MuUu5h5Nqws) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-ojai-california-21-may-1983/)
 > [!quote]- 21 May 1983
 > When you observe beauty in silence it has great significance.
 >
@@ -9050,7 +9050,7 @@ Ojai, California · 14 – 22 May 1983 · 6 episodes · 8 h 36 min ^oj83t1-4
 >
 > As long as you are envious, you’re encouraging and sustaining the envy which exists in the world. Can you end envy?
 
-- [ ] 🎬 **OJ83T4** [To watch without any movement of thought](https://youtu.be/5_wINzpJhbo) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-ojai-california-22-may-1983/) · `CC YouTube`
+- [ ] **OJ83T4** [To watch without any movement of thought](https://youtu.be/5_wINzpJhbo) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-ojai-california-22-may-1983/)
 > [!quote]- 22 May 1983
 > Where does one find justice, equality?
 >
@@ -9069,7 +9069,7 @@ Ojai, California · 14 – 22 May 1983 · 6 episodes · 8 h 36 min ^oj83t1-4
 ### UN84T · The causes of war
 New York · 17 April 1984 · 1 episode · 1 h 06 min ^un84t
 
-- [ ] 🎧 **UN84T** [The causes of war](https://youtu.be/QXrTC9Gs0o0) · [📄 transcript](https://kfoundation.org/transcript/public-talk-new-york-city-17-april-1984/) · `CC whisper`
+- [ ] **UN84T** [The causes of war](https://youtu.be/QXrTC9Gs0o0) · `audio` · [t](https://kfoundation.org/transcript/public-talk-new-york-city-17-april-1984/)
 > [!quote]- 17 April 1984
 > Will institutions and foundations ever bring peace on earth?
 >
@@ -9092,7 +9092,7 @@ New York · 17 April 1984 · 1 episode · 1 h 06 min ^un84t
 ### SF84T1-2 · What is real freedom?
 San Francisco, California · 5 – 6 May 1984 · 2 episodes · 2 h 34 min ^sf84t1-2
 
-- [ ] 🎧 **SF84T1** [Why are we in conflict?](https://youtu.be/1j65trSTSZg) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-san-francisco-california-5-may-1984/) · `CC whisper`
+- [ ] **SF84T1** [Why are we in conflict?](https://youtu.be/1j65trSTSZg) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-san-francisco-california-5-may-1984/)
 > [!quote]- 5 May 1984
 > What is real freedom?
 >
@@ -9112,7 +9112,7 @@ San Francisco, California · 5 – 6 May 1984 · 2 episodes · 2 h 34 min ^sf84t
 >
 > Can the recording processes of the brain in relationship stop?
 
-- [ ] 🎧 **SF84T2** [Fear, sorrow, death and meditation](https://youtu.be/9hk4VoWeYiM) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-san-francisco-california-6-may-1984/) · `CC whisper`
+- [ ] **SF84T2** [Fear, sorrow, death and meditation](https://youtu.be/9hk4VoWeYiM) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-san-francisco-california-6-may-1984/)
 > [!quote]- 6 May 1984
 > Man has had a fear of living and dying for millennia.
 >
@@ -9133,7 +9133,7 @@ San Francisco, California · 5 – 6 May 1984 · 2 episodes · 2 h 34 min ^sf84t
 ### OJ84T1-4 · Attention and order
 Ojai, California · 19 – 27 May 1984 · 6 episodes · 8 h 03 min ^oj84t1-4
 
-- [ ] 🎬 **OJ84T1** [Truth is the catalyst to end conflict](https://youtu.be/r934t5_a5HQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-ojai-california-19-may-1984/) · `CC YouTube`
+- [ ] **OJ84T1** [Truth is the catalyst to end conflict](https://youtu.be/r934t5_a5HQ) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-ojai-california-19-may-1984/)
 > [!quote]- 19 May 1984
 > We are going to question everything, including what the speaker is saying.
 >
@@ -9149,7 +9149,7 @@ Ojai, California · 19 – 27 May 1984 · 6 episodes · 8 h 03 min ^oj84t1-4
 >
 > What is the place of thought?
 
-- [ ] 🎬 **OJ84T2** [What is wrong with pleasure?](https://youtu.be/0nHrhOsiZcw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-ojai-california-20-may-1984/) · `CC YouTube`
+- [ ] **OJ84T2** [What is wrong with pleasure?](https://youtu.be/0nHrhOsiZcw) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-ojai-california-20-may-1984/)
 > [!quote]- 20 May 1984
 > What is order?
 >
@@ -9165,7 +9165,7 @@ Ojai, California · 19 – 27 May 1984 · 6 episodes · 8 h 03 min ^oj84t1-4
 >
 > How can I stop the movement of time and thought? Is that the right question?
 
-- [ ] 🎬 **OJ84Q1** [1st Question & Answer Meeting](https://youtu.be/18tn-9V2ge4) · [📄 transcript](https://kfoundation.org/transcript/public-questions-1-ojai-california-22-may-1984/) · `CC YouTube`
+- [ ] **OJ84Q1** [1st Question & Answer Meeting](https://youtu.be/18tn-9V2ge4) · `video` · [t](https://kfoundation.org/transcript/public-questions-1-ojai-california-22-may-1984/)
 > [!quote]- 22 May 1984
 > Q1: I understand that all people have a similar consciousness, but it seems a vast jump to say that all people share the same consciousness.
 >
@@ -9177,7 +9177,7 @@ Ojai, California · 19 – 27 May 1984 · 6 episodes · 8 h 03 min ^oj84t1-4
 >
 > Q5: Why is the observance of silence so important for seekers of truth?
 
-- [ ] 🎬 **OJ84Q2** [2nd Question & Answer Meeting](https://youtu.be/yO9w3txmxY0) · [📄 transcript](https://kfoundation.org/transcript/public-questions-2-ojai-california-24-may-1984/) · `CC YouTube`
+- [ ] **OJ84Q2** [2nd Question & Answer Meeting](https://youtu.be/yO9w3txmxY0) · `video` · [t](https://kfoundation.org/transcript/public-questions-2-ojai-california-24-may-1984/)
 > [!quote]- 24 May 1984
 > Q1: There are moments in which there is great clarity. What is necessary to allow such a sustained clarity, intensity and the wholeness of being?
 >
@@ -9187,7 +9187,7 @@ Ojai, California · 19 – 27 May 1984 · 6 episodes · 8 h 03 min ^oj84t1-4
 >
 > Q4: How is one to live on this earth without harm or destruction to its beauty, without bringing suffering and death to others?
 
-- [ ] 🎬 **OJ84T3** [Attention is like a fire](https://youtu.be/bHb9cWXmG4g) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-ojai-california-26-may-1984/) · `CC YouTube`
+- [ ] **OJ84T3** [Attention is like a fire](https://youtu.be/bHb9cWXmG4g) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-ojai-california-26-may-1984/)
 > [!quote]- 26 May 1984
 > Since all time is in the now, what is action? What is action in relation to becoming?
 >
@@ -9205,7 +9205,7 @@ Ojai, California · 19 – 27 May 1984 · 6 episodes · 8 h 03 min ^oj84t1-4
 >
 > Why have we kept death far away from living? To live with death, can you end ambition now? Apart from the physical body, what are you?
 
-- [ ] 🎬 **OJ84T4** [Is love part of consciousness?](https://youtu.be/yVkRDecXhxQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-ojai-california-27-may-1984/) · `CC YouTube`
+- [ ] **OJ84T4** [Is love part of consciousness?](https://youtu.be/yVkRDecXhxQ) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-ojai-california-27-may-1984/)
 > [!quote]- 27 May 1984
 > What is it to be free? What is freedom that is not ‘from’ something and not a reaction?
 >
@@ -9226,7 +9226,7 @@ Ojai, California · 19 – 27 May 1984 · 6 episodes · 8 h 03 min ^oj84t1-4
 ### UN85T · Why can't man live peacefully on the earth?
 New York · 11 April 1985 · 1 episode · 1 h 07 min ^un85t
 
-- [ ] 🎬 **UN85T** [Why can't man live peacefully on the earth?](https://youtu.be/qcga8ATBNh0) · [📄 transcript](https://kfoundation.org/transcript/public-talk-new-york-city-11-april-1985/) · `CC YouTube`
+- [ ] **UN85T** [Why can't man live peacefully on the earth?](https://youtu.be/qcga8ATBNh0) · `video` · [t](https://kfoundation.org/transcript/public-talk-new-york-city-11-april-1985/)
 > [!quote]- 11 April 1985
 > Nations are at war, groups are at war, ideologies are at war with each other, creating conflict. After living for so many centuries, why is it that man cannot live peacefully on this marvelous earth?
 >
@@ -9239,7 +9239,7 @@ New York · 11 April 1985 · 1 episode · 1 h 07 min ^un85t
 ### WA85T1-2 · Washington Talks
 Washington DC · 20 – 21 April 1985 · 2 episodes · 2 h 59 min ^wa85t1-2
 
-- [ ] 🎬 **WA85T1** [In the present is the whole of time](https://youtu.be/2fOJ8hMzlJs) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-washington-d-c-20-april-1985/) · `CC YouTube`
+- [ ] **WA85T1** [In the present is the whole of time](https://youtu.be/2fOJ8hMzlJs) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-washington-d-c-20-april-1985/)
 > [!quote]- 20 April 1985
 > Why are we, after this long evolution, perpetually in conflict?
 >
@@ -9253,7 +9253,7 @@ Washington DC · 20 – 21 April 1985 · 2 episodes · 2 h 59 min ^wa85t1-2
 >
 > Memory arises from knowledge and experience. Is experience different from the experiencer? If there is no experiencer, is there experience?
 
-- [ ] 🎬 **WA85T2** [At the end of sorrow is passion](https://youtu.be/D3t5x76aU5k) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-washington-d-c-21-april-1985/) · `CC YouTube`
+- [ ] **WA85T2** [At the end of sorrow is passion](https://youtu.be/D3t5x76aU5k) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-washington-d-c-21-april-1985/)
 > [!quote]- 21 April 1985
 > What is order and disorder, and what is their relationship to action? Can disorder end in our daily life?
 >
@@ -9278,7 +9278,7 @@ Washington DC · 20 – 21 April 1985 · 2 episodes · 2 h 59 min ^wa85t1-2
 ### OJ85T1-4 · Is creation related to ending?
 Ojai, California · 11 – 19 May 1985 · 6 episodes · 8 h 28 min ^oj85t1-4
 
-- [ ] 🎬 **OJ85T1** [Why is our house in disorder?](https://youtu.be/4pY7TBveDgQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-ojai-california-11-may-1985/) · `CC YouTube`
+- [ ] **OJ85T1** [Why is our house in disorder?](https://youtu.be/4pY7TBveDgQ) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-ojai-california-11-may-1985/)
 > [!quote]- 11 May 1985
 > War is the greatest disorder.
 >
@@ -9298,7 +9298,7 @@ Ojai, California · 11 – 19 May 1985 · 6 episodes · 8 h 28 min ^oj85t1-4
 >
 > Can one live without a single ideal or authority, so that one lives in great order – now, not tomorrow?
 
-- [ ] 🎬 **OJ85T2** [A crisis in our consciousness](https://youtu.be/TeW5pvCQGus) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-ojai-california-12-may-1985/) · `CC YouTube`
+- [ ] **OJ85T2** [A crisis in our consciousness](https://youtu.be/TeW5pvCQGus) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-ojai-california-12-may-1985/)
 > [!quote]- 12 May 1985
 > Why do human beings have a sense of guilt?
 >
@@ -9320,7 +9320,7 @@ Ojai, California · 11 – 19 May 1985 · 6 episodes · 8 h 28 min ^oj85t1-4
 >
 > Can there be an interval between a sensation and thought then giving it a shape or image?
 
-- [ ] 🎬 **OJ85Q1** [1st Question & Answer Meeting](https://youtu.be/hYuH6sSGT_Y) · [📄 transcript](https://kfoundation.org/transcript/public-questions-1-ojai-california-14-may-1985/) · `CC YouTube`
+- [ ] **OJ85Q1** [1st Question & Answer Meeting](https://youtu.be/hYuH6sSGT_Y) · `video` · [t](https://kfoundation.org/transcript/public-questions-1-ojai-california-14-may-1985/)
 > [!quote]- 14 May 1985
 > Q1: Can you explore further into the mechanism of guilt and its relation to the ego?
 >
@@ -9334,7 +9334,7 @@ Ojai, California · 11 – 19 May 1985 · 6 episodes · 8 h 28 min ^oj85t1-4
 >
 > Q6: What is it that all of us desire?
 
-- [ ] 🎬 **OJ85Q2** [2nd Question & Answer Meeting](https://youtu.be/XA-w_p7KFro) · [📄 transcript](https://kfoundation.org/transcript/public-questions-2-ojai-california-16-may-1985/) · `CC YouTube`
+- [ ] **OJ85Q2** [2nd Question & Answer Meeting](https://youtu.be/XA-w_p7KFro) · `video` · [t](https://kfoundation.org/transcript/public-questions-2-ojai-california-16-may-1985/)
 > [!quote]- 16 May 1985
 > What are the barriers that prevent us from understanding ourselves?
 >
@@ -9348,7 +9348,7 @@ Ojai, California · 11 – 19 May 1985 · 6 episodes · 8 h 28 min ^oj85t1-4
 >
 > Q5: What is our responsibility to ourselves and others?
 
-- [ ] 🎬 **OJ85T3** [Creation is never ending](https://youtu.be/f1bRWHifjEQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-ojai-california-18-may-1985/) · `CC YouTube`
+- [ ] **OJ85T3** [Creation is never ending](https://youtu.be/f1bRWHifjEQ) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-ojai-california-18-may-1985/)
 > [!quote]- 18 May 1985
 > The real meaning of the highest form of yoga was to have a very deeply orderly, moral, ethical life, not just merely taking various postures.
 >
@@ -9366,7 +9366,7 @@ Ojai, California · 11 – 19 May 1985 · 6 episodes · 8 h 28 min ^oj85t1-4
 >
 > There is no path to love or truth - one has to live it.
 
-- [ ] 🎬 **OJ85T4** [The ending of continuity](https://youtu.be/iWGPo6uN5zs) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-ojai-california-19-may-1985/) · `CC YouTube`
+- [ ] **OJ85T4** [The ending of continuity](https://youtu.be/iWGPo6uN5zs) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-ojai-california-19-may-1985/)
 > [!quote]- 19 May 1985
 > Thinking is based on experience, and experience is always limited, therefore knowledge is always limited, now or in the future or in the past.
 >
@@ -9393,7 +9393,7 @@ Ojai, California · 11 – 19 May 1985 · 6 episodes · 8 h 28 min ^oj85t1-4
 ### SA61T1-9 · A revolution in the mind
 Saanen · 25 July – 13 August 1961 · 9 episodes · 9 h 38 min ^sa61t1-9
 
-- [ ] 🎧 **SA61T1** [How do we meet life?](https://youtu.be/zgYngBaIIb8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-saanen-25-july-1961/) · `CC YouTube`
+- [ ] **SA61T1** [How do we meet life?](https://youtu.be/zgYngBaIIb8) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-saanen-25-july-1961/)
 > [!quote]- 25 July 1961
 > A serious mind is constantly aware and thereby purifying itself.
 >
@@ -9409,7 +9409,7 @@ Saanen · 25 July – 13 August 1961 · 9 episodes · 9 h 38 min ^sa61t1-9
 >
 > Q: To tear down everything in order to be free of fear is too difficult for ordinary people like us. Isn’t there a gentler way of doing things?
 
-- [ ] 🎧 **SA61T2** [To see something totally, the brain must be quiet](https://youtu.be/tkTlRA6QOeg) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-saanen-27-july-1961/) · `CC YouTube`
+- [ ] **SA61T2** [To see something totally, the brain must be quiet](https://youtu.be/tkTlRA6QOeg) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-saanen-27-july-1961/)
 > [!quote]- 27 July 1961
 > The demand for order is merely the demand for security.
 >
@@ -9427,7 +9427,7 @@ Saanen · 25 July – 13 August 1961 · 9 episodes · 9 h 38 min ^sa61t1-9
 >
 > Various questions were asked by the audience at the end of the talk.
 
-- [ ] 🎧 **SA61T3** [Why are we in such conflict?](https://youtu.be/B8YDAJ3Avvw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-saanen-30-july-1961/) · `CC YouTube`
+- [ ] **SA61T3** [Why are we in such conflict?](https://youtu.be/B8YDAJ3Avvw) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-saanen-30-july-1961/)
 > [!quote]- 30 July 1961
 > Is the mind capable of being completely and totally free of all conflict?
 >
@@ -9447,7 +9447,7 @@ Saanen · 25 July – 13 August 1961 · 9 episodes · 9 h 38 min ^sa61t1-9
 >
 > Q: If you go through to the end of conflict within yourself, must you accept the conflict in the world?
 
-- [ ] 🎧 **SA61T4** [There is no learning, there is only seeing](https://youtu.be/EhUW8trlBLc) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-saanen-1-august-1961/) · `CC YouTube`
+- [ ] **SA61T4** [There is no learning, there is only seeing](https://youtu.be/EhUW8trlBLc) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-saanen-1-august-1961/)
 > [!quote]- 1 August 1961
 > Humility is not virtue. Anything that is cultivated, disciplined or controlled does not bring it about.
 >
@@ -9469,7 +9469,7 @@ Saanen · 25 July – 13 August 1961 · 9 episodes · 9 h 38 min ^sa61t1-9
 >
 > Various questions were asked by the audience at the end of the talk.
 
-- [ ] 🎧 **SA61T5** [Self-knowing is the beginning of meditation](https://youtu.be/H7fBR7gAB9Q) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-saanen-3-august-1961/) · `CC YouTube`
+- [ ] **SA61T5** [Self-knowing is the beginning of meditation](https://youtu.be/H7fBR7gAB9Q) · `audio` · [t](https://kfoundation.org/transcript/public-talk-5-saanen-3-august-1961/)
 > [!quote]- 3 August 1961
 > A mind that is crippled with authority can never be free to find out.
 >
@@ -9483,7 +9483,7 @@ Saanen · 25 July – 13 August 1961 · 9 episodes · 9 h 38 min ^sa61t1-9
 >
 > In self-knowing one begins to lay the foundation of true virtue, which is not recognisable by society or by another. Q: I don’t quite understand that freedom is at the beginning and not at the end, because at the beginning all action is conditioned, therefore how can one be free at the beginning?
 
-- [ ] 🎧 **SA61T6** [Time does not wipe away sorrow](https://youtu.be/-_wIHx0S_2o) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-saanen-6-august-1961/) · `CC YouTube`
+- [ ] **SA61T6** [Time does not wipe away sorrow](https://youtu.be/-_wIHx0S_2o) · `audio` · [t](https://kfoundation.org/transcript/public-talk-6-saanen-6-august-1961/)
 > [!quote]- 6 August 1961
 > Escapes, explanations, beliefs and hopes bring about sorrow. The fact can never bring sorrow.
 >
@@ -9501,7 +9501,7 @@ Saanen · 25 July – 13 August 1961 · 9 episodes · 9 h 38 min ^sa61t1-9
 >
 > Various questions were asked by the audience at the end of the talk.
 
-- [ ] 🎧 **SA61T7** [An attentive mind is without conflict, therefore free](https://youtu.be/ufK6Q6cBhJk) · [📄 transcript](https://kfoundation.org/transcript/public-talk-7-saanen-8-august-1961/) · `CC YouTube`
+- [ ] **SA61T7** [An attentive mind is without conflict, therefore free](https://youtu.be/ufK6Q6cBhJk) · `audio` · [t](https://kfoundation.org/transcript/public-talk-7-saanen-8-august-1961/)
 > [!quote]- 8 August 1961
 > Negative thinking implies no effort, whereas positive thinking does imply effort.
 >
@@ -9523,7 +9523,7 @@ Saanen · 25 July – 13 August 1961 · 9 episodes · 9 h 38 min ^sa61t1-9
 >
 > Q: The state of total attention and desire without a motive, are they the same?
 
-- [ ] 🎧 **SA61T8** [To die implies having no continuity of thought](https://youtu.be/yCDGVHNUucc) · [📄 transcript](https://kfoundation.org/transcript/public-talk-8-saanen-10-august-1961/) · `CC YouTube`
+- [ ] **SA61T8** [To die implies having no continuity of thought](https://youtu.be/yCDGVHNUucc) · `audio` · [t](https://kfoundation.org/transcript/public-talk-8-saanen-10-august-1961/)
 > [!quote]- 10 August 1961
 > The conscious mind cannot observe the unconscious.
 >
@@ -9547,7 +9547,7 @@ Saanen · 25 July – 13 August 1961 · 9 episodes · 9 h 38 min ^sa61t1-9
 >
 > Various questions were asked by the audience at the end of the talk.
 
-- [ ] 🎧 **SA61T9** [It is only the religious mind that can be in a state of creation](https://youtu.be/u5J58nZs4TE) · [📄 transcript](https://kfoundation.org/transcript/public-talk-9-saanen-13-august-1961/) · `CC YouTube`
+- [ ] **SA61T9** [It is only the religious mind that can be in a state of creation](https://youtu.be/u5J58nZs4TE) · `audio` · [t](https://kfoundation.org/transcript/public-talk-9-saanen-13-august-1961/)
 > [!quote]- 13 August 1961
 > A revolution in the mind is the way of religion.
 >
@@ -9568,7 +9568,7 @@ Saanen · 25 July – 13 August 1961 · 9 episodes · 9 h 38 min ^sa61t1-9
 ### SA62T1-10 · A new, innocent mind free from the known
 Saanen · 22 July – 12 August 1962 · 10 episodes · 11 h 03 min ^sa62t1-10
 
-- [ ] 🎧 **SA62T1** [We can listen only when there is no motive](https://youtu.be/IeG7Pf_qlnI) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-saanen-22-july-1962/) · `CC YouTube`
+- [ ] **SA62T1** [We can listen only when there is no motive](https://youtu.be/IeG7Pf_qlnI) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-saanen-22-july-1962/)
 > [!quote]- 22 July 1962
 > If a motive is making you listen, the motive becomes important, not the act of listening.
 >
@@ -9588,7 +9588,7 @@ Saanen · 22 July – 12 August 1962 · 10 episodes · 11 h 03 min ^sa62t1-10
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA62T2** [An intensely awake mind does not need experience](https://youtu.be/7rLvmMDplf4) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-saanen-24-july-1962/) · `CC YouTube`
+- [ ] **SA62T2** [An intensely awake mind does not need experience](https://youtu.be/7rLvmMDplf4) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-saanen-24-july-1962/)
 > [!quote]- 24 July 1962
 > Knowledge is essential to function but it also impedes clarity of perception.
 >
@@ -9610,7 +9610,7 @@ Saanen · 22 July – 12 August 1962 · 10 episodes · 11 h 03 min ^sa62t1-10
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA62T3** [Is it possible to be free of influence?](https://youtu.be/bI0jghGGBqE) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-saanen-26-july-1962/) · `CC YouTube`
+- [ ] **SA62T3** [Is it possible to be free of influence?](https://youtu.be/bI0jghGGBqE) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-saanen-26-july-1962/)
 > [!quote]- 26 July 1962
 > Is it possible to be free of the insistent influence of propaganda, books and newspapers?
 >
@@ -9634,7 +9634,7 @@ Saanen · 22 July – 12 August 1962 · 10 episodes · 11 h 03 min ^sa62t1-10
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA62T4** [Conflict wears the mind](https://youtu.be/CeqNyysTcDo) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-saanen-29-july-1962/) · `CC YouTube`
+- [ ] **SA62T4** [Conflict wears the mind](https://youtu.be/CeqNyysTcDo) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-saanen-29-july-1962/)
 > [!quote]- 29 July 1962
 > One needs energy to penetrate very deeply into that state which is beyond all experience but which is not faith.
 >
@@ -9650,7 +9650,7 @@ Saanen · 22 July – 12 August 1962 · 10 episodes · 11 h 03 min ^sa62t1-10
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA62T5** [Seeing the whole mechanism of habit is the essence of freedom](https://youtu.be/c535Mlupy10) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-saanen-31-july-1962/) · `CC YouTube`
+- [ ] **SA62T5** [Seeing the whole mechanism of habit is the essence of freedom](https://youtu.be/c535Mlupy10) · `audio` · [t](https://kfoundation.org/transcript/public-talk-5-saanen-31-july-1962/)
 > [!quote]- 31 July 1962
 > Freedom is the primary demand of a human mind, a total freedom from which alone can be happiness.
 >
@@ -9670,7 +9670,7 @@ Saanen · 22 July – 12 August 1962 · 10 episodes · 11 h 03 min ^sa62t1-10
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA62T6** [Emptying the mind of fear](https://youtu.be/u-3dcNwAsRk) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-saanen-2-august-1962/) · `CC YouTube`
+- [ ] **SA62T6** [Emptying the mind of fear](https://youtu.be/u-3dcNwAsRk) · `audio` · [t](https://kfoundation.org/transcript/public-talk-6-saanen-2-august-1962/)
 > [!quote]- 2 August 1962
 > There is no learning when there is the acquisition of knowledge.
 >
@@ -9688,7 +9688,7 @@ Saanen · 22 July – 12 August 1962 · 10 episodes · 11 h 03 min ^sa62t1-10
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA62T7** [The ending of sorrow and the intensity of passion](https://youtu.be/NeYiAMJB5vU) · [📄 transcript](https://kfoundation.org/transcript/public-talk-7-saanen-5-august-1962/) · `CC YouTube`
+- [ ] **SA62T7** [The ending of sorrow and the intensity of passion](https://youtu.be/NeYiAMJB5vU) · `audio` · [t](https://kfoundation.org/transcript/public-talk-7-saanen-5-august-1962/)
 > [!quote]- 5 August 1962
 > Totally ending sorrow so that the mind is never caught in the shadow of self-pity or despair.
 >
@@ -9708,7 +9708,7 @@ Saanen · 22 July – 12 August 1962 · 10 episodes · 11 h 03 min ^sa62t1-10
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA62T8** [Death is creation](https://youtu.be/VU2gqegm6d8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-8-saanen-7-august-1962/) · `CC YouTube`
+- [ ] **SA62T8** [Death is creation](https://youtu.be/VU2gqegm6d8) · `audio` · [t](https://kfoundation.org/transcript/public-talk-8-saanen-7-august-1962/)
 > [!quote]- 7 August 1962
 > The beauty and the immensity of death cannot be understood if there is any vestige of fear or sadness.
 >
@@ -9724,7 +9724,7 @@ Saanen · 22 July – 12 August 1962 · 10 episodes · 11 h 03 min ^sa62t1-10
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA62T9** [Meditation is an extraordinary thing that demands no effort](https://youtu.be/oOzDN-aWobk) · [📄 transcript](https://kfoundation.org/transcript/public-talk-9-saanen-9-august-1962/) · `CC YouTube`
+- [ ] **SA62T9** [Meditation is an extraordinary thing that demands no effort](https://youtu.be/oOzDN-aWobk) · `audio` · [t](https://kfoundation.org/transcript/public-talk-9-saanen-9-august-1962/)
 > [!quote]- 9 August 1962
 > The religious mind is not the confused, tangled mind which is caught in belief, dogma and ritual.
 >
@@ -9748,7 +9748,7 @@ Saanen · 22 July – 12 August 1962 · 10 episodes · 11 h 03 min ^sa62t1-10
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA62T10** [Freedom implies the total emptying of the mind of the known](https://youtu.be/AH8x2A91sdY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-10-saanen-12-august-1962/) · `CC YouTube`
+- [ ] **SA62T10** [Freedom implies the total emptying of the mind of the known](https://youtu.be/AH8x2A91sdY) · `audio` · [t](https://kfoundation.org/transcript/public-talk-10-saanen-12-august-1962/)
 > [!quote]- 12 August 1962
 > If we divide life as the outer and the inner, conflicts, divisions and contradictions arise.
 >
@@ -9771,7 +9771,7 @@ Saanen · 22 July – 12 August 1962 · 10 episodes · 11 h 03 min ^sa62t1-10
 ### SA63T1-10 · The world needs a complete mutation of the mind
 Saanen · 7 – 28 July 1963 · 10 episodes · 12 h 01 min ^sa63t1-10
 
-- [ ] 🎧 **SA63T1** [A serious mind is deeply religious](https://youtu.be/tH4VncYjqGM) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-saanen-7-july-1963/) · `CC whisper`
+- [ ] **SA63T1** [A serious mind is deeply religious](https://youtu.be/tH4VncYjqGM) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-saanen-7-july-1963/)
 > [!quote]- 7 July 1963
 > We think we are serious, but that quality of seriousness must be completely changed.
 >
@@ -9785,7 +9785,7 @@ Saanen · 7 – 28 July 1963 · 10 episodes · 12 h 01 min ^sa63t1-10
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **SA63T2** [Understanding conflict](https://youtu.be/acmTb_d0S1g) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-saanen-9-july-1963/) · `CC whisper`
+- [ ] **SA63T2** [Understanding conflict](https://youtu.be/acmTb_d0S1g) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-saanen-9-july-1963/)
 > [!quote]- 9 July 1963
 > Consciousness can never understand what it is to have a religious mind.
 >
@@ -9801,7 +9801,7 @@ Saanen · 7 – 28 July 1963 · 10 episodes · 12 h 01 min ^sa63t1-10
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **SA63T3** [Freedom in itself, for itself](https://youtu.be/jYWm30Mo_RI) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-saanen-11-july-1963/) · `CC whisper`
+- [ ] **SA63T3** [Freedom in itself, for itself](https://youtu.be/jYWm30Mo_RI) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-saanen-11-july-1963/)
 > [!quote]- 11 July 1963
 > Religion is something that encompasses the whole of life.
 >
@@ -9823,7 +9823,7 @@ Saanen · 7 – 28 July 1963 · 10 episodes · 12 h 01 min ^sa63t1-10
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **SA63T4** [Compassion and observation](https://youtu.be/8LpFy_qhBHQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-saanen-14-july-1963/) · `CC whisper`
+- [ ] **SA63T4** [Compassion and observation](https://youtu.be/8LpFy_qhBHQ) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-saanen-14-july-1963/)
 > [!quote]- 14 July 1963
 > The word is the past, not the active present.
 >
@@ -9837,7 +9837,7 @@ Saanen · 7 – 28 July 1963 · 10 episodes · 12 h 01 min ^sa63t1-10
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **SA63T5** [Perception, fear and knowing](https://youtu.be/xU6hk9-xRZc) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-saanen-16-july-1963/) · `CC whisper`
+- [ ] **SA63T5** [Perception, fear and knowing](https://youtu.be/xU6hk9-xRZc) · `audio` · [t](https://kfoundation.org/transcript/public-talk-5-saanen-16-july-1963/)
 > [!quote]- 16 July 1963
 > Knowing implies no accumulation.
 >
@@ -9849,7 +9849,7 @@ Saanen · 7 – 28 July 1963 · 10 episodes · 12 h 01 min ^sa63t1-10
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **SA63T6** [Ending sorrow](https://youtu.be/hvhrKuvjvCU) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-saanen-18-july-1963/) · `CC whisper`
+- [ ] **SA63T6** [Ending sorrow](https://youtu.be/hvhrKuvjvCU) · `audio` · [t](https://kfoundation.org/transcript/public-talk-6-saanen-18-july-1963/)
 > [!quote]- 18 July 1963
 > How does one meet sorrow?
 >
@@ -9859,7 +9859,7 @@ Saanen · 7 – 28 July 1963 · 10 episodes · 12 h 01 min ^sa63t1-10
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **SA63T7** [Death is unknown](https://youtu.be/9QcX4pzXYyo) · [📄 transcript](https://kfoundation.org/transcript/public-talk-7-saanen-21-july-1963/) · `CC whisper`
+- [ ] **SA63T7** [Death is unknown](https://youtu.be/9QcX4pzXYyo) · `audio` · [t](https://kfoundation.org/transcript/public-talk-7-saanen-21-july-1963/)
 > [!quote]- 21 July 1963
 > Time controls and shapes thought; thought shapes time.
 >
@@ -9875,7 +9875,7 @@ Saanen · 7 – 28 July 1963 · 10 episodes · 12 h 01 min ^sa63t1-10
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **SA63T8** [Meditation is the highest form of intelligence](https://youtu.be/oBZ-wcVEMsI) · [📄 transcript](https://kfoundation.org/transcript/public-talk-8-saanen-23-july-1963/) · `CC whisper`
+- [ ] **SA63T8** [Meditation is the highest form of intelligence](https://youtu.be/oBZ-wcVEMsI) · `audio` · [t](https://kfoundation.org/transcript/public-talk-8-saanen-23-july-1963/)
 > [!quote]- 23 July 1963
 > Without knowing the extraordinary meaning and significance of meditation, life becomes superficial.
 >
@@ -9887,7 +9887,7 @@ Saanen · 7 – 28 July 1963 · 10 episodes · 12 h 01 min ^sa63t1-10
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **SA63T9** [Is it possible to act without ideas?](https://youtu.be/QV5Ml8f2yQY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-9-saanen-25-july-1963/) · `CC whisper`
+- [ ] **SA63T9** [Is it possible to act without ideas?](https://youtu.be/QV5Ml8f2yQY) · `audio` · [t](https://kfoundation.org/transcript/public-talk-9-saanen-25-july-1963/)
 > [!quote]- 25 July 1963
 > What is action?
 >
@@ -9899,7 +9899,7 @@ Saanen · 7 – 28 July 1963 · 10 episodes · 12 h 01 min ^sa63t1-10
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **SA63T10** [A mind seeking reality must constantly observe](https://youtu.be/X-OXRifV6aM) · [📄 transcript](https://kfoundation.org/transcript/public-talk-10-saanen-28-july-1963/) · `CC whisper`
+- [ ] **SA63T10** [A mind seeking reality must constantly observe](https://youtu.be/X-OXRifV6aM) · `audio` · [t](https://kfoundation.org/transcript/public-talk-10-saanen-28-july-1963/)
 > [!quote]- 28 July 1963
 > Religion, the real thing, does not give comfort. It is a drastic, ruthless thing.
 >
@@ -9914,7 +9914,7 @@ Saanen · 7 – 28 July 1963 · 10 episodes · 12 h 01 min ^sa63t1-10
 ### SA64T1-10 · A mind that keeps itself aflame
 Saanen · 12 July – 11 August 1964 · 18 episodes · 19 h 04 min ^sa64t1-10
 
-- [ ] 🎧 **SA64T1** [Learning is watching yourself infinitely](https://youtu.be/x-KAsTSFMFo) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-saanen-12-july-1964/) · `CC whisper`
+- [ ] **SA64T1** [Learning is watching yourself infinitely](https://youtu.be/x-KAsTSFMFo) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-saanen-12-july-1964/)
 > [!quote]- 12 July 1964
 > Most of us do not want to be free.
 >
@@ -9928,7 +9928,7 @@ Saanen · 12 July – 11 August 1964 · 18 episodes · 19 h 04 min ^sa64t1-10
 >
 > The very act of learning is discipline - there need be no outward discipline or control.
 
-- [ ] 🎧 **SA64T2** [Problems inevitably breed confusion](https://youtu.be/GvQmIPYp9YY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-saanen-14-july-1964/) · `CC whisper`
+- [ ] **SA64T2** [Problems inevitably breed confusion](https://youtu.be/GvQmIPYp9YY) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-saanen-14-july-1964/)
 > [!quote]- 14 July 1964
 > Freedom implies a complete absence of all problems.
 >
@@ -9942,7 +9942,7 @@ Saanen · 12 July – 11 August 1964 · 18 episodes · 19 h 04 min ^sa64t1-10
 >
 > How does desire arise, and what gives it continuity.
 
-- [ ] 🎧 **SA64T3** [Being in communion with a problem, and the desire to be secure](https://youtu.be/-vn9rXz_nRE) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-saanen-16-july-1964/) · `CC whisper`
+- [ ] **SA64T3** [Being in communion with a problem, and the desire to be secure](https://youtu.be/-vn9rXz_nRE) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-saanen-16-july-1964/)
 > [!quote]- 16 July 1964
 > When dealing with problems, we must deal with the totality of the problem, not a particular problem.
 >
@@ -9956,7 +9956,7 @@ Saanen · 12 July – 11 August 1964 · 18 episodes · 19 h 04 min ^sa64t1-10
 >
 > Q: Is there no communion because there is a border, which is the ‘I’?
 
-- [ ] 🎧 **SA64T4** [The difference between change and mutation](https://youtu.be/FiHgKJ7LUP0) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-saanen-19-july-1964/) · `CC whisper`
+- [ ] **SA64T4** [The difference between change and mutation](https://youtu.be/FiHgKJ7LUP0) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-saanen-19-july-1964/)
 > [!quote]- 19 July 1964
 > Change implies a modified continuity of what has been and the capacity to adjust oneself to a new environment or pressure.
 >
@@ -9966,7 +9966,7 @@ Saanen · 12 July – 11 August 1964 · 18 episodes · 19 h 04 min ^sa64t1-10
 >
 > Q: Why did human beings exaggerate the importance of thinking?
 
-- [ ] 🎧 **SA64T5** [Fear, comparison and deterioration](https://youtu.be/n2DeX4s0h0w) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-saanen-21-july-1964/) · `CC whisper`
+- [ ] **SA64T5** [Fear, comparison and deterioration](https://youtu.be/n2DeX4s0h0w) · `audio` · [t](https://kfoundation.org/transcript/public-talk-5-saanen-21-july-1964/)
 > [!quote]- 21 July 1964
 > Fear is not an abstraction or a word, but the word has become much more important than the fact of fear itself.
 >
@@ -9982,7 +9982,7 @@ Saanen · 12 July – 11 August 1964 · 18 episodes · 19 h 04 min ^sa64t1-10
 >
 > Are you an individual?
 
-- [ ] 🎧 **SA64T6** [All movement of the mind must come to an end](https://youtu.be/p35cNTdONK0) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-saanen-23-july-1964/) · `CC whisper`
+- [ ] **SA64T6** [All movement of the mind must come to an end](https://youtu.be/p35cNTdONK0) · `audio` · [t](https://kfoundation.org/transcript/public-talk-6-saanen-23-july-1964/)
 > [!quote]- 23 July 1964
 > The act of searching and seeking implies that you are moving from the periphery to the centre.
 >
@@ -9996,7 +9996,7 @@ Saanen · 12 July – 11 August 1964 · 18 episodes · 19 h 04 min ^sa64t1-10
 >
 > Q: What is maturity?
 
-- [ ] 🎧 **SA64T7** [Total inaction is complete action](https://youtu.be/iu5rud4b1Do) · [📄 transcript](https://kfoundation.org/transcript/public-talk-7-saanen-26-july-1964/) · `CC whisper`
+- [ ] **SA64T7** [Total inaction is complete action](https://youtu.be/iu5rud4b1Do) · `audio` · [t](https://kfoundation.org/transcript/public-talk-7-saanen-26-july-1964/)
 > [!quote]- 26 July 1964
 > What is action?
 >
@@ -10012,7 +10012,7 @@ Saanen · 12 July – 11 August 1964 · 18 episodes · 19 h 04 min ^sa64t1-10
 >
 > Q: Please speak a little more about energy.
 
-- [ ] 🎧 **SA64T8** [Time, sorrow and death](https://youtu.be/O4-BR6dzayo) · [📄 transcript](https://kfoundation.org/transcript/public-talk-8-saanen-28-july-1964/) · `CC whisper`
+- [ ] **SA64T8** [Time, sorrow and death](https://youtu.be/O4-BR6dzayo) · `audio` · [t](https://kfoundation.org/transcript/public-talk-8-saanen-28-july-1964/)
 > [!quote]- 28 July 1964
 > If I understand time, I understand what death and sorrow are.
 >
@@ -10028,7 +10028,7 @@ Saanen · 12 July – 11 August 1964 · 18 episodes · 19 h 04 min ^sa64t1-10
 >
 > (Please note that the original recording ended abruptly)
 
-- [ ] 🎧 **SA64T9** [Meditation and the ending of all experience](https://youtu.be/nm61vLiO8R0) · [📄 transcript](https://kfoundation.org/transcript/public-talk-9-saanen-30-july-1964/) · `CC whisper`
+- [ ] **SA64T9** [Meditation and the ending of all experience](https://youtu.be/nm61vLiO8R0) · `audio` · [t](https://kfoundation.org/transcript/public-talk-9-saanen-30-july-1964/)
 > [!quote]- 30 July 1964
 > Every experience leaves sediment, which becomes the past, and in that sediment we live.
 >
@@ -10042,7 +10042,7 @@ Saanen · 12 July – 11 August 1964 · 18 episodes · 19 h 04 min ^sa64t1-10
 >
 > Q: I yearn for silence but find that my attempts to attain are more pitiful as time goes by.
 
-- [ ] 🎧 **SA64T10** [Aloneness, beauty and the religious mind](https://youtu.be/zvy-mzJdipE) · [📄 transcript](https://kfoundation.org/transcript/public-talk-10-saanen-2-august-1964/) · `CC whisper`
+- [ ] **SA64T10** [Aloneness, beauty and the religious mind](https://youtu.be/zvy-mzJdipE) · `audio` · [t](https://kfoundation.org/transcript/public-talk-10-saanen-2-august-1964/)
 > [!quote]- 2 August 1964
 > Understanding the difference between isolation and aloneness.
 >
@@ -10056,7 +10056,7 @@ Saanen · 12 July – 11 August 1964 · 18 episodes · 19 h 04 min ^sa64t1-10
 >
 > Q: How to be free from the desire for certainty?
 
-- [ ] 🎧 **SA64D1** [What is the mature mind?](https://youtu.be/JJJhqFdtUNw) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-saanen-4-august-1964/) · `CC whisper`
+- [ ] **SA64D1** [What is the mature mind?](https://youtu.be/JJJhqFdtUNw) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-1-saanen-4-august-1964/)
 > [!quote]- 4 August 1964
 > I need a mature mind to inquire.
 >
@@ -10070,7 +10070,7 @@ Saanen · 12 July – 11 August 1964 · 18 episodes · 19 h 04 min ^sa64t1-10
 >
 > If you listen attentively, completely, not concentratedly, is there a centre that is listening?
 
-- [ ] 🎧 **SA64D2** [What kind of peace do you want?](https://youtu.be/_jfRX5JgCzg) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-saanen-5-august-1964/) · `CC whisper`
+- [ ] **SA64D2** [What kind of peace do you want?](https://youtu.be/_jfRX5JgCzg) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-2-saanen-5-august-1964/)
 > [!quote]- 5 August 1964
 > Do we demand peace?
 >
@@ -10084,7 +10084,7 @@ Saanen · 12 July – 11 August 1964 · 18 episodes · 19 h 04 min ^sa64t1-10
 >
 > What issue is holding you?
 
-- [ ] 🎧 **SA64D3** [The division created between thinker and thought](https://youtu.be/ggF5twTM4pM) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-3-saanen-6-august-1964/) · `CC whisper`
+- [ ] **SA64D3** [The division created between thinker and thought](https://youtu.be/ggF5twTM4pM) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-3-saanen-6-august-1964/)
 > [!quote]- 6 August 1964
 > It is the mind rooted in the past that creates problems.
 >
@@ -10098,7 +10098,7 @@ Saanen · 12 July – 11 August 1964 · 18 episodes · 19 h 04 min ^sa64t1-10
 >
 > As long as sensation is given continuity, the continuity takes root and becomes the ‘I’.
 
-- [ ] 🎧 **SA64D4** [Consciousness and the importance of not dreaming](https://youtu.be/5I3pT8QARwo) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-4-saanen-7-august-1964/) · `CC whisper`
+- [ ] **SA64D4** [Consciousness and the importance of not dreaming](https://youtu.be/5I3pT8QARwo) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-4-saanen-7-august-1964/)
 > [!quote]- 7 August 1964
 > What is consciousness?
 >
@@ -10110,7 +10110,7 @@ Saanen · 12 July – 11 August 1964 · 18 episodes · 19 h 04 min ^sa64t1-10
 >
 > Do you see the importance of a brain that is quiet when it goes to bed?
 
-- [ ] 🎧 **SA64D5** [What makes us dull and unawake?](https://youtu.be/IKIQ80ubDVw) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-5-saanen-8-august-1964/) · `CC whisper`
+- [ ] **SA64D5** [What makes us dull and unawake?](https://youtu.be/IKIQ80ubDVw) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-5-saanen-8-august-1964/)
 > [!quote]- 8 August 1964
 > What makes us sleepy and inattentive?
 >
@@ -10126,7 +10126,7 @@ Saanen · 12 July – 11 August 1964 · 18 episodes · 19 h 04 min ^sa64t1-10
 >
 > Love has no comparison.
 
-- [ ] 🎧 **SA64D6** [Understanding the immensity of life](https://youtu.be/eC_oxOCiKJ8) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-6-saanen-9-august-1964/) · `CC whisper`
+- [ ] **SA64D6** [Understanding the immensity of life](https://youtu.be/eC_oxOCiKJ8) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-6-saanen-9-august-1964/)
 > [!quote]- 9 August 1964
 > To understand the whole of life, one must have total, not specialised, intelligence.
 >
@@ -10140,7 +10140,7 @@ Saanen · 12 July – 11 August 1964 · 18 episodes · 19 h 04 min ^sa64t1-10
 >
 > An immense problem that my petty mind has never confronted.
 
-- [ ] 🎧 **SA64D7** [There is no love without knowing yourself](https://youtu.be/EnvIIaGwOV4) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-7-saanen-10-august-1964/) · `CC whisper`
+- [ ] **SA64D7** [There is no love without knowing yourself](https://youtu.be/EnvIIaGwOV4) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-7-saanen-10-august-1964/)
 > [!quote]- 10 August 1964
 > Why do we ask questions?
 >
@@ -10154,7 +10154,7 @@ Saanen · 12 July – 11 August 1964 · 18 episodes · 19 h 04 min ^sa64t1-10
 >
 > Out of self-knowing and the ending of sorrow is the extraordinary state of love, death and creation.
 
-- [ ] 🎧 **SA64D8** [Facing immense loneliness without help](https://youtu.be/ulrONAaGH9U) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-8-saanen-11-august-1964/) · `CC whisper`
+- [ ] **SA64D8** [Facing immense loneliness without help](https://youtu.be/ulrONAaGH9U) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-8-saanen-11-august-1964/)
 > [!quote]- 11 August 1964
 > Your search and determination are to find satisfaction and never find oneself in discontent.
 >
@@ -10169,7 +10169,7 @@ Saanen · 12 July – 11 August 1964 · 18 episodes · 19 h 04 min ^sa64t1-10
 ### SA65T1-10 · A radical mutation of the human mind
 Saanen · 11 July – 10 August 1965 · 17 episodes · 18 h 38 min ^sa65t1-10
 
-- [ ] 🎧 **SA65T1** [How is the mind to see the totality of existence?](https://youtu.be/Py1ywIQdNvs) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-saanen-11-july-1965/) · `CC YouTube`
+- [ ] **SA65T1** [How is the mind to see the totality of existence?](https://youtu.be/Py1ywIQdNvs) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-saanen-11-july-1965/)
 > [!quote]- 11 July 1965
 > One learns deeply, profoundly when one just listens, without any demand or questioning.
 >
@@ -10191,7 +10191,7 @@ Saanen · 11 July – 10 August 1965 · 17 episodes · 18 h 38 min ^sa65t1-10
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA65T2** [Problems exist as long as there is self-image](https://youtu.be/WGk70tSmEiw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-saanen-13-july-1965/) · `CC YouTube`
+- [ ] **SA65T2** [Problems exist as long as there is self-image](https://youtu.be/WGk70tSmEiw) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-saanen-13-july-1965/)
 > [!quote]- 13 July 1965
 > What do we mean by being aware of a problem?
 >
@@ -10205,7 +10205,7 @@ Saanen · 11 July – 10 August 1965 · 17 episodes · 18 h 38 min ^sa65t1-10
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA65T3** [Change can take place only when there is no conscious effort](https://youtu.be/hbgEzsO01Tc) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-saanen-15-july-1965/) · `CC YouTube`
+- [ ] **SA65T3** [Change can take place only when there is no conscious effort](https://youtu.be/hbgEzsO01Tc) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-saanen-15-july-1965/)
 > [!quote]- 15 July 1965
 > Most of us resist change outwardly and inwardly.
 >
@@ -10225,7 +10225,7 @@ Saanen · 11 July – 10 August 1965 · 17 episodes · 18 h 38 min ^sa65t1-10
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA65T4** [Freedom, space and order](https://youtu.be/-k-D5ogQPok) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-saanen-18-july-1965/) · `CC YouTube`
+- [ ] **SA65T4** [Freedom, space and order](https://youtu.be/-k-D5ogQPok) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-saanen-18-july-1965/)
 > [!quote]- 18 July 1965
 > Freedom demands space.
 >
@@ -10247,7 +10247,7 @@ Saanen · 11 July – 10 August 1965 · 17 episodes · 18 h 38 min ^sa65t1-10
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA65T5** [A mind in a state of complete negation](https://youtu.be/sVLGMMQbqHY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-saanen-20-july-1965/) · `CC YouTube`
+- [ ] **SA65T5** [A mind in a state of complete negation](https://youtu.be/sVLGMMQbqHY) · `audio` · [t](https://kfoundation.org/transcript/public-talk-5-saanen-20-july-1965/)
 > [!quote]- 20 July 1965
 > Loneliness and aloneness are two different states.
 >
@@ -10265,7 +10265,7 @@ Saanen · 11 July – 10 August 1965 · 17 episodes · 18 h 38 min ^sa65t1-10
 >
 > The inaction of the mind is action.
 
-- [ ] 🎧 **SA65T6** [Can conformity come to an end?](https://youtu.be/eMml7848pC0) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-saanen-22-july-1965/) · `CC YouTube`
+- [ ] **SA65T6** [Can conformity come to an end?](https://youtu.be/eMml7848pC0) · `audio` · [t](https://kfoundation.org/transcript/public-talk-6-saanen-22-july-1965/)
 > [!quote]- 22 July 1965
 > Where there is effort there must be conscious or unconscious conformity.
 >
@@ -10287,7 +10287,7 @@ Saanen · 11 July – 10 August 1965 · 17 episodes · 18 h 38 min ^sa65t1-10
 >
 > When all energy is completely still, there is a movement which is original and explosive.
 
-- [ ] 🎧 **SA65T7** [Ending sorrow needs a very clear, simple mind](https://youtu.be/UPsWmXJbsJY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-7-saanen-25-july-1965/) · `CC YouTube`
+- [ ] **SA65T7** [Ending sorrow needs a very clear, simple mind](https://youtu.be/UPsWmXJbsJY) · `audio` · [t](https://kfoundation.org/transcript/public-talk-7-saanen-25-july-1965/)
 > [!quote]- 25 July 1965
 > We want peace outwardly yet peace begins somewhere else.
 >
@@ -10311,7 +10311,7 @@ Saanen · 11 July – 10 August 1965 · 17 episodes · 18 h 38 min ^sa65t1-10
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA65T8** [Love and death are something unknown](https://youtu.be/PeunW5spv5w) · [📄 transcript](https://kfoundation.org/transcript/public-talk-8-saanen-27-july-1965/) · `CC YouTube`
+- [ ] **SA65T8** [Love and death are something unknown](https://youtu.be/PeunW5spv5w) · `audio` · [t](https://kfoundation.org/transcript/public-talk-8-saanen-27-july-1965/)
 > [!quote]- 27 July 1965
 > Truth is not a thing that you and I can possess, nor shared with another.
 >
@@ -10327,7 +10327,7 @@ Saanen · 11 July – 10 August 1965 · 17 episodes · 18 h 38 min ^sa65t1-10
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA65T9** [Why do we deteriorate?](https://youtu.be/rxb9JAWv8R0) · [📄 transcript](https://kfoundation.org/transcript/public-talk-9-saanen-29-july-1965/) · `CC YouTube`
+- [ ] **SA65T9** [Why do we deteriorate?](https://youtu.be/rxb9JAWv8R0) · `audio` · [t](https://kfoundation.org/transcript/public-talk-9-saanen-29-july-1965/)
 > [!quote]- 29 July 1965
 > In all the expression of man, except probably scientifically, there is great deterioration taking place.
 >
@@ -10347,7 +10347,7 @@ Saanen · 11 July – 10 August 1965 · 17 episodes · 18 h 38 min ^sa65t1-10
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA65T10** [Sacredness is the essence of religion](https://youtu.be/XR3v_tC8n5M) · [📄 transcript](https://kfoundation.org/transcript/public-talk-10-saanen-1-august-1965/) · `CC YouTube`
+- [ ] **SA65T10** [Sacredness is the essence of religion](https://youtu.be/XR3v_tC8n5M) · `audio` · [t](https://kfoundation.org/transcript/public-talk-10-saanen-1-august-1965/)
 > [!quote]- 1 August 1965
 > There is nothing true or sacred in the rituals of the East or West.
 >
@@ -10367,7 +10367,7 @@ Saanen · 11 July – 10 August 1965 · 17 episodes · 18 h 38 min ^sa65t1-10
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA65D1** [What is the state of mind that learns?](https://youtu.be/aSbMPBraX7c) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-saanen-4-august-1965/) · `CC YouTube`
+- [ ] **SA65D1** [What is the state of mind that learns?](https://youtu.be/aSbMPBraX7c) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-1-saanen-4-august-1965/)
 > [!quote]- 4 August 1965
 > What is learning?
 >
@@ -10381,7 +10381,7 @@ Saanen · 11 July – 10 August 1965 · 17 episodes · 18 h 38 min ^sa65t1-10
 >
 > Can the mind approach any problem completely with silence? This is one of the most difficult things to do. Any other approach must breed contradiction.
 
-- [ ] 🎧 **SA65D2** [The mind can be clear only in negation](https://youtu.be/R8z3hHZaTps) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-saanen-5-august-1965/) · `CC YouTube`
+- [ ] **SA65D2** [The mind can be clear only in negation](https://youtu.be/R8z3hHZaTps) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-2-saanen-5-august-1965/)
 > [!quote]- 5 August 1965
 > Is it possible to be free from all contradiction, conscious and unconscious?
 >
@@ -10401,7 +10401,7 @@ Saanen · 11 July – 10 August 1965 · 17 episodes · 18 h 38 min ^sa65t1-10
 >
 > If the mind does not move away from the positive it will always remain in conflict.
 
-- [ ] 🎧 **SA65D3** [In negation is action](https://youtu.be/Lzo1Gzd7pOc) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-3-saanen-6-august-1965/) · `CC YouTube`
+- [ ] **SA65D3** [In negation is action](https://youtu.be/Lzo1Gzd7pOc) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-3-saanen-6-august-1965/)
 > [!quote]- 6 August 1965
 > A mutation not brought about by will or the principle of pleasure.
 >
@@ -10421,7 +10421,7 @@ Saanen · 11 July – 10 August 1965 · 17 episodes · 18 h 38 min ^sa65t1-10
 >
 > A negative mind is not a blank mind, is not a reaction, a rejection of the positive. Such a mind is intensely active; the mind itself is action.
 
-- [ ] 🎧 **SA65D4** [What does it mean to live in the now?](https://youtu.be/KbtWscJwKaI) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-4-saanen-7-august-1965/) · `CC YouTube`
+- [ ] **SA65D4** [What does it mean to live in the now?](https://youtu.be/KbtWscJwKaI) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-4-saanen-7-august-1965/)
 > [!quote]- 7 August 1965
 > What is the now?
 >
@@ -10439,7 +10439,7 @@ Saanen · 11 July – 10 August 1965 · 17 episodes · 18 h 38 min ^sa65t1-10
 >
 > Is it possible to live daily life in this state? That is the now, the very essence of time which is of no time.
 
-- [ ] 🎧 **SA65D5** [Understanding meditation](https://youtu.be/jdnVucuOqOE) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-5-saanen-8-august-1965/) · `CC YouTube`
+- [ ] **SA65D5** [Understanding meditation](https://youtu.be/jdnVucuOqOE) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-5-saanen-8-august-1965/)
 > [!quote]- 8 August 1965
 > Meditation as a means to something becomes a drug, a habit and so destroys the subtlety, sensitivity, quality of a free mind.
 >
@@ -10463,7 +10463,7 @@ Saanen · 11 July – 10 August 1965 · 17 episodes · 18 h 38 min ^sa65t1-10
 >
 > ‘What is’ is completely transformed when there is no distance created by the censor.
 
-- [ ] 🎧 **SA65D6** [This movement of life in which there is death](https://youtu.be/TL6PTd4-IgQ) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-6-saanen-9-august-1965/) · `CC YouTube`
+- [ ] **SA65D6** [This movement of life in which there is death](https://youtu.be/TL6PTd4-IgQ) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-6-saanen-9-august-1965/)
 > [!quote]- 9 August 1965
 > What do we mean by a new society?
 >
@@ -10485,7 +10485,7 @@ Saanen · 11 July – 10 August 1965 · 17 episodes · 18 h 38 min ^sa65t1-10
 >
 > When there is an absolute negative, passive stillness, in that comes a different movement.
 
-- [ ] 🎧 **SA65D7** [Only a fresh mind can create a new society](https://youtu.be/NE-1Kd_5hpU) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-7-saanen-10-august-1965/) · `CC YouTube`
+- [ ] **SA65D7** [Only a fresh mind can create a new society](https://youtu.be/NE-1Kd_5hpU) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-7-saanen-10-august-1965/)
 > [!quote]- 10 August 1965
 > Q: What is this energy needed for total attention?
 >
@@ -10510,7 +10510,7 @@ Saanen · 11 July – 10 August 1965 · 17 episodes · 18 h 38 min ^sa65t1-10
 ### SA67T1-10 · Violence, self-knowledge and the process of thought
 Saanen · 9 July – 7 August 1967 · 16 episodes · 19 h 37 min ^sa67t1-10
 
-- [ ] 🎧 **SA67T1** [To look, listen, understand and act, are all the same](https://youtu.be/4pgSeajrcRk) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-saanen-9-july-1967/) · `CC whisper`
+- [ ] **SA67T1** [To look, listen, understand and act, are all the same](https://youtu.be/4pgSeajrcRk) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-saanen-9-july-1967/)
 > [!quote]- 9 July 1967
 > It is extraordinarily difficult to listen because we project our background, prejudices, tendencies, inclinations, impulses, opinions and ideas.
 >
@@ -10526,7 +10526,7 @@ Saanen · 9 July – 7 August 1967 · 16 episodes · 19 h 37 min ^sa67t1-10
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **SA67T2** [Freedom from the psychological structure of society](https://youtu.be/6fgR7VBtg7U) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-saanen-11-july-1967/) · `CC whisper`
+- [ ] **SA67T2** [Freedom from the psychological structure of society](https://youtu.be/6fgR7VBtg7U) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-saanen-11-july-1967/)
 > [!quote]- 11 July 1967
 > To understand and be free of the problems of the social structure, of which we are part, we need a great deal of energy.
 >
@@ -10542,7 +10542,7 @@ Saanen · 9 July – 7 August 1967 · 16 episodes · 19 h 37 min ^sa67t1-10
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **SA67T3** [Time does not bring order or peace](https://youtu.be/oCV_Yq-Lg0M) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-saanen-13-july-1967/) · `CC whisper`
+- [ ] **SA67T3** [Time does not bring order or peace](https://youtu.be/oCV_Yq-Lg0M) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-saanen-13-july-1967/)
 > [!quote]- 13 July 1967
 > Is it possible to be totally free from the essence of conflict?
 >
@@ -10560,7 +10560,7 @@ Saanen · 9 July – 7 August 1967 · 16 episodes · 19 h 37 min ^sa67t1-10
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **SA67T4** [Why does the mind demand pleasure?](https://youtu.be/bONNLgvzbR0) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-saanen-16-july-1967/) · `CC whisper`
+- [ ] **SA67T4** [Why does the mind demand pleasure?](https://youtu.be/bONNLgvzbR0) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-saanen-16-july-1967/)
 > [!quote]- 16 July 1967
 > Most of us are pursuing outward and inward pleasure.
 >
@@ -10576,7 +10576,7 @@ Saanen · 9 July – 7 August 1967 · 16 episodes · 19 h 37 min ^sa67t1-10
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **SA67T5** [Freedom, solitude and fear](https://youtu.be/u2ldnHbrxH8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-saanen-18-july-1967/) · `CC whisper`
+- [ ] **SA67T5** [Freedom, solitude and fear](https://youtu.be/u2ldnHbrxH8) · `audio` · [t](https://kfoundation.org/transcript/public-talk-5-saanen-18-july-1967/)
 > [!quote]- 18 July 1967
 > Is it freedom when you are free from something?
 >
@@ -10598,7 +10598,7 @@ Saanen · 9 July – 7 August 1967 · 16 episodes · 19 h 37 min ^sa67t1-10
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **SA67T6** [Understand the observer, not the thing observed](https://youtu.be/ESgUAVPR1R8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-saanen-20-july-1967/) · `CC whisper`
+- [ ] **SA67T6** [Understand the observer, not the thing observed](https://youtu.be/ESgUAVPR1R8) · `audio` · [t](https://kfoundation.org/transcript/public-talk-6-saanen-20-july-1967/)
 > [!quote]- 20 July 1967
 > Society and ourselves are not separate.
 >
@@ -10614,7 +10614,7 @@ Saanen · 9 July – 7 August 1967 · 16 episodes · 19 h 37 min ^sa67t1-10
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **SA67T7** [Learning, sorrow and passion](https://youtu.be/ogSGe3iUnLM) · [📄 transcript](https://kfoundation.org/transcript/public-talk-7-saanen-23-july-1967/) · `CC whisper`
+- [ ] **SA67T7** [Learning, sorrow and passion](https://youtu.be/ogSGe3iUnLM) · `audio` · [t](https://kfoundation.org/transcript/public-talk-7-saanen-23-july-1967/)
 > [!quote]- 23 July 1967
 > What is learning? When does it take place?
 >
@@ -10630,7 +10630,7 @@ Saanen · 9 July – 7 August 1967 · 16 episodes · 19 h 37 min ^sa67t1-10
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **SA67T8** [Thought breeds fear of living and dying](https://youtu.be/PGWFyAYPYeY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-8-saanen-25-july-1967/) · `CC whisper`
+- [ ] **SA67T8** [Thought breeds fear of living and dying](https://youtu.be/PGWFyAYPYeY) · `audio` · [t](https://kfoundation.org/transcript/public-talk-8-saanen-25-july-1967/)
 > [!quote]- 25 July 1967
 > We are frightened in our daily life of the known and the unknown.
 >
@@ -10648,7 +10648,7 @@ Saanen · 9 July – 7 August 1967 · 16 episodes · 19 h 37 min ^sa67t1-10
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **SA67T9** [Thought’s beginning can be seen only in silence](https://youtu.be/3hSD_IQfimA) · [📄 transcript](https://kfoundation.org/transcript/public-talk-9-saanen-27-july-1967/) · `CC whisper`
+- [ ] **SA67T9** [Thought’s beginning can be seen only in silence](https://youtu.be/3hSD_IQfimA) · `audio` · [t](https://kfoundation.org/transcript/public-talk-9-saanen-27-july-1967/)
 > [!quote]- 27 July 1967
 > To understand what the mind is, one has to be in a state of meditation.
 >
@@ -10666,7 +10666,7 @@ Saanen · 9 July – 7 August 1967 · 16 episodes · 19 h 37 min ^sa67t1-10
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **SA67T10** [To look totally](https://youtu.be/n0kbmqKmWkg) · [📄 transcript](https://kfoundation.org/transcript/public-talk-10-saanen-30-july-1967/) · `CC whisper`
+- [ ] **SA67T10** [To look totally](https://youtu.be/n0kbmqKmWkg) · `audio` · [t](https://kfoundation.org/transcript/public-talk-10-saanen-30-july-1967/)
 > [!quote]- 30 July 1967
 > What can I do in the world and how can I bring about a revolution in myself?
 >
@@ -10684,7 +10684,7 @@ Saanen · 9 July – 7 August 1967 · 16 episodes · 19 h 37 min ^sa67t1-10
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **SA67D1** [Can you look at anger completely objectively?](https://youtu.be/onuZPjwspX0) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-saanen-2-august-1967/) · `CC whisper`
+- [ ] **SA67D1** [Can you look at anger completely objectively?](https://youtu.be/onuZPjwspX0) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-1-saanen-2-august-1967/)
 > [!quote]- 2 August 1967
 > What is a fundamental question?
 >
@@ -10700,7 +10700,7 @@ Saanen · 9 July – 7 August 1967 · 16 episodes · 19 h 37 min ^sa67t1-10
 >
 > I cannot tell you, ‘Don’t be violent’—it has no meaning unless you yourself want it.
 
-- [ ] 🎧 **SA67D2** [Looking at violence and conditioning without distortion](https://youtu.be/5wcobqj0N-Y) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-saanen-3-august-1967/) · `CC whisper`
+- [ ] **SA67D2** [Looking at violence and conditioning without distortion](https://youtu.be/5wcobqj0N-Y) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-2-saanen-3-august-1967/)
 > [!quote]- 3 August 1967
 > To look at anger without any justification or condemnation is an art.
 >
@@ -10718,7 +10718,7 @@ Saanen · 9 July – 7 August 1967 · 16 episodes · 19 h 37 min ^sa67t1-10
 >
 > We look at life and relationships through conditioning, with closed eyes.
 
-- [ ] 🎧 **SA67D3** [How deeply do we want to live without violence?](https://youtu.be/7L4A7BxpHsQ) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-3-saanen-4-august-1967/) · `CC whisper`
+- [ ] **SA67D3** [How deeply do we want to live without violence?](https://youtu.be/7L4A7BxpHsQ) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-3-saanen-4-august-1967/)
 > [!quote]- 4 August 1967
 > Is there an action which is not the result of contradiction?
 >
@@ -10732,7 +10732,7 @@ Saanen · 9 July – 7 August 1967 · 16 episodes · 19 h 37 min ^sa67t1-10
 >
 > How deeply do we want to live at peace with each other?
 
-- [ ] 🎧 **SA67D4** [Why do we build images?](https://youtu.be/TxpR25SUn_E) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-4-saanen-5-august-1967/) · `CC whisper`
+- [ ] **SA67D4** [Why do we build images?](https://youtu.be/TxpR25SUn_E) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-4-saanen-5-august-1967/)
 > [!quote]- 5 August 1967
 > I can understand myself only by studying my relationships and the reactions in relationship.
 >
@@ -10748,7 +10748,7 @@ Saanen · 9 July – 7 August 1967 · 16 episodes · 19 h 37 min ^sa67t1-10
 >
 > What takes place at the moment thought stops chasing its own tail?
 
-- [ ] 🎧 **SA67D5** [Why is thought so important in our lives?](https://youtu.be/S5X8u3yQKc0) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-5-saanen-6-august-1967/) · `CC whisper`
+- [ ] **SA67D5** [Why is thought so important in our lives?](https://youtu.be/S5X8u3yQKc0) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-5-saanen-6-august-1967/)
 > [!quote]- 6 August 1967
 > Why do we give such extraordinary importance to ideas, which are organised thought?
 >
@@ -10764,7 +10764,7 @@ Saanen · 9 July – 7 August 1967 · 16 episodes · 19 h 37 min ^sa67t1-10
 >
 > If the mind wants to go very deeply and widely the question of love has to be understood.
 
-- [ ] 🎧 **SA67D6** [An awareness that reveals the observer is the observed](https://youtu.be/jcRXPAizlFk) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-6-saanen-7-august-1967/) · `CC whisper`
+- [ ] **SA67D6** [An awareness that reveals the observer is the observed](https://youtu.be/jcRXPAizlFk) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-6-saanen-7-august-1967/)
 > [!quote]- 7 August 1967
 > Are we aware of outward and inward things?
 >
@@ -10783,7 +10783,7 @@ Saanen · 9 July – 7 August 1967 · 16 episodes · 19 h 37 min ^sa67t1-10
 ### SA68T1-10 · In complete silence of the mind is love
 Saanen · 7 July – 6 August 1968 · 17 episodes · 17 h 51 min ^sa68t1-10
 
-- [ ] 🎧 **SA68T1** [What is the essential issue in life?](https://youtu.be/pWaeuYquzIw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-saanen-7-july-1968/) · `CC YouTube`
+- [ ] **SA68T1** [What is the essential issue in life?](https://youtu.be/pWaeuYquzIw) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-saanen-7-july-1968/)
 > [!quote]- 7 July 1968
 > One has to be extremely alert to find out what it means to be serious.
 >
@@ -10801,7 +10801,7 @@ Saanen · 7 July – 6 August 1968 · 17 episodes · 17 h 51 min ^sa68t1-10
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA68T2** [No system will help man be free](https://youtu.be/QcYDA9UN2ck) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-saanen-9-july-1968/) · `CC YouTube`
+- [ ] **SA68T2** [No system will help man be free](https://youtu.be/QcYDA9UN2ck) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-saanen-9-july-1968/)
 > [!quote]- 9 July 1968
 > To understand non-cooperation one must also learn what it means to cooperate.
 >
@@ -10817,7 +10817,7 @@ Saanen · 7 July – 6 August 1968 · 17 episodes · 17 h 51 min ^sa68t1-10
 >
 > The search for security through systems is destroying man.
 
-- [ ] 🎧 **SA68T3** [Freedom, systems and conditioning](https://youtu.be/lA2IP5jkQRY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-saanen-11-july-1968/) · `CC YouTube`
+- [ ] **SA68T3** [Freedom, systems and conditioning](https://youtu.be/lA2IP5jkQRY) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-saanen-11-july-1968/)
 > [!quote]- 11 July 1968
 > Is it at all possible for man to be free?
 >
@@ -10841,7 +10841,7 @@ Saanen · 7 July – 6 August 1968 · 17 episodes · 17 h 51 min ^sa68t1-10
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA68T4** [Looking at conditioning without distortion](https://youtu.be/_M6wTMLC0lw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-saanen-14-july-1968/) · `CC YouTube`
+- [ ] **SA68T4** [Looking at conditioning without distortion](https://youtu.be/_M6wTMLC0lw) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-saanen-14-july-1968/)
 > [!quote]- 14 July 1968
 > A religious mind is not burdened with ideologies, dogmas or assumptions.
 >
@@ -10859,7 +10859,7 @@ Saanen · 7 July – 6 August 1968 · 17 episodes · 17 h 51 min ^sa68t1-10
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA68T5** [Living is the beauty of action and love](https://youtu.be/nSuvn5GVDwQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-saanen-16-july-1968/) · `CC YouTube`
+- [ ] **SA68T5** [Living is the beauty of action and love](https://youtu.be/nSuvn5GVDwQ) · `audio` · [t](https://kfoundation.org/transcript/public-talk-5-saanen-16-july-1968/)
 > [!quote]- 16 July 1968
 > Is there an action which is right under all circumstances, or is there only action, not right or wrong action?
 >
@@ -10873,7 +10873,7 @@ Saanen · 7 July – 6 August 1968 · 17 episodes · 17 h 51 min ^sa68t1-10
 >
 > Without love there is always right and wrong action breeding conflict, contradiction and opposition.
 
-- [ ] 🎧 **SA68T6** [Pleasure, love, beauty and loneliness](https://youtu.be/R4tSE8Z9B54) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-saanen-18-july-1968/) · `CC YouTube`
+- [ ] **SA68T6** [Pleasure, love, beauty and loneliness](https://youtu.be/R4tSE8Z9B54) · `audio` · [t](https://kfoundation.org/transcript/public-talk-6-saanen-18-july-1968/)
 > [!quote]- 18 July 1968
 > When there is self-expression in any form, does it convey beauty?
 >
@@ -10897,7 +10897,7 @@ Saanen · 7 July – 6 August 1968 · 17 episodes · 17 h 51 min ^sa68t1-10
 >
 > Love is bliss, which is not pleasure.
 
-- [ ] 🎧 **SA68T7** [The ending of fear](https://youtu.be/Eg91sExEGpo) · [📄 transcript](https://kfoundation.org/transcript/public-talk-7-saanen-21-july-1968/) · `CC YouTube`
+- [ ] **SA68T7** [The ending of fear](https://youtu.be/Eg91sExEGpo) · `audio` · [t](https://kfoundation.org/transcript/public-talk-7-saanen-21-july-1968/)
 > [!quote]- 21 July 1968
 > Psychologically, we refuse to follow the movement of life because our roots are deep in habit, tradition, in what has been told to us, in obedience and acceptance.
 >
@@ -10913,7 +10913,7 @@ Saanen · 7 July – 6 August 1968 · 17 episodes · 17 h 51 min ^sa68t1-10
 >
 > When the mind is completely still within its own freedom there is the ‘impossible’, which is love.
 
-- [ ] 🎧 **SA68T8** [Looking at sorrow with the complete abandonment of silence](https://youtu.be/CbZtzHJxemg) · [📄 transcript](https://kfoundation.org/transcript/public-talk-8-saanen-23-july-1968/) · `CC YouTube`
+- [ ] **SA68T8** [Looking at sorrow with the complete abandonment of silence](https://youtu.be/CbZtzHJxemg) · `audio` · [t](https://kfoundation.org/transcript/public-talk-8-saanen-23-july-1968/)
 > [!quote]- 23 July 1968
 > Is it possible never to accept, but to examine and explore?
 >
@@ -10935,7 +10935,7 @@ Saanen · 7 July – 6 August 1968 · 17 episodes · 17 h 51 min ^sa68t1-10
 >
 > Living is to die every day to what you have fought against or gathered, to self-importance, self-pity, sorrow, pleasures and agonies.
 
-- [ ] 🎧 **SA68T9** [Meditation is the understanding of the nature of life](https://youtu.be/Rw4LqgrlE1A) · [📄 transcript](https://kfoundation.org/transcript/public-talk-9-saanen-25-july-1968/) · `CC YouTube`
+- [ ] **SA68T9** [Meditation is the understanding of the nature of life](https://youtu.be/Rw4LqgrlE1A) · `audio` · [t](https://kfoundation.org/transcript/public-talk-9-saanen-25-july-1968/)
 > [!quote]- 25 July 1968
 > Is it possible for the whole of one’s being, in action, in thought, to be completely honest and non- hypocritical?
 >
@@ -10953,7 +10953,7 @@ Saanen · 7 July – 6 August 1968 · 17 episodes · 17 h 51 min ^sa68t1-10
 >
 > To leave the door open is all that one can do. You cannot invite or seek reality but by some strange chance it may come and give its blessing.
 
-- [ ] 🎧 **SA68T10** [A religious life](https://youtu.be/UcqMuUAhS5M) · [📄 transcript](https://kfoundation.org/transcript/public-talk-10-saanen-28-july-1968/) · `CC YouTube`
+- [ ] **SA68T10** [A religious life](https://youtu.be/UcqMuUAhS5M) · `audio` · [t](https://kfoundation.org/transcript/public-talk-10-saanen-28-july-1968/)
 > [!quote]- 28 July 1968
 > We live in a world of misunderstanding, interpreting according to motive, background and desire.
 >
@@ -10973,7 +10973,7 @@ Saanen · 7 July – 6 August 1968 · 17 episodes · 17 h 51 min ^sa68t1-10
 >
 > Can we come upon a life that has no death, a life that is timeless?
 
-- [ ] 🎧 **SA68D1** [Can I look out of silence at my contradictory life?](https://youtu.be/iQPx2uBnOQM) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-saanen-31-july-1968/) · `CC YouTube`
+- [ ] **SA68D1** [Can I look out of silence at my contradictory life?](https://youtu.be/iQPx2uBnOQM) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-1-saanen-31-july-1968/)
 > [!quote]- 31 July 1968
 > To communicate we must use words but words are heavily loaded.
 >
@@ -10997,7 +10997,7 @@ Saanen · 7 July – 6 August 1968 · 17 episodes · 17 h 51 min ^sa68t1-10
 >
 > If you cannot look without the observer there can be no communion with the thing observed.
 
-- [ ] 🎧 **SA68D2** [Looking at oneself without words, images or pride](https://youtu.be/MAL1NWnMNJU) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-saanen-1-august-1968/) · `CC YouTube`
+- [ ] **SA68D2** [Looking at oneself without words, images or pride](https://youtu.be/MAL1NWnMNJU) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-2-saanen-1-august-1968/)
 > [!quote]- 1 August 1968
 > Can I look at myself in silence with a mind that is not disturbed by the past?
 >
@@ -11017,7 +11017,7 @@ Saanen · 7 July – 6 August 1968 · 17 episodes · 17 h 51 min ^sa68t1-10
 >
 > What is the quality of the awareness that I am chattering?
 
-- [ ] 🎧 **SA68D3** [Why have we neglected the world of mind and spirit?](https://youtu.be/NrFk_EUQs20) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-3-saanen-2-august-1968/) · `CC YouTube`
+- [ ] **SA68D3** [Why have we neglected the world of mind and spirit?](https://youtu.be/NrFk_EUQs20) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-3-saanen-2-august-1968/)
 > [!quote]- 2 August 1968
 > We outwardly live a very full life and inwardly we are poverty-stricken.
 >
@@ -11037,7 +11037,7 @@ Saanen · 7 July – 6 August 1968 · 17 episodes · 17 h 51 min ^sa68t1-10
 >
 > When the mind sees there is no such thing as the impossible, it is beyond the impossible.
 
-- [ ] 🎧 **SA68D4** [Can man go beyond his own limitation?](https://youtu.be/8zvOtbkTfZw) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-4-saanen-3-august-1968/) · `CC YouTube`
+- [ ] **SA68D4** [Can man go beyond his own limitation?](https://youtu.be/8zvOtbkTfZw) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-4-saanen-3-august-1968/)
 > [!quote]- 3 August 1968
 > Man is heavily conditioned, limited, aggressive. Is it possible to break this barrier or limitation?
 >
@@ -11057,7 +11057,7 @@ Saanen · 7 July – 6 August 1968 · 17 episodes · 17 h 51 min ^sa68t1-10
 >
 > Only a heart that is full can see order and the beauty of order.
 
-- [ ] 🎧 **SA68D5** [Why do we seek and what is there to seek?](https://youtu.be/oMwOAn_jxq4) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-5-saanen-4-august-1968/) · `CC YouTube`
+- [ ] **SA68D5** [Why do we seek and what is there to seek?](https://youtu.be/oMwOAn_jxq4) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-5-saanen-4-august-1968/)
 > [!quote]- 4 August 1968
 > We seek to have no pressure or strain of anxiety, the constant activity of the ‘me‘ with its fears, dramas and tragedy.
 >
@@ -11071,7 +11071,7 @@ Saanen · 7 July – 6 August 1968 · 17 episodes · 17 h 51 min ^sa68t1-10
 >
 > Remain in silence with the truth that you are confused; let it tell you; be open, be sensitive; and out of that comes clarity.
 
-- [ ] 🎧 **SA68D6** [True action](https://youtu.be/wpEWgEaoKSY) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-6-saanen-5-august-1968/) · `CC YouTube`
+- [ ] **SA68D6** [True action](https://youtu.be/wpEWgEaoKSY) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-6-saanen-5-august-1968/)
 > [!quote]- 5 August 1968
 > Is there an action which is whole, complete and timeless, or are we condemned to function in fragments and conflict?
 >
@@ -11093,7 +11093,7 @@ Saanen · 7 July – 6 August 1968 · 17 episodes · 17 h 51 min ^sa68t1-10
 >
 > Do you see anything through time and the process of cultivation, or do you see instantly?
 
-- [ ] 🎧 **SA68D7** [Is it possible to see with love?](https://youtu.be/gXA_xqf-8Gs) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-7-saanen-6-august-1968/) · `CC YouTube`
+- [ ] **SA68D7** [Is it possible to see with love?](https://youtu.be/gXA_xqf-8Gs) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-7-saanen-6-august-1968/)
 > [!quote]- 6 August 1968
 > To discover what it is to see, one has to have a certain quality of discipline.
 >
@@ -11118,7 +11118,7 @@ Saanen · 7 July – 6 August 1968 · 17 episodes · 17 h 51 min ^sa68t1-10
 ### SA69T1-7 · The mind must be still and quiet to see
 Saanen · 17 July – 9 August 1969 · 14 episodes · 15 h 38 min ^sa69t1-7
 
-- [ ] 🎧 **SA69T1** [Change, fragmentation and prejudice](https://youtu.be/tiWEjLu8_zk) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-saanen-17-july-1969/) · `CC whisper`
+- [ ] **SA69T1** [Change, fragmentation and prejudice](https://youtu.be/tiWEjLu8_zk) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-saanen-17-july-1969/)
 > [!quote]- 17 July 1969
 > Can human beings living in this world, however terrible and brutal it is, change?
 >
@@ -11128,7 +11128,7 @@ Saanen · 17 July – 9 August 1969 · 14 episodes · 15 h 38 min ^sa69t1-7
 >
 > Can you be free of prejudices without conflict?
 
-- [ ] 🎧 **SA69T2** [Freedom, authority and sorrow](https://youtu.be/w87yaZpkRjg) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-saanen-20-july-1969/) · `CC whisper`
+- [ ] **SA69T2** [Freedom, authority and sorrow](https://youtu.be/w87yaZpkRjg) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-saanen-20-july-1969/)
 > [!quote]- 20 July 1969
 > It requires great inward clarity and discipline to find out what freedom is.
 >
@@ -11140,7 +11140,7 @@ Saanen · 17 July – 9 August 1969 · 14 episodes · 15 h 38 min ^sa69t1-7
 >
 > Looking without analysis, time and the tradition of knowledge.
 
-- [ ] 🎧 **SA69T3** [Is pleasure related to love and sorrow?](https://youtu.be/_GH5DqlNpdI) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-saanen-22-july-1969/) · `CC whisper`
+- [ ] **SA69T3** [Is pleasure related to love and sorrow?](https://youtu.be/_GH5DqlNpdI) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-saanen-22-july-1969/)
 > [!quote]- 22 July 1969
 > In pursuing the understanding of sorrow, it is necessary to see what love is.
 >
@@ -11154,7 +11154,7 @@ Saanen · 17 July – 9 August 1969 · 14 episodes · 15 h 38 min ^sa69t1-7
 >
 > Can I understand pleasure or fear without understanding the nature of thought?
 
-- [ ] 🎧 **SA69T4** [Observing thought generating pleasure and fear](https://youtu.be/U8SWEeEm98k) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-saanen-24-july-1969/) · `CC whisper`
+- [ ] **SA69T4** [Observing thought generating pleasure and fear](https://youtu.be/U8SWEeEm98k) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-saanen-24-july-1969/)
 > [!quote]- 24 July 1969
 > How does pleasure arise?
 >
@@ -11170,7 +11170,7 @@ Saanen · 17 July – 9 August 1969 · 14 episodes · 15 h 38 min ^sa69t1-7
 >
 > Q: What is the difference between observation and thinking, both of which come from the mind?
 
-- [ ] 🎧 **SA69T5** [The observer and the observed, and the fear of death](https://youtu.be/lpeEK_QEUug) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-saanen-27-july-1969/) · `CC whisper`
+- [ ] **SA69T5** [The observer and the observed, and the fear of death](https://youtu.be/lpeEK_QEUug) · `audio` · [t](https://kfoundation.org/transcript/public-talk-5-saanen-27-july-1969/)
 > [!quote]- 27 July 1969
 > Thought has separated itself as the thinker and the thought.
 >
@@ -11184,7 +11184,7 @@ Saanen · 17 July – 9 August 1969 · 14 episodes · 15 h 38 min ^sa69t1-7
 >
 > Q: What do you want to achieve from your speeches?
 
-- [ ] 🎧 **SA69T6** [When the mind is silent it is complete](https://youtu.be/1G1ybKKuUYg) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-saanen-29-july-1969/) · `CC whisper`
+- [ ] **SA69T6** [When the mind is silent it is complete](https://youtu.be/1G1ybKKuUYg) · `audio` · [t](https://kfoundation.org/transcript/public-talk-6-saanen-29-july-1969/)
 > [!quote]- 29 July 1969
 > Is it possible for the mind to be completely quiet for an hour?
 >
@@ -11202,7 +11202,7 @@ Saanen · 17 July – 9 August 1969 · 14 episodes · 15 h 38 min ^sa69t1-7
 >
 > Can the mind live in a state of completeness?
 
-- [ ] 🎧 **SA69T7** [What is the centre of all disturbance?](https://youtu.be/bVeXkkmsU48) · [📄 transcript](https://kfoundation.org/transcript/public-talk-7-saanen-31-july-1969/) · `CC whisper`
+- [ ] **SA69T7** [What is the centre of all disturbance?](https://youtu.be/bVeXkkmsU48) · `audio` · [t](https://kfoundation.org/transcript/public-talk-7-saanen-31-july-1969/)
 > [!quote]- 31 July 1969
 > What is creating such havoc in us and the world?
 >
@@ -11218,7 +11218,7 @@ Saanen · 17 July – 9 August 1969 · 14 episodes · 15 h 38 min ^sa69t1-7
 >
 > Q: What is the difference between consciousness and the real being?
 
-- [ ] 🎧 **SA69D1** [I am violent, what shall I do?](https://youtu.be/Bxhoo1VSFWA) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-saanen-3-august-1969/) · `CC whisper`
+- [ ] **SA69D1** [I am violent, what shall I do?](https://youtu.be/Bxhoo1VSFWA) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-1-saanen-3-august-1969/)
 > [!quote]- 3 August 1969
 > What is violence to you?
 >
@@ -11232,7 +11232,7 @@ Saanen · 17 July – 9 August 1969 · 14 episodes · 15 h 38 min ^sa69t1-7
 >
 > Why am I inattentive?
 
-- [ ] 🎧 **SA69D2** [Attention without distortion](https://youtu.be/KqmN5NDR_L8) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-saanen-4-august-1969/) · `CC whisper`
+- [ ] **SA69D2** [Attention without distortion](https://youtu.be/KqmN5NDR_L8) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-2-saanen-4-august-1969/)
 > [!quote]- 4 August 1969
 > What do we mean by the word ‘attend’?
 >
@@ -11248,7 +11248,7 @@ Saanen · 17 July – 9 August 1969 · 14 episodes · 15 h 38 min ^sa69t1-7
 >
 > Is your life in disorder?
 
-- [ ] 🎧 **SA69D3** [Investigating hypocrisy](https://youtu.be/C-hkQF0oTes) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-3-saanen-5-august-1969/) · `CC whisper`
+- [ ] **SA69D3** [Investigating hypocrisy](https://youtu.be/C-hkQF0oTes) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-3-saanen-5-august-1969/)
 > [!quote]- 5 August 1969
 > Can hypocrisy, which is a form of energy, be directed to a state of no hypocrisy?
 >
@@ -11260,7 +11260,7 @@ Saanen · 17 July – 9 August 1969 · 14 episodes · 15 h 38 min ^sa69t1-7
 >
 > Can you observe ‘what is’ without the movement of deviation or diversion?
 
-- [ ] 🎧 **SA69D4** [What is it to look?](https://youtu.be/LKtwJUFpcbI) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-4-saanen-6-august-1969/) · `CC whisper`
+- [ ] **SA69D4** [What is it to look?](https://youtu.be/LKtwJUFpcbI) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-4-saanen-6-august-1969/)
 > [!quote]- 6 August 1969
 > Can one look at oneself clearly, without any distortion?
 >
@@ -11274,7 +11274,7 @@ Saanen · 17 July – 9 August 1969 · 14 episodes · 15 h 38 min ^sa69t1-7
 >
 > My mind is watching its movement. Do I condemn what I see?
 
-- [ ] 🎧 **SA69D5** [Is there an action completely free of time?](https://youtu.be/u5WRLwQB6qU) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-5-saanen-7-august-1969/) · `CC whisper`
+- [ ] **SA69D5** [Is there an action completely free of time?](https://youtu.be/u5WRLwQB6qU) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-5-saanen-7-august-1969/)
 > [!quote]- 7 August 1969
 > Is it possible to see the whole nature of dependency and be free of it instantly?
 >
@@ -11284,7 +11284,7 @@ Saanen · 17 July – 9 August 1969 · 14 episodes · 15 h 38 min ^sa69t1-7
 >
 > Is there perception and action without decision?
 
-- [ ] 🎧 **SA69D6** [Penetrating the unknown](https://youtu.be/xf6ITXygEoo) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-6-saanen-8-august-1969/) · `CC whisper`
+- [ ] **SA69D6** [Penetrating the unknown](https://youtu.be/xf6ITXygEoo) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-6-saanen-8-august-1969/)
 > [!quote]- 8 August 1969
 > When there is a great crisis, a challenge, sorrow, the mind is for an instant extraordinarily quiet, shocked.
 >
@@ -11298,7 +11298,7 @@ Saanen · 17 July – 9 August 1969 · 14 episodes · 15 h 38 min ^sa69t1-7
 >
 > Q: Can the mind that is very still act in daily life?
 
-- [ ] 🎧 **SA69D7** [Love and meditation](https://youtu.be/d_ieCvVtMqA) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-7-saanen-9-august-1969/) · `CC whisper`
+- [ ] **SA69D7** [Love and meditation](https://youtu.be/d_ieCvVtMqA) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-7-saanen-9-august-1969/)
 > [!quote]- 9 August 1969
 > Have sentiment and emotion any relation to deep feeling?
 >
@@ -11319,7 +11319,7 @@ Saanen · 17 July – 9 August 1969 · 14 episodes · 15 h 38 min ^sa69t1-7
 ### SA70T1-7 · Can the brain be completely still?
 Saanen · 16 July – 9 August 1970 · 15 episodes · 19 h 30 min ^sa70t1-7
 
-- [ ] 🎧 **SA70T1** [Will action come about through explanations?](https://youtu.be/ktaPw0LIAhQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-saanen-16-july-1970/) · `CC whisper`
+- [ ] **SA70T1** [Will action come about through explanations?](https://youtu.be/ktaPw0LIAhQ) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-saanen-16-july-1970/)
 > [!quote]- 16 July 1970
 > War is the result of the violence, prejudices and division of myself.
 >
@@ -11341,7 +11341,7 @@ Saanen · 16 July – 9 August 1970 · 15 episodes · 19 h 30 min ^sa70t1-7
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA70T2** [Is freedom the denial of outward authority?](https://youtu.be/ScuCeFIBRMo) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-saanen-19-july-1970/) · `CC whisper`
+- [ ] **SA70T2** [Is freedom the denial of outward authority?](https://youtu.be/ScuCeFIBRMo) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-saanen-19-july-1970/)
 > [!quote]- 19 July 1970
 > How can a brain conditioned by authority and conformity listen to anything new?
 >
@@ -11359,7 +11359,7 @@ Saanen · 16 July – 9 August 1970 · 15 episodes · 19 h 30 min ^sa70t1-7
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA70T3** [To observe without division implies love](https://youtu.be/WCX_jVGN4os) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-saanen-21-july-1970/) · `CC whisper`
+- [ ] **SA70T3** [To observe without division implies love](https://youtu.be/WCX_jVGN4os) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-saanen-21-july-1970/)
 > [!quote]- 21 July 1970
 > Analysis is the negation of total action.
 >
@@ -11377,7 +11377,7 @@ Saanen · 16 July – 9 August 1970 · 15 episodes · 19 h 30 min ^sa70t1-7
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA70T4** [Can any problem be solved in isolation?](https://youtu.be/R8Qv3N8x6w0) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-saanen-23-july-1970/) · `CC whisper`
+- [ ] **SA70T4** [Can any problem be solved in isolation?](https://youtu.be/R8Qv3N8x6w0) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-saanen-23-july-1970/)
 > [!quote]- 23 July 1970
 > Why do we try to solve each problem as though it is not related to other problems?
 >
@@ -11391,7 +11391,7 @@ Saanen · 16 July – 9 August 1970 · 15 episodes · 19 h 30 min ^sa70t1-7
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA70T5** [Fear and pleasure are two sides of a coin](https://youtu.be/m4PCQ31JRFw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-saanen-26-july-1970/) · `CC whisper`
+- [ ] **SA70T5** [Fear and pleasure are two sides of a coin](https://youtu.be/m4PCQ31JRFw) · `audio` · [t](https://kfoundation.org/transcript/public-talk-5-saanen-26-july-1970/)
 > [!quote]- 26 July 1970
 > When you face physical danger is there fear?
 >
@@ -11411,7 +11411,7 @@ Saanen · 16 July – 9 August 1970 · 15 episodes · 19 h 30 min ^sa70t1-7
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA70T6** [Can the mind ever be free of conditioning?](https://youtu.be/mUg_zPT0ZNs) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-saanen-28-july-1970/) · `CC whisper`
+- [ ] **SA70T6** [Can the mind ever be free of conditioning?](https://youtu.be/mUg_zPT0ZNs) · `audio` · [t](https://kfoundation.org/transcript/public-talk-6-saanen-28-july-1970/)
 > [!quote]- 28 July 1970
 > Why has the mind let itself be conditioned?
 >
@@ -11431,7 +11431,7 @@ Saanen · 16 July – 9 August 1970 · 15 episodes · 19 h 30 min ^sa70t1-7
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA70T7** [Can the brain be quiet?](https://youtu.be/7UF4rJ62M54) · [📄 transcript](https://kfoundation.org/transcript/public-talk-7-saanen-30-july-1970/) · `CC whisper`
+- [ ] **SA70T7** [Can the brain be quiet?](https://youtu.be/7UF4rJ62M54) · `audio` · [t](https://kfoundation.org/transcript/public-talk-7-saanen-30-july-1970/)
 > [!quote]- 30 July 1970
 > Can the old brain be completely quiet and only awaken when it is necessary to operate and function?
 >
@@ -11449,7 +11449,7 @@ Saanen · 16 July – 9 August 1970 · 15 episodes · 19 h 30 min ^sa70t1-7
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA70D1** [How shall I know myself?](https://youtu.be/yVHoQc98BEc) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-saanen-2-august-1970/) · `CC whisper`
+- [ ] **SA70D1** [How shall I know myself?](https://youtu.be/yVHoQc98BEc) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-1-saanen-2-august-1970/)
 > [!quote]- 2 August 1970
 > Will I learn about myself according to philosophers, teachers, saviours or priests?
 >
@@ -11465,7 +11465,7 @@ Saanen · 16 July – 9 August 1970 · 15 episodes · 19 h 30 min ^sa70t1-7
 >
 > If you are the fear, what happens?
 
-- [ ] 🎧 **SA70D2** [Attachment is an escape](https://youtu.be/-ZcDGO3YY4Y) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-saanen-3-august-1970/) · `CC whisper`
+- [ ] **SA70D2** [Attachment is an escape](https://youtu.be/-ZcDGO3YY4Y) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-2-saanen-3-august-1970/)
 > [!quote]- 3 August 1970
 > Q: What is the effect of fear on the mind and on one's life?
 >
@@ -11481,7 +11481,7 @@ Saanen · 16 July – 9 August 1970 · 15 episodes · 19 h 30 min ^sa70t1-7
 >
 > If you see the truth that attachment and dependency are escapes, will you still try to escape?
 
-- [ ] 🎧 **SA70D3** [The mind that breeds habits](https://youtu.be/pYdZfpO1Mso) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-3-saanen-4-august-1970/) · `CC whisper`
+- [ ] **SA70D3** [The mind that breeds habits](https://youtu.be/pYdZfpO1Mso) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-3-saanen-4-august-1970/)
 > [!quote]- 4 August 1970
 > Q: How does the mind watch the whole of the habit in which it lives?
 >
@@ -11495,7 +11495,7 @@ Saanen · 16 July – 9 August 1970 · 15 episodes · 19 h 30 min ^sa70t1-7
 >
 > To discover something totally new and fresh the past must end.
 
-- [ ] 🎧 **SA70D4** [The mind is crowded with the known](https://youtu.be/uzTdAbTQknQ) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-4-saanen-5-august-1970/) · `CC whisper`
+- [ ] **SA70D4** [The mind is crowded with the known](https://youtu.be/uzTdAbTQknQ) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-4-saanen-5-august-1970/)
 > [!quote]- 5 August 1970
 > Q: What is the basis of fragmentation in life?
 >
@@ -11511,7 +11511,7 @@ Saanen · 16 July – 9 August 1970 · 15 episodes · 19 h 30 min ^sa70t1-7
 >
 > Can the mind empty itself of the known? If you put this question with tremendous earnestness, seriousness and passion then you will find out.
 
-- [ ] 🎧 **SA70D5** [The danger of conditioning](https://youtu.be/hYoR_reB3Sg) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-5-saanen-6-august-1970/) · `CC whisper`
+- [ ] **SA70D5** [The danger of conditioning](https://youtu.be/hYoR_reB3Sg) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-5-saanen-6-august-1970/)
 > [!quote]- 6 August 1970
 > Q: Can inner revolution change the outer structure of society?
 >
@@ -11523,7 +11523,7 @@ Saanen · 16 July – 9 August 1970 · 15 episodes · 19 h 30 min ^sa70t1-7
 >
 > If you can free the mind you will find the greatest mystery, and the beauty of that mystery.
 
-- [ ] 🎧 **SA70D6** [The brain demands order](https://youtu.be/AkfVoPdrMGA) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-6-saanen-7-august-1970/) · `CC whisper`
+- [ ] **SA70D6** [The brain demands order](https://youtu.be/AkfVoPdrMGA) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-6-saanen-7-august-1970/)
 > [!quote]- 7 August 1970
 > Q: Are the conscious and unconscious one movement?
 >
@@ -11541,7 +11541,7 @@ Saanen · 16 July – 9 August 1970 · 15 episodes · 19 h 30 min ^sa70t1-7
 >
 > The mind demands order. Order implies the ending of a problem as it arises. Don't bear it as burden; end it.
 
-- [ ] 🎧 **SA70D7** [A brain that is completely attentive](https://youtu.be/9rUMujtcG3I) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-7-saanen-8-august-1970/) · `CC whisper`
+- [ ] **SA70D7** [A brain that is completely attentive](https://youtu.be/9rUMujtcG3I) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-7-saanen-8-august-1970/)
 > [!quote]- 8 August 1970
 > Q: Can the mind go beyond limited consciousness?
 >
@@ -11555,7 +11555,7 @@ Saanen · 16 July – 9 August 1970 · 15 episodes · 19 h 30 min ^sa70t1-7
 >
 > What happens to a brain that is completely attentive?
 
-- [ ] 🎧 **SA70D8** [Seeking security](https://youtu.be/v5WgR45cVFY) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-8-saanen-9-august-1970/) · `CC whisper`
+- [ ] **SA70D8** [Seeking security](https://youtu.be/v5WgR45cVFY) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-8-saanen-9-august-1970/)
 > [!quote]- 9 August 1970
 > Q: What takes place when the mind is attentive?
 >
@@ -11570,7 +11570,7 @@ Saanen · 16 July – 9 August 1970 · 15 episodes · 19 h 30 min ^sa70t1-7
 ### SA71T1-7 · Learning implies a mind that doesn't know
 Saanen · 18 July – 10 August 1971 · 14 episodes · 18 h 25 min ^sa71t1-7
 
-- [ ] 🎧 **SA71T1** [What is your deep interest in life?](https://youtu.be/STNrXwGf4bI) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-saanen-18-july-1971/) · `CC YouTube`
+- [ ] **SA71T1** [What is your deep interest in life?](https://youtu.be/STNrXwGf4bI) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-saanen-18-july-1971/)
 > [!quote]- 18 July 1971
 > What is your real, deep interest in life?
 >
@@ -11584,7 +11584,7 @@ Saanen · 18 July – 10 August 1971 · 14 episodes · 18 h 25 min ^sa71t1-7
 >
 > Q: Demonstrating against wars.
 
-- [ ] 🎧 **SA71T2** [How is one to bring about order in oneself without any conflict?](https://youtu.be/8cidenqUk1s) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-saanen-20-july-1971/) · `CC YouTube`
+- [ ] **SA71T2** [How is one to bring about order in oneself without any conflict?](https://youtu.be/8cidenqUk1s) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-saanen-20-july-1971/)
 > [!quote]- 20 July 1971
 > How is one to bring about order in oneself without any conflict, and not make it merely habitual, routine, mechanical and neurotic?
 >
@@ -11594,7 +11594,7 @@ Saanen · 18 July – 10 August 1971 · 14 episodes · 18 h 25 min ^sa71t1-7
 >
 > Have you ever looked at yourself?
 
-- [ ] 🎧 **SA71T3** [Looking at oneself without division](https://youtu.be/Dr1blrmXEsg) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-saanen-22-july-1971/) · `CC YouTube`
+- [ ] **SA71T3** [Looking at oneself without division](https://youtu.be/Dr1blrmXEsg) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-saanen-22-july-1971/)
 > [!quote]- 22 July 1971
 > Is it possible to look at ourselves non-analytically and therefore observe without the ‘me’ observing?
 >
@@ -11608,7 +11608,7 @@ Saanen · 18 July – 10 August 1971 · 14 episodes · 18 h 25 min ^sa71t1-7
 >
 > Conflict.
 
-- [ ] 🎧 **SA71T4** [What is right relationship?](https://youtu.be/h8FtTo-nJaI) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-saanen-25-july-1971/) · `CC YouTube`
+- [ ] **SA71T4** [What is right relationship?](https://youtu.be/h8FtTo-nJaI) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-saanen-25-july-1971/)
 > [!quote]- 25 July 1971
 > Loneliness in relationships.
 >
@@ -11624,7 +11624,7 @@ Saanen · 18 July – 10 August 1971 · 14 episodes · 18 h 25 min ^sa71t1-7
 >
 > Q: Drugs.
 
-- [ ] 🎧 **SA71T5** [Can the mind be completely free of any distorting factor?](https://youtu.be/9wbJXBWuVd4) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-saanen-27-july-1971/) · `CC YouTube`
+- [ ] **SA71T5** [Can the mind be completely free of any distorting factor?](https://youtu.be/9wbJXBWuVd4) · `audio` · [t](https://kfoundation.org/transcript/public-talk-5-saanen-27-july-1971/)
 > [!quote]- 27 July 1971
 > We have given tremendous importance to the functioning of thought – logically, objectively, irrationally, or neurotically.
 >
@@ -11636,7 +11636,7 @@ Saanen · 18 July – 10 August 1971 · 14 episodes · 18 h 25 min ^sa71t1-7
 >
 > Can I observe myself totally at a glance?
 
-- [ ] 🎧 **SA71T6** [Does having concepts waste energy?](https://youtu.be/DHDmoohaWks) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-saanen-29-july-1971/) · `CC YouTube`
+- [ ] **SA71T6** [Does having concepts waste energy?](https://youtu.be/DHDmoohaWks) · `audio` · [t](https://kfoundation.org/transcript/public-talk-6-saanen-29-july-1971/)
 > [!quote]- 29 July 1971
 > One needs a great deal of energy, vitality, interest, intensity and passion to bring about a radical change in ourselves and in the world.
 >
@@ -11652,7 +11652,7 @@ Saanen · 18 July – 10 August 1971 · 14 episodes · 18 h 25 min ^sa71t1-7
 >
 > Q: I wonder if armaments and wars are consequences of culture, or of a lack of culture.
 
-- [ ] 🎧 **SA71T7** [What is the relationship between thought and intelligence?](https://youtu.be/Ds6jL0a801w) · [📄 transcript](https://kfoundation.org/transcript/public-talk-7-saanen-1-august-1971/) · `CC YouTube`
+- [ ] **SA71T7** [What is the relationship between thought and intelligence?](https://youtu.be/Ds6jL0a801w) · `audio` · [t](https://kfoundation.org/transcript/public-talk-7-saanen-1-august-1971/)
 > [!quote]- 1 August 1971
 > Where there is space there is silence.
 >
@@ -11668,7 +11668,7 @@ Saanen · 18 July – 10 August 1971 · 14 episodes · 18 h 25 min ^sa71t1-7
 >
 > Q: Awareness and sleep.
 
-- [ ] 🎧 **SA71D1** [Knowing the content of my consciousness](https://youtu.be/ohhyZ7fiZjw) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-saanen-4-august-1971/) · `CC YouTube`
+- [ ] **SA71D1** [Knowing the content of my consciousness](https://youtu.be/ohhyZ7fiZjw) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-1-saanen-4-august-1971/)
 > [!quote]- 4 August 1971
 > Q: Is it possible to see the whole movement of life totally and not fragmentarily?
 >
@@ -11678,7 +11678,7 @@ Saanen · 18 July – 10 August 1971 · 14 episodes · 18 h 25 min ^sa71t1-7
 >
 > What has taken place to a mind that started inquiring into its content and discovered the extraordinary division, the contradictions, the fragmentation, the assertions, the aggression?
 
-- [ ] 🎧 **SA71D2** [The old must be silent to discover the new](https://youtu.be/UYNxFFLJktk) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-saanen-5-august-1971/) · `CC YouTube`
+- [ ] **SA71D2** [The old must be silent to discover the new](https://youtu.be/UYNxFFLJktk) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-2-saanen-5-august-1971/)
 > [!quote]- 5 August 1971
 > What is the relationship between intelligence and thought, and between silence and death.
 >
@@ -11688,7 +11688,7 @@ Saanen · 18 July – 10 August 1971 · 14 episodes · 18 h 25 min ^sa71t1-7
 >
 > What do we mean by the word intelligence?
 
-- [ ] 🎧 **SA71D3** [Harmony of the mind, heart and body](https://youtu.be/I4sASFATwW0) · [📄 transcript](https://kfoundation.org/transcript/public-questions-3-saanen-6-august-1971/) · `CC YouTube`
+- [ ] **SA71D3** [Harmony of the mind, heart and body](https://youtu.be/I4sASFATwW0) · `audio` · [t](https://kfoundation.org/transcript/public-questions-3-saanen-6-august-1971/)
 > [!quote]- 6 August 1971
 > Q: What do you mean by harmony between the mind, the heart and the body?
 >
@@ -11698,7 +11698,7 @@ Saanen · 18 July – 10 August 1971 · 14 episodes · 18 h 25 min ^sa71t1-7
 >
 > Is intelligence out of time?
 
-- [ ] 🎧 **SA71D4** [Thinking about the future breeds fear](https://youtu.be/pC6r-URDkdM) · [📄 transcript](https://kfoundation.org/transcript/public-questions-4-saanen-7-august-1971/) · `CC YouTube`
+- [ ] **SA71D4** [Thinking about the future breeds fear](https://youtu.be/pC6r-URDkdM) · `audio` · [t](https://kfoundation.org/transcript/public-questions-4-saanen-7-august-1971/)
 > [!quote]- 7 August 1971
 > Q: I would like to discuss fear and death and their relationship to intelligence and thought.
 >
@@ -11706,7 +11706,7 @@ Saanen · 18 July – 10 August 1971 · 14 episodes · 18 h 25 min ^sa71t1-7
 >
 > Why does thought think about the future and breed fear?
 
-- [ ] 🎧 **SA71D5** [Images prevent relationship](https://youtu.be/jSUp9oT_-bU) · [📄 transcript](https://kfoundation.org/transcript/public-questions-5-saanen-8-august-1971/) · `CC YouTube`
+- [ ] **SA71D5** [Images prevent relationship](https://youtu.be/jSUp9oT_-bU) · `audio` · [t](https://kfoundation.org/transcript/public-questions-5-saanen-8-august-1971/)
 > [!quote]- 8 August 1971
 > Fear and its relationship to thought.
 >
@@ -11720,7 +11720,7 @@ Saanen · 18 July – 10 August 1971 · 14 episodes · 18 h 25 min ^sa71t1-7
 >
 > Can the brain never be hurt?
 
-- [ ] 🎧 **SA71D6** [How are we going to teach our children?](https://youtu.be/wri_yO61jsw) · [📄 transcript](https://kfoundation.org/transcript/public-questions-6-saanen-9-august-1971/) · `CC YouTube`
+- [ ] **SA71D6** [How are we going to teach our children?](https://youtu.be/wri_yO61jsw) · `audio` · [t](https://kfoundation.org/transcript/public-questions-6-saanen-9-august-1971/)
 > [!quote]- 9 August 1971
 > Is there a difference between education and learning?
 >
@@ -11730,7 +11730,7 @@ Saanen · 18 July – 10 August 1971 · 14 episodes · 18 h 25 min ^sa71t1-7
 >
 > How are we going to teach our children?
 
-- [ ] 🎧 **SA71D7** [What is a religious life?](https://youtu.be/7Ycdi5AzqFM) · [📄 transcript](https://kfoundation.org/transcript/public-questions-7-saanen-10-august-1971/) · `CC YouTube`
+- [ ] **SA71D7** [What is a religious life?](https://youtu.be/7Ycdi5AzqFM) · `audio` · [t](https://kfoundation.org/transcript/public-questions-7-saanen-10-august-1971/)
 > [!quote]- 10 August 1971
 > What is a religious life?
 >
@@ -11743,7 +11743,7 @@ Saanen · 18 July – 10 August 1971 · 14 episodes · 18 h 25 min ^sa71t1-7
 ### SA72T1-7 · There is insight when thought is absent
 Saanen · 16 July – 8 August 1972 · 14 episodes · 19 h 42 min ^sa72t1-7
 
-- [ ] 🎧 **SA72T1** [Can I see wholly?](https://youtu.be/A1yosDm67U8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-saanen-16-july-1972/) · `CC YouTube`
+- [ ] **SA72T1** [Can I see wholly?](https://youtu.be/A1yosDm67U8) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-saanen-16-july-1972/)
 > [!quote]- 16 July 1972
 > Do we act casually, expecting division to end as a result of outer environment?
 >
@@ -11765,7 +11765,7 @@ Saanen · 16 July – 8 August 1972 · 14 episodes · 19 h 42 min ^sa72t1-7
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **SA72T2** [What is it to be creative?](https://youtu.be/Y9xTLLzApxc) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-saanen-18-july-1972/) · `CC YouTube`
+- [ ] **SA72T2** [What is it to be creative?](https://youtu.be/Y9xTLLzApxc) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-saanen-18-july-1972/)
 > [!quote]- 18 July 1972
 > Not being deeply creative we escape from the fact of deep frustration.
 >
@@ -11787,7 +11787,7 @@ Saanen · 16 July – 8 August 1972 · 14 episodes · 19 h 42 min ^sa72t1-7
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **SA72T3** [Thought and its limitations](https://youtu.be/fQavBtS76dw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-saanen-20-july-1972/) · `CC YouTube`
+- [ ] **SA72T3** [Thought and its limitations](https://youtu.be/fQavBtS76dw) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-saanen-20-july-1972/)
 > [!quote]- 20 July 1972
 > Can thought investigate something which is not of time, experience and knowledge?
 >
@@ -11805,7 +11805,7 @@ Saanen · 16 July – 8 August 1972 · 14 episodes · 19 h 42 min ^sa72t1-7
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **SA72T4** [Can the mind be totally unconditioned?](https://youtu.be/BO2f-PNQHvQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-saanen-23-july-1972/) · `CC YouTube`
+- [ ] **SA72T4** [Can the mind be totally unconditioned?](https://youtu.be/BO2f-PNQHvQ) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-saanen-23-july-1972/)
 > [!quote]- 23 July 1972
 > Society, culture and economic divisions have created images in us.
 >
@@ -11823,7 +11823,7 @@ Saanen · 16 July – 8 August 1972 · 14 episodes · 19 h 42 min ^sa72t1-7
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **SA72T5** [Will the discovery of the cause of suffering end it?](https://youtu.be/bpz7bMRI8To) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-saanen-25-july-1972/) · `CC YouTube`
+- [ ] **SA72T5** [Will the discovery of the cause of suffering end it?](https://youtu.be/bpz7bMRI8To) · `audio` · [t](https://kfoundation.org/transcript/public-talk-5-saanen-25-july-1972/)
 > [!quote]- 25 July 1972
 > Is sorrow ignorance of oneself?
 >
@@ -11845,7 +11845,7 @@ Saanen · 16 July – 8 August 1972 · 14 episodes · 19 h 42 min ^sa72t1-7
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **SA72T6** [Pleasure, joy and death](https://youtu.be/QeMCHNYvbxY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-saanen-27-july-1972/) · `CC YouTube`
+- [ ] **SA72T6** [Pleasure, joy and death](https://youtu.be/QeMCHNYvbxY) · `audio` · [t](https://kfoundation.org/transcript/public-talk-6-saanen-27-july-1972/)
 > [!quote]- 27 July 1972
 > Does the mind have any existence apart from the thing to which it is attached?
 >
@@ -11863,7 +11863,7 @@ Saanen · 16 July – 8 August 1972 · 14 episodes · 19 h 42 min ^sa72t1-7
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **SA72T7** [Religion and meditation](https://youtu.be/48nPpIj6pq0) · [📄 transcript](https://kfoundation.org/transcript/public-talk-7-saanen-30-july-1972/) · `CC YouTube`
+- [ ] **SA72T7** [Religion and meditation](https://youtu.be/48nPpIj6pq0) · `audio` · [t](https://kfoundation.org/transcript/public-talk-7-saanen-30-july-1972/)
 > [!quote]- 30 July 1972
 > Why have we divided life into spirit and matter?
 >
@@ -11883,7 +11883,7 @@ Saanen · 16 July – 8 August 1972 · 14 episodes · 19 h 42 min ^sa72t1-7
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **SA72D1** [The observer and the observed](https://youtu.be/ezSc3PjusDo) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-saanen-2-august-1972/) · `CC YouTube`
+- [ ] **SA72D1** [The observer and the observed](https://youtu.be/ezSc3PjusDo) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-1-saanen-2-august-1972/)
 > [!quote]- 2 August 1972
 > Q: How can I learn about myself?
 >
@@ -11897,7 +11897,7 @@ Saanen · 16 July – 8 August 1972 · 14 episodes · 19 h 42 min ^sa72t1-7
 >
 > Can the mind respond totally to every challenge so that there is no conflict and therefore no observer?
 
-- [ ] 🎧 **SA72D2** [The problem of existence](https://youtu.be/T7N3_8380gs) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-saanen-3-august-1972/) · `CC YouTube`
+- [ ] **SA72D2** [The problem of existence](https://youtu.be/T7N3_8380gs) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-2-saanen-3-august-1972/)
 > [!quote]- 3 August 1972
 > Q: What is the factor of distortion in life?
 >
@@ -11909,7 +11909,7 @@ Saanen · 16 July – 8 August 1972 · 14 episodes · 19 h 42 min ^sa72t1-7
 >
 > A mind that is acting in the past or in the future, that is caught in nationalism or religious beliefs, contributes to war.
 
-- [ ] 🎧 **SA72D3** [Total attention](https://youtu.be/6nE_1PCU2jQ) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-3-saanen-4-august-1972/) · `CC YouTube`
+- [ ] **SA72D3** [Total attention](https://youtu.be/6nE_1PCU2jQ) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-3-saanen-4-august-1972/)
 > [!quote]- 4 August 1972
 > Q: Can one sustain total attention?
 >
@@ -11925,7 +11925,7 @@ Saanen · 16 July – 8 August 1972 · 14 episodes · 19 h 42 min ^sa72t1-7
 >
 > What takes place when there is no identification? We then deal with facts and that gives tremendous vitality.
 
-- [ ] 🎧 **SA72D4** [Fragmentary action and total action](https://youtu.be/6C8YLgoaQMs) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-4-saanen-5-august-1972/) · `CC YouTube`
+- [ ] **SA72D4** [Fragmentary action and total action](https://youtu.be/6C8YLgoaQMs) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-4-saanen-5-august-1972/)
 > [!quote]- 5 August 1972
 > Discussion with young people
 >
@@ -11941,7 +11941,7 @@ Saanen · 16 July – 8 August 1972 · 14 episodes · 19 h 42 min ^sa72t1-7
 >
 > There is an action which is totally complete when there is no ideation or prejudice. Being young, can you listen with a mind that is young?
 
-- [ ] 🎧 **SA72D5** [Conclusions prevent looking](https://youtu.be/Zg5wsddr9o8) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-5-saanen-6-august-1972/) · `CC whisper`
+- [ ] **SA72D5** [Conclusions prevent looking](https://youtu.be/Zg5wsddr9o8) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-5-saanen-6-august-1972/)
 > [!quote]- 6 August 1972
 > Q: Is it possible to learn what observation is?
 >
@@ -11955,7 +11955,7 @@ Saanen · 16 July – 8 August 1972 · 14 episodes · 19 h 42 min ^sa72t1-7
 >
 > See yourself without any image and realize that you are nothing. In that there is vast beauty. Then you will know what truth is.
 
-- [ ] 🎧 **SA72D6** [The sacred in life](https://youtu.be/BtC8A9WqWNg) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-6-saanen-7-august-1972/) · `CC YouTube`
+- [ ] **SA72D6** [The sacred in life](https://youtu.be/BtC8A9WqWNg) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-6-saanen-7-august-1972/)
 > [!quote]- 7 August 1972
 > Q: What is the significance of sleep, death, dreams and meditation?
 >
@@ -11969,7 +11969,7 @@ Saanen · 16 July – 8 August 1972 · 14 episodes · 19 h 42 min ^sa72t1-7
 >
 > Out of emptiness, space, silence thought can operate.
 
-- [ ] 🎧 **SA72D7** [Are you aware of your conditioning?](https://youtu.be/ZRU5_EZJQys) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-7-saanen-8-august-1972/) · `CC YouTube`
+- [ ] **SA72D7** [Are you aware of your conditioning?](https://youtu.be/ZRU5_EZJQys) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-7-saanen-8-august-1972/)
 > [!quote]- 8 August 1972
 > Is time needed to be free of conditioning?
 >
@@ -11986,7 +11986,7 @@ Saanen · 16 July – 8 August 1972 · 14 episodes · 19 h 42 min ^sa72t1-7
 ### SA73T1-7 · A mind that seeks truth must be free of the observer
 Saanen · 15 July – 7 August 1973 · 14 episodes · 19 h 05 min ^sa73t1-7
 
-- [ ] 🎧 **SA73T1** [Can the mind change radically outside of time?](https://youtu.be/0bqxwHabmxQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-saanen-15-july-1973/) · `CC YouTube`
+- [ ] **SA73T1** [Can the mind change radically outside of time?](https://youtu.be/0bqxwHabmxQ) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-saanen-15-july-1973/)
 > [!quote]- 15 July 1973
 > Can my mind look not only at particular problems but at the world problem?
 >
@@ -12006,7 +12006,7 @@ Saanen · 15 July – 7 August 1973 · 14 episodes · 19 h 05 min ^sa73t1-7
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA73T2** [Can the mind choicelessly see its conditioning?](https://youtu.be/lGlZFekKNPo) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-saanen-17-july-1973/) · `CC YouTube`
+- [ ] **SA73T2** [Can the mind choicelessly see its conditioning?](https://youtu.be/lGlZFekKNPo) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-saanen-17-july-1973/)
 > [!quote]- 17 July 1973
 > How can outward change be brought about in relation to inward change?
 >
@@ -12022,7 +12022,7 @@ Saanen · 15 July – 7 August 1973 · 14 episodes · 19 h 05 min ^sa73t1-7
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA73T3** [Can thought explore consciousness?](https://youtu.be/JS40fogt8vw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-saanen-19-july-1973/) · `CC YouTube`
+- [ ] **SA73T3** [Can thought explore consciousness?](https://youtu.be/JS40fogt8vw) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-saanen-19-july-1973/)
 > [!quote]- 19 July 1973
 > Not to be involved in the world and yet live in it.
 >
@@ -12044,7 +12044,7 @@ Saanen · 15 July – 7 August 1973 · 14 episodes · 19 h 05 min ^sa73t1-7
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA73T4** [Can thought reveal the meaning of life?](https://youtu.be/iWfiTbC2dfo) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-saanen-22-july-1973/) · `CC YouTube`
+- [ ] **SA73T4** [Can thought reveal the meaning of life?](https://youtu.be/iWfiTbC2dfo) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-saanen-22-july-1973/)
 > [!quote]- 22 July 1973
 > Is purpose the same as meaning?
 >
@@ -12062,7 +12062,7 @@ Saanen · 15 July – 7 August 1973 · 14 episodes · 19 h 05 min ^sa73t1-7
 >
 > Can the mind realize there is nothing permanent?
 
-- [ ] 🎧 **SA73T5** [What is the action of total inaction?](https://youtu.be/mgGUnwKeBT0) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-saanen-24-july-1973/) · `CC YouTube`
+- [ ] **SA73T5** [What is the action of total inaction?](https://youtu.be/mgGUnwKeBT0) · `audio` · [t](https://kfoundation.org/transcript/public-talk-5-saanen-24-july-1973/)
 > [!quote]- 24 July 1973
 > What is the relationship between action and the realization of the meaning of life?
 >
@@ -12078,7 +12078,7 @@ Saanen · 15 July – 7 August 1973 · 14 episodes · 19 h 05 min ^sa73t1-7
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA73T6** [Can death be brought into the field of the known?](https://youtu.be/zL5mm9nuHvo) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-saanen-26-july-1973/) · `CC YouTube`
+- [ ] **SA73T6** [Can death be brought into the field of the known?](https://youtu.be/zL5mm9nuHvo) · `audio` · [t](https://kfoundation.org/transcript/public-talk-6-saanen-26-july-1973/)
 > [!quote]- 26 July 1973
 > What is sorrow and is there ever an end to it?
 >
@@ -12098,7 +12098,7 @@ Saanen · 15 July – 7 August 1973 · 14 episodes · 19 h 05 min ^sa73t1-7
 >
 > Can you see a sunset with all its glory, delight in it and die to it?
 
-- [ ] 🎧 **SA73T7** [What is religion and what is meditation?](https://youtu.be/2pj5bap6iBk) · [📄 transcript](https://kfoundation.org/transcript/public-talk-7-saanen-29-july-1973/) · `CC YouTube`
+- [ ] **SA73T7** [What is religion and what is meditation?](https://youtu.be/2pj5bap6iBk) · `audio` · [t](https://kfoundation.org/transcript/public-talk-7-saanen-29-july-1973/)
 > [!quote]- 29 July 1973
 > Do I understand the statement ‘I am the world and the world is me’ only as an idea?
 >
@@ -12116,7 +12116,7 @@ Saanen · 15 July – 7 August 1973 · 14 episodes · 19 h 05 min ^sa73t1-7
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA73D1** [How does one observe?](https://youtu.be/-X6ioNJShmE) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-saanen-1-august-1973/) · `CC whisper`
+- [ ] **SA73D1** [How does one observe?](https://youtu.be/-X6ioNJShmE) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-1-saanen-1-august-1973/)
 > [!quote]- 1 August 1973
 > Q: What is the observed without the observer?
 >
@@ -12134,7 +12134,7 @@ Saanen · 15 July – 7 August 1973 · 14 episodes · 19 h 05 min ^sa73t1-7
 >
 > Look at the fact without a single image and see what an extraordinary change takes place. It is like having a young mind.
 
-- [ ] 🎧 **SA73D2** [Choice, will and action](https://youtu.be/mGsKWoTP27M) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-saanen-2-august-1973/) · `CC YouTube`
+- [ ] **SA73D2** [Choice, will and action](https://youtu.be/mGsKWoTP27M) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-2-saanen-2-august-1973/)
 > [!quote]- 2 August 1973
 > What is an action uninfluenced by the environment?
 >
@@ -12144,7 +12144,7 @@ Saanen · 15 July – 7 August 1973 · 14 episodes · 19 h 05 min ^sa73t1-7
 >
 > It is the intelligence born of wisdom that acts. It opens the door to a daily life that is completely simple.
 
-- [ ] 🎧 **SA73D3** [Relationship without dependence](https://youtu.be/G_cFXay6q3M) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-3-saanen-3-august-1973/) · `CC YouTube`
+- [ ] **SA73D3** [Relationship without dependence](https://youtu.be/G_cFXay6q3M) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-3-saanen-3-august-1973/)
 > [!quote]- 3 August 1973
 > Q: What is the relationship of a human being who is not at all dependent?
 >
@@ -12162,7 +12162,7 @@ Saanen · 15 July – 7 August 1973 · 14 episodes · 19 h 05 min ^sa73t1-7
 >
 > In the great depth of sufficiency there is no loneliness or ambition. That is love.
 
-- [ ] 🎧 **SA73D4** [Fear is a destructive poison](https://youtu.be/UowxT_TdGRA) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-4-saanen-4-august-1973/) · `CC YouTube`
+- [ ] **SA73D4** [Fear is a destructive poison](https://youtu.be/UowxT_TdGRA) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-4-saanen-4-august-1973/)
 > [!quote]- 4 August 1973
 > Can the mind ever be free of fear?
 >
@@ -12176,7 +12176,7 @@ Saanen · 15 July – 7 August 1973 · 14 episodes · 19 h 05 min ^sa73t1-7
 >
 > Thought can never be still. What is the quality of a mind that sees thought cannot stop?
 
-- [ ] 🎧 **SA73D5** [Are you aware?](https://youtu.be/KeGwVMbcoro) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-5-saanen-5-august-1973/) · `CC YouTube`
+- [ ] **SA73D5** [Are you aware?](https://youtu.be/KeGwVMbcoro) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-5-saanen-5-august-1973/)
 > [!quote]- 5 August 1973
 > Q: Can one observe and go beyond oneself?
 >
@@ -12194,7 +12194,7 @@ Saanen · 15 July – 7 August 1973 · 14 episodes · 19 h 05 min ^sa73t1-7
 >
 > A mind that seeks truth must be free of the observer. Out of that comes a flower that blossoms in goodness, an extraordinary movement of love.
 
-- [ ] 🎧 **SA73D6** [Are life and death two separate things?](https://youtu.be/W1m4ifETFFs) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-6-saanen-6-august-1973/) · `CC YouTube`
+- [ ] **SA73D6** [Are life and death two separate things?](https://youtu.be/W1m4ifETFFs) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-6-saanen-6-august-1973/)
 > [!quote]- 6 August 1973
 > Q: What makes the mind cling to something transient?
 >
@@ -12208,7 +12208,7 @@ Saanen · 15 July – 7 August 1973 · 14 episodes · 19 h 05 min ^sa73t1-7
 >
 > Life, love and death are the same thing. A mind that is not in conflict is free from death.
 
-- [ ] 🎧 **SA73D7** [Where there is intelligence there is order](https://youtu.be/WEoJmdY-OzQ) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-7-saanen-7-august-1973/) · `CC YouTube`
+- [ ] **SA73D7** [Where there is intelligence there is order](https://youtu.be/WEoJmdY-OzQ) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-7-saanen-7-august-1973/)
 > [!quote]- 7 August 1973
 > Q: Can the mind ever come upon something sacred?
 >
@@ -12231,7 +12231,7 @@ Saanen · 15 July – 7 August 1973 · 14 episodes · 19 h 05 min ^sa73t1-7
 ### SA74T1-7 · Is there a movement other than the movement of thought?
 Saanen · 14 July – 4 August 1974 · 12 episodes · 18 h 14 min ^sa74t1-7
 
-- [ ] 🎧 **SA74T1** [What is the operation of thought?](https://youtu.be/YyE_ebMsUdc) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-saanen-14-july-1974/) · `CC YouTube`
+- [ ] **SA74T1** [What is the operation of thought?](https://youtu.be/YyE_ebMsUdc) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-saanen-14-july-1974/)
 > [!quote]- 14 July 1974
 > In the world around us and inside us, is there a relationship between the inner and the outer?
 >
@@ -12249,7 +12249,7 @@ Saanen · 14 July – 4 August 1974 · 12 episodes · 18 h 14 min ^sa74t1-7
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA74T2** [Is there energy not based on idea or ideology?](https://youtu.be/OF9kw8obQcI) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-saanen-16-july-1974/) · `CC YouTube`
+- [ ] **SA74T2** [Is there energy not based on idea or ideology?](https://youtu.be/OF9kw8obQcI) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-saanen-16-july-1974/)
 > [!quote]- 16 July 1974
 > Why is thought divisive?
 >
@@ -12265,7 +12265,7 @@ Saanen · 14 July – 4 August 1974 · 12 episodes · 18 h 14 min ^sa74t1-7
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA74T3** [Can thought bring order?](https://youtu.be/xJvb49m6BRA) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-saanen-18-july-1974/) · `CC YouTube`
+- [ ] **SA74T3** [Can thought bring order?](https://youtu.be/xJvb49m6BRA) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-saanen-18-july-1974/)
 > [!quote]- 18 July 1974
 > Are thoughts, feelings, reactions and relationships merely mechanical? Is there any other movement?
 >
@@ -12285,7 +12285,7 @@ Saanen · 14 July – 4 August 1974 · 12 episodes · 18 h 14 min ^sa74t1-7
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA74T4** [Can the mind not be a slave to knowledge?](https://youtu.be/b-hz-SHRmRI) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-saanen-21-july-1974/) · `CC YouTube`
+- [ ] **SA74T4** [Can the mind not be a slave to knowledge?](https://youtu.be/b-hz-SHRmRI) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-saanen-21-july-1974/)
 > [!quote]- 21 July 1974
 > When consciousness invents a super-consciousness is it a part of thought aware of the past?
 >
@@ -12301,7 +12301,7 @@ Saanen · 14 July – 4 August 1974 · 12 episodes · 18 h 14 min ^sa74t1-7
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA74T5** [Wisdom comes through the understanding of suffering](https://youtu.be/AOTD3bJeJLA) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-saanen-23-july-1974/) · `CC YouTube`
+- [ ] **SA74T5** [Wisdom comes through the understanding of suffering](https://youtu.be/AOTD3bJeJLA) · `audio` · [t](https://kfoundation.org/transcript/public-talk-5-saanen-23-july-1974/)
 > [!quote]- 23 July 1974
 > Do we respond to the whole field of existence? Must not there be love to do that?
 >
@@ -12321,7 +12321,7 @@ Saanen · 14 July – 4 August 1974 · 12 episodes · 18 h 14 min ^sa74t1-7
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA74T6** [Are you seeking security in a concept?](https://youtu.be/m_9Zam-K9yo) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-saanen-25-july-1974/) · `CC YouTube`
+- [ ] **SA74T6** [Are you seeking security in a concept?](https://youtu.be/m_9Zam-K9yo) · `audio` · [t](https://kfoundation.org/transcript/public-talk-6-saanen-25-july-1974/)
 > [!quote]- 25 July 1974
 > Love and compassion is denied totally when you seek security in neurotic concepts.
 >
@@ -12337,7 +12337,7 @@ Saanen · 14 July – 4 August 1974 · 12 episodes · 18 h 14 min ^sa74t1-7
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA74T7** [Meditation is to discover an area in which there is no movement of thought](https://youtu.be/gucTwBelgaU) · [📄 transcript](https://kfoundation.org/transcript/public-talk-7-saanen-28-july-1974/) · `CC YouTube`
+- [ ] **SA74T7** [Meditation is to discover an area in which there is no movement of thought](https://youtu.be/gucTwBelgaU) · `audio` · [t](https://kfoundation.org/transcript/public-talk-7-saanen-28-july-1974/)
 > [!quote]- 28 July 1974
 > Has the world and its thought-based activity bred fear?
 >
@@ -12357,7 +12357,7 @@ Saanen · 14 July – 4 August 1974 · 12 episodes · 18 h 14 min ^sa74t1-7
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎧 **SA74D1** [Thought is not the instrument of change](https://youtu.be/zzRLIbFlpo4) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-saanen-31-july-1974/) · `CC YouTube`
+- [ ] **SA74D1** [Thought is not the instrument of change](https://youtu.be/zzRLIbFlpo4) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-1-saanen-31-july-1974/)
 > [!quote]- 31 July 1974
 > Q: How is thought to end completely?
 >
@@ -12373,7 +12373,7 @@ Saanen · 14 July – 4 August 1974 · 12 episodes · 18 h 14 min ^sa74t1-7
 >
 > Observe the world, nature, everything, including your own desires without a single movement of thought.
 
-- [ ] 🎧 **SA74D2** [Why is the mind attached?](https://youtu.be/RVh65PTsdtA) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-saanen-1-august-1974/) · `CC YouTube`
+- [ ] **SA74D2** [Why is the mind attached?](https://youtu.be/RVh65PTsdtA) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-2-saanen-1-august-1974/)
 > [!quote]- 1 August 1974
 > Q: Why is it so difficult to be free from attachment?
 >
@@ -12391,7 +12391,7 @@ Saanen · 14 July – 4 August 1974 · 12 episodes · 18 h 14 min ^sa74t1-7
 >
 > Every day is an ending of everything.
 
-- [ ] 🎧 **SA74D3** [What is our responsibility?](https://youtu.be/s06gKvnJobQ) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-3-saanen-2-august-1974/) · `CC YouTube`
+- [ ] **SA74D3** [What is our responsibility?](https://youtu.be/s06gKvnJobQ) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-3-saanen-2-august-1974/)
 > [!quote]- 2 August 1974
 > Q: How do I put the feeling of responsibility into action?
 >
@@ -12405,7 +12405,7 @@ Saanen · 14 July – 4 August 1974 · 12 episodes · 18 h 14 min ^sa74t1-7
 >
 > Seeing the world as it is and ourselves as we are, responsibility begins to awaken.
 
-- [ ] 🎧 **SA74D4** [What is the relationship between attention and lack of attention?](https://youtu.be/oDTsKAAfdpA) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-4-saanen-3-august-1974/) · `CC whisper`
+- [ ] **SA74D4** [What is the relationship between attention and lack of attention?](https://youtu.be/oDTsKAAfdpA) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-4-saanen-3-august-1974/)
 > [!quote]- 3 August 1974
 > We are educated to follow, accept and conform. This is tradition, second-hand.
 >
@@ -12421,7 +12421,7 @@ Saanen · 14 July – 4 August 1974 · 12 episodes · 18 h 14 min ^sa74t1-7
 >
 > There is attention the moment the mind is aware that it is inattentive.
 
-- [ ] 🎧 **SA74D5** [What is a chaste mind?](https://youtu.be/ba4IFN936wM) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-5-saanen-4-august-1974/) · `CC YouTube`
+- [ ] **SA74D5** [What is a chaste mind?](https://youtu.be/ba4IFN936wM) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-5-saanen-4-august-1974/)
 > [!quote]- 4 August 1974
 > The word ‘chaste’ means pure, clean, untouched.
 >
@@ -12438,7 +12438,7 @@ Saanen · 14 July – 4 August 1974 · 12 episodes · 18 h 14 min ^sa74t1-7
 ### SA75T1-7 · Is it possible for the stream of selfishness to end?
 Saanen · 13 July – 3 August 1975 · 12 episodes · 15 h 19 min ^sa75t1-7
 
-- [ ] 🎧 **SA75T1** [Reality and truth](https://youtu.be/oXqGF-JJu2E) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-saanen-13-july-1975/) · `CC whisper`
+- [ ] **SA75T1** [Reality and truth](https://youtu.be/oXqGF-JJu2E) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-saanen-13-july-1975/)
 > [!quote]- 13 July 1975
 > What will resolve our problems fundamentally if thought cannot?
 >
@@ -12452,7 +12452,7 @@ Saanen · 13 July – 3 August 1975 · 12 episodes · 15 h 19 min ^sa75t1-7
 >
 > Knowing the realities of the irrationality and rationality of thought, one asks if there is something beyond it.
 
-- [ ] 🎧 **SA75T2** [Can love exist in the field of reality?](https://youtu.be/Wd_X92ScsLA) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-saanen-15-july-1975/) · `CC YouTube`
+- [ ] **SA75T2** [Can love exist in the field of reality?](https://youtu.be/Wd_X92ScsLA) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-saanen-15-july-1975/)
 > [!quote]- 15 July 1975
 > What is the rational and irrational reality that thought has brought about which confuses man and distorts activity?
 >
@@ -12468,7 +12468,7 @@ Saanen · 13 July – 3 August 1975 · 12 episodes · 15 h 19 min ^sa75t1-7
 >
 > Can thought bring about in the field of reality a sense of complete compassion?
 
-- [ ] 🎧 **SA75T3** [Is there suffering when there is no attachment?](https://youtu.be/_wRMngF5L6s) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-saanen-17-july-1975/) · `CC YouTube`
+- [ ] **SA75T3** [Is there suffering when there is no attachment?](https://youtu.be/_wRMngF5L6s) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-saanen-17-july-1975/)
 > [!quote]- 17 July 1975
 > What is freedom in the field of reality, between two human beings who love each other?
 >
@@ -12480,7 +12480,7 @@ Saanen · 13 July – 3 August 1975 · 12 episodes · 15 h 19 min ^sa75t1-7
 >
 > If your suffering has ended how does it affect the suffering of humanity?
 
-- [ ] 🎧 **SA75T4** [Time, action and fear](https://youtu.be/2bN0FWhehhc) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-saanen-20-july-1975/) · `CC YouTube`
+- [ ] **SA75T4** [Time, action and fear](https://youtu.be/2bN0FWhehhc) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-saanen-20-july-1975/)
 > [!quote]- 20 July 1975
 > Our consciousness is its content. Is that consciousness within the area of time?
 >
@@ -12494,7 +12494,7 @@ Saanen · 13 July – 3 August 1975 · 12 episodes · 15 h 19 min ^sa75t1-7
 >
 > If you are nothing psychologically and so are completely secure, you will affect me who is uncertain, lonely, despairing and attached.
 
-- [ ] 🎧 **SA75T5** [Freedom, pleasure and joy](https://youtu.be/zNW3xCzP_H0) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-saanen-22-july-1975/) · `CC YouTube`
+- [ ] **SA75T5** [Freedom, pleasure and joy](https://youtu.be/zNW3xCzP_H0) · `audio` · [t](https://kfoundation.org/transcript/public-talk-5-saanen-22-july-1975/)
 > [!quote]- 22 July 1975
 > If I want to be free from something, it is a reaction which cultivates the opposite.
 >
@@ -12510,7 +12510,7 @@ Saanen · 13 July – 3 August 1975 · 12 episodes · 15 h 19 min ^sa75t1-7
 >
 > Is love to be hunted by thought?
 
-- [ ] 🎧 **SA75T6** [Can one living in the world of reality end selfishness?](https://youtu.be/fBK5z5i8lSU) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-saanen-24-july-1975/) · `CC YouTube`
+- [ ] **SA75T6** [Can one living in the world of reality end selfishness?](https://youtu.be/fBK5z5i8lSU) · `audio` · [t](https://kfoundation.org/transcript/public-talk-6-saanen-24-july-1975/)
 > [!quote]- 24 July 1975
 > Both at the conscious and at the deeper levels can time totally come to an end?
 >
@@ -12528,7 +12528,7 @@ Saanen · 13 July – 3 August 1975 · 12 episodes · 15 h 19 min ^sa75t1-7
 >
 > When you change deeply it affects the whole consciousness of mankind.
 
-- [ ] 🎧 **SA75T7** [The quality of energy which comes about through meditation](https://youtu.be/b_spfKqaVAQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-7-saanen-27-july-1975/) · `CC YouTube`
+- [ ] **SA75T7** [The quality of energy which comes about through meditation](https://youtu.be/b_spfKqaVAQ) · `audio` · [t](https://kfoundation.org/transcript/public-talk-7-saanen-27-july-1975/)
 > [!quote]- 27 July 1975
 > Is there another kind of energy than thought to solve the complex problems of human existence?
 >
@@ -12542,7 +12542,7 @@ Saanen · 13 July – 3 August 1975 · 12 episodes · 15 h 19 min ^sa75t1-7
 >
 > Is there a mystery thought cannot touch?
 
-- [ ] 🎧 **SA75D1** [Stepping out of the stream of selfishness](https://youtu.be/Z3goU6bjhFQ) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-saanen-30-july-1975/) · `CC YouTube`
+- [ ] **SA75D1** [Stepping out of the stream of selfishness](https://youtu.be/Z3goU6bjhFQ) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-1-saanen-30-july-1975/)
 > [!quote]- 30 July 1975
 > Q: How can one step out of the stream of selfishness?
 >
@@ -12556,7 +12556,7 @@ Saanen · 13 July – 3 August 1975 · 12 episodes · 15 h 19 min ^sa75t1-7
 >
 > If the brain cells have shaken themselves free from tradition how does the brain act in the world of reality?
 
-- [ ] 🎧 **SA75D2** [Thought and the centre](https://youtu.be/oVBrJbhZ4iM) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-saanen-31-july-1975/) · `CC whisper`
+- [ ] **SA75D2** [Thought and the centre](https://youtu.be/oVBrJbhZ4iM) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-2-saanen-31-july-1975/)
 > [!quote]- 31 July 1975
 > Q: How is the mind to see the totality of anything?
 >
@@ -12570,7 +12570,7 @@ Saanen · 13 July – 3 August 1975 · 12 episodes · 15 h 19 min ^sa75t1-7
 >
 > To perceive there must be space. There can be space only when there is no image, symbol, word or movement of thought.
 
-- [ ] 🎧 **SA75D3** [What is the relationship between truth and reality?](https://youtu.be/AS4fifHDU0M) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-3-saanen-1-august-1975/) · `CC YouTube`
+- [ ] **SA75D3** [What is the relationship between truth and reality?](https://youtu.be/AS4fifHDU0M) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-3-saanen-1-august-1975/)
 > [!quote]- 1 August 1975
 > Q: Is there such a thing as truth?
 >
@@ -12590,7 +12590,7 @@ Saanen · 13 July – 3 August 1975 · 12 episodes · 15 h 19 min ^sa75t1-7
 >
 > Q: What is the function of a teacher?
 
-- [ ] 🎧 **SA75D4** [Responsibility and meditation](https://youtu.be/iEDju3ojHhs) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-4-saanen-2-august-1975/) · `CC YouTube`
+- [ ] **SA75D4** [Responsibility and meditation](https://youtu.be/iEDju3ojHhs) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-4-saanen-2-august-1975/)
 > [!quote]- 2 August 1975
 > Q: Do you feel responsibility for what is happening in the world?
 >
@@ -12608,7 +12608,7 @@ Saanen · 13 July – 3 August 1975 · 12 episodes · 15 h 19 min ^sa75t1-7
 >
 > It is the responsibility of the parents and teachers to see that transformation takes place in the child.
 
-- [ ] 🎧 **SA75D5** [Space, love and compassion](https://youtu.be/oTwOhQK4BiA) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-5-saanen-3-august-1975/) · `CC YouTube`
+- [ ] **SA75D5** [Space, love and compassion](https://youtu.be/oTwOhQK4BiA) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-5-saanen-3-august-1975/)
 > [!quote]- 3 August 1975
 > Thought has created the centre and the centre thinks it is free of thought.
 >
@@ -12629,7 +12629,7 @@ Saanen · 13 July – 3 August 1975 · 12 episodes · 15 h 19 min ^sa75t1-7
 ### SA76T1-7 · You are only aware now, or never
 Saanen · 11 July – 1 August 1976 · 12 episodes · 15 h 36 min ^sa76t1-7
 
-- [ ] 🎧 **SA76T1** [What will change a human being?](https://youtu.be/hbGCZSIMFUk) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-saanen-11-july-1976/) · `CC YouTube`
+- [ ] **SA76T1** [What will change a human being?](https://youtu.be/hbGCZSIMFUk) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-saanen-11-july-1976/)
 > [!quote]- 11 July 1976
 > Why has man created the society and culture in which we live?
 >
@@ -12645,7 +12645,7 @@ Saanen · 11 July – 1 August 1976 · 12 episodes · 15 h 36 min ^sa76t1-7
 >
 > Questions from the audience followed the talk.
 
-- [ ] 🎬 **SA76T2** [Observation and fear](https://youtu.be/vN4i9KiNyoE) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-saanen-13-july-1976/) · `CC YouTube`
+- [ ] **SA76T2** [Observation and fear](https://youtu.be/vN4i9KiNyoE) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-saanen-13-july-1976/)
 > [!quote]- 13 July 1976
 > Is it possible not to register? If I keep on registering, the brain is always conditioning itself.
 >
@@ -12659,7 +12659,7 @@ Saanen · 11 July – 1 August 1976 · 12 episodes · 15 h 36 min ^sa76t1-7
 >
 > Note: a total of 30 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **SA76T3** [The impediments to radical transformation](https://youtu.be/lvO-ar68tsU) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-saanen-15-july-1976/) · `CC YouTube`
+- [ ] **SA76T3** [The impediments to radical transformation](https://youtu.be/lvO-ar68tsU) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-saanen-15-july-1976/)
 > [!quote]- 15 July 1976
 > Why don’t you, as a human being, change most profoundly?
 >
@@ -12679,7 +12679,7 @@ Saanen · 11 July – 1 August 1976 · 12 episodes · 15 h 36 min ^sa76t1-7
 >
 > Note: a total of 3 minutes and 24 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **SA76T4** [Can the content of consciousness free itself?](https://youtu.be/DXCrMx9XGSY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-saanen-18-july-1976/) · `CC YouTube`
+- [ ] **SA76T4** [Can the content of consciousness free itself?](https://youtu.be/DXCrMx9XGSY) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-saanen-18-july-1976/)
 > [!quote]- 18 July 1976
 > Is it at all possible for the content of consciousness to free itself from its own limitation?
 >
@@ -12695,7 +12695,7 @@ Saanen · 11 July – 1 August 1976 · 12 episodes · 15 h 36 min ^sa76t1-7
 >
 > Note: a total of 4 minutes and 11 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **SA76T5** [Suffering and love](https://youtu.be/DgJ_DtA5n7E) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-saanen-20-july-1976/) · `CC YouTube`
+- [ ] **SA76T5** [Suffering and love](https://youtu.be/DgJ_DtA5n7E) · `video` · [t](https://kfoundation.org/transcript/public-talk-5-saanen-20-july-1976/)
 > [!quote]- 20 July 1976
 > What actually is our relationship to each other in our daily life, and what is it based on?
 >
@@ -12711,7 +12711,7 @@ Saanen · 11 July – 1 August 1976 · 12 episodes · 15 h 36 min ^sa76t1-7
 >
 > Note: a total of 23 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **SA76T6** [Can attachment, belief, experience, knowledge, end now?](https://youtu.be/Sk84K1QfOGs) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-saanen-22-july-1976/) · `CC YouTube`
+- [ ] **SA76T6** [Can attachment, belief, experience, knowledge, end now?](https://youtu.be/Sk84K1QfOGs) · `video` · [t](https://kfoundation.org/transcript/public-talk-6-saanen-22-july-1976/)
 > [!quote]- 22 July 1976
 > Is there a ‘me’ when thought, which is a material process, comes to an end with death?
 >
@@ -12725,7 +12725,7 @@ Saanen · 11 July – 1 August 1976 · 12 episodes · 15 h 36 min ^sa76t1-7
 >
 > Note: a total of 7 minutes and 45 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **SA76T7** [When you are a light to yourself you are a light to the world](https://youtu.be/eyNeWEGgmFQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-7-saanen-25-july-1976/) · `CC YouTube`
+- [ ] **SA76T7** [When you are a light to yourself you are a light to the world](https://youtu.be/eyNeWEGgmFQ) · `video` · [t](https://kfoundation.org/transcript/public-talk-7-saanen-25-july-1976/)
 > [!quote]- 25 July 1976
 > There is no one to guide you, to tell you that you are progressing or to encourage you.
 >
@@ -12741,7 +12741,7 @@ Saanen · 11 July – 1 August 1976 · 12 episodes · 15 h 36 min ^sa76t1-7
 >
 > Note: a total of 22 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **SA76D1** [Why should we get hurt?](https://youtu.be/nITorjiuD1g) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-saanen-28-july-1976/) · `CC YouTube`
+- [ ] **SA76D1** [Why should we get hurt?](https://youtu.be/nITorjiuD1g) · `video` · [t](https://kfoundation.org/transcript/public-discussion-1-saanen-28-july-1976/)
 > [!quote]- 28 July 1976
 > Q: One feels held in, bound, enclosed - is it possible naturally to come out of that and flower?
 >
@@ -12753,7 +12753,7 @@ Saanen · 11 July – 1 August 1976 · 12 episodes · 15 h 36 min ^sa76t1-7
 >
 > Note: a total of 48 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **SA76D2** [How does understanding take place?](https://youtu.be/_KOMLIEHRrY) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-saanen-29-july-1976/) · `CC YouTube`
+- [ ] **SA76D2** [How does understanding take place?](https://youtu.be/_KOMLIEHRrY) · `video` · [t](https://kfoundation.org/transcript/public-discussion-2-saanen-29-july-1976/)
 > [!quote]- 29 July 1976
 > Q: Could we talk about the nature of understanding?
 >
@@ -12769,7 +12769,7 @@ Saanen · 11 July – 1 August 1976 · 12 episodes · 15 h 36 min ^sa76t1-7
 >
 > Note: a total of 23 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **SA76D3** [Judgement and death](https://youtu.be/qcrTlQ1qGf0) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-3-saanen-30-july-1976/) · `CC YouTube`
+- [ ] **SA76D3** [Judgement and death](https://youtu.be/qcrTlQ1qGf0) · `video` · [t](https://kfoundation.org/transcript/public-discussion-3-saanen-30-july-1976/)
 > [!quote]- 30 July 1976
 > Why do we judge, condemn, approve or accept? Why this constant movement of appreciation or depreciation?
 >
@@ -12783,7 +12783,7 @@ Saanen · 11 July – 1 August 1976 · 12 episodes · 15 h 36 min ^sa76t1-7
 >
 > Note: a total of 26 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **SA76D4** [On being a light to oneself](https://youtu.be/8b3qEe-Dc24) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-4-saanen-31-july-1976/) · `CC YouTube`
+- [ ] **SA76D4** [On being a light to oneself](https://youtu.be/8b3qEe-Dc24) · `video` · [t](https://kfoundation.org/transcript/public-discussion-4-saanen-31-july-1976/)
 > [!quote]- 31 July 1976
 > Q: Can we talk more about being a light to oneself?
 >
@@ -12797,7 +12797,7 @@ Saanen · 11 July – 1 August 1976 · 12 episodes · 15 h 36 min ^sa76t1-7
 >
 > Note: a total of 2 minutes and 47 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **SA76D5** [Is there thinking without the word?](https://youtu.be/SwspdzrYcaU) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-5-saanen-1-august-1976/) · `CC YouTube`
+- [ ] **SA76D5** [Is there thinking without the word?](https://youtu.be/SwspdzrYcaU) · `video` · [t](https://kfoundation.org/transcript/public-discussion-5-saanen-1-august-1976/)
 > [!quote]- 1 August 1976
 > Q: Could we discuss the question of awareness without following any particular system or practice?
 >
@@ -12822,7 +12822,7 @@ Saanen · 11 July – 1 August 1976 · 12 episodes · 15 h 36 min ^sa76t1-7
 ### SA77T1-6 · Can the mind be free of every motive to investigate?
 Saanen · 10 – 31 July 1977 · 12 episodes · 14 h 19 min ^sa77t1-6
 
-- [ ] 🎬 **SA77T1** [What are we seeking?](https://youtu.be/Y53grD6Grz8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-saanen-10-july-1977/) · `CC YouTube`
+- [ ] **SA77T1** [What are we seeking?](https://youtu.be/Y53grD6Grz8) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-saanen-10-july-1977/)
 > [!quote]- 10 July 1977
 > What is it that human beings seek?
 >
@@ -12838,7 +12838,7 @@ Saanen · 10 – 31 July 1977 · 12 episodes · 14 h 19 min ^sa77t1-6
 >
 > The perception of the truth is intelligence. In that intelligence there is complete security, because that intelligence is not yours or mine, and is not conditioned.
 
-- [ ] 🎬 **SA77T2** [Is there security in psychological authority?](https://youtu.be/bGux_3OFrYw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-saanen-12-july-1977/) · `CC YouTube`
+- [ ] **SA77T2** [Is there security in psychological authority?](https://youtu.be/bGux_3OFrYw) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-saanen-12-july-1977/)
 > [!quote]- 12 July 1977
 > Is there a life in which there is no spark of authority?
 >
@@ -12854,7 +12854,7 @@ Saanen · 10 – 31 July 1977 · 12 episodes · 14 h 19 min ^sa77t1-6
 >
 > To live with ‘what is’ completely, implies no conflict whatsoever. There is no future as transforming it into something else. The very ending is the gathering of supreme energy, which is a form of intelligence.
 
-- [ ] 🎬 **SA77T3** [What is the relationship of clarity to compassion?](https://youtu.be/kr4VRfbwFso) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-saanen-14-july-1977/) · `CC YouTube`
+- [ ] **SA77T3** [What is the relationship of clarity to compassion?](https://youtu.be/kr4VRfbwFso) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-saanen-14-july-1977/)
 > [!quote]- 14 July 1977
 > What is the relationship of skill to clarity?
 >
@@ -12876,7 +12876,7 @@ Saanen · 10 – 31 July 1977 · 12 episodes · 14 h 19 min ^sa77t1-6
 >
 > Note: a total of 13 minutes of missing video is replaced by audio only.
 
-- [ ] 🎬 **SA77T4** [Does compassion flower in the field of desire?](https://youtu.be/MbXt7L--wmo) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-saanen-17-july-1977/) · `CC YouTube`
+- [ ] **SA77T4** [Does compassion flower in the field of desire?](https://youtu.be/MbXt7L--wmo) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-saanen-17-july-1977/)
 > [!quote]- 17 July 1977
 > What is the meaning and significance of compassion?
 >
@@ -12892,7 +12892,7 @@ Saanen · 10 – 31 July 1977 · 12 episodes · 14 h 19 min ^sa77t1-6
 >
 > What is love?
 
-- [ ] 🎬 **SA77T5** [Is there an action which is without cause and motive?](https://youtu.be/vkq8AAaajsA) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-saanen-19-july-1977/) · `CC YouTube`
+- [ ] **SA77T5** [Is there an action which is without cause and motive?](https://youtu.be/vkq8AAaajsA) · `video` · [t](https://kfoundation.org/transcript/public-talk-5-saanen-19-july-1977/)
 > [!quote]- 19 July 1977
 > Is there an action in daily life in which there is no motive, no cause, and therefore no regret?
 >
@@ -12906,7 +12906,7 @@ Saanen · 10 – 31 July 1977 · 12 episodes · 14 h 19 min ^sa77t1-6
 >
 > What is the action of intelligence?
 
-- [ ] 🎬 **SA77T6** [What is it to observe holistically?](https://youtu.be/3XcPIF6Q4Dc) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-saanen-21-july-1977/) · `CC YouTube`
+- [ ] **SA77T6** [What is it to observe holistically?](https://youtu.be/3XcPIF6Q4Dc) · `video` · [t](https://kfoundation.org/transcript/public-talk-6-saanen-21-july-1977/)
 > [!quote]- 21 July 1977
 > To observe freely, holistically, means there is no fragmentation or direction in observation.
 >
@@ -12918,7 +12918,7 @@ Saanen · 10 – 31 July 1977 · 12 episodes · 14 h 19 min ^sa77t1-6
 >
 > One can find out the truth of death only when there is an ending to everything that you have.
 
-- [ ] 🎬 **SA77T7** [A movement which is timeless](https://youtu.be/CLaLD1YBvHc) · [📄 transcript](https://kfoundation.org/transcript/public-talk-7-saanen-24-july-1977/) · `CC YouTube`
+- [ ] **SA77T7** [A movement which is timeless](https://youtu.be/CLaLD1YBvHc) · `video` · [t](https://kfoundation.org/transcript/public-talk-7-saanen-24-july-1977/)
 > [!quote]- 24 July 1977
 > What is the cause of decision-making? Would you decide if you were very clear?
 >
@@ -12936,7 +12936,7 @@ Saanen · 10 – 31 July 1977 · 12 episodes · 14 h 19 min ^sa77t1-6
 >
 > There is no possibility of the depth, beauty, greatness of meditation when there is any form of fear.
 
-- [ ] 🎬 **SA77D1** [What it means to be totally aware](https://youtu.be/BleIQZT3Qcg) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-saanen-27-july-1977/) · `CC YouTube`
+- [ ] **SA77D1** [What it means to be totally aware](https://youtu.be/BleIQZT3Qcg) · `video` · [t](https://kfoundation.org/transcript/public-discussion-1-saanen-27-july-1977/)
 > [!quote]- 27 July 1977
 > Can you observe without judgement or approval - just look?
 >
@@ -12950,7 +12950,7 @@ Saanen · 10 – 31 July 1977 · 12 episodes · 14 h 19 min ^sa77t1-6
 >
 > Note: a total of 42 seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **SA77D2** [Motive prevents observation](https://youtu.be/5YpItxOGicA) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-saanen-28-july-1977/) · `CC YouTube`
+- [ ] **SA77D2** [Motive prevents observation](https://youtu.be/5YpItxOGicA) · `video` · [t](https://kfoundation.org/transcript/public-discussion-2-saanen-28-july-1977/)
 > [!quote]- 28 July 1977
 > Is it possible to be totally awake, aware?
 >
@@ -12968,7 +12968,7 @@ Saanen · 10 – 31 July 1977 · 12 episodes · 14 h 19 min ^sa77t1-6
 >
 > Note: two seconds of missing video is replaced by audio only.
 
-- [ ] 🎬 **SA77D3** [Education, meditation and death](https://youtu.be/neRdbW9C1po) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-3-saanen-29-july-1977/) · `CC YouTube`
+- [ ] **SA77D3** [Education, meditation and death](https://youtu.be/neRdbW9C1po) · `video` · [t](https://kfoundation.org/transcript/public-discussion-3-saanen-29-july-1977/)
 > [!quote]- 29 July 1977
 > What is the relationship between self-knowledge and education?
 >
@@ -12986,7 +12986,7 @@ Saanen · 10 – 31 July 1977 · 12 episodes · 14 h 19 min ^sa77t1-6
 >
 > The understanding of death comes through meditation.
 
-- [ ] 🎬 **SA77D4** [Facts, reality and truth](https://youtu.be/zkx3dJdesU4) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-4-saanen-30-july-1977/) · `CC YouTube`
+- [ ] **SA77D4** [Facts, reality and truth](https://youtu.be/zkx3dJdesU4) · `video` · [t](https://kfoundation.org/transcript/public-discussion-4-saanen-30-july-1977/)
 > [!quote]- 30 July 1977
 > What is the relationship between awareness and truth?
 >
@@ -13002,7 +13002,7 @@ Saanen · 10 – 31 July 1977 · 12 episodes · 14 h 19 min ^sa77t1-6
 >
 > What is the relationship of intelligence to silence?
 
-- [ ] 🎬 **SA77D5** [Relationship and intelligence](https://youtu.be/UE5ThbFuPPs) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-5-saanen-31-july-1977/) · `CC YouTube`
+- [ ] **SA77D5** [Relationship and intelligence](https://youtu.be/UE5ThbFuPPs) · `video` · [t](https://kfoundation.org/transcript/public-discussion-5-saanen-31-july-1977/)
 > [!quote]- 31 July 1977
 > Freedom implies freedom from prejudice, belief, dogma and conclusion, so that you can observe yourself. Otherwise you will see what you want to see, or deny what you see.
 >
@@ -13021,7 +13021,7 @@ Saanen · 10 – 31 July 1977 · 12 episodes · 14 h 19 min ^sa77t1-6
 ### SA78T1-7 · Is it possible to observe the whole movement of consciousness?
 Saanen · 9 – 30 July 1978 · 12 episodes · 14 h 55 min ^sa78t1-7
 
-- [ ] 🎬 **SA78T1** [The structure of self-centred concern](https://youtu.be/u3i3D5IQdds) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-saanen-9-july-1978/) · `CC YouTube`
+- [ ] **SA78T1** [The structure of self-centred concern](https://youtu.be/u3i3D5IQdds) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-saanen-9-july-1978/)
 > [!quote]- 9 July 1978
 > Why are most human beings throughout the world so concerned with themselves?
 >
@@ -13035,7 +13035,7 @@ Saanen · 9 – 30 July 1978 · 12 episodes · 14 h 55 min ^sa78t1-7
 >
 > Where there is a centre held by thought as the ‘me’ there must be suffering. Violence, brutality, cruelty and hate is centred there.
 
-- [ ] 🎬 **SA78T2** [The identification of thought](https://youtu.be/d7f_KFg0LtM) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-saanen-11-july-1978/) · `CC YouTube`
+- [ ] **SA78T2** [The identification of thought](https://youtu.be/d7f_KFg0LtM) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-saanen-11-july-1978/)
 > [!quote]- 11 July 1978
 > Does one see the actual danger of self-centred occupation?
 >
@@ -13053,7 +13053,7 @@ Saanen · 9 – 30 July 1978 · 12 episodes · 14 h 55 min ^sa78t1-7
 >
 > Is it possible to observe without force, discipline and dualistic effort?
 
-- [ ] 🎬 **SA78T3** [The limitation of thought](https://youtu.be/8Am3jqU8xTw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-saanen-13-july-1978/) · `CC YouTube`
+- [ ] **SA78T3** [The limitation of thought](https://youtu.be/8Am3jqU8xTw) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-saanen-13-july-1978/)
 > [!quote]- 13 July 1978
 > What is freedom?
 >
@@ -13071,7 +13071,7 @@ Saanen · 9 – 30 July 1978 · 12 episodes · 14 h 55 min ^sa78t1-7
 >
 > Is there a perception and action devoid of memory and divorced from the past?
 
-- [ ] 🎬 **SA78T4** [Is thought necessary in relationship?](https://youtu.be/FBty9K55pkk) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-saanen-16-july-1978/) · `CC YouTube`
+- [ ] **SA78T4** [Is thought necessary in relationship?](https://youtu.be/FBty9K55pkk) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-saanen-16-july-1978/)
 > [!quote]- 16 July 1978
 > Thought is never free, it is limited in all circumstances.
 >
@@ -13089,7 +13089,7 @@ Saanen · 9 – 30 July 1978 · 12 episodes · 14 h 55 min ^sa78t1-7
 >
 > When you watch closely, without any movement of thought, direction, motive, trying to change or go beyond, the thing that you are watching undergoes a fundamental change.
 
-- [ ] 🎬 **SA78T5** [Is love a movement of time and thought?](https://youtu.be/PiAZ_suTNPM) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-saanen-18-july-1978/) · `CC YouTube`
+- [ ] **SA78T5** [Is love a movement of time and thought?](https://youtu.be/PiAZ_suTNPM) · `video` · [t](https://kfoundation.org/transcript/public-talk-5-saanen-18-july-1978/)
 > [!quote]- 18 July 1978
 > Is one aware that one lives in contradiction, a constant conflict between ‘what is’ and ‘what should be’?
 >
@@ -13107,7 +13107,7 @@ Saanen · 9 – 30 July 1978 · 12 episodes · 14 h 55 min ^sa78t1-7
 >
 > Is love the movement of the senses or desire?
 
-- [ ] 🎬 **SA78T6** [Can consciousness go beyond itself?](https://youtu.be/MOwQE62bEww) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-saanen-20-july-1978/) · `CC YouTube`
+- [ ] **SA78T6** [Can consciousness go beyond itself?](https://youtu.be/MOwQE62bEww) · `video` · [t](https://kfoundation.org/transcript/public-talk-6-saanen-20-july-1978/)
 > [!quote]- 20 July 1978
 > Is it possible to bring about a fundamental psychological revolution?
 >
@@ -13125,7 +13125,7 @@ Saanen · 9 – 30 July 1978 · 12 episodes · 14 h 55 min ^sa78t1-7
 >
 > If you end the way you live now, there is a new beginning without the ‘me’, and then death has no meaning.
 
-- [ ] 🎬 **SA78T7** [If you are not occupied, are you nothing?](https://youtu.be/SrU-bpzAi3w) · [📄 transcript](https://kfoundation.org/transcript/public-talk-7-saanen-23-july-1978/) · `CC YouTube`
+- [ ] **SA78T7** [If you are not occupied, are you nothing?](https://youtu.be/SrU-bpzAi3w) · `video` · [t](https://kfoundation.org/transcript/public-talk-7-saanen-23-july-1978/)
 > [!quote]- 23 July 1978
 > You cannot possibly look objectively, without any direction and motive if you are consumed with your own importance, ambitions and problems.
 >
@@ -13143,7 +13143,7 @@ Saanen · 9 – 30 July 1978 · 12 episodes · 14 h 55 min ^sa78t1-7
 >
 > When you put everything in order there is no effort.
 
-- [ ] 🎬 **SA78D1** [Can the drive of selfishness end?](https://youtu.be/eU5kUNrQHBM) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-saanen-26-july-1978/) · `CC YouTube`
+- [ ] **SA78D1** [Can the drive of selfishness end?](https://youtu.be/eU5kUNrQHBM) · `video` · [t](https://kfoundation.org/transcript/public-discussion-1-saanen-26-july-1978/)
 > [!quote]- 26 July 1978
 > Is it possible for the mind to uncondition itself completely and not occasionally?
 >
@@ -13155,7 +13155,7 @@ Saanen · 9 – 30 July 1978 · 12 episodes · 14 h 55 min ^sa78t1-7
 >
 > From conditioning all problems arise, a certain drive to be more and more separate, violent. One who is serious says, ‘Will there be an end to all this?’
 
-- [ ] 🎬 **SA78D2** [What will make a human being change?](https://youtu.be/Csm-vBL3PzQ) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-saanen-27-july-1978/) · `CC YouTube`
+- [ ] **SA78D2** [What will make a human being change?](https://youtu.be/Csm-vBL3PzQ) · `video` · [t](https://kfoundation.org/transcript/public-discussion-2-saanen-27-july-1978/)
 > [!quote]- 27 July 1978
 > What will make a human being change very deeply?
 >
@@ -13169,7 +13169,7 @@ Saanen · 9 – 30 July 1978 · 12 episodes · 14 h 55 min ^sa78t1-7
 >
 > Don’t give energy to conditioning.
 
-- [ ] 🎬 **SA78D3** [Can time end?](https://youtu.be/3yly4jxC6ZY) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-3-saanen-28-july-1978/) · `CC YouTube`
+- [ ] **SA78D3** [Can time end?](https://youtu.be/3yly4jxC6ZY) · `video` · [t](https://kfoundation.org/transcript/public-discussion-3-saanen-28-july-1978/)
 > [!quote]- 28 July 1978
 > What place has meditation in daily life?
 >
@@ -13181,7 +13181,7 @@ Saanen · 9 – 30 July 1978 · 12 episodes · 14 h 55 min ^sa78t1-7
 >
 > Why do you keep your hurts? How is hurt to be totally disarmed, not leaving a single scratch?
 
-- [ ] 🎬 **SA78D4** [Constant effort damages the brain](https://youtu.be/4Lf9f4YZ9fg) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-4-saanen-29-july-1978/) · `CC YouTube`
+- [ ] **SA78D4** [Constant effort damages the brain](https://youtu.be/4Lf9f4YZ9fg) · `video` · [t](https://kfoundation.org/transcript/public-discussion-4-saanen-29-july-1978/)
 > [!quote]- 29 July 1978
 > How can one keep a brain that is constantly renewing itself?
 >
@@ -13197,7 +13197,7 @@ Saanen · 9 – 30 July 1978 · 12 episodes · 14 h 55 min ^sa78t1-7
 >
 > Do we see the fact that thought is mechanical?
 
-- [ ] 🎬 **SA78D5** [Order in oneself](https://youtu.be/b8WWtjcq5ag) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-5-saanen-30-july-1978/) · `CC YouTube`
+- [ ] **SA78D5** [Order in oneself](https://youtu.be/b8WWtjcq5ag) · `video` · [t](https://kfoundation.org/transcript/public-discussion-5-saanen-30-july-1978/)
 > [!quote]- 30 July 1978
 > What is the root of disorder? Why do we live this way?
 >
@@ -13214,7 +13214,7 @@ Saanen · 9 – 30 July 1978 · 12 episodes · 14 h 55 min ^sa78t1-7
 ### SA79T1-7 · What love is not
 Saanen · 8 – 29 July 1979 · 12 episodes · 14 h 18 min ^sa79t1-7
 
-- [ ] 🎬 **SA79T1** [Is there a way out of the crisis in the world?](https://youtu.be/FFMmCxeCyFE) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-saanen-8-july-1979/) · `CC YouTube en-GB`
+- [ ] **SA79T1** [Is there a way out of the crisis in the world?](https://youtu.be/FFMmCxeCyFE) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-saanen-8-july-1979/)
 > [!quote]- 8 July 1979
 > Is there another kind of thinking which is not about something?
 >
@@ -13226,7 +13226,7 @@ Saanen · 8 – 29 July 1979 · 12 episodes · 14 h 18 min ^sa79t1-7
 >
 > In thinking together, is there opposition? Where does thinking together lead in my relationship to another?
 
-- [ ] 🎬 **SA79T2** [Can we together create a good society?](https://youtu.be/sFTAqwDtd3o) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-saanen-10-july-1979/) · `CC YouTube en-GB`
+- [ ] **SA79T2** [Can we together create a good society?](https://youtu.be/sFTAqwDtd3o) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-saanen-10-july-1979/)
 > [!quote]- 10 July 1979
 > When we think together, is there a sense of fulfilment, division or frustration? What happens to relationship?
 >
@@ -13240,7 +13240,7 @@ Saanen · 8 – 29 July 1979 · 12 episodes · 14 h 18 min ^sa79t1-7
 >
 > A good society can only come into being when you are responsible for another.
 
-- [ ] 🎬 **SA79T3** [Is there security at all psychologically?](https://youtu.be/k9PxF3xxl-w) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-saanen-12-july-1979/) · `CC YouTube en-GB`
+- [ ] **SA79T3** [Is there security at all psychologically?](https://youtu.be/k9PxF3xxl-w) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-saanen-12-july-1979/)
 > [!quote]- 12 July 1979
 > Has the desire for security psychologically taken over physical demands?
 >
@@ -13256,7 +13256,7 @@ Saanen · 8 – 29 July 1979 · 12 episodes · 14 h 18 min ^sa79t1-7
 >
 > When you put aside choice, is there insight into the whole of illusion?
 
-- [ ] 🎬 **SA79T4** [Can goodness, love and truth be born of discipline?](https://youtu.be/IYWBBJWIuls) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-saanen-15-july-1979/) · `CC YouTube`
+- [ ] **SA79T4** [Can goodness, love and truth be born of discipline?](https://youtu.be/IYWBBJWIuls) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-saanen-15-july-1979/)
 > [!quote]- 15 July 1979
 > Can one act without effort, think clearly without the determination to think clearly, listen without effort and without an image?
 >
@@ -13268,7 +13268,7 @@ Saanen · 8 – 29 July 1979 · 12 episodes · 14 h 18 min ^sa79t1-7
 >
 > Can you observe the ‘me’ without the movement of thought?
 
-- [ ] 🎬 **SA79T5** [Are desire and time responsible for fear?](https://youtu.be/oJfu7NVhv7w) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-saanen-17-july-1979/) · `CC YouTube en-GB`
+- [ ] **SA79T5** [Are desire and time responsible for fear?](https://youtu.be/oJfu7NVhv7w) · `video` · [t](https://kfoundation.org/transcript/public-talk-5-saanen-17-july-1979/)
 > [!quote]- 17 July 1979
 > Do we have the urge to find a different way of living?
 >
@@ -13286,7 +13286,7 @@ Saanen · 8 – 29 July 1979 · 12 episodes · 14 h 18 min ^sa79t1-7
 >
 > Having listened without analysis, are you free of fear?
 
-- [ ] 🎬 **SA79T6** [Intelligence, love, and compassion](https://youtu.be/MFmqZcz8e38) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-saanen-19-july-1979/) · `CC YouTube en-GB`
+- [ ] **SA79T6** [Intelligence, love, and compassion](https://youtu.be/MFmqZcz8e38) · `video` · [t](https://kfoundation.org/transcript/public-talk-6-saanen-19-july-1979/)
 > [!quote]- 19 July 1979
 > Is there one insight that will bring total revolution in each of us, one perception that frees man completely from this psychological structure?
 >
@@ -13298,7 +13298,7 @@ Saanen · 8 – 29 July 1979 · 12 episodes · 14 h 18 min ^sa79t1-7
 >
 > With intelligence is there a state which can solve our innumerable conflicts and miseries?
 
-- [ ] 🎬 **SA79T7** [In total silence the mind comes upon the eternal](https://youtu.be/2_5_RxT_9n4) · [📄 transcript](https://kfoundation.org/transcript/public-talk-7-saanen-22-july-1979/) · `CC YouTube en-GB`
+- [ ] **SA79T7** [In total silence the mind comes upon the eternal](https://youtu.be/2_5_RxT_9n4) · `video` · [t](https://kfoundation.org/transcript/public-talk-7-saanen-22-july-1979/)
 > [!quote]- 22 July 1979
 > Why is there constant strife and seeking?
 >
@@ -13314,7 +13314,7 @@ Saanen · 8 – 29 July 1979 · 12 episodes · 14 h 18 min ^sa79t1-7
 >
 > When there is no conflict whatsoever, what takes place in the mind?
 
-- [ ] 🎬 **SA79D1** [Is there an action that doesn't bring sorrow?](https://youtu.be/jrMt5_EyohM) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-saanen-25-july-1979/) · `CC YouTube`
+- [ ] **SA79D1** [Is there an action that doesn't bring sorrow?](https://youtu.be/jrMt5_EyohM) · `video` · [t](https://kfoundation.org/transcript/public-discussion-1-saanen-25-july-1979/)
 > [!quote]- 25 July 1979
 > Q: What do we mean by action?
 >
@@ -13326,7 +13326,7 @@ Saanen · 8 – 29 July 1979 · 12 episodes · 14 h 18 min ^sa79t1-7
 >
 > What makes a dialogue worthwhile?
 
-- [ ] 🎬 **SA79D2** [Finding out what love is](https://youtu.be/wYxZhEemJoo) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-saanen-26-july-1979/) · `CC YouTube`
+- [ ] **SA79D2** [Finding out what love is](https://youtu.be/wYxZhEemJoo) · `video` · [t](https://kfoundation.org/transcript/public-discussion-2-saanen-26-july-1979/)
 > [!quote]- 26 July 1979
 > Q: What is love and why don't we love?
 >
@@ -13340,7 +13340,7 @@ Saanen · 8 – 29 July 1979 · 12 episodes · 14 h 18 min ^sa79t1-7
 >
 > Compassion, love and intelligence go together. Without intelligence there is no compassion.
 
-- [ ] 🎬 **SA79D3** [Meditation is giving thought its right place](https://youtu.be/rnVmCBPOA6c) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-3-saanen-27-july-1979/) · `CC YouTube en-GB`
+- [ ] **SA79D3** [Meditation is giving thought its right place](https://youtu.be/rnVmCBPOA6c) · `video` · [t](https://kfoundation.org/transcript/public-discussion-3-saanen-27-july-1979/)
 > [!quote]- 27 July 1979
 > What is the relationship of thought to meditation and love?
 >
@@ -13352,7 +13352,7 @@ Saanen · 8 – 29 July 1979 · 12 episodes · 14 h 18 min ^sa79t1-7
 >
 > First you have to be good, and if you have no love in your heart your meditation will be destructive.
 
-- [ ] 🎬 **SA79D4** [What is the central issue of our life?](https://youtu.be/UM9lDaX2BRY) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-4-saanen-28-july-1979/) · `CC YouTube en-GB`
+- [ ] **SA79D4** [What is the central issue of our life?](https://youtu.be/UM9lDaX2BRY) · `video` · [t](https://kfoundation.org/transcript/public-discussion-4-saanen-28-july-1979/)
 > [!quote]- 28 July 1979
 > Q: What is our daily life and what is our relationship to all this?
 >
@@ -13364,7 +13364,7 @@ Saanen · 8 – 29 July 1979 · 12 episodes · 14 h 18 min ^sa79t1-7
 >
 > There is a way of living in which there is no confusion when the mind is able to observe without direction or motive, just to observe.
 
-- [ ] 🎬 **SA79D5** [How can we bring about a good society?](https://youtu.be/4t8MyrISgtg) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-5-saanen-29-july-1979/) · `CC YouTube en-GB`
+- [ ] **SA79D5** [How can we bring about a good society?](https://youtu.be/4t8MyrISgtg) · `video` · [t](https://kfoundation.org/transcript/public-discussion-5-saanen-29-july-1979/)
 > [!quote]- 29 July 1979
 > Q: Can people think together?
 >
@@ -13381,7 +13381,7 @@ Saanen · 8 – 29 July 1979 · 12 episodes · 14 h 18 min ^sa79t1-7
 ### SA80T1-7 · When there is freedom
 Saanen · 6 – 27 July 1980 · 12 episodes · 16 h 11 min ^sa80t1-7
 
-- [ ] 🎬 **SA80T1** [Why is there such chaos in the world?](https://youtu.be/LRjeYn06SxE) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-saanen-6-july-1980/) · `CC YouTube`
+- [ ] **SA80T1** [Why is there such chaos in the world?](https://youtu.be/LRjeYn06SxE) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-saanen-6-july-1980/)
 > [!quote]- 6 July 1980
 > Is separation and individuality the cause of the eternal demand for personal security?
 >
@@ -13395,7 +13395,7 @@ Saanen · 6 – 27 July 1980 · 12 episodes · 16 h 11 min ^sa80t1-7
 >
 > Meditation comes naturally, uninvited, when you have finished with all cause.
 
-- [ ] 🎬 **SA80T2** [The movement of thought and becoming](https://youtu.be/T9uk0L5Zmz8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-saanen-8-july-1980/) · `CC YouTube`
+- [ ] **SA80T2** [The movement of thought and becoming](https://youtu.be/T9uk0L5Zmz8) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-saanen-8-july-1980/)
 > [!quote]- 8 July 1980
 > In analysing that thing called anxiety, how do I know that it is anxiety?
 >
@@ -13407,7 +13407,7 @@ Saanen · 6 – 27 July 1980 · 12 episodes · 16 h 11 min ^sa80t1-7
 >
 > In becoming is competition, ruthlessness and violence. Is it possible to live without any movement of thought building a structure of becoming?
 
-- [ ] 🎬 **SA80T3** [Action that is always correct](https://youtu.be/qnGoHrT0WG8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-saanen-10-july-1980/) · `CC YouTube`
+- [ ] **SA80T3** [Action that is always correct](https://youtu.be/qnGoHrT0WG8) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-saanen-10-july-1980/)
 > [!quote]- 10 July 1980
 > Is there an action which is incorruptible?
 >
@@ -13417,7 +13417,7 @@ Saanen · 6 – 27 July 1980 · 12 episodes · 16 h 11 min ^sa80t1-7
 >
 > Can you have, without analysis, a perception of the whole consequence and cause of attachment immediately?
 
-- [ ] 🎬 **SA80T4** [Breaking the pattern of conditioning](https://youtu.be/UrLaF2JIXfk) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-saanen-13-july-1980/) · `CC YouTube`
+- [ ] **SA80T4** [Breaking the pattern of conditioning](https://youtu.be/UrLaF2JIXfk) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-saanen-13-july-1980/)
 > [!quote]- 13 July 1980
 > Why has the brain, with such immense capacity, not solved its own problems?
 >
@@ -13431,7 +13431,7 @@ Saanen · 6 – 27 July 1980 · 12 episodes · 16 h 11 min ^sa80t1-7
 >
 > If there are no opposites, there is no violence.
 
-- [ ] 🎬 **SA80T5** [The relationship of desire, will and love](https://youtu.be/gvf61wUQvO4) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-saanen-15-july-1980/) · `CC YouTube`
+- [ ] **SA80T5** [The relationship of desire, will and love](https://youtu.be/gvf61wUQvO4) · `video` · [t](https://kfoundation.org/transcript/public-talk-5-saanen-15-july-1980/)
 > [!quote]- 15 July 1980
 > What relationship have desire, pleasure, will and love?
 >
@@ -13443,7 +13443,7 @@ Saanen · 6 – 27 July 1980 · 12 episodes · 16 h 11 min ^sa80t1-7
 >
 > Is there an action which is complete, without regret, looking back or forward, or any strain?
 
-- [ ] 🎬 **SA80T6** [The ending of sorrow brings love and compassion](https://youtu.be/V4dEWQwq2fs) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-saanen-17-july-1980/) · `CC YouTube`
+- [ ] **SA80T6** [The ending of sorrow brings love and compassion](https://youtu.be/V4dEWQwq2fs) · `video` · [t](https://kfoundation.org/transcript/public-talk-6-saanen-17-july-1980/)
 > [!quote]- 17 July 1980
 > Does listening with complete attention break down the pattern of the brain?
 >
@@ -13457,7 +13457,7 @@ Saanen · 6 – 27 July 1980 · 12 episodes · 16 h 11 min ^sa80t1-7
 >
 > The image thought has built for years is consciousness.
 
-- [ ] 🎬 **SA80T7** [Is there anything sacred in life?](https://youtu.be/99JBfVZlF5w) · [📄 transcript](https://kfoundation.org/transcript/public-talk-7-saanen-20-july-1980/) · `CC YouTube`
+- [ ] **SA80T7** [Is there anything sacred in life?](https://youtu.be/99JBfVZlF5w) · `video` · [t](https://kfoundation.org/transcript/public-talk-7-saanen-20-july-1980/)
 > [!quote]- 20 July 1980
 > Why have human beings, since time beyond measure, lived according to symbols, images and concepts?
 >
@@ -13471,7 +13471,7 @@ Saanen · 6 – 27 July 1980 · 12 episodes · 16 h 11 min ^sa80t1-7
 >
 > In meditation, measurement must come to an end.
 
-- [ ] 🎬 **SA80Q1** [1st Question & Answer Meeting](https://youtu.be/jMeCh51sfyU) · [📄 transcript](https://kfoundation.org/transcript/public-questions-1-saanen-23-july-1980/) · `CC YouTube`
+- [ ] **SA80Q1** [1st Question & Answer Meeting](https://youtu.be/jMeCh51sfyU) · `video` · [t](https://kfoundation.org/transcript/public-questions-1-saanen-23-july-1980/)
 > [!quote]- 23 July 1980
 > Q1: Without the operation of desire and will, how does one move in the direction of self- knowledge?
 >
@@ -13479,7 +13479,7 @@ Saanen · 6 – 27 July 1980 · 12 episodes · 16 h 11 min ^sa80t1-7
 >
 > Q3: There are so many gurus today, both in the East and in the West, each one pointing his own way to enlightenment. How is one to know if they are speaking the truth?
 
-- [ ] 🎬 **SA80Q2** [2nd Question & Answer Meeting](https://youtu.be/hRS0LKFiWdA) · [📄 transcript](https://kfoundation.org/transcript/public-questions-2-saanen-24-july-1980/) · `CC YouTube`
+- [ ] **SA80Q2** [2nd Question & Answer Meeting](https://youtu.be/hRS0LKFiWdA) · `video` · [t](https://kfoundation.org/transcript/public-questions-2-saanen-24-july-1980/)
 > [!quote]- 24 July 1980
 > Q1: I work as a teacher and I am in constant conflict with the system of the school and the pattern of society. Must I give up all work? What is the right way to earn a living? Is there a way of living that does not perpetuate conflict?
 >
@@ -13487,7 +13487,7 @@ Saanen · 6 – 27 July 1980 · 12 episodes · 16 h 11 min ^sa80t1-7
 >
 > Q3: You have said that death is total annihilation and you have also said that there is immortality, a state of timeless existence. Can one live in that state?
 
-- [ ] 🎬 **SA80Q3** [3rd Question & Answer Meeting](https://youtu.be/6iDvsDfOEOE) · [📄 transcript](https://kfoundation.org/transcript/public-questions-3-saanen-25-july-1980/) · `CC YouTube`
+- [ ] **SA80Q3** [3rd Question & Answer Meeting](https://youtu.be/6iDvsDfOEOE) · `video` · [t](https://kfoundation.org/transcript/public-questions-3-saanen-25-july-1980/)
 > [!quote]- 25 July 1980
 > Q1: I am dissatisfied with everything. What you talk about makes me more discontented. What is wrong with what you are saying, or is something wrong with me?
 >
@@ -13499,7 +13499,7 @@ Saanen · 6 – 27 July 1980 · 12 episodes · 16 h 11 min ^sa80t1-7
 >
 > Q5: Why does sex play such an important part in each one's life and in the world?
 
-- [ ] 🎬 **SA80Q4** [4th Question & Answer Meeting](https://youtu.be/Ugt9IEe8iT4) · [📄 transcript](https://kfoundation.org/transcript/public-questions-4-saanen-26-july-1980/) · `CC YouTube`
+- [ ] **SA80Q4** [4th Question & Answer Meeting](https://youtu.be/Ugt9IEe8iT4) · `video` · [t](https://kfoundation.org/transcript/public-questions-4-saanen-26-july-1980/)
 > [!quote]- 26 July 1980
 > Q1: Is our sitting quietly every day to observe the movement of thought by your definition a practice, a method and therefore without value?
 >
@@ -13511,7 +13511,7 @@ Saanen · 6 – 27 July 1980 · 12 episodes · 16 h 11 min ^sa80t1-7
 >
 > Q5: What is the nature of the insight you speak about?
 
-- [ ] 🎬 **SA80Q5** [5th Question & Answer Meeting](https://youtu.be/K-e8ZJDHAuE) · [📄 transcript](https://kfoundation.org/transcript/public-questions-5-saanen-27-july-1980/) · `CC YouTube`
+- [ ] **SA80Q5** [5th Question & Answer Meeting](https://youtu.be/K-e8ZJDHAuE) · `video` · [t](https://kfoundation.org/transcript/public-questions-5-saanen-27-july-1980/)
 > [!quote]- 27 July 1980
 > Q1: I have a young child. How do I educate him so that he will live a different sort of life without being so different from society which will destroy him?
 >
@@ -13530,7 +13530,7 @@ Saanen · 6 – 27 July 1980 · 12 episodes · 16 h 11 min ^sa80t1-7
 ### SA81T1-7 · The turning point
 Saanen · 12 – 31 July 1981 · 10 episodes · 12 h 32 min ^sa81t1-7
 
-- [ ] 🎬 **SA81T1** [What is the nature of our consciousness?](https://youtu.be/xsYhBGT2__U) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-saanen-12-july-1981/) · `CC YouTube`
+- [ ] **SA81T1** [What is the nature of our consciousness?](https://youtu.be/xsYhBGT2__U) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-saanen-12-july-1981/)
 > [!quote]- 12 July 1981
 > If robots and computers can do all that human beings can, what is to become of man as a social entity?
 >
@@ -13542,7 +13542,7 @@ Saanen · 12 – 31 July 1981 · 10 episodes · 12 h 32 min ^sa81t1-7
 >
 > Thought is limited, being a reaction of memory, so its action is limited and creating conflict.
 
-- [ ] 🎬 **SA81T2** [Learning that transforms consciousness](https://youtu.be/SerKIB1jcdQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-saanen-14-july-1981/) · `CC YouTube`
+- [ ] **SA81T2** [Learning that transforms consciousness](https://youtu.be/SerKIB1jcdQ) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-saanen-14-july-1981/)
 > [!quote]- 14 July 1981
 > Are we programmed to believe that consciousness is individual? What will happen if I am not individual? Something totally different may happen.
 >
@@ -13552,7 +13552,7 @@ Saanen · 12 – 31 July 1981 · 10 episodes · 12 h 32 min ^sa81t1-7
 >
 > Can you move away from this? Then you affect the whole consciousness of mankind.
 
-- [ ] 🎬 **SA81T3** [The ending of conflict](https://youtu.be/lUkZD92BKCE) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-saanen-16-july-1981/) · `CC YouTube`
+- [ ] **SA81T3** [The ending of conflict](https://youtu.be/lUkZD92BKCE) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-saanen-16-july-1981/)
 > [!quote]- 16 July 1981
 > Will better organizations or institutions solve our human conflict? Conflict has many factors; can the analytic mind end it?
 >
@@ -13562,7 +13562,7 @@ Saanen · 12 – 31 July 1981 · 10 episodes · 12 h 32 min ^sa81t1-7
 >
 > Can one look not only at a person but also at ourselves, without naming, time and remembrance?
 
-- [ ] 🎬 **SA81T4** [Living without images](https://youtu.be/N9Z7vkuqdYQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-saanen-19-july-1981/) · `CC YouTube`
+- [ ] **SA81T4** [Living without images](https://youtu.be/N9Z7vkuqdYQ) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-saanen-19-july-1981/)
 > [!quote]- 19 July 1981
 > Is there relationship between two images?
 >
@@ -13574,7 +13574,7 @@ Saanen · 12 – 31 July 1981 · 10 episodes · 12 h 32 min ^sa81t1-7
 >
 > Is love something outside of human existence? Has it really no value at all?
 
-- [ ] 🎬 **SA81T5** [Can the brain be totally free?](https://youtu.be/_eNKKsutwYQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-saanen-21-july-1981/) · `CC YouTube`
+- [ ] **SA81T5** [Can the brain be totally free?](https://youtu.be/_eNKKsutwYQ) · `video` · [t](https://kfoundation.org/transcript/public-talk-5-saanen-21-july-1981/)
 > [!quote]- 21 July 1981
 > With specialization, does the brain become limited? Can the human brain be totally free?
 >
@@ -13586,7 +13586,7 @@ Saanen · 12 – 31 July 1981 · 10 episodes · 12 h 32 min ^sa81t1-7
 >
 > In listening to the speaker are you listening to yourself and so bringing about freedom in which the whole brain can operate?
 
-- [ ] 🎬 **SA81T6** [Love and freedom](https://youtu.be/HYd_HRllMIM) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-saanen-23-july-1981/) · `CC YouTube`
+- [ ] **SA81T6** [Love and freedom](https://youtu.be/HYd_HRllMIM) · `video` · [t](https://kfoundation.org/transcript/public-talk-6-saanen-23-july-1981/)
 > [!quote]- 23 July 1981
 > Is sorrow the essence of isolation? What is our relationship to the sorrow of mankind?
 >
@@ -13598,7 +13598,7 @@ Saanen · 12 – 31 July 1981 · 10 episodes · 12 h 32 min ^sa81t1-7
 >
 > What happens when I am living in disorder and I meditate?
 
-- [ ] 🎬 **SA81T7** [To live without a shadow of control](https://youtu.be/Dnkch8JtegM) · [📄 transcript](https://kfoundation.org/transcript/public-talk-7-saanen-26-july-1981/) · `CC YouTube`
+- [ ] **SA81T7** [To live without a shadow of control](https://youtu.be/Dnkch8JtegM) · `video` · [t](https://kfoundation.org/transcript/public-talk-7-saanen-26-july-1981/)
 > [!quote]- 26 July 1981
 > Is there something beyond the contagion of thought and the corruption of time?
 >
@@ -13610,7 +13610,7 @@ Saanen · 12 – 31 July 1981 · 10 episodes · 12 h 32 min ^sa81t1-7
 >
 > Is not quietness, stillness of the mind and brain necessary in order to perceive?
 
-- [ ] 🎬 **SA81Q1** [1st Question & Answer Meeting](https://youtu.be/qued876GqSk) · [📄 transcript](https://kfoundation.org/transcript/public-questions-1-saanen-29-july-1981/) · `CC YouTube`
+- [ ] **SA81Q1** [1st Question & Answer Meeting](https://youtu.be/qued876GqSk) · `video` · [t](https://kfoundation.org/transcript/public-questions-1-saanen-29-july-1981/)
 > [!quote]- 29 July 1981
 > Q1: What do you mean by insight? Does it differ from intuition?
 >
@@ -13622,7 +13622,7 @@ Saanen · 12 – 31 July 1981 · 10 episodes · 12 h 32 min ^sa81t1-7
 >
 > Q5: Intellectually we understand that the observer is the observed, but what is necessary to perceive this so that it goes beyond the intellectual level?
 
-- [ ] 🎬 **SA81Q2** [2nd Question & Answer Meeting](https://youtu.be/iUazN7IMt7A) · [📄 transcript](https://kfoundation.org/transcript/public-questions-2-saanen-30-july-1981/) · `CC YouTube`
+- [ ] **SA81Q2** [2nd Question & Answer Meeting](https://youtu.be/iUazN7IMt7A) · `video` · [t](https://kfoundation.org/transcript/public-questions-2-saanen-30-july-1981/)
 > [!quote]- 30 July 1981
 > Q1: I have a son whom I dearly love. Can I prevent the world from corrupting him? How can I give him a right education?
 >
@@ -13632,7 +13632,7 @@ Saanen · 12 – 31 July 1981 · 10 episodes · 12 h 32 min ^sa81t1-7
 >
 > Q4: I have tried to penetrate beyond the superficiality of religions into something I feel in my bones, though I am a logical man, something profoundly mysterious and sacred, and yet I don’t seem to apprehend it. Can you help me?
 
-- [ ] 🎬 **SA81Q3** [3rd Question & Answer Meeting](https://youtu.be/X8FpmJP2psI) · [📄 transcript](https://kfoundation.org/transcript/public-questions-3-saanen-31-july-1981/) · `CC YouTube`
+- [ ] **SA81Q3** [3rd Question & Answer Meeting](https://youtu.be/X8FpmJP2psI) · `video` · [t](https://kfoundation.org/transcript/public-questions-3-saanen-31-july-1981/)
 > [!quote]- 31 July 1981
 > Q1: If two people have a relationship of conflict and pain, can they resolve it or must the relationship end? To have a good relationship isn’t it necessary for both to change?
 >
@@ -13649,7 +13649,7 @@ Saanen · 12 – 31 July 1981 · 10 episodes · 12 h 32 min ^sa81t1-7
 ### SA82T1-6 · Is there an intelligence which has no cause?
 Saanen · 11 – 27 July 1982 · 9 episodes · 11 h 13 min ^sa82t1-6
 
-- [ ] 🎧 **SA82T1** [Isolation brings conflict](https://youtu.be/or_bpdplwTg) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-saanen-11-july-1982/) · `CC whisper`
+- [ ] **SA82T1** [Isolation brings conflict](https://youtu.be/or_bpdplwTg) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-saanen-11-july-1982/)
 > [!quote]- 11 July 1982
 > The isolating process inwardly and outwardly has brought about great conflict.
 >
@@ -13657,7 +13657,7 @@ Saanen · 11 – 27 July 1982 · 9 episodes · 11 h 13 min ^sa82t1-6
 >
 > Is it possible to find a way of living which is whole, not fragmented?
 
-- [ ] 🎬 **SA82T2** [What makes our lives so fragmented?](https://youtu.be/NEid0zDaKvw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-saanen-13-july-1982/) · `CC YouTube`
+- [ ] **SA82T2** [What makes our lives so fragmented?](https://youtu.be/NEid0zDaKvw) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-saanen-13-july-1982/)
 > [!quote]- 13 July 1982
 > Is thought in itself a process that divides the whole world outside and inside of us?
 >
@@ -13669,7 +13669,7 @@ Saanen · 11 – 27 July 1982 · 9 episodes · 11 h 13 min ^sa82t1-6
 >
 > How do you see the truth of the fact that isolation is most destructive?
 
-- [ ] 🎬 **SA82T3** [An intelligence beyond cause](https://youtu.be/aUdQJ3TkL-M) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-saanen-15-july-1982/) · `CC YouTube`
+- [ ] **SA82T3** [An intelligence beyond cause](https://youtu.be/aUdQJ3TkL-M) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-saanen-15-july-1982/)
 > [!quote]- 15 July 1982
 > Has intelligence a cause?
 >
@@ -13683,7 +13683,7 @@ Saanen · 11 – 27 July 1982 · 9 episodes · 11 h 13 min ^sa82t1-6
 >
 > In relationship where there is activity of thought there must be conflict.
 
-- [ ] 🎬 **SA82T4** [What are we human beings trying to become?](https://youtu.be/ju7MZne43cU) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-saanen-18-july-1982/) · `CC YouTube`
+- [ ] **SA82T4** [What are we human beings trying to become?](https://youtu.be/ju7MZne43cU) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-saanen-18-july-1982/)
 > [!quote]- 18 July 1982
 > What is each one of us trying to do, achieve or gain? What is it we want?
 >
@@ -13705,7 +13705,7 @@ Saanen · 11 – 27 July 1982 · 9 episodes · 11 h 13 min ^sa82t1-6
 >
 > To look without any movement of thought.
 
-- [ ] 🎬 **SA82T5** [What is it to listen, to learn and to observe?](https://youtu.be/w4m1wMqoTV0) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-saanen-20-july-1982/) · `CC YouTube`
+- [ ] **SA82T5** [What is it to listen, to learn and to observe?](https://youtu.be/w4m1wMqoTV0) · `video` · [t](https://kfoundation.org/transcript/public-talk-5-saanen-20-july-1982/)
 > [!quote]- 20 July 1982
 > In listening is it possible to see what is false and what is true immediately?
 >
@@ -13725,7 +13725,7 @@ Saanen · 11 – 27 July 1982 · 9 episodes · 11 h 13 min ^sa82t1-6
 >
 > Our conditioning is to measure: the better, the more. Is there an observation without measurement?
 
-- [ ] 🎬 **SA82T6** [Meditation and the ending of the self](https://youtu.be/PC9nCtxnmX0) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-saanen-22-july-1982/) · `CC YouTube`
+- [ ] **SA82T6** [Meditation and the ending of the self](https://youtu.be/PC9nCtxnmX0) · `video` · [t](https://kfoundation.org/transcript/public-talk-6-saanen-22-july-1982/)
 > [!quote]- 22 July 1982
 > What is the relationship between love, isolation and sorrow? What is the relationship of suffering to love?
 >
@@ -13741,7 +13741,7 @@ Saanen · 11 – 27 July 1982 · 9 episodes · 11 h 13 min ^sa82t1-6
 >
 > Meditation is the ending of the self, the ‘me’, which is love.
 
-- [ ] 🎬 **SA82Q1** [1st Question & Answer Meeting](https://youtu.be/ls1iKCZ7eP4) · [📄 transcript](https://kfoundation.org/transcript/public-questions-1-saanen-25-july-1982/) · `CC YouTube`
+- [ ] **SA82Q1** [1st Question & Answer Meeting](https://youtu.be/ls1iKCZ7eP4) · `video` · [t](https://kfoundation.org/transcript/public-questions-1-saanen-25-july-1982/)
 > [!quote]- 25 July 1982
 > What is the intention behind the question?
 >
@@ -13749,7 +13749,7 @@ Saanen · 11 – 27 July 1982 · 9 episodes · 11 h 13 min ^sa82t1-6
 >
 > Q2: How can one face an incurable disease with all the physical pain and agony that’s involved?
 
-- [ ] 🎬 **SA82Q2** [2nd Question & Answer Meeting](https://youtu.be/2k6fsQxc2W8) · [📄 transcript](https://kfoundation.org/transcript/public-questions-2-saanen-26-july-1982/) · `CC YouTube`
+- [ ] **SA82Q2** [2nd Question & Answer Meeting](https://youtu.be/2k6fsQxc2W8) · `video` · [t](https://kfoundation.org/transcript/public-questions-2-saanen-26-july-1982/)
 > [!quote]- 26 July 1982
 > Q1: My son died three years ago, my husband four months later. I find it extremely hard to let go of the memory of their utter desperation. There must be a way, perhaps you may know it. Could you speak about death and detachment, please?
 >
@@ -13757,7 +13757,7 @@ Saanen · 11 – 27 July 1982 · 9 episodes · 11 h 13 min ^sa82t1-6
 >
 > Q3: I have lived in a forest, close to nature. There is no violence there, but the outer world is the real jungle. How am I to live in it without becoming part of its competition, brutality, violence and cruelty?
 
-- [ ] 🎬 **SA82Q3** [3rd Question & Answer Meeting](https://youtu.be/hB_K0IztjQg) · [📄 transcript](https://kfoundation.org/transcript/public-questions-3-saanen-27-july-1982/) · `CC YouTube`
+- [ ] **SA82Q3** [3rd Question & Answer Meeting](https://youtu.be/hB_K0IztjQg) · `video` · [t](https://kfoundation.org/transcript/public-questions-3-saanen-27-july-1982/)
 > [!quote]- 27 July 1982
 > Why is it that we cannot find the answers in ourselves?
 >
@@ -13776,7 +13776,7 @@ Saanen · 11 – 27 July 1982 · 9 episodes · 11 h 13 min ^sa82t1-6
 ### SA83T1-6 · Why has the brain got caught in the narrow circle of the self?
 Saanen · 10 – 26 July 1983 · 9 episodes · 11 h 04 min ^sa83t1-6
 
-- [ ] 🎬 **SA83T1** [Is it possible to live in peace?](https://youtu.be/320V_DPVZqM) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-saanen-10-july-1983/) · `CC YouTube`
+- [ ] **SA83T1** [Is it possible to live in peace?](https://youtu.be/320V_DPVZqM) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-saanen-10-july-1983/)
 > [!quote]- 10 July 1983
 > Where does one find peace?
 >
@@ -13790,7 +13790,7 @@ Saanen · 10 – 26 July 1983 · 9 episodes · 11 h 04 min ^sa83t1-6
 >
 > What is the deep, fundamental function of the brain?
 
-- [ ] 🎬 **SA83T2** [The function of the brain](https://youtu.be/64pK055a9sc) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-saanen-12-july-1983/) · `CC YouTube`
+- [ ] **SA83T2** [The function of the brain](https://youtu.be/64pK055a9sc) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-saanen-12-july-1983/)
 > [!quote]- 12 July 1983
 > What is the function of the brain?
 >
@@ -13808,7 +13808,7 @@ Saanen · 10 – 26 July 1983 · 9 episodes · 11 h 04 min ^sa83t1-6
 >
 > What is intelligence?
 
-- [ ] 🎬 **SA83T3** [Where does one find complete security?](https://youtu.be/QICjc_nGkSM) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-saanen-14-july-1983/) · `CC YouTube`
+- [ ] **SA83T3** [Where does one find complete security?](https://youtu.be/QICjc_nGkSM) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-saanen-14-july-1983/)
 > [!quote]- 14 July 1983
 > Doubt what the speaker is saying. Also doubt very much more your own reactions to what you hear. Let the seed of doubt move, flower, grow until it finds what is truth.
 >
@@ -13820,7 +13820,7 @@ Saanen · 10 – 26 July 1983 · 9 episodes · 11 h 04 min ^sa83t1-6
 >
 > To understand, to observe, to perceive the nature, structure and causation of violence needs no time.
 
-- [ ] 🎬 **SA83T4** [What is supreme intelligence?](https://youtu.be/V0r1clElGz8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-saanen-17-july-1983/) · `CC YouTube`
+- [ ] **SA83T4** [What is supreme intelligence?](https://youtu.be/V0r1clElGz8) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-saanen-17-july-1983/)
 > [!quote]- 17 July 1983
 > What is intelligence?
 >
@@ -13834,7 +13834,7 @@ Saanen · 10 – 26 July 1983 · 9 episodes · 11 h 04 min ^sa83t1-6
 >
 > Is it possible to find a way of living where there is no shadow of conflict?
 
-- [ ] 🎬 **SA83T5** [Unconditioning the brain cells](https://youtu.be/M9a2o6QbD5A) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-saanen-19-july-1983/) · `CC YouTube`
+- [ ] **SA83T5** [Unconditioning the brain cells](https://youtu.be/M9a2o6QbD5A) · `video` · [t](https://kfoundation.org/transcript/public-talk-5-saanen-19-july-1983/)
 > [!quote]- 19 July 1983
 > What is the future of mankind?
 >
@@ -13852,7 +13852,7 @@ Saanen · 10 – 26 July 1983 · 9 episodes · 11 h 04 min ^sa83t1-6
 >
 > When there is a change, a radical mutation in conditioning, which means freedom from all conditioning, that freedom is love.
 
-- [ ] 🎬 **SA83T6** [Religion and meditation](https://youtu.be/c7VV3rvWTno) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-saanen-21-july-1983/) · `CC YouTube`
+- [ ] **SA83T6** [Religion and meditation](https://youtu.be/c7VV3rvWTno) · `video` · [t](https://kfoundation.org/transcript/public-talk-6-saanen-21-july-1983/)
 > [!quote]- 21 July 1983
 > One can ask what is religion only when we have established order in our lives.
 >
@@ -13870,13 +13870,13 @@ Saanen · 10 – 26 July 1983 · 9 episodes · 11 h 04 min ^sa83t1-6
 >
 > When the self is not, the activity of thought is not, then there is vast silence in the brain.
 
-- [ ] 🎬 **SA83Q1** [1st Question & Answer Meeting](https://youtu.be/0pQeB-qxth0) · [📄 transcript](https://kfoundation.org/transcript/public-questions-1-saanen-24-july-1983/) · `CC YouTube`
+- [ ] **SA83Q1** [1st Question & Answer Meeting](https://youtu.be/0pQeB-qxth0) · `video` · [t](https://kfoundation.org/transcript/public-questions-1-saanen-24-july-1983/)
 > [!quote]- 24 July 1983
 > Q1: I understand that in order to have a deep insight, thinking must stop. For thinking to stop there must already be a deep insight. Where does one start? Isn’t the brain working to achieve something and thus preventing insight?
 >
 > Q2: I long to be loved, and it is a constant anguish. What am I to do?
 
-- [ ] 🎬 **SA83Q2** [2nd Question & Answer Meeting](https://youtu.be/a3LW3qZqyYA) · [📄 transcript](https://kfoundation.org/transcript/public-questions-2-saanen-25-july-1983/) · `CC YouTube`
+- [ ] **SA83Q2** [2nd Question & Answer Meeting](https://youtu.be/a3LW3qZqyYA) · `video` · [t](https://kfoundation.org/transcript/public-questions-2-saanen-25-july-1983/)
 > [!quote]- 25 July 1983
 > Q1: Is there such a thing as right education?
 >
@@ -13884,7 +13884,7 @@ Saanen · 10 – 26 July 1983 · 9 episodes · 11 h 04 min ^sa83t1-6
 >
 > Q3: I once hurt someone very much. Why is the feeling of guilt such a deep tenacious one that endures in spite of every effort to be free of it?
 
-- [ ] 🎬 **SA83Q3** [3rd Question & Answer Meeting](https://youtu.be/AiVENvpu-lM) · [📄 transcript](https://kfoundation.org/transcript/public-questions-3-saanen-26-july-1983/) · `CC YouTube`
+- [ ] **SA83Q3** [3rd Question & Answer Meeting](https://youtu.be/AiVENvpu-lM) · `video` · [t](https://kfoundation.org/transcript/public-questions-3-saanen-26-july-1983/)
 > [!quote]- 26 July 1983
 > Q1: What is desire? Is desire awakened by external objects?
 >
@@ -13901,7 +13901,7 @@ Saanen · 10 – 26 July 1983 · 9 episodes · 11 h 04 min ^sa83t1-6
 ### SA84T1-6 · Why has man after thousands of years not found peace?
 Saanen · 8 – 26 July 1984 · 9 episodes · 11 h 42 min ^sa84t1-6
 
-- [ ] 🎬 **SA84T1** [If all time is now, what is action?](https://youtu.be/klVbTOc2eGY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-saanen-8-july-1984/) · `CC YouTube`
+- [ ] **SA84T1** [If all time is now, what is action?](https://youtu.be/klVbTOc2eGY) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-saanen-8-july-1984/)
 > [!quote]- 8 July 1984
 > Perception is denied when you have problems.
 >
@@ -13915,7 +13915,7 @@ Saanen · 8 – 26 July 1984 · 9 episodes · 11 h 42 min ^sa84t1-6
 >
 > Is everything put together by thought limited?
 
-- [ ] 🎬 **SA84T2** [The relationship of health to freedom](https://youtu.be/AUDJw3thPLA) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-saanen-10-july-1984/) · `CC YouTube`
+- [ ] **SA84T2** [The relationship of health to freedom](https://youtu.be/AUDJw3thPLA) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-saanen-10-july-1984/)
 > [!quote]- 10 July 1984
 > Is freedom choice? Is there freedom in becoming? Does freedom lie in expressing ambition or trying to fulfil desires?
 >
@@ -13927,7 +13927,7 @@ Saanen · 8 – 26 July 1984 · 9 episodes · 11 h 42 min ^sa84t1-6
 >
 > Is the brain itself a problem? Does being free of problems imply an inquiry into time?
 
-- [ ] 🎬 **SA84T3** [Thought and the divisive process](https://youtu.be/fG2BesVbtoc) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-saanen-12-july-1984/) · `CC YouTube`
+- [ ] **SA84T3** [Thought and the divisive process](https://youtu.be/fG2BesVbtoc) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-saanen-12-july-1984/)
 > [!quote]- 12 July 1984
 > Why are we so limited inwardly, so concerned with ourselves?
 >
@@ -13939,7 +13939,7 @@ Saanen · 8 – 26 July 1984 · 9 episodes · 11 h 42 min ^sa84t1-6
 >
 > When thought shapes sensation through image, at that moment desire is born. Can thought slow down and not capture sensation?
 
-- [ ] 🎬 **SA84T4** [Ending disorder now](https://youtu.be/YZSvq-99q40) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-saanen-15-july-1984/) · `CC YouTube`
+- [ ] **SA84T4** [Ending disorder now](https://youtu.be/YZSvq-99q40) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-saanen-15-july-1984/)
 > [!quote]- 15 July 1984
 > Each of us lives in disorder. What is the cause? Will time solve that disorder?
 >
@@ -13951,7 +13951,7 @@ Saanen · 8 – 26 July 1984 · 9 episodes · 11 h 42 min ^sa84t1-6
 >
 > As long as you think time and thought are necessary in the world of the self, you will be perpetually in fear.
 
-- [ ] 🎬 **SA84T5** [Why do we live with unresolved problems?](https://youtu.be/x2371vBVIAs) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-saanen-17-july-1984/) · `CC YouTube`
+- [ ] **SA84T5** [Why do we live with unresolved problems?](https://youtu.be/x2371vBVIAs) · `video` · [t](https://kfoundation.org/transcript/public-talk-5-saanen-17-july-1984/)
 > [!quote]- 17 July 1984
 > Is our brain conditioned to the resolution of problems? Only a free brain can end problems.
 >
@@ -13963,7 +13963,7 @@ Saanen · 8 – 26 July 1984 · 9 episodes · 11 h 42 min ^sa84t1-6
 >
 > With the ending of sorrow there is passion, energy, love, intelligence.
 
-- [ ] 🎬 **SA84T6** [Living with death and life together](https://youtu.be/rTcsOGtf6aE) · [📄 transcript](https://kfoundation.org/transcript/public-talk-6-saanen-19-july-1984/) · `CC YouTube`
+- [ ] **SA84T6** [Living with death and life together](https://youtu.be/rTcsOGtf6aE) · `video` · [t](https://kfoundation.org/transcript/public-talk-6-saanen-19-july-1984/)
 > [!quote]- 19 July 1984
 > Why has man after thousands of years not found tranquillity, quietness, peace?
 >
@@ -13981,7 +13981,7 @@ Saanen · 8 – 26 July 1984 · 9 episodes · 11 h 42 min ^sa84t1-6
 >
 > Religion and meditation are free of knowledge and therefore the religious brain is in a state of creation.
 
-- [ ] 🎬 **SA84Q1** [1st Question & Answer Meeting](https://youtu.be/EYginXBqLCs) · [📄 transcript](https://kfoundation.org/transcript/public-questions-1-saanen-22-july-1984/) · `CC YouTube`
+- [ ] **SA84Q1** [1st Question & Answer Meeting](https://youtu.be/EYginXBqLCs) · `video` · [t](https://kfoundation.org/transcript/public-questions-1-saanen-22-july-1984/)
 > [!quote]- 22 July 1984
 > How far would we go in carrying out or pursuing something very serious in life?
 >
@@ -13993,7 +13993,7 @@ Saanen · 8 – 26 July 1984 · 9 episodes · 11 h 42 min ^sa84t1-6
 >
 > Q4: How can one reconcile the demands of society with a life of total freedom?
 
-- [ ] 🎬 **SA84Q2** [2nd Question & Answer Meeting](https://youtu.be/KsvgdCzbGow) · [📄 transcript](https://kfoundation.org/transcript/public-questions-2-saanen-24-july-1984/) · `CC YouTube`
+- [ ] **SA84Q2** [2nd Question & Answer Meeting](https://youtu.be/KsvgdCzbGow) · `video` · [t](https://kfoundation.org/transcript/public-questions-2-saanen-24-july-1984/)
 > [!quote]- 24 July 1984
 > Is there a final question, one question that will answer all questions?
 >
@@ -14005,7 +14005,7 @@ Saanen · 8 – 26 July 1984 · 9 episodes · 11 h 42 min ^sa84t1-6
 >
 > Q4: What is your relationship to us?
 
-- [ ] 🎬 **SA84Q3** [3rd Question & Answer Meeting](https://youtu.be/TQdrInIvd1Y) · [📄 transcript](https://kfoundation.org/transcript/public-questions-3-saanen-26-july-1984/) · `CC YouTube`
+- [ ] **SA84Q3** [3rd Question & Answer Meeting](https://youtu.be/TQdrInIvd1Y) · `video` · [t](https://kfoundation.org/transcript/public-questions-3-saanen-26-july-1984/)
 > [!quote]- 26 July 1984
 > Can one live totally honestly?
 >
@@ -14020,7 +14020,7 @@ Saanen · 8 – 26 July 1984 · 9 episodes · 11 h 42 min ^sa84t1-6
 ### SA85T1-5 · Without beauty and love there is no truth
 Saanen · 7 – 25 July 1985 · 8 episodes · 10 h 10 min ^sa85t1-5
 
-- [ ] 🎬 **SA85T1** [Why does man live in conflict?](https://youtu.be/-JFLsKsXqmk) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-saanen-7-july-1985/) · `CC YouTube`
+- [ ] **SA85T1** [Why does man live in conflict?](https://youtu.be/-JFLsKsXqmk) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-saanen-7-july-1985/)
 > [!quote]- 7 July 1985
 > Let’s talk things over together like two friends.
 >
@@ -14032,7 +14032,7 @@ Saanen · 7 – 25 July 1985 · 8 episodes · 10 h 10 min ^sa85t1-5
 >
 > Do we ever stop accumulating?
 
-- [ ] 🎬 **SA85T2** [To be utterly free of disorder](https://youtu.be/bFgU9ylXOEw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-saanen-10-july-1985/) · `CC YouTube`
+- [ ] **SA85T2** [To be utterly free of disorder](https://youtu.be/bFgU9ylXOEw) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-saanen-10-july-1985/)
 > [!quote]- 10 July 1985
 > Who is responsible for what is taking place outwardly in the world, but also inwardly in all of us?
 >
@@ -14050,7 +14050,7 @@ Saanen · 7 – 25 July 1985 · 8 episodes · 10 h 10 min ^sa85t1-5
 >
 > Can ‘what is’, the past, completely end?
 
-- [ ] 🎬 **SA85T3** [Seeing self-interest as the root of fear](https://youtu.be/CWDV_NOUNc8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-saanen-14-july-1985/) · `CC YouTube`
+- [ ] **SA85T3** [Seeing self-interest as the root of fear](https://youtu.be/CWDV_NOUNc8) · `video` · [t](https://kfoundation.org/transcript/public-talk-3-saanen-14-july-1985/)
 > [!quote]- 14 July 1985
 > Why have we such deep-rooted self-interest?
 >
@@ -14066,7 +14066,7 @@ Saanen · 7 – 25 July 1985 · 8 episodes · 10 h 10 min ^sa85t1-5
 >
 > Our consciousness, our being, is the entire humanity.
 
-- [ ] 🎬 **SA85T4** [Beauty is the quiet of the self forgotten](https://youtu.be/MHHV1D6-oQ8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-saanen-17-july-1985/) · `CC YouTube`
+- [ ] **SA85T4** [Beauty is the quiet of the self forgotten](https://youtu.be/MHHV1D6-oQ8) · `video` · [t](https://kfoundation.org/transcript/public-talk-4-saanen-17-july-1985/)
 > [!quote]- 17 July 1985
 > Without beauty and love there is no truth.
 >
@@ -14080,7 +14080,7 @@ Saanen · 7 – 25 July 1985 · 8 episodes · 10 h 10 min ^sa85t1-5
 >
 > Does sorrow exist as long as there is self-interest?
 
-- [ ] 🎬 **SA85T5** [Silence as the ground of the eternal](https://youtu.be/LnjtOTBYOp4) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-saanen-21-july-1985/) · `CC YouTube`
+- [ ] **SA85T5** [Silence as the ground of the eternal](https://youtu.be/LnjtOTBYOp4) · `video` · [t](https://kfoundation.org/transcript/public-talk-5-saanen-21-july-1985/)
 > [!quote]- 21 July 1985
 > Is it possible for a human being to bring about a total psychological revolution in oneself?
 >
@@ -14096,7 +14096,7 @@ Saanen · 7 – 25 July 1985 · 8 episodes · 10 h 10 min ^sa85t1-5
 >
 > Is there a meditation which has no direction, which is not conscious, deliberate?
 
-- [ ] 🎬 **SA85Q1** [1st Question & Answer Meeting](https://youtu.be/ImwupgkXAuM) · [📄 transcript](https://kfoundation.org/transcript/public-questions-1-saanen-23-july-1985/) · `CC YouTube`
+- [ ] **SA85Q1** [1st Question & Answer Meeting](https://youtu.be/ImwupgkXAuM) · `video` · [t](https://kfoundation.org/transcript/public-questions-1-saanen-23-july-1985/)
 > [!quote]- 23 July 1985
 > Why do you come to these meetings?
 >
@@ -14106,7 +14106,7 @@ Saanen · 7 – 25 July 1985 · 8 episodes · 10 h 10 min ^sa85t1-5
 >
 > Q3: What do you mean by creation?
 
-- [ ] 🎬 **SA85Q2** [2nd Question & Answer Meeting](https://youtu.be/L0LZQLhfsHU) · [📄 transcript](https://kfoundation.org/transcript/public-questions-2-saanen-24-july-1985/) · `CC YouTube`
+- [ ] **SA85Q2** [2nd Question & Answer Meeting](https://youtu.be/L0LZQLhfsHU) · `video` · [t](https://kfoundation.org/transcript/public-questions-2-saanen-24-july-1985/)
 > [!quote]- 24 July 1985
 > What is our responsibility?
 >
@@ -14120,7 +14120,7 @@ Saanen · 7 – 25 July 1985 · 8 episodes · 10 h 10 min ^sa85t1-5
 >
 > Q5: Why do you differentiate between the brain and the mind?
 
-- [ ] 🎬 **SA85Q3** [3rd Question & Answer Meeting](https://youtu.be/7ke5RrTemj4) · [📄 transcript](https://kfoundation.org/transcript/public-questions-3-saanen-25-july-1985/) · `CC YouTube`
+- [ ] **SA85Q3** [3rd Question & Answer Meeting](https://youtu.be/7ke5RrTemj4) · `video` · [t](https://kfoundation.org/transcript/public-questions-3-saanen-25-july-1985/)
 > [!quote]- 25 July 1985
 > What is the greatest art? Is it the art of listening, the art of seeing and the art of learning?
 >
@@ -14137,7 +14137,7 @@ Saanen · 7 – 25 July 1985 · 8 episodes · 10 h 10 min ^sa85t1-5
 ### PHONO · Truth is a pathless land
 Historical Footage · 1 January 1929 · 1 episode · 5 min ^phono
 
-- [ ] 🎧 **PHONO** [Truth is a pathless land](https://youtu.be/oIBSJTRlH3Q) · `CC YouTube`
+- [ ] **PHONO** [Truth is a pathless land](https://youtu.be/oIBSJTRlH3Q) · `audio`
 > [!quote]- 1 January 1929
 > I maintain that truth is a pathless land and cannot be approached by any path whatsoever, by any religion or by any sect.
 >
@@ -14150,7 +14150,7 @@ Historical Footage · 1 January 1929 · 1 episode · 5 min ^phono
 ### AM67T1-5 · One sees or understands only when the mind is quiet
 Amsterdam · 20 – 30 May 1967 · 5 episodes · 6 h 46 min ^am67t1-5
 
-- [ ] 🎧 **AM67T1** [To look without a concept is to be aware of the observer and the thing observed](https://youtu.be/QOLpZQ_uC5o) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-amsterdam-20-may-1967/) · `CC YouTube`
+- [ ] **AM67T1** [To look without a concept is to be aware of the observer and the thing observed](https://youtu.be/QOLpZQ_uC5o) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-amsterdam-20-may-1967/)
 > [!quote]- 20 May 1967
 > Violence and sorrow are not limited to the West or the East; it is part of the human structure, psychologically.
 >
@@ -14162,7 +14162,7 @@ Amsterdam · 20 – 30 May 1967 · 5 episodes · 6 h 46 min ^am67t1-5
 >
 > Q: If one has cancer, how can one be free from death?
 
-- [ ] 🎧 **AM67T2** [Where there is pleasure there is the shadow of pain](https://youtu.be/IPPfiZ9ccxA) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-amsterdam-21-may-1967/) · `CC YouTube`
+- [ ] **AM67T2** [Where there is pleasure there is the shadow of pain](https://youtu.be/IPPfiZ9ccxA) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-amsterdam-21-may-1967/)
 > [!quote]- 21 May 1967
 > The whole movement of living, which is relationship, is a movement in action.
 >
@@ -14176,7 +14176,7 @@ Amsterdam · 20 – 30 May 1967 · 5 episodes · 6 h 46 min ^am67t1-5
 >
 > Q: If you love your own child, your attention to your child is fairly complete, but if you are a teacher you cannot give attention to all the students.
 
-- [ ] 🎧 **AM67T3** [Is it possible to renew the mind?](https://youtu.be/2HYjkXtoMSM) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-amsterdam-24-may-1967/) · `CC YouTube`
+- [ ] **AM67T3** [Is it possible to renew the mind?](https://youtu.be/2HYjkXtoMSM) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-amsterdam-24-may-1967/)
 > [!quote]- 24 May 1967
 > When the mind is living through imagination and thought, it is incapable of living in the complete fullness of the present.
 >
@@ -14194,7 +14194,7 @@ Amsterdam · 20 – 30 May 1967 · 5 episodes · 6 h 46 min ^am67t1-5
 >
 > Q: Why don’t people get angry with what you are saying?
 
-- [ ] 🎧 **AM67T4** [Can thought stop?](https://youtu.be/hUr2YXLv8tc) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-amsterdam-28-may-1967/) · `CC YouTube`
+- [ ] **AM67T4** [Can thought stop?](https://youtu.be/hUr2YXLv8tc) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-amsterdam-28-may-1967/)
 > [!quote]- 28 May 1967
 > When there is a process of recognition it is the projection of the past. The mind is always functioning within the field of time, which is of memory. Can the mind go beyond that?
 >
@@ -14210,7 +14210,7 @@ Amsterdam · 20 – 30 May 1967 · 5 episodes · 6 h 46 min ^am67t1-5
 >
 > Q: How is one to break off a concept that one has carefully built?
 
-- [ ] 🎧 **AM67T5** [It is only a very silent mind that can actually see](https://youtu.be/a7-nbtJDRoA) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-amsterdam-30-may-1967/) · `CC YouTube`
+- [ ] **AM67T5** [It is only a very silent mind that can actually see](https://youtu.be/a7-nbtJDRoA) · `audio` · [t](https://kfoundation.org/transcript/public-talk-5-amsterdam-30-may-1967/)
 > [!quote]- 30 May 1967
 > Conflict exists only when there are two opposing things: fear and non-fear, violence and non- violence.
 >
@@ -14229,7 +14229,7 @@ Amsterdam · 20 – 30 May 1967 · 5 episodes · 6 h 46 min ^am67t1-5
 ### AM68T1-5 · Can thought become quiet?
 Amsterdam · 11 – 22 May 1968 · 5 episodes · 5 h 03 min ^am68t1-5
 
-- [ ] 🎧 **AM68T1** [Can one establish a relationship with reality?](https://youtu.be/oTZ-UDyETGA) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-amsterdam-11-may-1968/) · `CC whisper`
+- [ ] **AM68T1** [Can one establish a relationship with reality?](https://youtu.be/oTZ-UDyETGA) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-amsterdam-11-may-1968/)
 > [!quote]- 11 May 1968
 > A person who would find reality must be completely free of the influence of the word, propaganda and the symbol.
 >
@@ -14239,7 +14239,7 @@ Amsterdam · 11 – 22 May 1968 · 5 episodes · 5 h 03 min ^am68t1-5
 >
 > Can thought, which is the very structure of our brain, become quiet?
 
-- [ ] 🎧 **AM68T2** [Is it possible to end thought?](https://youtu.be/dp6ciEyT4uQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-amsterdam-12-may-1968/) · `CC whisper`
+- [ ] **AM68T2** [Is it possible to end thought?](https://youtu.be/dp6ciEyT4uQ) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-amsterdam-12-may-1968/)
 > [!quote]- 12 May 1968
 > Life is something that’s constantly new, challenging us all the time with new demands and new phases. To that challenge we respond according to our old pattern and so there is a contradiction.
 >
@@ -14251,7 +14251,7 @@ Amsterdam · 11 – 22 May 1968 · 5 episodes · 5 h 03 min ^am68t1-5
 >
 > To look is the greatest of miracles. Do nothing else but give complete attention to looking, at your wife or your husband, your belief, opinions, judgements or evaluations.
 
-- [ ] 🎧 **AM68T3** [In acting completely there is no fragmentation](https://youtu.be/V_F-68DC6Oo) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-amsterdam-18-may-1968/) · `CC whisper`
+- [ ] **AM68T3** [In acting completely there is no fragmentation](https://youtu.be/V_F-68DC6Oo) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-amsterdam-18-may-1968/)
 > [!quote]- 18 May 1968
 > When pleasure becomes the dominating demand of life then there is constant breaking up of life into compartments, fragments and divisions.
 >
@@ -14261,7 +14261,7 @@ Amsterdam · 11 – 22 May 1968 · 5 episodes · 5 h 03 min ^am68t1-5
 >
 > Innocence is not of time, it is the ending of the yesterday. When this ends there is love in relationship.
 
-- [ ] 🎧 **AM68T4** [This light in oneself](https://youtu.be/bXpM8zS03uA) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-amsterdam-19-may-1968/) · `CC whisper`
+- [ ] **AM68T4** [This light in oneself](https://youtu.be/bXpM8zS03uA) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-amsterdam-19-may-1968/)
 > [!quote]- 19 May 1968
 > To lay the foundation for meditation one must understand what living and dying are.
 >
@@ -14275,7 +14275,7 @@ Amsterdam · 11 – 22 May 1968 · 5 episodes · 5 h 03 min ^am68t1-5
 >
 > There can be order only when there is total self-denial, when the ‘me’ has no importance whatsoever. The ending of the ‘me’ is the only meditation.
 
-- [ ] 🎧 **AM68T5** [The meaning of life](https://youtu.be/85-C3YmMufQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-amsterdam-22-may-1968/) · `CC whisper`
+- [ ] **AM68T5** [The meaning of life](https://youtu.be/85-C3YmMufQ) · `audio` · [t](https://kfoundation.org/transcript/public-talk-5-amsterdam-22-may-1968/)
 > [!quote]- 22 May 1968
 > To act according to a principle, belief or ideology is the fundamental distortion of energy.
 >
@@ -14294,7 +14294,7 @@ Paris · 10 – 24 April 1969 · 5 episodes · 5 h 53 min ^pa69t1-5
 
 The rest of this series, PA69T1-5, is catalogued separately: [[02 Meetings with Young People#^pa69dyp1-4|PA69DYP1-4]] (Meetings with Young People).
 
-- [ ] 🎧 **PA69T1** [Change and fear](https://youtu.be/dyCrTx3XGEI) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-paris-10-april-1969/) · `CC whisper`
+- [ ] **PA69T1** [Change and fear](https://youtu.be/dyCrTx3XGEI) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-paris-10-april-1969/)
 > [!quote]- 10 April 1969
 > What the world is, we are. What we are the world is.
 >
@@ -14304,7 +14304,7 @@ The rest of this series, PA69T1-5, is catalogued separately: [[02 Meetings with 
 >
 > Can the mind be free from fear?
 
-- [ ] 🎧 **PA69T2** [Uncovering the content of consciousness](https://youtu.be/ryLxSXedyms) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-paris-13-april-1969/) · `CC whisper`
+- [ ] **PA69T2** [Uncovering the content of consciousness](https://youtu.be/ryLxSXedyms) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-paris-13-april-1969/)
 > [!quote]- 13 April 1969
 > If one resists, controls or tries to suppress a habit, the energy necessary to understand that habit is wasted.
 >
@@ -14320,7 +14320,7 @@ The rest of this series, PA69T1-5, is catalogued separately: [[02 Meetings with 
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **PA69T3** [Fear, time and silence](https://youtu.be/IA_IAdVKoOs) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-paris-17-april-1969/) · `CC whisper`
+- [ ] **PA69T3** [Fear, time and silence](https://youtu.be/IA_IAdVKoOs) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-paris-17-april-1969/)
 > [!quote]- 17 April 1969
 > What is fear, and what is its beginning? Is there an end to fear?
 >
@@ -14338,7 +14338,7 @@ The rest of this series, PA69T1-5, is catalogued separately: [[02 Meetings with 
 >
 > It is only a quiet mind that can put an end to time, therefore there is no fear.
 
-- [ ] 🎧 **PA69T4** [Can we live without division?](https://youtu.be/dJaagyJr9N8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-paris-20-april-1969/) · `CC whisper`
+- [ ] **PA69T4** [Can we live without division?](https://youtu.be/dJaagyJr9N8) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-paris-20-april-1969/)
 > [!quote]- 20 April 1969
 > Freedom is the understanding of total existence. In the understanding of this comes peace.
 >
@@ -14354,7 +14354,7 @@ The rest of this series, PA69T1-5, is catalogued separately: [[02 Meetings with 
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **PA69T5** [A reality of a different dimension](https://youtu.be/ZnX9y6xkzSE) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-paris-24-april-1969/) · `CC whisper`
+- [ ] **PA69T5** [A reality of a different dimension](https://youtu.be/ZnX9y6xkzSE) · `audio` · [t](https://kfoundation.org/transcript/public-talk-5-paris-24-april-1969/)
 > [!quote]- 24 April 1969
 > For mind to come upon a strange mystery, it must lay the foundation of behaviour: a morality not of society, in which there is freedom and no fear.
 >
@@ -14375,7 +14375,7 @@ The rest of this series, PA69T1-5, is catalogued separately: [[02 Meetings with 
 ### AM69T1-5 · The flame of change
 Amsterdam · 3 – 14 May 1969 · 5 episodes · 7 h 11 min ^am69t1-5
 
-- [ ] 🎧 **AM69T1** [Why don’t we have the energy to change?](https://youtu.be/6-OgfFVS4Y0) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-amsterdam-3-may-1969/) · `CC YouTube`
+- [ ] **AM69T1** [Why don’t we have the energy to change?](https://youtu.be/6-OgfFVS4Y0) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-amsterdam-3-may-1969/)
 > [!quote]- 3 May 1969
 > Why do we live a monotonous, stupid, ritualistic, meaningless life?
 >
@@ -14389,7 +14389,7 @@ Amsterdam · 3 – 14 May 1969 · 5 episodes · 7 h 11 min ^am69t1-5
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **AM69T2** [How is conditioning to be understood?](https://youtu.be/279RfTu0gKY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-amsterdam-4-may-1969/) · `CC whisper`
+- [ ] **AM69T2** [How is conditioning to be understood?](https://youtu.be/279RfTu0gKY) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-amsterdam-4-may-1969/)
 > [!quote]- 4 May 1969
 > Without dreaming, is it possible to understand the unconscious, deeper layers of consciousness?
 >
@@ -14405,7 +14405,7 @@ Amsterdam · 3 – 14 May 1969 · 5 episodes · 7 h 11 min ^am69t1-5
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **AM69T3** [In the demand for freedom is fear](https://youtu.be/BAe2tbkirFY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-amsterdam-10-may-1969/) · `CC YouTube`
+- [ ] **AM69T3** [In the demand for freedom is fear](https://youtu.be/BAe2tbkirFY) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-amsterdam-10-may-1969/)
 > [!quote]- 10 May 1969
 > Is it possible to live without conflict?
 >
@@ -14421,7 +14421,7 @@ Amsterdam · 3 – 14 May 1969 · 5 episodes · 7 h 11 min ^am69t1-5
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **AM69T4** [Looking at life, loving and dying as one movement](https://youtu.be/JaeWTw-rfWY) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-amsterdam-11-may-1969/) · `CC whisper`
+- [ ] **AM69T4** [Looking at life, loving and dying as one movement](https://youtu.be/JaeWTw-rfWY) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-amsterdam-11-may-1969/)
 > [!quote]- 11 May 1969
 > We are conditioned to look at life in fragments.
 >
@@ -14437,7 +14437,7 @@ Amsterdam · 3 – 14 May 1969 · 5 episodes · 7 h 11 min ^am69t1-5
 >
 > Questions from the audience followed the talk
 
-- [ ] 🎧 **AM69T5** [What is a religious life?](https://youtu.be/Ij5UiOucCeI) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-amsterdam-14-may-1969/) · `CC YouTube`
+- [ ] **AM69T5** [What is a religious life?](https://youtu.be/Ij5UiOucCeI) · `audio` · [t](https://kfoundation.org/transcript/public-talk-5-amsterdam-14-may-1969/)
 > [!quote]- 14 May 1969
 > Is a religious life to be found by seeking reality?
 >
@@ -14454,7 +14454,7 @@ Amsterdam · 3 – 14 May 1969 · 5 episodes · 7 h 11 min ^am69t1-5
 ### RO69T · What is one to do confronted with deterioration in the world?
 Rome · 4 November 1969 · 1 episode · 1 h 19 min ^ro69t
 
-- [ ] 🎧 **RO69T** [What is one to do confronted with deterioration in the world?](https://youtu.be/1Y9MLbBGcXE) · [📄 transcript](https://kfoundation.org/transcript/public-talk-rome-4-november-1969/) · `CC whisper`
+- [ ] **RO69T** [What is one to do confronted with deterioration in the world?](https://youtu.be/1Y9MLbBGcXE) · `audio` · [t](https://kfoundation.org/transcript/public-talk-rome-4-november-1969/)
 > [!quote]- 4 November 1969
 > Can one discard all ideals?
 >
@@ -14479,7 +14479,7 @@ Florence · 29 October 1970 · 1 episode · 1 h 35 min ^fl70t
 
 The rest of this series, FL70T, is catalogued separately: [[02 Meetings with Young People#^fl70typ|FL70TYP]] (Meetings with Young People).
 
-- [ ] 🎧 **FL70T** [Looking directly, free from analysis](https://youtu.be/3ZsjJDmg2Ls) · [📄 transcript](https://kfoundation.org/transcript/public-talk-florence-29-october-1970/) · `CC whisper`
+- [ ] **FL70T** [Looking directly, free from analysis](https://youtu.be/3ZsjJDmg2Ls) · `audio` · [t](https://kfoundation.org/transcript/public-talk-florence-29-october-1970/)
 > [!quote]- 29 October 1970
 > Does analysis bring an understanding of the total human mind?
 >
@@ -14506,7 +14506,7 @@ The rest of this series, FL70T, is catalogued separately: [[02 Meetings with You
 ### SY70T1-5 · Seeing the whole spectrum of life
 Sydney · 17 – 29 November 1970 · 7 episodes · 9 h 53 min ^sy70t1-5
 
-- [ ] 🎧 **SY70D1** [Why don’t we see our conditioning?](https://youtu.be/5uSLphcNmBI) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-1-sydney-17-november-1970/) · `CC whisper`
+- [ ] **SY70D1** [Why don’t we see our conditioning?](https://youtu.be/5uSLphcNmBI) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-1-sydney-17-november-1970/)
 > [!quote]- 17 November 1970
 > How can one see things very clearly without prejudice?
 >
@@ -14522,7 +14522,7 @@ Sydney · 17 – 29 November 1970 · 7 episodes · 9 h 53 min ^sy70t1-5
 >
 > There is no problem at all if the mind is in the act of learning.
 
-- [ ] 🎧 **SY70D2** [Learning about the movement of the self](https://youtu.be/8ZWyr1480bk) · [📄 transcript](https://kfoundation.org/transcript/public-discussion-2-sydney-19-november-1970/) · `CC whisper`
+- [ ] **SY70D2** [Learning about the movement of the self](https://youtu.be/8ZWyr1480bk) · `audio` · [t](https://kfoundation.org/transcript/public-discussion-2-sydney-19-november-1970/)
 > [!quote]- 19 November 1970
 > What is the self?
 >
@@ -14540,7 +14540,7 @@ Sydney · 17 – 29 November 1970 · 7 episodes · 9 h 53 min ^sy70t1-5
 >
 > Learning becomes all-important to a mind that is inquiring into the question of relationship.
 
-- [ ] 🎧 **SY70T1** [Psychological revolution is possible now, not in the future](https://youtu.be/zFHDsxhoeGc) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-sydney-21-november-1970/) · `CC whisper`
+- [ ] **SY70T1** [Psychological revolution is possible now, not in the future](https://youtu.be/zFHDsxhoeGc) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-sydney-21-november-1970/)
 > [!quote]- 21 November 1970
 > Bringing about a radical revolution in the human mind.
 >
@@ -14558,7 +14558,7 @@ Sydney · 17 – 29 November 1970 · 7 episodes · 9 h 53 min ^sy70t1-5
 >
 > Q: Is it possible to become free in this society?
 
-- [ ] 🎧 **SY70T2** [Dreams, conformity and fear](https://youtu.be/stPfXZPcTVo) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-sydney-22-november-1970/) · `CC whisper`
+- [ ] **SY70T2** [Dreams, conformity and fear](https://youtu.be/stPfXZPcTVo) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-sydney-22-november-1970/)
 > [!quote]- 22 November 1970
 > A mind that wishes to understand life must be free to observe non-fragmentarily.
 >
@@ -14576,7 +14576,7 @@ Sydney · 17 – 29 November 1970 · 7 episodes · 9 h 53 min ^sy70t1-5
 >
 > If you want to investigate fear, you have to understand pleasure.
 
-- [ ] 🎧 **SY70T3** [A mind inquiring into pleasure, fear and joy must find out what it is to love](https://youtu.be/G_uBCtNbGvA) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-sydney-25-november-1970/) · `CC whisper`
+- [ ] **SY70T3** [A mind inquiring into pleasure, fear and joy must find out what it is to love](https://youtu.be/G_uBCtNbGvA) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-sydney-25-november-1970/)
 > [!quote]- 25 November 1970
 > Physical fear is one thing; psychological fear is another.
 >
@@ -14596,7 +14596,7 @@ Sydney · 17 – 29 November 1970 · 7 episodes · 9 h 53 min ^sy70t1-5
 >
 > Q: Can we observe anything with effort?
 
-- [ ] 🎧 **SY70T4** [Habits and time, living and death](https://youtu.be/6TePL_LPEZ8) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-sydney-28-november-1970/) · `CC whisper`
+- [ ] **SY70T4** [Habits and time, living and death](https://youtu.be/6TePL_LPEZ8) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-sydney-28-november-1970/)
 > [!quote]- 28 November 1970
 > Can a habit be dropped immediately?
 >
@@ -14614,7 +14614,7 @@ Sydney · 17 – 29 November 1970 · 7 episodes · 9 h 53 min ^sy70t1-5
 >
 > Q: I read that you saw your brother after he died - how do you explain that?
 
-- [ ] 🎧 **SY70T5** [Religion, attention and meditation](https://youtu.be/rGegAUPeMoU) · [📄 transcript](https://kfoundation.org/transcript/public-talk-5-sydney-29-november-1970/) · `CC whisper`
+- [ ] **SY70T5** [Religion, attention and meditation](https://youtu.be/rGegAUPeMoU) · `audio` · [t](https://kfoundation.org/transcript/public-talk-5-sydney-29-november-1970/)
 > [!quote]- 29 November 1970
 > The religions we have, the vast machinery of propaganda, are no religion at all.
 >
@@ -14639,26 +14639,26 @@ Amsterdam · 22 – 25 May 1971 · 4 episodes · 6 h 29 min ^am71t1-4
 
 The rest of this series, AM71DYP, is catalogued separately: [[02 Meetings with Young People#^am71dyp|AM71DYP]] (Meetings with Young People).
 
-- [ ] 🎧 **AM71T1** [Change without analysis](https://youtu.be/3fe-ab6Clfw) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-amsterdam-22-may-1971/) · `CC whisper`
+- [ ] **AM71T1** [Change without analysis](https://youtu.be/3fe-ab6Clfw) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-amsterdam-22-may-1971/)
 > [!quote]- 22 May 1971
 > To inquire sanely, rationally demands a free mind. How is a human mind which has been so heavily conditioned to change at all? Can a human being live without any kind of authority and not become chaotic, confused? In analysis there is never complete action. So can you observe yourself, your conditioning, without the image about that conditioning? We are asking whether it is possible not to dream at all. Q: Images – Change – Naming - Drugs
 
-- [ ] 🎧 **AM71T2** [Can one end sorrow?](https://youtu.be/ClMewXWCi80) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-amsterdam-23-may-1971/) · `CC whisper`
+- [ ] **AM71T2** [Can one end sorrow?](https://youtu.be/ClMewXWCi80) · `audio` · [t](https://kfoundation.org/transcript/public-talk-2-amsterdam-23-may-1971/)
 > [!quote]- 23 May 1971
 > What is relationship? What is thinking? Thought sustains an incident, a happening, as pleasure, and thought also sustains and gives a continuity to fear. Sorrow. How do you observe a fact? Q: The observer and the observed – Seeing the mechanical habits of the mind – East and West meet - Why are we fragmented? - Division
 
-- [ ] 🎧 **AM71T3** [I cannot assume anything about myself](https://youtu.be/Z1oIo_qI9Tc) · [📄 transcript](https://kfoundation.org/transcript/public-talk-3-amsterdam-24-may-1971/) · `CC whisper`
+- [ ] **AM71T3** [I cannot assume anything about myself](https://youtu.be/Z1oIo_qI9Tc) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-amsterdam-24-may-1971/)
 > [!quote]- 24 May 1971
 > How is one to have total order in oneself? How do I learn about myself? Control exists only when there is the action of will, positively or negatively. Will is resistance. When the mind is learning, there is no resistance. Why has a human being given such significance to sex? Q: How can we know ourselves completely when part of us is hidden in the subconscious?
 
-- [ ] 🎧 **AM71T4** [What is the meaning of religion?](https://youtu.be/DMb1gAPwgtQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-4-amsterdam-25-may-1971/) · `CC YouTube`
+- [ ] **AM71T4** [What is the meaning of religion?](https://youtu.be/DMb1gAPwgtQ) · `audio` · [t](https://kfoundation.org/transcript/public-talk-4-amsterdam-25-may-1971/)
 > [!quote]- 25 May 1971
 > Religion. Death. What is meditation? Q: Yoga – Gurus - Zen Buddhism – Comparison.
 
 ### RO71T · How is man to change?
 Rome · 31 October 1971 · 1 episode · 1 h 35 min ^ro71t
 
-- [ ] 🎧 **RO71T** [How is man to change?](https://youtu.be/Q6Pdp2bSznE) · [📄 transcript](https://kfoundation.org/transcript/public-talk-rome-31-october-1971/) · `CC whisper`
+- [ ] **RO71T** [How is man to change?](https://youtu.be/Q6Pdp2bSznE) · `audio` · [t](https://kfoundation.org/transcript/public-talk-rome-31-october-1971/)
 > [!quote]- 31 October 1971
 > If I feel responsible and see what is going on in the world, the suffering, the wars, the hatred and violence, how am I to change?
 >
@@ -14681,7 +14681,7 @@ Rome · 31 October 1971 · 1 episode · 1 h 35 min ^ro71t
 ### RO72T · The action of insight and perception
 Rome · 29 October 1972 · 1 episode · 1 h 31 min ^ro72t
 
-- [ ] 🎧 **RO72T** [The action of insight and perception](https://youtu.be/AEZNjyb3HSg) · [📄 transcript](https://kfoundation.org/transcript/public-talk-rome-29-october-1972/) · `CC whisper`
+- [ ] **RO72T** [The action of insight and perception](https://youtu.be/AEZNjyb3HSg) · `audio` · [t](https://kfoundation.org/transcript/public-talk-rome-29-october-1972/)
 > [!quote]- 29 October 1972
 > Is there an action that is total, whole and never contradictory, outwardly and inwardly?
 >
@@ -14708,7 +14708,7 @@ Rome · 28 October 1973 · 1 episode · 1 h 48 min ^ro73t
 
 The rest of this series, RO73T, is catalogued separately: [[03 Small Group Discussions#^ro73dsg1-2|RO73DSG1-2]] (Small Group Discussions).
 
-- [ ] 🎧 **RO73T** [When the mind realises the observer is the observed there is a release of energy](https://youtu.be/Vi9CEGkXHFQ) · [📄 transcript](https://kfoundation.org/transcript/public-talk-rome-28-october-1973/) · `CC whisper`
+- [ ] **RO73T** [When the mind realises the observer is the observed there is a release of energy](https://youtu.be/Vi9CEGkXHFQ) · `audio` · [t](https://kfoundation.org/transcript/public-talk-rome-28-october-1973/)
 > [!quote]- 28 October 1973
 > Can one bring about a total revolution in oneself?
 >
@@ -14735,7 +14735,7 @@ The rest of this series, RO73T, is catalogued separately: [[03 Small Group Discu
 ### AM81T1-2 · Compassion is freedom from sorrow
 Amsterdam · 19 – 20 September 1981 · 2 episodes · 2 h 33 min ^am81t1-2
 
-- [ ] 🎬 **AM81T1** [Thought and time are the root of fear](https://youtu.be/-Z6IYtIEV9w) · [📄 transcript](https://kfoundation.org/transcript/public-talk-1-amsterdam-19-september-1981/) · `CC YouTube`
+- [ ] **AM81T1** [Thought and time are the root of fear](https://youtu.be/-Z6IYtIEV9w) · `video` · [t](https://kfoundation.org/transcript/public-talk-1-amsterdam-19-september-1981/)
 > [!quote]- 19 September 1981
 > The crisis is not in the economic world nor in the political world, but in our consciousness.
 >
@@ -14755,7 +14755,7 @@ Amsterdam · 19 – 20 September 1981 · 2 episodes · 2 h 33 min ^am81t1-2
 >
 > Compassion is freedom from sorrow.
 
-- [ ] 🎬 **AM81T2** [A religious mind is a very factual mind](https://youtu.be/zAhBZ72nANk) · [📄 transcript](https://kfoundation.org/transcript/public-talk-2-amsterdam-20-september-1981/) · `CC YouTube`
+- [ ] **AM81T2** [A religious mind is a very factual mind](https://youtu.be/zAhBZ72nANk) · `video` · [t](https://kfoundation.org/transcript/public-talk-2-amsterdam-20-september-1981/)
 > [!quote]- 20 September 1981
 > Can we observe together what is living and what it means to die?
 >
