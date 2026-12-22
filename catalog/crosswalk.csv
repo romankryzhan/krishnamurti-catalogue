@@ -588,7 +588,7 @@ MA6970T1,69221,"Public Talk 1, Madras, 28 December 1969",https://kfoundation.org
 MA6970T2,69224,"Public Talk 2, Madras, 31 December 1969",https://kfoundation.org/transcript/public-talk-2-madras-31-december-1969/,exact
 MA6970T3,69227,"Public Talk 3, Madras, 4 January 1970",https://kfoundation.org/transcript/public-talk-3-madras-4-january-1970/,exact
 MA6970T4,69230,"Public Talk 4, Madras, 7 January 1970",https://kfoundation.org/transcript/public-talk-4-madras-7-january-1970/,exact
-MA6970TS,69232,"Students Talk, Madras, 9 January 1970",https://kfoundation.org/transcript/students-talk-madras-9-january-1970/,exact
+MA70TYP,69232,"Students Talk, Madras, 9 January 1970",https://kfoundation.org/transcript/students-talk-madras-9-january-1970/,exact
 MA71D1,69357,"Public Discussion 1, Madras, 12 January 1971",https://kfoundation.org/transcript/public-discussion-1-madras-12-january-1971/,exact
 MA71D2,69360,"Public Discussion 2, Madras, 15 January 1971",https://kfoundation.org/transcript/public-discussion-2-madras-15-january-1971/,exact
 MA71DYP,69363,"Students Discussion, Madras, 18 January 1971",https://kfoundation.org/transcript/students-discussion-madras-18-january-1971/,exact
@@ -1045,9 +1045,10 @@ RA85D,70893,"Public Discussion, Rajghat, 21 November 1985",https://kfoundation.o
 RA85T1,70891,"Public Talk 1, Rajghat, 18 November 1985",https://kfoundation.org/transcript/public-talk-1-rajghat-18-november-1985/,exact
 RA85T2,70892,"Public Talk 2, Rajghat, 19 November 1985",https://kfoundation.org/transcript/public-talk-2-rajghat-19-november-1985/,exact
 RA85T3,70894,"Public Talk 3, Rajghat, 22 November 1985",https://kfoundation.org/transcript/public-talk-3-rajghat-22-november-1985/,exact
-RO68DSG,69042,"Small Group Discussion, Rome, 24 February 1968",https://kfoundation.org/transcript/small-group-discussion-rome-24-february-1968/,exact
+RO68D,69042,"Small Group Discussion, Rome, 24 February 1968",https://kfoundation.org/transcript/small-group-discussion-rome-24-february-1968/,exact
 RO68T1,69043,"Public Talk 1, Rome, 10 March 1968",https://kfoundation.org/transcript/public-talk-1-rome-10-march-1968/,exact
 RO68T2,69044,"Public Talk 2, Rome, 12 March 1968",https://kfoundation.org/transcript/public-talk-2-rome-12-march-1968/,exact
+RO68T3,69045,"Public Talk 3, Rome, 17 March 1968",https://kfoundation.org/transcript/public-talk-3-rome-17-march-1968/,exact
 RO69T,69197,"Public Talk, Rome, 4 November 1969",https://kfoundation.org/transcript/public-talk-rome-4-november-1969/,exact
 RO71T,69451,"Public Talk, Rome, 31 October 1971",https://kfoundation.org/transcript/public-talk-rome-31-october-1971/,exact
 RO72DSG1,69524,"Small Group Discussion 1, Rome, 31 October 1972",https://kfoundation.org/transcript/small-group-discussion-1-rome-31-october-1972/,exact
@@ -1057,7 +1058,8 @@ RO72T,69523,"Public Talk, Rome, 29 October 1972",https://kfoundation.org/transcr
 RO73DSG1,69636,"Small Group Discussion 1, Rome, 30 October 1973",https://kfoundation.org/transcript/small-group-discussion-1-rome-30-october-1973/,exact
 RO73DSG2,69637,"Small Group Discussion 2, Rome, 31 October 1973",https://kfoundation.org/transcript/small-group-discussion-2-rome-31-october-1973/,exact
 RO73T,69635,"Public Talk, Rome, 28 October 1973",https://kfoundation.org/transcript/public-talk-rome-28-october-1973/,exact
-RV66TS1,68858,"K School – Students Talk 1, Rishi Valley, 18 January 1966",https://kfoundation.org/transcript/k-school-students-talk-1-rishi-valley-18-january-1966/,exact (dated from the KFT transcript)
+RV66TS1,68858,"K School – Students Talk 1, Rishi Valley, 18 January 1966",https://kfoundation.org/transcript/k-school-students-talk-1-rishi-valley-18-january-1966/,exact
+RV66TS2,68860,"K School – Students Talk 2, Rishi Valley, 22 January 1966",https://kfoundation.org/transcript/k-school-students-talk-2-rishi-valley-22-january-1966/,exact
 RV72DSG,69553,"Small Group Discussion, Rishi Valley, 30 December 1972",https://kfoundation.org/transcript/small-group-discussion-rishi-valley-30-december-1972/,exact
 RV77T1,70070,"Public Talk 1, Rishi Valley, 3 December 1977",https://kfoundation.org/transcript/public-talk-1-rishi-valley-3-december-1977/,exact
 RV77T2,70071,"Public Talk 2, Rishi Valley, 5 December 1977",https://kfoundation.org/transcript/public-talk-2-rishi-valley-5-december-1977/,exact
@@ -1481,10 +1483,10 @@ SY70T2,69323,"Public Talk 2, Sydney, 22 November 1970",https://kfoundation.org/t
 SY70T3,69325,"Public Talk 3, Sydney, 25 November 1970",https://kfoundation.org/transcript/public-talk-3-sydney-25-november-1970/,exact
 SY70T4,69327,"Public Talk 4, Sydney, 28 November 1970",https://kfoundation.org/transcript/public-talk-4-sydney-28-november-1970/,exact
 SY70T5,69328,"Public Talk 5, Sydney, 29 November 1970",https://kfoundation.org/transcript/public-talk-5-sydney-29-november-1970/,exact
-SZ69TS1,69135,"Students Talk 1, Santa Cruz, California, 16 February 1969",https://kfoundation.org/transcript/students-talk-1-santa-cruz-california-16-february-1969/,exact
-SZ69TS2,69136,"Students Talk 2, Santa Cruz, California, 17 February 1969",https://kfoundation.org/transcript/students-talk-2-santa-cruz-california-17-february-1969/,exact
-SZ69TS3,69137,"Students Talk 3, Santa Cruz, California, 19 February 1969",https://kfoundation.org/transcript/students-talk-3-santa-cruz-california-19-february-1969/,exact
-SZ69TS4,69138,"Students Talk 4, Santa Cruz, California, 20 February 1969",https://kfoundation.org/transcript/students-talk-4-santa-cruz-california-20-february-1969/,exact
+SZ69TYP1,69135,"Students Talk 1, Santa Cruz, California, 16 February 1969",https://kfoundation.org/transcript/students-talk-1-santa-cruz-california-16-february-1969/,exact
+SZ69TYP2,69136,"Students Talk 2, Santa Cruz, California, 17 February 1969",https://kfoundation.org/transcript/students-talk-2-santa-cruz-california-17-february-1969/,exact
+SZ69TYP3,69137,"Students Talk 3, Santa Cruz, California, 19 February 1969",https://kfoundation.org/transcript/students-talk-3-santa-cruz-california-19-february-1969/,exact
+SZ69TYP4,69138,"Students Talk 4, Santa Cruz, California, 20 February 1969",https://kfoundation.org/transcript/students-talk-4-santa-cruz-california-20-february-1969/,exact
 UN84T,70751,"Public Talk, New York City, 17 April 1984",https://kfoundation.org/transcript/public-talk-new-york-city-17-april-1984/,"probable: KFT names the event ""Public Talk"""
 UN85T,70849,"Public Talk, New York City, 11 April 1985",https://kfoundation.org/transcript/public-talk-new-york-city-11-april-1985/,"probable: KFT names the event ""Public Talk"""
 US66FRR1,74211,The Real Revolution — Part 1,https://kfoundation.org/transcript/the-real-revolution-part-1/,exact

@@ -2,11 +2,11 @@
 
 [[Home]] › **Not yet released**
 
-> **8** recordings KFT says exist but has not published · **911** transcribed events from 1961–1986 without a published recording · **619** earlier events known from transcripts · every transcript is saved in [[Transcripts]]
+> **8** recordings KFT says exist but has not published · **909** transcribed events from 1961–1986 without a published recording · **619** earlier events known from transcripts · every transcript is saved in [[Transcripts]]
 
 Everything Krishnamurti is known to have said in public, compared with the library. The list of events is KFT's list of transcripts on kfoundation.org (one per talk, discussion, dialogue or interview, 1933–1986), with 17 more that kfoundation.org has no transcript of but jkrishnamurti.org published the text of (`catalog/jko_texts.csv`); a transcript that matches no recording in the library is listed here with its text, so it can at least be read. Each event has a code in KFT's style (provisional where KFT has not given one, `catalog/event_codes.csv`), so a recording published later lines up with it. Most talks from 1961 onwards were recorded, and KFT holds about 2,500 audio recordings, so most events in the second list probably survive in its archive and may still be published. The tables behind it are in `catalog/`.
 
-In the library: 1606 recordings, of which 1501 are matched to a KFT transcript.
+In the library: 1607 recordings, of which 1503 are matched to a KFT transcript.
 
 ## Confirmed by KFT
 
@@ -231,7 +231,7 @@ Events with a KFT transcript and no recording in the library. Matching is by dat
 - 29 December 1965 · **MA6566T3** · Public Talk 3 · Madras · [transcript](https://kfoundation.org/transcript/public-talk-3-madras-29-december-1965/)
 - 31 December 1965 · **MA6566D2** · Public Discussion 2 · Madras · [transcript](https://kfoundation.org/transcript/public-discussion-2-madras-31-december-1965/)
 
-### 1966 · 69
+### 1966 · 68
 
 - 2 January 1966 · **MA6566T4** · Public Talk 4 · Madras · [transcript](https://kfoundation.org/transcript/public-talk-4-madras-2-january-1966/)
 - 4 January 1966 · **MA6566D3** · Public Discussion 3 · Madras · [transcript](https://kfoundation.org/transcript/public-discussion-3-madras-4-january-1966/)
@@ -239,7 +239,6 @@ Events with a KFT transcript and no recording in the library. Matching is by dat
 - 7 January 1966 · **MA6566D4** · Public Discussion 4 · Madras · [transcript](https://kfoundation.org/transcript/public-discussion-4-madras-7-january-1966/)
 - 9 January 1966 · **MA6566T6** · Public Talk 6 · Madras · [transcript](https://kfoundation.org/transcript/public-talk-6-madras-9-january-1966/)
 - 19 January 1966 · **RV66TT1** · K School – Adults Talk 1 · Rishi Valley · [transcript](https://kfoundation.org/transcript/k-school-adults-talk-1-rishi-valley-19-january-1966/)
-- 22 January 1966 · **RV66TS2** · K School – Students Talk 2 · Rishi Valley · [transcript](https://kfoundation.org/transcript/k-school-students-talk-2-rishi-valley-22-january-1966/)
 - 23 January 1966 · **RV66TT2** · K School – Adults Talk 2 · Rishi Valley · [transcript](https://kfoundation.org/transcript/k-school-adults-talk-2-rishi-valley-23-january-1966/)
 - 25 January 1966 · **RV66TS3** · K School – Students Talk 3 · Rishi Valley · [transcript](https://kfoundation.org/transcript/k-school-students-talk-3-rishi-valley-25-january-1966/)
 - 26 January 1966 · **RV66TT3** · K School – Adults Talk 3 · Rishi Valley · [transcript](https://kfoundation.org/transcript/k-school-adults-talk-3-rishi-valley-26-january-1966/)
@@ -350,7 +349,7 @@ Events with a KFT transcript and no recording in the library. Matching is by dat
 - 17 December 1967 · **RA67TS2.3** · K School – Students Talk 3 · Rajghat · [transcript](https://kfoundation.org/transcript/k-school-students-talk-3-rajghat-17-december-1967/)
 - 31 December 1967 · **MA6768T1** · Public Talk 1 · Madras · [transcript](https://kfoundation.org/transcript/public-talk-1-madras-31-december-1967/)
 
-### 1968 · 42
+### 1968 · 41
 
 - 2 January 1968 · **MA6768D1** · Public Discussion 1 · Madras · [transcript](https://kfoundation.org/transcript/public-discussion-1-madras-2-january-1968/)
 - 3 January 1968 · **MA6768T2** · Public Talk 2 · Madras · [transcript](https://kfoundation.org/transcript/public-talk-2-madras-3-january-1968/)
@@ -373,7 +372,6 @@ Events with a KFT transcript and no recording in the library. Matching is by dat
 - 9 February 1968 · **BO68D3** · Public Discussion 3 · Bombay · [transcript](https://kfoundation.org/transcript/public-discussion-3-bombay-9-february-1968/)
 - 10 February 1968 · **BO68DSG6** · Small Group Discussion 6 · Bombay · [transcript](https://kfoundation.org/transcript/small-group-discussion-6-bombay-10-february-1968/)
 - 11 February 1968 · **BO68T5** · Public Talk 5 · Bombay · [transcript](https://kfoundation.org/transcript/public-talk-5-bombay-11-february-1968/)
-- 17 March 1968 · **RO68T3** · Public Talk 3 · Rome · [transcript](https://kfoundation.org/transcript/public-talk-3-rome-17-march-1968/)
 - 16 April 1968 · **PA68T1** · Public Talk 1 · Paris · [transcript](https://kfoundation.org/transcript/public-talk-1-paris-16-april-1968/)
 - 18 April 1968 · **PA68T2** · Public Talk 2 · Paris · [transcript](https://kfoundation.org/transcript/public-talk-2-paris-18-april-1968/)
 - 21 April 1968 · **PA68T3** · Public Talk 3 · Paris · [transcript](https://kfoundation.org/transcript/public-talk-3-paris-21-april-1968/)
@@ -397,11 +395,11 @@ Events with a KFT transcript and no recording in the library. Matching is by dat
 
 ### 1969 · 15
 
-- 10 February 1969 · **SF69TYP** · Students Talk · Rohnert Park, California · [transcript](https://kfoundation.org/transcript/students-talk-rohnert-park-california-10-february-1969/)
-- 11 February 1969 · **ST69TYP1** · Students Talk 1 · Stanford, California · [transcript](https://kfoundation.org/transcript/students-talk-1-stanford-california-11-february-1969/)
-- 12 February 1969 · **ST69TYP2** · Students Talk 2 · Stanford, California · [transcript](https://kfoundation.org/transcript/students-talk-2-stanford-california-12-february-1969/)
-- 13 February 1969 · **ST69TYP3** · Students Talk 3 · Stanford, California · [transcript](https://kfoundation.org/transcript/students-talk-3-stanford-california-13-february-1969/)
-- 14 February 1969 · **ST69TYP4** · Students Talk 4 · Stanford, California · [transcript](https://kfoundation.org/transcript/students-talk-4-stanford-california-14-february-1969/)
+- 10 February 1969 · **RH69TYP** · Students Talk · Rohnert Park, California · [transcript](https://kfoundation.org/transcript/students-talk-rohnert-park-california-10-february-1969/)
+- 11 February 1969 · **SU69TYP1** · Students Talk 1 · Stanford, California · [transcript](https://kfoundation.org/transcript/students-talk-1-stanford-california-11-february-1969/)
+- 12 February 1969 · **SU69TYP2** · Students Talk 2 · Stanford, California · [transcript](https://kfoundation.org/transcript/students-talk-2-stanford-california-12-february-1969/)
+- 13 February 1969 · **SU69TYP3** · Students Talk 3 · Stanford, California · [transcript](https://kfoundation.org/transcript/students-talk-3-stanford-california-13-february-1969/)
+- 14 February 1969 · **SU69TYP4** · Students Talk 4 · Stanford, California · [transcript](https://kfoundation.org/transcript/students-talk-4-stanford-california-14-february-1969/)
 - 6 December 1969 · **BO69DSG1** · Small Group Discussion 1 · Bombay · [transcript](https://kfoundation.org/transcript/small-group-discussion-1-bombay-6-december-1969/)
 - 8 December 1969 · **BO69DSG2** · Small Group Discussion 2 · Bombay · [transcript](https://kfoundation.org/transcript/small-group-discussion-2-bombay-8-december-1969/)
 - 9 December 1969 · **BO69DSG3** · Small Group Discussion 3 · Bombay · [transcript](https://kfoundation.org/transcript/small-group-discussion-3-bombay-9-december-1969/)
@@ -1738,10 +1736,10 @@ Talks from before regular recording (the first surviving recordings are from Oja
 | New Dimensions | [SF84IMT1, Truth is a Pathless Land (MP3)](https://programs.newdimensions.org/products/truth-is-a-pathless-land-a-dialogue-with-j-krishnamurti) | from the rights holder; dated 2 May 1984 there, 3 May in KFT's transcript |
 | INA | [Entretien avec Jiddu Krishnamurti (Roger Maria, 1967 broadcast)](https://www.ina.fr/ina-eclaire-actu/audio/p12047331/entretien-avec-jiddu-krishnamurti) | the original broadcast; streaming only |
 | INA | [Jiddu Krishnamurti sur l'importance de l'art (Marianne Monestier, French radio, 1964 or earlier)](https://www.ina.fr/ina-eclaire-actu/audio/phd99000309/jiddu-krishnamurti-sur-l-importance-de-l-art) | not in the library or the KFT directories; streaming only |
-| Pacifica Radio Archives | [BB2206.01-.04 "Krishnamurti at Stanford": 4 talks, 6 reels, 283 min (pt.1 The division man creates between himself and others, 59 min; pt.2 Fear, 76; pt.3 Love is not thought or pleasure, 79; pt.4 Meditative process and passion and beauty, 69); broadcast KPFA 5 Oct 1969](https://pacificaradioarchives.org/recording/bb220601-04/) | no recording date given; themes and lengths match the KFT transcripts ST69TYP1-4 (Stanford, 11-14 Feb 1969), which have no published recording; 1/4-inch tape, 7 1/2 ips, mono; checked 2026-12-04 |
-| Pacifica Radio Archives | [BB2256 "The Quiet Mind", Sonoma ("Sanoma") State College, 10 Feb 1969, 53 min; broadcast KPFA 14 Nov 1969](https://pacificaradioarchives.org/recording/bb2256/) | matches the KFT transcript SF69TYP (Students Talk, Rohnert Park, 10 Feb 1969, about 52 min of text), which has no published recording; checked 2026-12-04 |
+| Pacifica Radio Archives | [BB2206.01-.04 "Krishnamurti at Stanford": 4 talks, 6 reels, 283 min (pt.1 The division man creates between himself and others, 59 min; pt.2 Fear, 76; pt.3 Love is not thought or pleasure, 79; pt.4 Meditative process and passion and beauty, 69); broadcast KPFA 5 Oct 1969](https://pacificaradioarchives.org/recording/bb220601-04/) | no recording date given; themes and lengths match the KFT transcripts SU69TYP1-4 (Stanford, 11-14 Feb 1969), which have no published recording; 1/4-inch tape, 7 1/2 ips, mono; checked 2026-12-04 |
+| Pacifica Radio Archives | [BB2256 "The Quiet Mind", Sonoma ("Sanoma") State College, 10 Feb 1969, 53 min; broadcast KPFA 14 Nov 1969](https://pacificaradioarchives.org/recording/bb2256/) | matches the KFT transcript RH69TYP (Students Talk, Rohnert Park, 10 Feb 1969, about 52 min of text), which has no published recording; checked 2026-12-04 |
 | Pacifica Radio Archives | [BB5081 "Krishnamurti III", recorded 28 Sep 1966, 2 reels (ca. 45 min, reel 1 missing); broadcast KPFK 15 Apr 1967](https://pacificaradioarchives.org/recording/bb5081/) | probably NY66T2 (New York, 28 Sep 1966), incomplete; checked 2026-12-04 |
-| Pacifica Radio Archives | [BC1492.02-.06 "J. Krishnamurti: the 2nd educational meeting", Saanen, 26 Jul 1967, 4 reels (ca. 200 min); broadcast KPFA 8 Feb 1969](https://pacificaradioarchives.org/recording/bc149202-06/) | "three of eight Krishnamurti speeches made in Europe", parts 1, 3 and 5 missing; 26 Jul 1967 = SA67DT1 (KFT: Discussion with Teachers 2, 54 min); the other two speeches are not identified |
+| Pacifica Radio Archives | [BC1492.02-.06 "J. Krishnamurti: the 2nd educational meeting", Saanen, 26 Jul 1967, 4 reels (ca. 200 min); broadcast KPFA 8 Feb 1969](https://pacificaradioarchives.org/recording/bc149202-06/) | "three of eight Krishnamurti speeches made in Europe", parts 1, 3 and 5 missing; 26 Jul 1967 = SA67DT1, the first discussion with teachers (54 min; KFT's Education Directory calls it Discussion with Teachers 2); the other two speeches are not identified |
 | Pacifica Radio Archives | [BB5101 "The Religious Mind", recorded 16 Dec 1965, 50 min; broadcast KPFK 6 Apr 1966](https://pacificaradioarchives.org/recording/bb5101/) | not identified: KFT has no event on 16 Dec 1965 (Rajghat 1965 ends 14 Dec, Madras 1965-66 begins 22 Dec); probably the same recording as the Apple Music album "The Religious Mind" (50 min, dated 1965) |
 | Pacifica Radio Archives | [BB0353 and BB0369, Ojai 16 and 17 Jul 1949: 66 min and 2 reels (83 min); both broadcast KPFA 25 Jul 1963](https://pacificaradioarchives.org/recording/bb0353/) | longer than KFT's OJ49T1 (59 min) and OJ49T2 (37 min); the catalogue may describe them loosely; worth comparing |
 | Pacifica Radio Archives | [BC1132 "J. Krishnamurti in New York", 58 min, no date; broadcast KPFK 23 Sep 1972](https://pacificaradioarchives.org/recording/bc1132/) | not identified (New York 1971 talks NY71T1-4 run 91-98 min, so at most an edit of one of them) |

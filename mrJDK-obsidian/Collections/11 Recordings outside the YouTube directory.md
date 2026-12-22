@@ -2,13 +2,13 @@
 
 [[Home]] › **Recordings outside the YouTube directory**
 
-> **54** recordings in **20** series · 54 audio · **0** done · ▱▱▱▱▱▱▱▱▱▱ 0%
+> **56** recordings in **20** series · 56 audio · **0** done · ▱▱▱▱▱▱▱▱▱▱ 0%
 
 Full-length recordings that are not in the 2026 full-length YouTube directory. Section 11A: recordings on J. Krishnamurti - Official Channel, most of them weekly audio releases published after the directory was compiled (December 2025); new ones are added every Wednesday. Section 11B: recordings published only in the official podcasts. Section 11D: recordings published only on jkrishnamurti.org, the foundations' website. They have no published captions yet. The dates come from KFT's transcripts on kfoundation.org. Codes in this collection are provisional: built the KFT way until a KFT directory lists them (see `catalog/provisional_codes.csv`).
 
 | Section | Series | Recordings | Done |
 | --- | --: | --: | :-: |
-| [[#11A Channel recordings\|11A Channel recordings]] | 14 | 45 |  |
+| [[#11A Channel recordings\|11A Channel recordings]] | 14 | 47 |  |
 | [[#11B Podcast recordings\|11B Podcast recordings]] | 5 | 8 |  |
 | [[#11D Website recordings\|11D Website recordings]] | 1 | 1 |  |
 
@@ -309,10 +309,10 @@ London · 5 – 19 June 1962 · 5 episodes · 6 h 7 min ^lo62t1-5
 >
 > Q: How can the child be in a state of revolution?
 
-### MA6970TS · Can the brain bring about a change in itself?
-Madras (Chennai), India · 9 January 1970 · 1 episode · 1 h 45 min ^ma6970ts
+### MA70TYP · Can the brain bring about a change in itself?
+Madras (Chennai), India · 9 January 1970 · 1 episode · 1 h 45 min ^ma70typ
 
-- [ ] **MA6970TS** [Can the brain bring about a change in itself?](https://youtu.be/bUpHpdTNd9A) · `audio` · [t](https://kfoundation.org/transcript/students-talk-madras-9-january-1970/)
+- [ ] **MA70TYP** [Can the brain bring about a change in itself?](https://youtu.be/bUpHpdTNd9A) · `audio` · [t](https://kfoundation.org/transcript/students-talk-madras-9-january-1970/)
 > [!quote]- 9 January 1970
 > Can there be a radical mutation in the whole structure of our life?
 >
@@ -722,10 +722,10 @@ Paris, France · 16 – 30 May 1965 · 5 episodes · 5 h 43 min ^pa65t1-5
 >
 > Q: What is the relation between action and meditation?
 
-### RO68DSG · Why are we not aware of the danger of violence?
-Rome, Italy · 24 February 1968 · 1 episode · 1 h 21 min ^ro68dsg
+### RO68D · Why are we not aware of the danger of violence?
+Rome, Italy · 24 February 1968 · 1 episode · 1 h 21 min ^ro68d
 
-- [ ] **RO68DSG** [Why are we not aware of the danger of violence?](https://youtu.be/ocRWW0u_JWU) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-rome-24-february-1968/)
+- [ ] **RO68D** [Why are we not aware of the danger of violence?](https://youtu.be/ocRWW0u_JWU) · `audio` · [t](https://kfoundation.org/transcript/small-group-discussion-rome-24-february-1968/)
 > [!quote]- 24 February 1968
 > Can we uncondition ourselves from the causes of violent spirit?
 >
@@ -743,8 +743,8 @@ Rome, Italy · 24 February 1968 · 1 episode · 1 h 21 min ^ro68dsg
 >
 > What takes place when there is the observer and the observed?
 
-### RO68T1-2
-Rome, Italy · 10 – 12 March 1968 · 2 episodes · 2 h 15 min ^ro68t1-2
+### RO68T1-3
+Rome, Italy · 10 – 17 March 1968 · 3 episodes · 3 h 16 min ^ro68t1-3
 
 - [ ] **RO68T1** [Looking at violence in a totally new way](https://youtu.be/jN1D2uXDyEo) · `audio` · [t](https://kfoundation.org/transcript/public-talk-1-rome-10-march-1968/)
 > [!quote]- 10 March 1968
@@ -782,11 +782,27 @@ Rome, Italy · 10 – 12 March 1968 · 2 episodes · 2 h 15 min ^ro68t1-2
 >
 > Freedom from the known.
 
-### RV66TS1 · Another form of learning
-Rishi Valley, India · 1966 · 1 episode · 53 min ^rv66ts1
+- [ ] **RO68T3** [The foundation of order, freedom, virtue and love](https://youtu.be/rjs11Tqxwuw) · `audio` · [t](https://kfoundation.org/transcript/public-talk-3-rome-17-march-1968/)
+> [!quote]- 17 March 1968
+> There is extraordinary disorder in the world – what is one to do?
+>
+> Without total freedom from fear, is it possible to be virtuous?
+>
+> Is the mind capable of being free of authority?
+>
+> Experience means to go through something and finish with it.
+>
+> Is it possible to love living in this monstrous world?
+>
+> Humility, like austerity, is not something you can work on.
+>
+> The meditative mind.
+
+### RV66TS1-2
+Rishi Valley, India · 18 – 22 January 1966 · 2 episodes · 1 h 53 min ^rv66ts1-2
 
 - [ ] **RV66TS1** [Another form of learning](https://youtu.be/6HB2CL-f18w) · `audio` · [t](https://kfoundation.org/transcript/k-school-students-talk-1-rishi-valley-18-january-1966/)
-> [!quote]- 1966
+> [!quote]- 18 January 1966
 > Q: You said education is something ‘much more’ – what do you mean by this?
 >
 > Q: What is shyness?
@@ -804,6 +820,28 @@ Rishi Valley, India · 1966 · 1 episode · 53 min ^rv66ts1
 > What is nationalism?
 >
 > Q: When a child burns his hand, isn’t he learning from fear?
+
+- [ ] **RV66TS2** [On freedom and order](https://youtu.be/CAj7CXLiZgM) · `audio` · [t](https://kfoundation.org/transcript/k-school-students-talk-2-rishi-valley-22-january-1966/)
+> [!quote]- 22 January 1966
+> Freedom is one of the most important things to learn in life.
+>
+> What is order?
+>
+> Q: What is the soul, and does it die?
+>
+> Q: What is understanding, and how can we gain it?
+>
+> Q: Why is freedom dangerous?
+>
+> Q: What is it to be sensitive?
+>
+> Q: Can we avoid problems?
+>
+> Q: You said we must have freedom and order – how are we to get it?
+>
+> Q: What does one gain by being free?
+>
+> Q: Can a dull, stupid mind become sensitive?
 
 ### SM71T1-4
 Santa Monica, California · 6 – 14 March 1971 · 4 episodes · 6 h 20 min ^sm71t1-4
@@ -922,10 +960,10 @@ Los Angeles, California · 1983 · 1 episode · 54 min ^la83ikb
 >
 > Is thought the only instrument by which understanding takes place?
 
-### SZ69TS1-4 · The enlightenment of understanding oneself
-Santa Cruz, California · 16 – 20 February 1969 · 4 episodes · 6 h 14 min ^sz69ts1-4
+### SZ69TYP1-4 · The enlightenment of understanding oneself
+Santa Cruz, California · 16 – 20 February 1969 · 4 episodes · 6 h 14 min ^sz69typ1-4
 
-- [ ] **SZ69TS1** [Freeing the mind of fear is part of meditation](https://krishnamurticollection.podbean.com/e/290-%e2%80%a2-santa-cruz-1969-14-%e2%80%a2-students-talk-1-freeing-the-mind-of-fear-is-part-of-meditation/) · `audio` · [t](https://kfoundation.org/transcript/students-talk-1-santa-cruz-california-16-february-1969/)
+- [ ] **SZ69TYP1** [Freeing the mind of fear is part of meditation](https://krishnamurticollection.podbean.com/e/290-%e2%80%a2-santa-cruz-1969-14-%e2%80%a2-students-talk-1-freeing-the-mind-of-fear-is-part-of-meditation/) · `audio` · [t](https://kfoundation.org/transcript/students-talk-1-santa-cruz-california-16-february-1969/)
 > [!quote]- 16 February 1969
 > The truly religious have no psychological fear. Can this be done?
 >
@@ -939,7 +977,7 @@ Santa Cruz, California · 16 – 20 February 1969 · 4 episodes · 6 h 14 min ^s
 >
 > Is there a division between the observer and the thing called fear, or are they one?
 
-- [ ] **SZ69TS2** [Is fear something separate from the observer?](https://krishnamurticollection.podbean.com/e/291-%e2%80%a2-santa-cruz-1969-24-%e2%80%a2-students-talk-2-is-fear-something-separate-from-the-observer/) · `audio` · [t](https://kfoundation.org/transcript/students-talk-2-santa-cruz-california-17-february-1969/)
+- [ ] **SZ69TYP2** [Is fear something separate from the observer?](https://krishnamurticollection.podbean.com/e/291-%e2%80%a2-santa-cruz-1969-24-%e2%80%a2-students-talk-2-is-fear-something-separate-from-the-observer/) · `audio` · [t](https://kfoundation.org/transcript/students-talk-2-santa-cruz-california-17-february-1969/)
 > [!quote]- 17 February 1969
 > Are the thinker and thought different from fear?
 >
@@ -957,7 +995,7 @@ Santa Cruz, California · 16 – 20 February 1969 · 4 episodes · 6 h 14 min ^s
 >
 > Q: What is one to do if you or someone is brutally attacked?
 
-- [ ] **SZ69TS3** [The purpose of life; asking the impossible](https://krishnamurticollection.podbean.com/e/292-%e2%80%a2-santa-cruz-1969-34-%e2%80%a2-students-talk-3-the-purpose-of-life-asking-the-impossible/) · `audio` · [t](https://kfoundation.org/transcript/students-talk-3-santa-cruz-california-19-february-1969/)
+- [ ] **SZ69TYP3** [The purpose of life; asking the impossible](https://krishnamurticollection.podbean.com/e/292-%e2%80%a2-santa-cruz-1969-34-%e2%80%a2-students-talk-3-the-purpose-of-life-asking-the-impossible/) · `audio` · [t](https://kfoundation.org/transcript/students-talk-3-santa-cruz-california-19-february-1969/)
 > [!quote]- 19 February 1969
 > Can one take part in the whole of life?
 >
@@ -975,7 +1013,7 @@ Santa Cruz, California · 16 – 20 February 1969 · 4 episodes · 6 h 14 min ^s
 >
 > Q: When does thought end and silence begin?
 
-- [ ] **SZ69TS4** [Putting aside all seeking; understanding oneself](https://krishnamurticollection.podbean.com/e/293-%e2%80%a2-santa-cruz-1969-44-%e2%80%a2-students-talk-4-putting-aside-all-seeking-understanding-oneself/) · `audio` · [t](https://kfoundation.org/transcript/students-talk-4-santa-cruz-california-20-february-1969/)
+- [ ] **SZ69TYP4** [Putting aside all seeking; understanding oneself](https://krishnamurticollection.podbean.com/e/293-%e2%80%a2-santa-cruz-1969-44-%e2%80%a2-students-talk-4-putting-aside-all-seeking-understanding-oneself/) · `audio` · [t](https://kfoundation.org/transcript/students-talk-4-santa-cruz-california-20-february-1969/)
 > [!quote]- 20 February 1969
 > What does it mean to seek?
 >

@@ -1,6 +1,6 @@
 # J. Krishnamurti: recordings and talks
 
-1,577 published full-length recordings of J. Krishnamurti, 582 on video and 995 audio only, in the order of the Krishnamurti Foundation Trust's Full-Length Directory (2026), plus the full-length recordings published since on the official channel, in the official podcasts and on jkrishnamurti.org (collection 11, checked up to 21 December 2026). With them, the 3,031 talks, discussions, dialogues and interviews known from their transcripts, 1933–1986: KFT's, and a few that only jkrishnamurti.org published.
+1,579 published full-length recordings of J. Krishnamurti, 582 on video and 997 audio only, in the order of the Krishnamurti Foundation Trust's Full-Length Directory (2026), plus the full-length recordings published since on the official channel, in the official podcasts and on jkrishnamurti.org (collection 11, checked up to 22 December 2026). With them, the 3,031 talks, discussions, dialogues and interviews known from their transcripts, 1933–1986: KFT's, and a few that only jkrishnamurti.org published.
 
 ## Collections
 
@@ -14,12 +14,12 @@
 | 06 | [[06 K School Discussions\|K School Discussions]] | 84 | 99 | 168 |  |
 | 08 | [[08 Excerpts\|Excerpts]] | 1 | 12 | 0 |  |
 | 09 | [[09 Films and Documentaries\|Films and Documentaries]] | 19 | 26 | 0 |  |
-| 11 | [[11 Recordings outside the YouTube directory\|Recordings outside the YouTube directory]] | 20 | 0 | 54 |  |
+| 11 | [[11 Recordings outside the YouTube directory\|Recordings outside the YouTube directory]] | 20 | 0 | 56 |  |
 
 ## Beyond the recordings
 
 - [[Transcripts]]: every event with a transcript, in date order, each with its code and a link to its text.
-- [[Not yet released]]: what Krishnamurti is known to have said in public that has not been published as a recording: recordings KFT's own directories show to exist, 911 talks and discussions from 1961–1986 with a KFT transcript but no published recording, and the earlier talks known only as text. Also leads still to identify and corrections to the KFT directories.
+- [[Not yet released]]: what Krishnamurti is known to have said in public that has not been published as a recording: recordings KFT's own directories show to exist, 909 talks and discussions from 1961–1986 with a KFT transcript but no published recording, and the earlier talks known only as text. Also leads still to identify and corrections to the KFT directories.
 
 ## How to read it
 

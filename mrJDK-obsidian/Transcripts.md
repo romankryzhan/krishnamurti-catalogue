@@ -2,7 +2,7 @@
 
 [[Home]] › **Transcripts**
 
-> **3031** transcripts, 1933–1986 · **1501** with a recording in the library · **1530** known only as text
+> **3031** transcripts, 1933–1986 · **1503** with a recording in the library · **1528** known only as text
 
 Every talk, discussion, dialogue and interview the Krishnamurti Foundation Trust has transcribed, and 17 more whose text only jkrishnamurti.org published, in the order they took place. Each has a code in KFT's style (place, year, type, number): the code of its recording when the library has one, otherwise a provisional code that a later release can line up with (see [[Not yet released]]). 🎧 audio and 🎬 video in the library; — known only as text. Each title links to KFT's transcript on kfoundation.org or, for the events marked *jkrishnamurti.org*, to the Internet Archive's copy of that site's page.
 
@@ -11,7 +11,7 @@ Every talk, discussion, dialogue and interview the Krishnamurti Foundation Trust
 | 1930s | 142 | 0 |
 | 1940s | 139 | 14 |
 | 1950s | 330 | 0 |
-| 1960s | 733 | 352 |
+| 1960s | 733 | 354 |
 | 1970s | 1084 | 723 |
 | 1980s | 603 | 412 |
 
@@ -1082,7 +1082,7 @@ Every talk, discussion, dialogue and interview the Krishnamurti Foundation Trust
 - — **MA6566T6** · [Public Talk 6, Madras, 9 January 1966](https://kfoundation.org/transcript/public-talk-6-madras-9-january-1966/)
 - 🎧 **RV66TS1** · [K School – Students Talk 1, Rishi Valley, 18 January 1966](https://kfoundation.org/transcript/k-school-students-talk-1-rishi-valley-18-january-1966/)
 - — **RV66TT1** · [K School – Adults Talk 1, Rishi Valley, 19 January 1966](https://kfoundation.org/transcript/k-school-adults-talk-1-rishi-valley-19-january-1966/)
-- — **RV66TS2** · [K School – Students Talk 2, Rishi Valley, 22 January 1966](https://kfoundation.org/transcript/k-school-students-talk-2-rishi-valley-22-january-1966/)
+- 🎧 **RV66TS2** · [K School – Students Talk 2, Rishi Valley, 22 January 1966](https://kfoundation.org/transcript/k-school-students-talk-2-rishi-valley-22-january-1966/)
 - — **RV66TT2** · [K School – Adults Talk 2, Rishi Valley, 23 January 1966](https://kfoundation.org/transcript/k-school-adults-talk-2-rishi-valley-23-january-1966/)
 - — **RV66TS3** · [K School – Students Talk 3, Rishi Valley, 25 January 1966](https://kfoundation.org/transcript/k-school-students-talk-3-rishi-valley-25-january-1966/)
 - — **RV66TT3** · [K School – Adults Talk 3, Rishi Valley, 26 January 1966](https://kfoundation.org/transcript/k-school-adults-talk-3-rishi-valley-26-january-1966/)
@@ -1271,10 +1271,10 @@ Every talk, discussion, dialogue and interview the Krishnamurti Foundation Trust
 - — **BO68D3** · [Public Discussion 3, Bombay, 9 February 1968](https://kfoundation.org/transcript/public-discussion-3-bombay-9-february-1968/)
 - — **BO68DSG6** · [Small Group Discussion 6, Bombay, 10 February 1968](https://kfoundation.org/transcript/small-group-discussion-6-bombay-10-february-1968/)
 - — **BO68T5** · [Public Talk 5, Bombay, 11 February 1968](https://kfoundation.org/transcript/public-talk-5-bombay-11-february-1968/)
-- 🎧 **RO68DSG** · [Small Group Discussion, Rome, 24 February 1968](https://kfoundation.org/transcript/small-group-discussion-rome-24-february-1968/)
+- 🎧 **RO68D** · [Small Group Discussion, Rome, 24 February 1968](https://kfoundation.org/transcript/small-group-discussion-rome-24-february-1968/)
 - 🎧 **RO68T1** · [Public Talk 1, Rome, 10 March 1968](https://kfoundation.org/transcript/public-talk-1-rome-10-march-1968/)
 - 🎧 **RO68T2** · [Public Talk 2, Rome, 12 March 1968](https://kfoundation.org/transcript/public-talk-2-rome-12-march-1968/)
-- — **RO68T3** · [Public Talk 3, Rome, 17 March 1968](https://kfoundation.org/transcript/public-talk-3-rome-17-march-1968/)
+- 🎧 **RO68T3** · [Public Talk 3, Rome, 17 March 1968](https://kfoundation.org/transcript/public-talk-3-rome-17-march-1968/)
 - — **PA68T1** · [Public Talk 1, Paris, 16 April 1968](https://kfoundation.org/transcript/public-talk-1-paris-16-april-1968/)
 - — **PA68T2** · [Public Talk 2, Paris, 18 April 1968](https://kfoundation.org/transcript/public-talk-2-paris-18-april-1968/)
 - — **PA68T3** · [Public Talk 3, Paris, 21 April 1968](https://kfoundation.org/transcript/public-talk-3-paris-21-april-1968/)
@@ -1362,15 +1362,15 @@ Every talk, discussion, dialogue and interview the Krishnamurti Foundation Trust
 - 🎧 **BK69T2** · [Public Talk 2, Berkeley, California, 4 February 1969](https://kfoundation.org/transcript/public-talk-2-berkeley-california-4-february-1969/)
 - 🎧 **BK69T3** · [Public Talk 3, Berkeley, California, 5 February 1969](https://kfoundation.org/transcript/public-talk-3-berkeley-california-5-february-1969/)
 - 🎧 **BK69T4** · [Public Talk 4, Berkeley, California, 6 February 1969](https://kfoundation.org/transcript/public-talk-4-berkeley-california-6-february-1969/)
-- — **SF69TYP** · [Students Talk, Rohnert Park, California, 10 February 1969](https://kfoundation.org/transcript/students-talk-rohnert-park-california-10-february-1969/)
-- — **ST69TYP1** · [Students Talk 1, Stanford, California, 11 February 1969](https://kfoundation.org/transcript/students-talk-1-stanford-california-11-february-1969/)
-- — **ST69TYP2** · [Students Talk 2, Stanford, California, 12 February 1969](https://kfoundation.org/transcript/students-talk-2-stanford-california-12-february-1969/)
-- — **ST69TYP3** · [Students Talk 3, Stanford, California, 13 February 1969](https://kfoundation.org/transcript/students-talk-3-stanford-california-13-february-1969/)
-- — **ST69TYP4** · [Students Talk 4, Stanford, California, 14 February 1969](https://kfoundation.org/transcript/students-talk-4-stanford-california-14-february-1969/)
-- 🎧 **SZ69TS1** · [Students Talk 1, Santa Cruz, California, 16 February 1969](https://kfoundation.org/transcript/students-talk-1-santa-cruz-california-16-february-1969/)
-- 🎧 **SZ69TS2** · [Students Talk 2, Santa Cruz, California, 17 February 1969](https://kfoundation.org/transcript/students-talk-2-santa-cruz-california-17-february-1969/)
-- 🎧 **SZ69TS3** · [Students Talk 3, Santa Cruz, California, 19 February 1969](https://kfoundation.org/transcript/students-talk-3-santa-cruz-california-19-february-1969/)
-- 🎧 **SZ69TS4** · [Students Talk 4, Santa Cruz, California, 20 February 1969](https://kfoundation.org/transcript/students-talk-4-santa-cruz-california-20-february-1969/)
+- — **RH69TYP** · [Students Talk, Rohnert Park, California, 10 February 1969](https://kfoundation.org/transcript/students-talk-rohnert-park-california-10-february-1969/)
+- — **SU69TYP1** · [Students Talk 1, Stanford, California, 11 February 1969](https://kfoundation.org/transcript/students-talk-1-stanford-california-11-february-1969/)
+- — **SU69TYP2** · [Students Talk 2, Stanford, California, 12 February 1969](https://kfoundation.org/transcript/students-talk-2-stanford-california-12-february-1969/)
+- — **SU69TYP3** · [Students Talk 3, Stanford, California, 13 February 1969](https://kfoundation.org/transcript/students-talk-3-stanford-california-13-february-1969/)
+- — **SU69TYP4** · [Students Talk 4, Stanford, California, 14 February 1969](https://kfoundation.org/transcript/students-talk-4-stanford-california-14-february-1969/)
+- 🎧 **SZ69TYP1** · [Students Talk 1, Santa Cruz, California, 16 February 1969](https://kfoundation.org/transcript/students-talk-1-santa-cruz-california-16-february-1969/)
+- 🎧 **SZ69TYP2** · [Students Talk 2, Santa Cruz, California, 17 February 1969](https://kfoundation.org/transcript/students-talk-2-santa-cruz-california-17-february-1969/)
+- 🎧 **SZ69TYP3** · [Students Talk 3, Santa Cruz, California, 19 February 1969](https://kfoundation.org/transcript/students-talk-3-santa-cruz-california-19-february-1969/)
+- 🎧 **SZ69TYP4** · [Students Talk 4, Santa Cruz, California, 20 February 1969](https://kfoundation.org/transcript/students-talk-4-santa-cruz-california-20-february-1969/)
 - 🎧 **LO69T1** · [Public Talk 1, London, 12 March 1969](https://kfoundation.org/transcript/public-talk-1-london-12-march-1969/)
 - 🎧 **LO69T2** · [Public Talk 2, London, 16 March 1969](https://kfoundation.org/transcript/public-talk-2-london-16-march-1969/)
 - 🎧 **LO69T3** · [Public Talk 3, London, 20 March 1969](https://kfoundation.org/transcript/public-talk-3-london-20-march-1969/)
@@ -1467,7 +1467,7 @@ Every talk, discussion, dialogue and interview the Krishnamurti Foundation Trust
 - 🎧 **MA6970D3** · [Public Discussion 3, Madras, 6 January 1970](https://kfoundation.org/transcript/public-discussion-3-madras-6-january-1970/)
 - 🎧 **MA6970T4** · [Public Talk 4, Madras, 7 January 1970](https://kfoundation.org/transcript/public-talk-4-madras-7-january-1970/)
 - — **MA6970DYP4** · [Students Discussion 4, Madras, 8 January 1970](https://kfoundation.org/transcript/students-discussion-4-madras-8-january-1970/)
-- 🎧 **MA6970TS** · [Students Talk, Madras, 9 January 1970](https://kfoundation.org/transcript/students-talk-madras-9-january-1970/)
+- 🎧 **MA70TYP** · [Students Talk, Madras, 9 January 1970](https://kfoundation.org/transcript/students-talk-madras-9-january-1970/)
 - — **RV70TS1** · [K School – Students Talk 1, Rishi Valley, 13 January 1970](https://kfoundation.org/transcript/k-school-students-talk-1-rishi-valley-13-january-1970/)
 - — **RV70DT1** · [K School – Adults Discussion 1, Rishi Valley, 14 January 1970](https://kfoundation.org/transcript/k-school-adults-discussion-1-rishi-valley-14-january-1970/)
 - — **RV70TS2** · [K School – Students Talk 2, Rishi Valley, 16 January 1970](https://kfoundation.org/transcript/k-school-students-talk-2-rishi-valley-16-january-1970/)

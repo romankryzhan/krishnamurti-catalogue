@@ -20,10 +20,10 @@ Historical Footage · 1 January 1926 · 1 episode · 35 min ^om2426f
 > [!quote]- 1 January 1926
 > Historical footage in Ommen (Netherlands) in 1924 & 1926, and Adyar (India) in 1925.
 
-### OM24F · Historical Film of the Ommen Camp
-Historical Footage · 23 July 1926 · 1 episode · 10 min ^om24f
+### OM26F · Historical Film of the Ommen Camp
+Historical Footage · 23 July 1926 · 1 episode · 10 min ^om26f
 
-- [ ] **OM24F** [Historical Film of the Ommen Camp](https://youtu.be/2d12_UG3kcw) · `video`
+- [ ] **OM26F** [Historical Film of the Ommen Camp](https://youtu.be/2d12_UG3kcw) · `video`
 > [!quote]- 23 July 1926
 > 3rd International Star Camp Congress, Ommen, Friday July 23rd to Thursday July 29th 1924.
 >
