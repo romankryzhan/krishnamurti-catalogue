@@ -582,7 +582,7 @@ London · 29 September – 1 October 1967 · 2 episodes · 2 h 25 min ^lo67dsg3-
 >
 > Know what it means to abandon yourself, never demanding a thing of life. This means no fear.
 
-- [ ] **LO67DSG3.2** [What are we educated for?](https://youtu.be/BBpuKT_J6N8) · `audio` · [t](https://kfoundation.org/transcript/public-talk-6-london-1-october-1967/)
+- [ ] **LO67DSG3.2** [What are we educated for?](https://youtu.be/BBpuKT_J6N8) · `audio`
 > [!quote]- 1 October 1967
 > What do we mean by education?
 >
@@ -1214,7 +1214,7 @@ Brockwood Park · 22 June 1978 – 28 June 1979 · 5 episodes · 8 h 21 min ^br7
 >
 > Can you see someone as a whole being? Then there is love.
 
-- [ ] **BR7879CBS4** [What is truth?](https://youtu.be/HhVupJ6UERY) · `video` · [t](https://kfoundation.org/transcript/buddhist-scholars-discussion-2-brockwood-park-28-june-1979/)
+- [ ] **BR7879CBS4** [What is truth?](https://youtu.be/HhVupJ6UERY) · `video` · [t](https://kfoundation.org/transcript/buddhist-scholars-discussion-1-brockwood-park-28-june-1979/)
 > [!quote]- 28 June 1979
 > Q: Is there a difference between reality and truth?
 >
@@ -1226,7 +1226,7 @@ Brockwood Park · 22 June 1978 – 28 June 1979 · 5 episodes · 8 h 21 min ^br7
 >
 > Without love, without compassion, truth cannot be. I cannot go to truth, I cannot see truth. Truth can only exist when the self is not.
 
-- [ ] **BR7879CBS5** [Is there life after death?](https://youtu.be/np57tASzQyc) · `video` · [t](https://kfoundation.org/transcript/buddhist-scholars-discussion-1-brockwood-park-28-june-1979/)
+- [ ] **BR7879CBS5** [Is there life after death?](https://youtu.be/np57tASzQyc) · `video` · [t](https://kfoundation.org/transcript/buddhist-scholars-discussion-2-brockwood-park-28-june-1979/)
 > [!quote]- 28 June 1979
 > Q: Is there life after death?
 >

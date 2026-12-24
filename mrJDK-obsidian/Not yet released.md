@@ -2,7 +2,7 @@
 
 [[Home]] › **Not yet released**
 
-> **8** recordings KFT says exist but has not published · **909** transcribed events from 1961–1986 without a published recording · **619** earlier events known from transcripts · every transcript is saved in [[Transcripts]]
+> **8** recordings KFT says exist but has not published · **911** transcribed events from 1961–1986 without a published recording · **619** earlier events known from transcripts · every transcript is saved in [[Transcripts]]
 
 Everything Krishnamurti is known to have said in public, compared with the library. The list of events is KFT's list of transcripts on kfoundation.org (one per talk, discussion, dialogue or interview, 1933–1986), with 17 more that kfoundation.org has no transcript of but jkrishnamurti.org published the text of (`catalog/jko_texts.csv`); a transcript that matches no recording in the library is listed here with its text, so it can at least be read. Each event has a code in KFT's style (provisional where KFT has not given one, `catalog/event_codes.csv`), so a recording published later lines up with it. Most talks from 1961 onwards were recorded, and KFT holds about 2,500 audio recordings, so most events in the second list probably survive in its archive and may still be published. The tables behind it are in `catalog/`.
 
@@ -302,7 +302,7 @@ Events with a KFT transcript and no recording in the library. Matching is by dat
 - 7 October 1966 · **NY66T6** · Public Talk 6 · New York City · [transcript](https://kfoundation.org/transcript/public-talk-6-new-york-city-7-october-1966/)
 - 9 November 1966 · **OJ66TYP2** · Students Talk 2 · Ojai, California · [transcript](https://kfoundation.org/transcript/students-talk-2-ojai-california-9-november-1966/)
 
-### 1967 · 44
+### 1967 · 45
 
 - 15 January 1967 · **MA67T1** · Public Talk 1 · Madras · [transcript](https://kfoundation.org/transcript/public-talk-1-madras-15-january-1967/)
 - 17 January 1967 · **MA67D1** · Public Discussion 1 · Madras · [transcript](https://kfoundation.org/transcript/public-discussion-1-madras-17-january-1967/)
@@ -338,6 +338,7 @@ Events with a KFT transcript and no recording in the library. Matching is by dat
 - 23 September 1967 · **LO67T3** · Public Talk 3 · London · [transcript](https://kfoundation.org/transcript/public-talk-3-london-23-september-1967/)
 - 24 September 1967 · **LO67T4** · Public Talk 4 · London · [transcript](https://kfoundation.org/transcript/public-talk-4-london-24-september-1967/)
 - 30 September 1967 · **LO67T5** · Public Talk 5 · London · [transcript](https://kfoundation.org/transcript/public-talk-5-london-30-september-1967/)
+- 1 October 1967 · **LO67T6** · Public Talk 6 · London · [transcript](https://kfoundation.org/transcript/public-talk-6-london-1-october-1967/)
 - 30 October 1967 · **RV67TS2** · K School – Students Talk · Rishi Valley · [transcript](https://kfoundation.org/transcript/k-school-students-talk-rishi-valley-30-october-1967/)
 - 4 November 1967 · **RV67T1** · Public Talk 1 · Rishi Valley · [transcript](https://kfoundation.org/transcript/public-talk-1-rishi-valley-4-november-1967/)
 - 6 November 1967 · **RV67D1** · Public Discussion 1 · Rishi Valley · [transcript](https://kfoundation.org/transcript/public-discussion-1-rishi-valley-6-november-1967/)
@@ -624,7 +625,7 @@ Events with a KFT transcript and no recording in the library. Matching is by dat
 - 30 January 1975 · **BO75DSG** · Small Group Discussion · Bombay · [transcript](https://kfoundation.org/transcript/small-group-discussion-bombay-30-january-1975/)
 - 29 April 1975 · **NY75SSC1** · Scientists Seminar 1 · New York City · [transcript](https://kfoundation.org/transcript/scientists-seminar-1-new-york-city-29-april-1975/)
 - 30 April 1975 · **NY75SSC2** · Scientists Seminar 2 · New York City · [transcript](https://kfoundation.org/transcript/scientists-seminar-2-new-york-city-30-april-1975/)
-- 15 June 1975 · **BR75DSS1.16** · K School Discussion 12 · Brockwood Park · [transcript](https://kfoundation.org/transcript/k-school-discussion-12-brockwood-park-15-june-1975/)
+- 15 June 1975 · **BR75DT1.1** · K School – Adults Discussion 1 · Brockwood Park · [transcript](https://kfoundation.org/transcript/k-school-adults-discussion-1-brockwood-park-15-june-1975/)
 - 31 August 1975 · **BR75DT2.1** · K School – Adults Discussion 1 · Brockwood Park · [transcript](https://kfoundation.org/transcript/k-school-adults-discussion-1-brockwood-park-31-august-1975/)
 - 2 September 1975 · **BR75DT2.2** · K School – Adults Discussion 2 · Brockwood Park · [transcript](https://kfoundation.org/transcript/k-school-adults-discussion-2-brockwood-park-2-september-1975/)
 - 23 September 1975 · **BR75DSS2.1** · K School Discussion 1 · Brockwood Park · [transcript](https://kfoundation.org/transcript/k-school-discussion-1-brockwood-park-23-september-1975/)
@@ -894,7 +895,7 @@ Events with a KFT transcript and no recording in the library. Matching is by dat
 - 30 December 1982 · **MA8283DSG1.1** · Small Group Discussion 1 · Madras · [transcript](https://kfoundation.org/transcript/small-group-discussion-1-madras-30-december-1982/)
 - 31 December 1982 · **MA8283DSG1.2** · Small Group Discussion 2 · Madras · [transcript](https://kfoundation.org/transcript/small-group-discussion-2-madras-31-december-1982/)
 
-### 1983 · 47
+### 1983 · 48
 
 - 7 January 1983 · **MA8283DSG2.1** · Small Group Discussion 1 · Madras · [transcript](https://kfoundation.org/transcript/small-group-discussion-1-madras-7-january-1983/)
 - 8 January 1983 · **MA8283DSG2.2** · Small Group Discussion 2 · Madras · [transcript](https://kfoundation.org/transcript/small-group-discussion-2-madras-8-january-1983/)
@@ -928,6 +929,7 @@ Events with a KFT transcript and no recording in the library. Matching is by dat
 - 9 June 1983 · **BR83DT1.2** · K School – Adults Discussion 2 · Brockwood Park · [transcript](https://kfoundation.org/transcript/k-school-adults-discussion-2-brockwood-park-9-june-1983/)
 - 13 June 1983 · **BR83DT1.3** · K School – Adults Discussion 3 · Brockwood Park · [transcript](https://kfoundation.org/transcript/k-school-adults-discussion-3-brockwood-park-13-june-1983/)
 - 17 June 1983 · **BR83DT1.4** · K School – Adults Discussion 4 · Brockwood Park · [transcript](https://kfoundation.org/transcript/k-school-adults-discussion-4-brockwood-park-17-june-1983/)
+- 23 June 1983 · **BR83DT1.5** · K School – Adults Discussion 5 · Brockwood Park · [transcript](https://kfoundation.org/transcript/k-school-adults-discussion-5-brockwood-park-23-june-1983/)
 - 20 July 1983 · **GS83DSG** · Small Group Discussion · Gstaad · [transcript](https://kfoundation.org/transcript/small-group-discussion-gstaad-20-july-1983/)
 - 1 November 1983 · **ND83S1** · Seminar 1 · New Delhi · [transcript](https://kfoundation.org/transcript/seminar-1-new-delhi-1-november-1983/)
 - 2 November 1983 · **ND83S2** · Seminar 2 · New Delhi · [transcript](https://kfoundation.org/transcript/seminar-2-new-delhi-2-november-1983/)

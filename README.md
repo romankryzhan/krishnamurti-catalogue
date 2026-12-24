@@ -18,7 +18,7 @@ same way, so a recording published later lines up with them.
     Collection 11 adds the full-length recordings published since the 2026 directory.
   * `Transcripts.md`: all 3,031 events with a transcript, in date order, each with its code.
   * `Not yet released.md`: the events with a transcript but no published recording
-    (909 from 1961–1986, when most talks were recorded), the recordings KFT's own directories show
+    (911 from 1961–1986, when most talks were recorded), the recordings KFT's own directories show
     to exist but has not published, and corrections to the directories.
 * **`catalog/`**: the same as CSV and JSON (see `catalog/README.md`): every recording, every event,
   the crosswalk between them, the code aliases.
@@ -33,7 +33,7 @@ and are published by them: [kfoundation.org](https://kfoundation.org), [kfa.org]
 ## Numbers (22 December 2026)
 
 * 1,579 full-length recordings published (582 video, 997 audio only)
-* 3,031 events known from transcripts (KFT's, and a few only jkrishnamurti.org published); 1,503 of them matched to a recording
-* 909 transcribed events from 1961–1986 without a published recording
+* 3,031 events known from transcripts (KFT's, and a few only jkrishnamurti.org published); 1,501 of them matched to a recording
+* 911 transcribed events from 1961–1986 without a published recording
 
 Corrections and additions are welcome as issues.

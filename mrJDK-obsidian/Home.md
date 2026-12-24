@@ -19,7 +19,7 @@
 ## Beyond the recordings
 
 - [[Transcripts]]: every event with a transcript, in date order, each with its code and a link to its text.
-- [[Not yet released]]: what Krishnamurti is known to have said in public that has not been published as a recording: recordings KFT's own directories show to exist, 909 talks and discussions from 1961–1986 with a KFT transcript but no published recording, and the earlier talks known only as text. Also leads still to identify and corrections to the KFT directories.
+- [[Not yet released]]: what Krishnamurti is known to have said in public that has not been published as a recording: recordings KFT's own directories show to exist, 911 talks and discussions from 1961–1986 with a KFT transcript but no published recording, and the earlier talks known only as text. Also leads still to identify and corrections to the KFT directories.
 
 ## How to read it
 

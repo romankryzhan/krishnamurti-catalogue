@@ -2,7 +2,7 @@
 
 [[Home]] › **Transcripts**
 
-> **3031** transcripts, 1933–1986 · **1503** with a recording in the library · **1528** known only as text
+> **3031** transcripts, 1933–1986 · **1501** with a recording in the library · **1530** known only as text
 
 Every talk, discussion, dialogue and interview the Krishnamurti Foundation Trust has transcribed, and 17 more whose text only jkrishnamurti.org published, in the order they took place. Each has a code in KFT's style (place, year, type, number): the code of its recording when the library has one, otherwise a provisional code that a later release can line up with (see [[Not yet released]]). 🎧 audio and 🎬 video in the library; — known only as text. Each title links to KFT's transcript on kfoundation.org or, for the events marked *jkrishnamurti.org*, to the Internet Archive's copy of that site's page.
 
@@ -11,9 +11,9 @@ Every talk, discussion, dialogue and interview the Krishnamurti Foundation Trust
 | 1930s | 142 | 0 |
 | 1940s | 139 | 14 |
 | 1950s | 330 | 0 |
-| 1960s | 733 | 354 |
+| 1960s | 733 | 353 |
 | 1970s | 1084 | 723 |
-| 1980s | 603 | 412 |
+| 1980s | 603 | 411 |
 
 ## 1933 · 29
 
@@ -1231,7 +1231,7 @@ Every talk, discussion, dialogue and interview the Krishnamurti Foundation Trust
 - — **LO67T3** · [Public Talk 3, London, 23 September 1967](https://kfoundation.org/transcript/public-talk-3-london-23-september-1967/)
 - — **LO67T4** · [Public Talk 4, London, 24 September 1967](https://kfoundation.org/transcript/public-talk-4-london-24-september-1967/)
 - — **LO67T5** · [Public Talk 5, London, 30 September 1967](https://kfoundation.org/transcript/public-talk-5-london-30-september-1967/)
-- 🎧 **LO67DSG3.2** · [Public Talk 6, London, 1 October 1967](https://kfoundation.org/transcript/public-talk-6-london-1-october-1967/)
+- — **LO67T6** · [Public Talk 6, London, 1 October 1967](https://kfoundation.org/transcript/public-talk-6-london-1-october-1967/)
 - — **RV67TS2** · [K School – Students Talk, Rishi Valley, 30 October 1967](https://kfoundation.org/transcript/k-school-students-talk-rishi-valley-30-october-1967/)
 - — **RV67T1** · [Public Talk 1, Rishi Valley, 4 November 1967](https://kfoundation.org/transcript/public-talk-1-rishi-valley-4-november-1967/)
 - — **RV67D1** · [Public Discussion 1, Rishi Valley, 6 November 1967](https://kfoundation.org/transcript/public-discussion-1-rishi-valley-6-november-1967/)
@@ -1326,10 +1326,10 @@ Every talk, discussion, dialogue and interview the Krishnamurti Foundation Trust
 - — **NY68DYP2** · [Students Discussion 2, New York City, 11 October 1968](https://kfoundation.org/transcript/students-discussion-2-new-york-city-11-october-1968/)
 - — **NY68TYP6** · [Students Talk 6, New York City, 12 October 1968](https://kfoundation.org/transcript/students-talk-6-new-york-city-12-october-1968/)
 - 🎧 **BN68TYP1** · [Students Talk 1, Brandeis, Massachusetts, 18 October 1968](https://kfoundation.org/transcript/students-talk-1-brandeis-massachusetts-18-october-1968/)
-- 🎧 **BN68DYP1** · [Students Discussion 1, Brandeis, Massachusetts, 21 October 1968](https://kfoundation.org/transcript/students-discussion-1-brandeis-massachusetts-21-october-1968/)
-- 🎧 **BN68TYP2** · [Students Talk 2, Brandeis, Massachusetts, 21 October 1968](https://kfoundation.org/transcript/students-talk-2-brandeis-massachusetts-21-october-1968/)
-- 🎧 **BN68DYP2** · [Students Discussion 2, Brandeis, Massachusetts, 22 October 1968](https://kfoundation.org/transcript/students-discussion-2-brandeis-massachusetts-22-october-1968/)
-- 🎧 **BN68TYP3** · [Students Talk 3, Brandeis, Massachusetts, 22 October 1968](https://kfoundation.org/transcript/students-talk-3-brandeis-massachusetts-22-october-1968/)
+- 🎧 **BN68DYP1** · [Students Talk 2, Brandeis, Massachusetts, 21 October 1968](https://kfoundation.org/transcript/students-talk-2-brandeis-massachusetts-21-october-1968/)
+- 🎧 **BN68TYP2** · [Students Discussion 1, Brandeis, Massachusetts, 21 October 1968](https://kfoundation.org/transcript/students-discussion-1-brandeis-massachusetts-21-october-1968/)
+- 🎧 **BN68DYP2** · [Students Talk 3, Brandeis, Massachusetts, 22 October 1968](https://kfoundation.org/transcript/students-talk-3-brandeis-massachusetts-22-october-1968/)
+- 🎧 **BN68TYP3** · [Students Discussion 2, Brandeis, Massachusetts, 22 October 1968](https://kfoundation.org/transcript/students-discussion-2-brandeis-massachusetts-22-october-1968/)
 - 🎧 **BN68S** · [Students Discussion 3, Brandeis, Massachusetts, 23 October 1968](https://kfoundation.org/transcript/students-discussion-3-brandeis-massachusetts-23-october-1968/)
 - 🎧 **CL68TYP1** · [Students Talk 1, Claremont, California, 8 November 1968](https://kfoundation.org/transcript/students-talk-1-claremont-california-8-november-1968/)
 - 🎧 **CL68TYP2** · [Students Talk 2, Claremont, California, 10 November 1968](https://kfoundation.org/transcript/students-talk-2-claremont-california-10-november-1968/)
@@ -2077,8 +2077,8 @@ Every talk, discussion, dialogue and interview the Krishnamurti Foundation Trust
 - 🎧 **BR75S8** · [Scientists Seminar 8, Brockwood Park, 9 June 1975](https://kfoundation.org/transcript/scientists-seminar-8-brockwood-park-9-june-1975/)
 - 🎧 **BR75DSS1.11** · [K School Discussion 11, Brockwood Park, 12 June 1975](https://kfoundation.org/transcript/k-school-discussion-11-brockwood-park-12-june-1975/)
 - 🎧 **BRGS75CB4** · [Small Group Discussion 4, Brockwood Park, 14 June 1975](https://kfoundation.org/transcript/small-group-discussion-4-brockwood-park-14-june-1975/)
-- 🎧 **BR75DSS1.12** · [K School – Adults Discussion 1, Brockwood Park, 15 June 1975](https://kfoundation.org/transcript/k-school-adults-discussion-1-brockwood-park-15-june-1975/)
-- — **BR75DSS1.16** · [K School Discussion 12, Brockwood Park, 15 June 1975](https://kfoundation.org/transcript/k-school-discussion-12-brockwood-park-15-june-1975/)
+- 🎧 **BR75DSS1.12** · [K School Discussion 12, Brockwood Park, 15 June 1975](https://kfoundation.org/transcript/k-school-discussion-12-brockwood-park-15-june-1975/)
+- — **BR75DT1.1** · [K School – Adults Discussion 1, Brockwood Park, 15 June 1975](https://kfoundation.org/transcript/k-school-adults-discussion-1-brockwood-park-15-june-1975/)
 - 🎧 **BR75DSS1.13** · [K School Discussion 13, Brockwood Park, 19 June 1975](https://kfoundation.org/transcript/k-school-discussion-13-brockwood-park-19-june-1975/)
 - 🎧 **BR75DSS1.14** · [K School Discussion 14, Brockwood Park, 22 June 1975](https://kfoundation.org/transcript/k-school-discussion-14-brockwood-park-22-june-1975/)
 - 🎧 **BRGS75CB5** · [Small Group Discussion 5, Brockwood Park, 22 June 1975](https://kfoundation.org/transcript/small-group-discussion-5-brockwood-park-22-june-1975/)
@@ -2509,13 +2509,13 @@ Every talk, discussion, dialogue and interview the Krishnamurti Foundation Trust
 - — **BR79DT1.3** · [K School – Adults Discussion 3, Brockwood Park, 8 June 1979](https://kfoundation.org/transcript/k-school-adults-discussion-3-brockwood-park-8-june-1979/)
 - 🎧 **BR79DSS1.4** · [K School Discussion, Brockwood Park, 10 June 1979](https://kfoundation.org/transcript/k-school-discussion-brockwood-park-10-june-1979/)
 - — **BR79DT1.4** · [K School – Adults Discussion 4, Brockwood Park, 15 June 1979](https://kfoundation.org/transcript/k-school-adults-discussion-4-brockwood-park-15-june-1979/)
-- 🎬 **BR79DSS1.5** · [K School – Adults Discussion 1, Brockwood Park, 17 June 1979](https://kfoundation.org/transcript/k-school-adults-discussion-1-brockwood-park-17-june-1979/)
-- 🎬 **BR79DT2.1** · [K School Discussion 5, Brockwood Park, 17 June 1979](https://kfoundation.org/transcript/k-school-discussion-5-brockwood-park-17-june-1979/)
+- 🎬 **BR79DSS1.5** · [K School Discussion 5, Brockwood Park, 17 June 1979](https://kfoundation.org/transcript/k-school-discussion-5-brockwood-park-17-june-1979/)
+- 🎬 **BR79DT2.1** · [K School – Adults Discussion 1, Brockwood Park, 17 June 1979](https://kfoundation.org/transcript/k-school-adults-discussion-1-brockwood-park-17-june-1979/)
 - 🎬 **BR79DT2.2** · [K School – Adults Discussion 2, Brockwood Park, 20 June 1979](https://kfoundation.org/transcript/k-school-adults-discussion-2-brockwood-park-20-june-1979/)
 - 🎬 **BR79DT2.3** · [K School – Adults Discussion 3, Brockwood Park, 23 June 1979](https://kfoundation.org/transcript/k-school-adults-discussion-3-brockwood-park-23-june-1979/)
 - 🎬 **BR79DSS1.6** · [K School Discussion 6, Brockwood Park, 24 June 1979](https://kfoundation.org/transcript/k-school-discussion-6-brockwood-park-24-june-1979/)
-- 🎬 **BR7879CBS4** · [Buddhist Scholars Discussion 2, Brockwood Park, 28 June 1979](https://kfoundation.org/transcript/buddhist-scholars-discussion-2-brockwood-park-28-june-1979/)
-- 🎬 **BR7879CBS5** · [Buddhist Scholars Discussion 1, Brockwood Park, 28 June 1979](https://kfoundation.org/transcript/buddhist-scholars-discussion-1-brockwood-park-28-june-1979/)
+- 🎬 **BR7879CBS4** · [Buddhist Scholars Discussion 1, Brockwood Park, 28 June 1979](https://kfoundation.org/transcript/buddhist-scholars-discussion-1-brockwood-park-28-june-1979/)
+- 🎬 **BR7879CBS5** · [Buddhist Scholars Discussion 2, Brockwood Park, 28 June 1979](https://kfoundation.org/transcript/buddhist-scholars-discussion-2-brockwood-park-28-june-1979/)
 - 🎬 **SA79T1** · [Public Talk 1, Saanen, 8 July 1979](https://kfoundation.org/transcript/public-talk-1-saanen-8-july-1979/)
 - 🎬 **SA79T2** · [Public Talk 2, Saanen, 10 July 1979](https://kfoundation.org/transcript/public-talk-2-saanen-10-july-1979/)
 - 🎬 **SA79T3** · [Public Talk 3, Saanen, 12 July 1979](https://kfoundation.org/transcript/public-talk-3-saanen-12-july-1979/)
@@ -2952,7 +2952,7 @@ Every talk, discussion, dialogue and interview the Krishnamurti Foundation Trust
 - — **BR83DT1.3** · [K School – Adults Discussion 3, Brockwood Park, 13 June 1983](https://kfoundation.org/transcript/k-school-adults-discussion-3-brockwood-park-13-june-1983/)
 - — **BR83DT1.4** · [K School – Adults Discussion 4, Brockwood Park, 17 June 1983](https://kfoundation.org/transcript/k-school-adults-discussion-4-brockwood-park-17-june-1983/)
 - 🎬 **BR83CB2** · [Dialogue 2, Brockwood Park, 20 June 1983](https://kfoundation.org/transcript/dialogue-2-brockwood-park-20-june-1983/)
-- 🎧 **BR83DSS1.6** · [K School – Adults Discussion 5, Brockwood Park, 23 June 1983](https://kfoundation.org/transcript/k-school-adults-discussion-5-brockwood-park-23-june-1983/)
+- — **BR83DT1.5** · [K School – Adults Discussion 5, Brockwood Park, 23 June 1983](https://kfoundation.org/transcript/k-school-adults-discussion-5-brockwood-park-23-june-1983/)
 - 🎬 **BR83CPJ1** · [Dialogue 1, Brockwood Park, 24 June 1983](https://kfoundation.org/transcript/dialogue-1-brockwood-park-24-june-1983/)
 - 🎬 **BR83CPJ2** · [Dialogue 2, Brockwood Park, 25 June 1983](https://kfoundation.org/transcript/dialogue-2-brockwood-park-25-june-1983/)
 - 🎬 **SA83T1** · [Public Talk 1, Saanen, 10 July 1983](https://kfoundation.org/transcript/public-talk-1-saanen-10-july-1983/)

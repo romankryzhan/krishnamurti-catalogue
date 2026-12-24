@@ -1466,7 +1466,7 @@ Brockwood Park · 5 May – 26 June 1975 · 15 episodes · 23 h 43 min ^br75dss1
 >
 > My mind is chattering and I am aware of it. Am I different from that chattering?
 
-- [ ] **BR75DSS1.12** [The superficial mind](https://youtu.be/sfjqiukZ1dE) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-1-brockwood-park-15-june-1975/)
+- [ ] **BR75DSS1.12** [The superficial mind](https://youtu.be/sfjqiukZ1dE) · `audio` · [t](https://kfoundation.org/transcript/k-school-discussion-12-brockwood-park-15-june-1975/)
 > [!quote]- 15 June 1975
 > How can we go deeply if we're always living at the verbal level?
 >
@@ -2182,7 +2182,7 @@ Brockwood Park · 20 May – 24 June 1979 · 6 episodes · 8 h 12 min ^br79dss1-
 >
 > Do you want to find out the full depth of the purpose of life?
 
-- [ ] **BR79DSS1.5** [Why is the mind always occupied?](https://youtu.be/vYTTyJfaO6Q) · `video` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-1-brockwood-park-17-june-1979/)
+- [ ] **BR79DSS1.5** [Why is the mind always occupied?](https://youtu.be/vYTTyJfaO6Q) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-5-brockwood-park-17-june-1979/)
 > [!quote]- 17 June 1979
 > What is right action?
 >
@@ -2215,7 +2215,7 @@ Brockwood Park · 20 May – 24 June 1979 · 6 episodes · 8 h 12 min ^br79dss1-
 ### BR79DT2.1-2.3 · How can we help the student to understand the nature of conditioning?
 Brockwood Park · 17 – 23 June 1979 · 3 episodes · 2 h 47 min ^br79dt2-1-2-3
 
-- [ ] **BR79DT2.1** [The relationship between teacher and student](https://youtu.be/ZbANed9UGww) · `video` · [t](https://kfoundation.org/transcript/k-school-discussion-5-brockwood-park-17-june-1979/)
+- [ ] **BR79DT2.1** [The relationship between teacher and student](https://youtu.be/ZbANed9UGww) · `video` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-1-brockwood-park-17-june-1979/)
 > [!quote]- 17 June 1979
 > Modern education in ordinary schools is merely concerned with giving information, giving a certain amount of knowledge and helping the students to get a career.
 >
@@ -2928,7 +2928,7 @@ Brockwood Park · 2 – 23 June 1983 · 6 episodes · 9 h 57 min ^br83dss1-1-1-6
 >
 > Note: a total of 36 minutes and 38 seconds of missing video is replaced by audio only.
 
-- [ ] **BR83DSS1.6** [What makes the brain deteriorate?](https://youtu.be/naOKI1O9xQw) · `audio` · [t](https://kfoundation.org/transcript/k-school-adults-discussion-5-brockwood-park-23-june-1983/)
+- [ ] **BR83DSS1.6** [What makes the brain deteriorate?](https://youtu.be/naOKI1O9xQw) · `audio`
 > [!quote]- 23 June 1983
 > What makes the brain gradually deteriorate, disintegrate?
 >

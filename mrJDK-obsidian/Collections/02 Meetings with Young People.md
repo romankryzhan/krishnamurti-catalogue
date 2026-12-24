@@ -332,7 +332,7 @@ Brandeis, Massachusetts · 18 – 22 October 1968 · 5 episodes · 6 h 12 min ^b
 >
 > Q: What is it in me that sees conceptualising take place?
 
-- [ ] **BN68DYP1** [A mind caught in thought](https://youtu.be/RdSyxl7xjf4) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-1-brandeis-massachusetts-21-october-1968/)
+- [ ] **BN68DYP1** [A mind caught in thought](https://youtu.be/RdSyxl7xjf4) · `audio` · [t](https://kfoundation.org/transcript/students-talk-2-brandeis-massachusetts-21-october-1968/)
 > [!quote]- 21 October 1968
 > Q: What do we mean by being alert? What does it mean to be aware?
 >
@@ -348,7 +348,7 @@ Brandeis, Massachusetts · 18 – 22 October 1968 · 5 episodes · 6 h 12 min ^b
 >
 > Innocency is where meditation begins.
 
-- [ ] **BN68TYP2** [Fear and awareness](https://youtu.be/lywlwOi82WE) · `audio` · [t](https://kfoundation.org/transcript/students-talk-2-brandeis-massachusetts-21-october-1968/)
+- [ ] **BN68TYP2** [Fear and awareness](https://youtu.be/lywlwOi82WE) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-1-brandeis-massachusetts-21-october-1968/)
 > [!quote]- 21 October 1968
 > We have so many complex problems; one has to find the answer oneself.
 >
@@ -366,7 +366,7 @@ Brandeis, Massachusetts · 18 – 22 October 1968 · 5 episodes · 6 h 12 min ^b
 >
 > Q: Is awareness the solution to the problem?
 
-- [ ] **BN68DYP2** [A life without fragmentation](https://youtu.be/aWRNURDAdyA) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-2-brandeis-massachusetts-22-october-1968/)
+- [ ] **BN68DYP2** [A life without fragmentation](https://youtu.be/aWRNURDAdyA) · `audio` · [t](https://kfoundation.org/transcript/students-talk-3-brandeis-massachusetts-22-october-1968/)
 > [!quote]- 22 October 1968
 > Why should one have a concept of a total way of existence?
 >
@@ -382,7 +382,7 @@ Brandeis, Massachusetts · 18 – 22 October 1968 · 5 episodes · 6 h 12 min ^b
 >
 > Can the mind be free of all experience, which is the past, and therefore be innocent?
 
-- [ ] **BN68TYP3** [Meditation, virtue, love and order](https://youtu.be/N8EEmL31Jr4) · `audio` · [t](https://kfoundation.org/transcript/students-talk-3-brandeis-massachusetts-22-october-1968/)
+- [ ] **BN68TYP3** [Meditation, virtue, love and order](https://youtu.be/N8EEmL31Jr4) · `audio` · [t](https://kfoundation.org/transcript/students-discussion-2-brandeis-massachusetts-22-october-1968/)
 > [!quote]- 22 October 1968
 > What is meditation, if it is not an escape?
 >
@@ -1159,7 +1159,7 @@ Florence · 27 October 1970 · 1 episode · 1 h 13 min ^fl70typ
 
 The rest of this series, FL70T, is catalogued separately: [[01 Public Meetings#^fl70t|FL70T]] (Public Meetings).
 
-- [ ] **FL70TYP** [What is totally harmonious action?](https://youtu.be/1W3bOOwrYCM) · `audio` · [t](https://kfoundation.org/transcript/students-talk-florence-27-october-1970/)
+- [ ] **FL70TYP** [What is totally harmonious action?](https://youtu.be/3ZsjJDmg2Ls) · `audio` · [t](https://kfoundation.org/transcript/students-talk-florence-27-october-1970/)
 > [!quote]- 27 October 1970
 > What is non-fragmentary action applicable in any movement of life?
 >

@@ -14479,7 +14479,7 @@ Florence · 29 October 1970 · 1 episode · 1 h 35 min ^fl70t
 
 The rest of this series, FL70T, is catalogued separately: [[02 Meetings with Young People#^fl70typ|FL70TYP]] (Meetings with Young People).
 
-- [ ] **FL70T** [Looking directly, free from analysis](https://youtu.be/3ZsjJDmg2Ls) · `audio` · [t](https://kfoundation.org/transcript/public-talk-florence-29-october-1970/)
+- [ ] **FL70T** [Looking directly, free from analysis](https://youtu.be/1W3bOOwrYCM) · `audio` · [t](https://kfoundation.org/transcript/public-talk-florence-29-october-1970/)
 > [!quote]- 29 October 1970
 > Does analysis bring an understanding of the total human mind?
 >
