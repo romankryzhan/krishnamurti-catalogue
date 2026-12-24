@@ -1767,4 +1767,4 @@ Talks from before regular recording (the first surviving recordings are from Oja
 | BR85IRF, US84FCC | Extracts use the parent codes BR85IRFOT and US84FJCC | KFT Extracts Directory 2026 |
 | LA81IKB, LA83IKB | The Immeasurable Podcast (Krishnamurti Center, Ojai) dates the Keith Berwick conversations 1983 (part 1) and 1981 (part 2); KFT dates them 1981 and 1983 | KFA podcast vs KFT podcast notes |
 | BR73D1-2, SA71D3-7, MA73D3, CO80D | The directory calls them Public Discussions; KFT transcripts call the same events Public Questions | KFT directory vs kfoundation.org transcripts |
-| LO67DSG3.2 | Directory: small group discussion on 1 October 1967; the only KFT transcript that day is "Public Talk 6, London" | KFT directory vs kfoundation.org transcript |
+| LO67DSG3.2 | Withdrawn, our mistake: the directory is right. KFT's transcript of the same day, Public Talk 6 (LO67T6), is of another meeting; this discussion has no transcript | KFT directory and recording vs kfoundation.org transcript |
